@@ -19,8 +19,9 @@ game_id,team,player_id,player,status,type
 401910048,CHI,5242496,Noa Essengue,Day-To-Day,Thumb
 401910048,CHI,4397189,Jalen Smith,Day-To-Day,Illness
 401910048,CHI,5095151,Caleb Wilson,Out,Hand
-401910048,IND,4396993,Tyrese Haliburton,Out,Hamstring
+401910048,IND,4592829,Quenton Jackson,Out,Personal
 401910048,IND,2530530,T.J. McConnell,Out,Hamstring
+401910048,IND,4396993,Tyrese Haliburton,Out,Hamstring
 401910048,IND,4433076,Ben Sheppard,Out,Knee
 401910049,MIL,5214640,Kasparas Jakucionis,Day-To-Day,Ankle
 401910049,OKC,5159925,Nikola Topic,Out,Hip
@@ -29,8 +30,8 @@ game_id,team,player_id,player,status,type
 401910049,OKC,4593803,Jalen Williams,Out,Leg
 401910049,OKC,5061603,Thomas Sorber,Out,Knee
 401910050,HOU,2991235,Steven Adams,Out,Knee
+401910050,PHI,3912848,Dean Wade,Out,Hamstring
+401910050,PHI,2581018,Kentavious Caldwell-Pope,Day-To-Day,Hand
+401910050,PHI,4870562,Dominick Barlow,Out,Back
 401910050,PHI,3059318,Joel Embiid,Out,Foot
-401910050,PHI,3912848,Dean Wade,Day-To-Day,Hamstring
 401910050,PHI,1966,LeBron James,Out,Back
-401910050,PHI,3917376,Jaylen Brown,Out,Hamstring
-401910050,PHI,4871141,Ariel Hukporti,Out,Achilles

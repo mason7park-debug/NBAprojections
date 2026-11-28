@@ -1,7 +1,7 @@
 game_id,player_id,player,stat,line,source
 401910046,4066320,Desmond Bane,3PM,3.5,DraftKings
 401910046,4066320,Desmond Bane,AST,3.5,DraftKings
-401910046,4066320,Desmond Bane,PTS,19.5,DraftKings
+401910046,4066320,Desmond Bane,PTS,18.5,DraftKings
 401910046,4066320,Desmond Bane,REB,3.5,DraftKings
 401910046,4277847,Wendell Carter Jr.,PTS,10.5,DraftKings
 401910046,4277847,Wendell Carter Jr.,REB,8.5,DraftKings
@@ -28,7 +28,7 @@ game_id,player_id,player,stat,line,source
 401910046,5104155,Bilal Coulibaly,REB,3.5,DraftKings
 401910046,5142718,AJ Dybantsa,3PM,0.5,DraftKings
 401910046,5142718,AJ Dybantsa,AST,3.5,DraftKings
-401910046,5142718,AJ Dybantsa,PTS,18.5,DraftKings
+401910046,5142718,AJ Dybantsa,PTS,17.5,DraftKings
 401910046,5142718,AJ Dybantsa,REB,7.5,DraftKings
 401910046,5160992,Alex Sarr,3PM,0.5,DraftKings
 401910046,5160992,Alex Sarr,PTS,9.5,DraftKings
@@ -57,18 +57,18 @@ game_id,player_id,player,stat,line,source
 401910047,4395651,,REB,3.5,DraftKings
 401910047,4396971,Naz Reid,3PM,2.5,DraftKings
 401910047,4396971,Naz Reid,AST,2.5,DraftKings
-401910047,4396971,Naz Reid,PTS,19.5,DraftKings
-401910047,4396971,Naz Reid,REB,8.5,DraftKings
+401910047,4396971,Naz Reid,PTS,18.5,DraftKings
+401910047,4396971,Naz Reid,REB,7.5,DraftKings
 401910047,4432194,Day'Ron Sharpe,AST,3.5,DraftKings
 401910047,4432194,Day'Ron Sharpe,PTS,8.5,DraftKings
 401910047,4432194,Day'Ron Sharpe,REB,7.5,DraftKings
 401910047,4433249,Moussa Diabate,PTS,9.5,DraftKings
-401910047,4433249,Moussa Diabate,REB,10.5,DraftKings
+401910047,4433249,Moussa Diabate,REB,9.5,DraftKings
 401910047,4433287,Brandon Miller,3PM,3.5,DraftKings
 401910047,4433287,Brandon Miller,AST,3.5,DraftKings
 401910047,4433287,Brandon Miller,PTS,21.5,DraftKings
 401910047,4433287,Brandon Miller,REB,4.5,DraftKings
-401910047,4602025,Sion James,AST,3.5,DraftKings
+401910047,4602025,Sion James,AST,2.5,DraftKings
 401910047,4602025,Sion James,PTS,5.5,DraftKings
 401910047,4602025,Sion James,REB,3.5,DraftKings
 401910047,5107173,Danny Wolf,3PM,1.5,DraftKings
@@ -85,7 +85,7 @@ game_id,player_id,player,stat,line,source
 401910048,3149673,Pascal Siakam,AST,3.5,DraftKings
 401910048,3149673,Pascal Siakam,PTS,23.5,DraftKings
 401910048,3149673,Pascal Siakam,REB,6.5,DraftKings
-401910048,4017837,Ivica Zubac,PTS,12.5,DraftKings
+401910048,4017837,Ivica Zubac,PTS,13.5,DraftKings
 401910048,4017837,Ivica Zubac,REB,10.5,DraftKings
 401910048,4278067,,AST,1.5,DraftKings
 401910048,4278067,,PTS,8.5,DraftKings
@@ -181,7 +181,7 @@ game_id,player_id,player,stat,line,source
 401910050,4351851,Anfernee Simons,PTS,15.5,DraftKings
 401910050,4351851,Anfernee Simons,REB,2.5,DraftKings
 401910050,4431678,Tyrese Maxey,3PM,2.5,DraftKings
-401910050,4431678,Tyrese Maxey,AST,6.5,DraftKings
+401910050,4431678,Tyrese Maxey,AST,5.5,DraftKings
 401910050,4431678,Tyrese Maxey,PTS,26.5,DraftKings
 401910050,4431678,Tyrese Maxey,REB,3.5,DraftKings
 401910050,4432446,Jabari Walker,PTS,9.5,DraftKings

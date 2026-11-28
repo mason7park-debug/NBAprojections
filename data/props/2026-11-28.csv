@@ -40,7 +40,7 @@ game_id,player_id,player,stat,line,source
 401910047,3064514,Julius Randle,PTS,20.5,Draft Kings
 401910047,3064514,Julius Randle,REB,5.5,Draft Kings
 401910047,3135045,Grayson Allen,3PM,2.5,Draft Kings
-401910047,3135045,Grayson Allen,PTS,11.5,Draft Kings
+401910047,3135045,Grayson Allen,PTS,12.5,Draft Kings
 401910047,3135045,Grayson Allen,REB,2.5,Draft Kings
 401910047,4278104,Michael Porter Jr.,3PM,2.5,Draft Kings
 401910047,4278104,Michael Porter Jr.,PTS,18.5,Draft Kings
@@ -135,9 +135,9 @@ game_id,player_id,player,stat,line,source
 401910049,3133626,Kenrich Williams,REB,5.5,Draft Kings
 401910049,3133628,Myles Turner,3PM,1.5,Draft Kings
 401910049,3133628,Myles Turner,PTS,10.5,Draft Kings
-401910049,3133628,Myles Turner,REB,6.5,Draft Kings
+401910049,3133628,Myles Turner,REB,5.5,Draft Kings
 401910049,4222252,Isaiah Hartenstein,AST,4.5,Draft Kings
-401910049,4222252,Isaiah Hartenstein,PTS,9.5,Draft Kings
+401910049,4222252,Isaiah Hartenstein,PTS,8.5,Draft Kings
 401910049,4222252,Isaiah Hartenstein,REB,11.5,Draft Kings
 401910049,4278073,Shai Gilgeous-Alexander,3PM,2.5,Draft Kings
 401910049,4278073,Shai Gilgeous-Alexander,AST,5.5,Draft Kings
@@ -145,7 +145,7 @@ game_id,player_id,player,stat,line,source
 401910049,4278073,Shai Gilgeous-Alexander,REB,4.5,Draft Kings
 401910049,4591725,Ryan Rollins,3PM,1.5,Draft Kings
 401910049,4591725,Ryan Rollins,AST,5.5,Draft Kings
-401910049,4591725,Ryan Rollins,PTS,16.5,Draft Kings
+401910049,4591725,Ryan Rollins,PTS,15.5,Draft Kings
 401910049,4591725,Ryan Rollins,REB,4.5,Draft Kings
 401910049,4683778,Jared McCain,3PM,2.5,Draft Kings
 401910049,4683778,Jared McCain,AST,1.5,Draft Kings
@@ -208,7 +208,7 @@ game_id,player_id,player,stat,line,source
 401910050,4711272,Reed Sheppard,PTS,7.5,Draft Kings
 401910050,4871144,Alperen Sengun,3PM,0.5,Draft Kings
 401910050,4871144,Alperen Sengun,AST,6.5,Draft Kings
-401910050,4871144,Alperen Sengun,PTS,19.5,Draft Kings
+401910050,4871144,Alperen Sengun,PTS,20.5,Draft Kings
 401910050,4871144,Alperen Sengun,REB,9.5,Draft Kings
 401910050,5124612,VJ Edgecombe,3PM,1.5,Draft Kings
 401910050,5124612,VJ Edgecombe,AST,4.5,Draft Kings

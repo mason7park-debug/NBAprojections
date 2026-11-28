@@ -9,7 +9,6 @@ game_id,team,player_id,player,status,type
 401910046,ORL,4065654,Jonathan Isaac,Out,Knee
 401910046,ORL,5107251,Izaiyah Nelson,Out,Ankle
 401910046,ORL,5214637,Noah Penda,Out,Hamstring
-401910047,CHA,3135045,Grayson Allen,Out,Concussion
 401910047,CHA,5176517,Michael Ajayi,Day-To-Day,Lower Leg
 401910047,CHA,3032979,Dennis Schroder,Out,Hamstring
 401910047,CHA,5061575,Kon Knueppel,Out,Hamstring
@@ -28,9 +27,9 @@ game_id,team,player_id,player,status,type
 401910049,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle
 401910049,MIL,4395725,Tyler Herro,Out,Foot
 401910049,MIL,3134907,Kyle Kuzma,Out,Foot
+401910049,OKC,4432823,Jaylin Williams,Out,Back
 401910049,OKC,5159925,Nikola Topic,Out,Hip
 401910049,OKC,5174983,Aday Mara,Out,Lower Leg
-401910049,OKC,4432823,Jaylin Williams,Out,Back
 401910049,OKC,4593803,Jalen Williams,Out,Leg
 401910049,OKC,5061603,Thomas Sorber,Out,Knee
 401910050,HOU,2991235,Steven Adams,Out,Knee

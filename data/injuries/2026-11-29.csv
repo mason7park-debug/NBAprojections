@@ -1,7 +1,6 @@
 game_id,team,player_id,player,status,type
 401910054,CLE,5106268,Nae'Qwan Tomlin,Out,Back
 401910054,CLE,4432158,Evan Mobley,Out,Toe
-401910054,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Achilles
 401910051,MEM,4600663,Zach Edey,Out,Ankle
 401910051,MEM,4431785,Scotty Pippen Jr.,Out,Back
 401910051,MEM,5041935,Cameron Boozer,Out,Ankle
@@ -10,7 +9,7 @@ game_id,team,player_id,player,status,type
 401910052,SA,6440,Tobias Harris,Out,Calf
 401910052,SA,5101845,Jayden Quaintance,Out,Knee
 401910052,BOS,4351852,Mitchell Robinson,Out,Illness
-401910053,UTAH,3133602,Svi Mykhailiuk,Day-To-Day,Calf
+401910053,UTAH,3133602,Svi Mykhailiuk,Out,Calf
 401910053,UTAH,4066336,Lauri Markkanen,Out,Hand
 401910053,UTAH,4277961,Jaren Jackson Jr.,Out,Knee
 401910053,PHX,4701232,Mark Williams,Out,Shoulder
@@ -24,26 +23,21 @@ game_id,team,player_id,player,status,type
 401910055,ORL,4065654,Jonathan Isaac,Out,Knee
 401910055,ORL,5214637,Noah Penda,Out,Hamstring
 401910055,ORL,4397140,Kevin Porter Jr.,Out,Not Injury Related
-401910056,NY,2528426,Jordan Clarkson,Out,Foot
-401910056,NY,4431823,Miles McBride,Out,Groin
-401910056,NY,3934719,OG Anunoby,Out,Calf
+401910056,NY,3062679,Josh Hart,Out,Calf
 401910056,NY,6585,Andre Drummond,Out,Concussion
-401910056,NY,3062679,Josh Hart,Day-To-Day,Calf
 401910056,ATL,3146557,Jock Landale,Out,Toe
 401910056,ATL,4873201,Asa Newell,Out,Toe
 401910056,ATL,2490149,CJ McCollum,Out,Calf
 401910056,ATL,4712863,Mouhamed Gueye,Out,Foot
 401910056,ATL,5105571,Henri Veesaar,Out,Knee
-401910057,TOR,4395724,Immanuel Quickley,Day-To-Day,Foot
-401910057,TOR,5093267,Collin Murray-Boyles,Day-To-Day,Knee
-401910057,TOR,4684272,Ja'Kobe Walter,Day-To-Day,Quadriceps
 401910057,TOR,6450,Kawhi Leonard,Out,Knee
 401910057,TOR,4395625,RJ Barrett,Out,Hamstring
 401910058,POR,4706557,Chris Youngblood,Out,Heel
-401910058,POR,4279888,Ja Morant,Out,Hamstring
 401910058,POR,5217746,Yang Hansen,Out,Ankle
 401910058,POR,6606,Damian Lillard,Out,Calf
 401910058,POR,4578893,Vit Krejci,Out,Ankle
+401910058,POR,4914336,Shaedon Sharpe,Out,Knee
+401910058,NO,4395628,Zion Williamson,Day-To-Day,Thigh
 401910058,NO,4683634,Bennedict Mathurin,Out,Foot
 401910058,NO,4683742,Julian Reese,Day-To-Day,Knee
 401910058,NO,3907497,Dejounte Murray,Out,Ankle
@@ -52,7 +46,7 @@ game_id,team,player_id,player,status,type
 401910059,GS,3102531,Kristaps Porzingis,Out,Illness
 401910059,GS,4432171,Moses Moody,Out,Knee
 401910059,GS,6430,Jimmy Butler III,Out,Knee
-401910059,LAC,5108024,Yanic Konan Niederhauser,Day-To-Day,Toe
+401910059,LAC,5108024,Yanic Konan Niederhauser,Out,Toe
 401910059,LAC,6580,Bradley Beal,Out,Knee
 401910059,LAC,4396818,Jordan Miller,Out,Shoulder
 401910060,SAC,3064440,Zach LaVine,Out,Knee

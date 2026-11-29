@@ -1,8 +1,8 @@
 game_id,team,player_id,player,status,type
 401910054,CLE,5106268,Nae'Qwan Tomlin,Out,Back
 401910054,CLE,4432158,Evan Mobley,Out,Toe
+401910051,MEM,4600663,Zach Edey,Out,Ankle
 401910051,MEM,4432810,Isaiah Stewart,Day-To-Day,Hip
-401910051,MEM,4600663,Zach Edey,Day-To-Day,Ankle
 401910051,MEM,4431785,Scotty Pippen Jr.,Out,Back
 401910051,MEM,5041935,Cameron Boozer,Out,Ankle
 401910051,MEM,2991070,Jerami Grant,Out,Calf
@@ -25,11 +25,11 @@ game_id,team,player_id,player,status,type
 401910055,ORL,4065654,Jonathan Isaac,Out,Knee
 401910055,ORL,5107251,Izaiyah Nelson,Out,Ankle
 401910055,ORL,5214637,Noah Penda,Out,Hamstring
+401910056,NY,3934719,OG Anunoby,Out,Calf
 401910056,NY,6585,Andre Drummond,Out,Concussion
 401910056,NY,2528426,Jordan Clarkson,Out,Foot
 401910056,NY,3062679,Josh Hart,Day-To-Day,Calf
 401910056,NY,4431823,Miles McBride,Out,Groin
-401910056,NY,3934719,OG Anunoby,Out,Calf
 401910056,ATL,3146557,Jock Landale,Out,Toe
 401910056,ATL,4873201,Asa Newell,Out,Toe
 401910056,ATL,2490149,CJ McCollum,Out,Calf

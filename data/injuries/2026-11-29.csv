@@ -6,8 +6,8 @@ game_id,team,player_id,player,status,type
 401910051,MEM,4431785,Scotty Pippen Jr.,Out,Back
 401910051,MEM,5041935,Cameron Boozer,Out,Ankle
 401910051,MEM,2991070,Jerami Grant,Out,Calf
-401910052,SA,4395723,Keldon Johnson,Day-To-Day,Knee
 401910052,SA,6440,Tobias Harris,Out,Calf
+401910052,SA,4395723,Keldon Johnson,Day-To-Day,Knee
 401910052,SA,5101845,Jayden Quaintance,Out,Knee
 401910052,BOS,4351852,Mitchell Robinson,Out,Illness
 401910053,UTAH,4277919,Mo Bamba,Day-To-Day,Illness
@@ -56,7 +56,7 @@ game_id,team,player_id,player,status,type
 401910059,LAC,5108024,Yanic Konan Niederhauser,Day-To-Day,Toe
 401910059,LAC,6580,Bradley Beal,Out,Knee
 401910059,LAC,4396818,Jordan Miller,Out,Shoulder
-401910060,SAC,3064440,Zach LaVine,Day-To-Day,Knee
+401910060,SAC,3064440,Zach LaVine,Out,Knee
 401910060,SAC,4898371,Maxime Raynaud,Out,Knee
 401910060,SAC,3907387,Ben Simmons,Out,Achilles
 401910060,MIN,4432247,Jaylen Clark,Out,Hamstring

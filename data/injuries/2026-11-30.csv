@@ -10,11 +10,11 @@ game_id,team,player_id,player,status,type
 401910062,DET,3157465,Duncan Robinson,Out,Quadriceps
 401910062,DET,4433621,Jalen Duren,Out,Hamstring
 401910062,DET,4432166,Cade Cunningham,Out,Knee
+401910062,DEN,3064290,Aaron Gordon,Out,Rest
+401910062,DEN,4431767,Christian Braun,Out,Illness
+401910062,DEN,3936299,Jamal Murray,Out,Rest
+401910062,DEN,3978,DeMar DeRozan,Out,Back
 401910062,DEN,4592427,Spencer Jones,Out,Thumb
-401910062,DEN,3064290,Aaron Gordon,Day-To-Day,Rest
-401910062,DEN,3978,DeMar DeRozan,Day-To-Day,Back
-401910062,DEN,4431767,Christian Braun,Day-To-Day,Illness
-401910062,DEN,3936299,Jamal Murray,Day-To-Day,Rest
 401910063,BKN,3150844,Moritz Wagner,Out,Knee
 401910063,BKN,5279130,Nolan Traore,Out,Hamstring
 401910063,OKC,4432823,Jaylin Williams,Out,Back

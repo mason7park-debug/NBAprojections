@@ -1,0 +1,24 @@
+name: Kalshi backfill
+# One-off: pulls Kalshi price history for the parlay test. Runs on pushes to the kalshi branch only.
+on:
+  push:
+    branches: [kalshi]
+    paths: [scripts/fetch_kalshi.py, .github/workflows/kalshi-backfill.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python scripts/fetch_kalshi.py --mode ${{ vars.KALSHI_MODE || 'probe' }} --out data/kalshi
+      - name: Commit
+        run: |
+          git config user.name "nba-data-bot"; git config user.email "actions@github.com"
+          git add data/kalshi
+          git diff --staged --quiet && exit 0
+          git commit -m "kalshi backfill [skip ci]" && git push

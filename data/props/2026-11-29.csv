@@ -409,7 +409,6 @@ game_id,player_id,player,stat,line,source
 401910059,4396907,Darius Garland,AST,6.5,Draft Kings
 401910059,4396907,Darius Garland,PTS,18.5,Draft Kings
 401910059,4396907,Darius Garland,REB,2.5,Draft Kings
-401910059,4397886,Charles Bassey,PTS,11.5,Draft Kings
 401910059,4397886,Charles Bassey,REB,7.5,Draft Kings
 401910059,4709138,Brandin Podziemski,3PM,2.5,Draft Kings
 401910059,4709138,Brandin Podziemski,AST,3.5,Draft Kings
@@ -421,7 +420,7 @@ game_id,player_id,player,stat,line,source
 401910059,5175737,Yaxel Lendeborg,3PM,1.5,Draft Kings
 401910059,5175737,Yaxel Lendeborg,AST,3.5,Draft Kings
 401910059,5175737,Yaxel Lendeborg,PTS,19.5,Draft Kings
-401910059,5175737,Yaxel Lendeborg,REB,7.5,Draft Kings
+401910059,5175737,Yaxel Lendeborg,REB,6.5,Draft Kings
 401910059,5254165,Keaton Wagler,3PM,0.5,Draft Kings
 401910059,5254165,Keaton Wagler,AST,2.5,Draft Kings
 401910059,5254165,Keaton Wagler,PTS,8.5,Draft Kings

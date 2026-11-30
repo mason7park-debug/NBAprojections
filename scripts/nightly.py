@@ -662,6 +662,7 @@ def run_project(date, data, docs, now=None, lock=True):
         if r.get("player"):
             lines[(norm(r["player"]), r["stat"])] = v
 
+    kalshi = load_kalshi(data, date)
     players, team_games, allowed_pos = load_history(data, date)
     raw, lg, lg_pace, dvp = team_tables(team_games, allowed_pos)
     profs = {pid: player_profile(p) for pid, p in players.items() if p["games"]}
@@ -1016,15 +1017,19 @@ def run_project(date, data, docs, now=None, lock=True):
                                                            tb["opp_missing"], tb["opp_tired"])
                     if e["min"] and e["min"] >= PARLAY_MIN_MIN and not e["gtd"]:
                         n_ = len(vals)
-                        for r_ in PARLAY_RUNGS[s]:
+                        kq = kalshi.get((norm(e["name"]), s), {})
+                        for r_ in sorted(set(PARLAY_RUNGS[s]) | set(kq)):
                             hit = sum(1 for v in vals if v >= r_) / n_
-                            if PARLAY_RAW_LO <= hit <= PARLAY_RAW_HI:
+                            kp = kq.get(r_)
+                            if PARLAY_RAW_LO <= hit <= PARLAY_RAW_HI or (kp and KALSHI_RAW_LO <= hit <= PARLAY_RAW_HI):
                                 sp_ = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(pb), tb["opp_missing"], tb["opp_tired"])
                                 parlay_legs.append({"gid": gid, "game": f"{away} @ {home}", "tip": g["date"],
                                                     "player_id": e["id"], "name": e["name"], "team": e["team"],
                                                     "opp": e["opp"], "stat": s, "line": r_, "p_raw": round(hit, 4),
                                                     "p": parlay_cal(hit), "expected": st["expected"],
                                                     "spot_against": sp_["against"],
+                                                    "ask": kp["ask"] if kp else None, "bid": kp["bid"] if kp else None,
+                                                    "ticker": kp["ticker"] if kp else "",
                                                     "bits": int("".join("1" if v >= r_ else "0" for v in vals), 2)})
                     if s == "3PM":      # a floor of 0 says little, so threes also get "at least" chances
                         st["at_least"] = {str(k): round(sum(1 for v in vals if v >= k) / len(vals), 3) for k in (1, 2, 3)}
@@ -1167,9 +1172,79 @@ PARLAY_CAL = (float(os.environ.get("NBA_PARLAY_CAL_A", 0.078)), float(os.environ
 PARLAY_SHAVE = float(os.environ.get("NBA_PARLAY_SHAVE", 0.0))
 PARLAY_SHAVE_FROM = 3
 PARLAY_SKIP_AGAINST = os.environ.get("NBA_PARLAY_SKIP_AGAINST", "on") == "on"
-PARLAY_FIELDS = ["date", "combo_id", "target", "legs", "p_combo", "p_raw_combo", "fair_payout", "leg",
+PARLAY_FIELDS = ["date", "combo_id", "pick", "target", "kind", "payout", "legs", "p_combo", "p_raw_combo", "fair_payout", "leg",
                  "game_id", "tip", "player_id", "player", "team", "opp", "stat", "line", "p_leg", "p_raw_leg",
-                 "actual", "leg_result", "result"]
+                 "ask", "ticker", "actual", "leg_result", "result"]
+
+
+# Kalshi: prices come from scripts/fetch_kalshi.py (data/kalshi/<date>.csv). A Kalshi combo is built only
+# from legs the model rates above Kalshi's ask, one leg per game (a same-game combo is priced by Kalshi's
+# market makers, not as a product of the legs, so its price cannot be estimated here). The payout is an
+# estimate: the product of the legs' asks plus Kalshi's taker fee. Check the real quote before buying.
+KALSHI_TARGETS = (1.5, 2.0)
+KALSHI_RAW_LO = 0.30          # Kalshi legs can sit lower than the fair-combo legs
+KALSHI_MAX_SPREAD = 0.10      # skip a market whose bid and ask are further apart than this
+KALSHI_LEG_EDGE = float(os.environ.get("NBA_KALSHI_LEG_EDGE", 0.03))   # model chance minus ask, per leg
+KALSHI_MIN_EV = float(os.environ.get("NBA_KALSHI_MIN_EV", 1.05))      # model chance x payout, per combo
+KALSHI_PAYOUT_SPAN = 1.35     # payout may run this far above the target (1.5x target: up to about 2x)
+KALSHI_FEE = 0.07             # taker fee: 0.07 x price x (1 - price) per contract
+
+
+def load_kalshi(data, date):
+    """(player, stat) -> {line: {ask, bid, ticker}} for markets with a usable two-sided price."""
+    out = defaultdict(dict)
+    for r in read_csv(data / "kalshi" / f"{date}.csv"):
+        ask, bid, line = fnum(r.get("yes_ask")), fnum(r.get("yes_bid")), fnum(r.get("line"))
+        if ask is None or bid is None or line is None or not (0.03 <= ask <= 0.97) or bid <= 0 or ask - bid > KALSHI_MAX_SPREAD:
+            continue
+        out[(norm(r["player"]), r["stat"])][int(line)] = {"ask": ask, "bid": bid, "ticker": r["ticker"]}
+    return out
+
+
+def kalshi_payout(cost):
+    return 1.0 / (cost + KALSHI_FEE * cost * (1 - cost))
+
+
+def build_kalshi_parlays(legs):
+    """Combos of legs priced below the model, with an estimated Kalshi payout at or above each target."""
+    from itertools import combinations
+    pool = [l for l in legs if l.get("ask") and l["p"] - l["ask"] >= KALSHI_LEG_EDGE
+            and not (PARLAY_SKIP_AGAINST and l["spot_against"])]
+    best = {}
+    for l in pool:      # one line per player and stat: the biggest edge
+        k = (l["player_id"], l["stat"])
+        if k not in best or l["p"] - l["ask"] > best[k]["p"] - best[k]["ask"]:
+            best[k] = l
+    pool = sorted(best.values(), key=lambda l: -(l["p"] - l["ask"]))[:40]
+    out = {}
+    for T in KALSHI_TARGETS:
+        cands = []
+        for n in (2, 3, 4):
+            for c in combinations(pool, n):
+                if len({l["gid"] for l in c}) < n:
+                    continue
+                cost = math.prod(l["ask"] for l in c)
+                pay = kalshi_payout(cost)
+                if not (T <= pay <= T * KALSHI_PAYOUT_SPAN):
+                    continue
+                p = math.prod(l["p"] for l in c)          # legs in different games: independent
+                ev = p * pay
+                if ev >= KALSHI_MIN_EV:
+                    cands.append((-ev, n, c, p, pay, cost))
+        cands.sort(key=lambda x: (x[0], x[1]))
+        picked, used = [], set()
+        for nev, n, c, p, pay, cost in cands:
+            if any((l["player_id"], l["stat"]) in used for l in c):
+                continue
+            picked.append({"target": T, "p": round(p, 3), "p_raw": round(math.prod(l["p_raw"] for l in c), 3),
+                           "fair": round(1 / p, 2), "payout": round(pay, 2), "cost": round(cost, 3), "ev": round(-nev, 3),
+                           "legs": [{k: l[k] for k in ("gid", "game", "tip", "player_id", "name", "team", "opp", "stat",
+                                                        "line", "p", "p_raw", "expected", "ask", "ticker")} for l in c]})
+            used.update((l["player_id"], l["stat"]) for l in c)
+            if len(picked) >= PARLAY_SHOW:
+                break
+        out["k" + str(T)] = picked
+    return out
 
 
 def parlay_cal(p):
@@ -1231,8 +1306,8 @@ def build_parlays(legs, n_sims=SIMS):
             if any(used[(l["player_id"], l["stat"])] >= 1 for l in c):
                 continue        # each leg in at most one shown combo, so the list is not one idea three times
             picked.append({"target": T, "p": round(p, 3), "p_raw": round(joint, 3), "fair": round(1 / p, 2),
-                           "legs": [{k: l[k] for k in ("gid", "game", "tip", "player_id", "name", "team", "opp",
-                                                        "stat", "line", "p", "p_raw", "expected")} for l in c]})
+                           "legs": [{k: l.get(k) for k in ("gid", "game", "tip", "player_id", "name", "team", "opp",
+                                                        "stat", "line", "p", "p_raw", "expected", "ask", "ticker")} for l in c]})
             for l in c:
                 used[(l["player_id"], l["stat"])] += 1
             if len(picked) >= PARLAY_SHOW:
@@ -1248,38 +1323,63 @@ def update_parlays(date, data, games_out, legs):
     old = read_csv(path)
     kept_ids = {r["combo_id"] for r in old if r["game_id"] in locked}
     keep = [r for r in old if r["combo_id"] in kept_ids]
-    fresh = build_parlays([l for l in legs if l["gid"] not in locked])
+    open_legs = [l for l in legs if l["gid"] not in locked]
+    fresh = build_parlays(open_legs)
+    fresh.update(build_kalshi_parlays(open_legs))
     rows = list(keep)
-    for T, combos in fresh.items():
+    for key, combos in fresh.items():
+        kind = "kalshi" if key.startswith("k") else "model"
+        T = key.lstrip("k")
         for i, c in enumerate(combos):
-            cid = f"{T}x-{i + 1}-" + "-".join(sorted(f"{l['player_id']}{l['stat']}{l['line']}" for l in c["legs"]))
+            cid = f"{key}x-{i + 1}-" + "-".join(sorted(f"{l['player_id']}{l['stat']}{l['line']}" for l in c["legs"]))
             if cid in kept_ids:
                 continue
             for j, l in enumerate(c["legs"]):
-                rows.append({"date": str(date), "combo_id": cid, "target": T, "legs": len(c["legs"]),
+                rows.append({"date": str(date), "combo_id": cid, "target": T, "kind": kind,
+                             "payout": c.get("payout", T), "legs": len(c["legs"]),
                              "p_combo": c["p"], "p_raw_combo": c["p_raw"], "fair_payout": c["fair"], "leg": j + 1,
                              "game_id": l["gid"], "tip": l["tip"], "player_id": l["player_id"], "player": l["name"],
                              "team": l["team"], "opp": l["opp"], "stat": l["stat"], "line": l["line"],
-                             "p_leg": l["p"], "p_raw_leg": l["p_raw"], "actual": "", "leg_result": "", "result": ""})
+                             "p_leg": l["p"], "p_raw_leg": l["p_raw"], "ask": l.get("ask") or "", "ticker": l.get("ticker") or "",
+                             "actual": "", "leg_result": "", "result": ""})
+    # Tonight's favorite 2x: kept as is once one of its games has tipped; otherwise the Kalshi 2x+ combo
+    # with the best model chance x payout, or, with no Kalshi combo, the most likely 2x fair combo.
+    if not any(r.get("pick") == "1" and r["combo_id"] in kept_ids for r in rows):
+        for r in rows:
+            r["pick"] = ""
+        def score(r):
+            pay = fnum(r.get("payout")) or fnum(r["target"])
+            return (1 if r.get("kind") == "kalshi" else 0, fnum(r["p_combo"]) * pay if r.get("kind") == "kalshi" else fnum(r["p_combo"]))
+        twos = [r for r in rows if fnum(r["target"]) == 2.0 and r["combo_id"] not in kept_ids]
+        if twos:
+            fav = max(twos, key=score)["combo_id"]
+            for r in rows:
+                if r["combo_id"] == fav:
+                    r["pick"] = "1"
     if rows:
         path.parent.mkdir(parents=True, exist_ok=True)
         write_csv_fields(rows, path, PARLAY_FIELDS)
     if os.environ.get("NBA_PARLAY_DUMP"):       # replays only: every candidate leg, for fitting PARLAY_CAL
-        write_csv_fields([{k: v for k, v in l.items() if k != "bits" and k != "spot_against"} | {"against": len(l["spot_against"])}
+        write_csv_fields([{k: v for k, v in l.items() if k not in ("bits", "spot_against")} | {"against": len(l["spot_against"])}
                           for l in legs], pathlib.Path(os.environ["NBA_PARLAY_DUMP"]) / f"{date}.csv",
                          ["gid", "game", "tip", "player_id", "name", "team", "opp", "stat", "line", "p_raw", "p",
-                          "expected", "against"])
+                          "expected", "against", "ask", "bid", "ticker"])
     by = defaultdict(list)
     for r in rows:
         by[r["combo_id"]].append(r)
     show = defaultdict(list)
     for cid, ls in by.items():
         r0 = ls[0]
-        show[str(r0["target"])].append({"target": fnum(r0["target"]), "p": fnum(r0["p_combo"]), "p_raw": fnum(r0["p_raw_combo"]),
+        kk = ("k" if r0.get("kind") == "kalshi" else "") + str(r0["target"])
+        show[kk].append({"target": fnum(r0["target"]), "p": fnum(r0["p_combo"]), "p_raw": fnum(r0["p_raw_combo"]),
                                          "fair": fnum(r0["fair_payout"]), "locked": cid in kept_ids,
+                                         "payout": fnum(r0.get("payout")), "kind": r0.get("kind") or "model",
+                                         "pick": r0.get("pick") == "1",
                                          "legs": [{"name": r["player"], "team": r["team"], "opp": r["opp"], "stat": r["stat"],
-                                                   "line": fnum(r["line"]), "p": fnum(r["p_leg"]), "gid": r["game_id"]} for r in ls]})
-    return {"targets": [str(t) for t in PARLAY_TARGETS], "combos": dict(show), "cal": list(PARLAY_CAL)}
+                                                   "line": fnum(r["line"]), "p": fnum(r["p_leg"]), "gid": r["game_id"],
+                                                   "ask": fnum(r.get("ask"))} for r in ls]})
+    return {"targets": [str(t) for t in PARLAY_TARGETS], "kalshi_targets": ["k" + str(t) for t in KALSHI_TARGETS],
+            "combos": dict(show), "cal": list(PARLAY_CAL)}
 
 
 def write_csv_fields(rows, path, fields):
@@ -1337,14 +1437,15 @@ def parlay_record(data, since=None):
             if r["combo_id"] in seen or r.get("result") not in ("win", "loss", "void"):
                 continue
             seen.add(r["combo_id"])
-            T = str(fnum(r["target"]))
-            for k in (T, "all", f"{T}|{r['legs']}"):
+            T = ("k" if r.get("kind") == "kalshi" else "") + str(fnum(r["target"]))
+            pay = fnum(r.get("payout")) or fnum(r["target"])
+            for k in (T, "all" if not T.startswith("k") else "kall", f"{T}|{r['legs']}") + (("pick",) if r.get("pick") == "1" else ()):
                 b = by[k]
                 b[r["result"]] += 1
                 b["nights"].add(p.stem)
                 if r["result"] != "void":
                     b["exp"] += fnum(r["p_combo"], 0)
-                    b["units"] += (fnum(r["target"]) - 1) if r["result"] == "win" else -1
+                    b["units"] += (pay - 1) if r["result"] == "win" else -1
     out = {}
     for k, v in by.items():
         n = v["win"] + v["loss"]

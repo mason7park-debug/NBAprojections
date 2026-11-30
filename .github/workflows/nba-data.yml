@@ -67,6 +67,11 @@ jobs:
           PROP_MARKETS: ${{ vars.PROP_MARKETS }}
         run: python scripts/fetch_props.py --out data
 
+      # Kalshi "X+" player prop prices for the parlay section. Public data, no key.
+      - name: Fetch Kalshi prices
+        continue-on-error: true
+        run: python scripts/fetch_kalshi.py --mode live --out data/kalshi
+
       - name: Project today
         id: project
         continue-on-error: true

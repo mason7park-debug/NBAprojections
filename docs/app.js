@@ -183,6 +183,9 @@
         P.targets.concat(['all']).filter(function (k) { return R.by_target[k]; }).map(function (k) {
           var v = R.by_target[k];
           return '<tr><td class="lft">' + (k === 'all' ? 'All' : parseFloat(k) + 'x') + '</td><td>' + v.win + '-' + v.loss + (v.void ? ' (' + v.void + ' void)' : '') + '</td><td>' + pc(v.win_rate) + '</td><td>' + pc(v.expected) + '</td><td>' + (v.units > 0 ? '+' : '') + v.units + '</td><td>' + v.nights + '</td></tr>';
+        }).join('') + Object.keys(R.by_target).filter(function (k) { return k.indexOf('|') > 0; }).sort().map(function (k) {
+          var v = R.by_target[k], t = k.split('|');
+          return '<tr><td class="lft dim">' + parseFloat(t[0]) + 'x, ' + t[1] + ' legs</td><td>' + v.win + '-' + v.loss + '</td><td>' + pc(v.win_rate) + '</td><td>' + pc(v.expected) + '</td><td>' + (v.units > 0 ? '+' : '') + v.units + '</td><td>' + v.nights + '</td></tr>';
         }).join('') + '</tbody></table></div>' +
         (R.legs && R.legs.hit_rate != null ? '<p class="lead" style="margin-top:6px">Legs: ' + R.legs.hit + ' of ' + (R.legs.hit + R.legs.miss) + ' hit (' + pc(R.legs.hit_rate) + '), model said ' + pc(R.legs.expected) + '.</p>' : '');
     }

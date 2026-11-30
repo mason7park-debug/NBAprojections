@@ -1161,6 +1161,11 @@ PARLAY_PER_GAME = 2              # most legs from one game in a combo
 PARLAY_SHOW = 3                  # combos shown per target
 PARLAY_BAND = 0.06               # combo chance may sit this far above 1/payout
 PARLAY_CAL = (float(os.environ.get("NBA_PARLAY_CAL_A", 0.078)), float(os.environ.get("NBA_PARLAY_CAL_B", 0.888)))
+# Points taken off the chance of a combo with PARLAY_SHAVE_FROM or more legs, for the error that comes
+# from picking the best-looking combos out of thousands. Off (0) by default: on the Oct 30-Nov 28 replay
+# the 3- and 4-leg combos did not come in under the model (logs/2026-11-30-parlays.md).
+PARLAY_SHAVE = float(os.environ.get("NBA_PARLAY_SHAVE", 0.0))
+PARLAY_SHAVE_FROM = 3
 PARLAY_SKIP_AGAINST = os.environ.get("NBA_PARLAY_SKIP_AGAINST", "on") == "on"
 PARLAY_FIELDS = ["date", "combo_id", "target", "legs", "p_combo", "p_raw_combo", "fair_payout", "leg",
                  "game_id", "tip", "player_id", "player", "team", "opp", "stat", "line", "p_leg", "p_raw_leg",
@@ -1203,7 +1208,7 @@ def build_parlays(legs, n_sims=SIMS):
                     continue
                 prod_raw = math.prod(l["p_raw"] for l in c)
                 prod_cal = math.prod(l["p"] for l in c)
-                if prod_cal > need + 2 * PARLAY_BAND or prod_cal < need - PARLAY_BAND:
+                if prod_cal > need + 2 * PARLAY_BAND + PARLAY_SHAVE or prod_cal < need - PARLAY_BAND:
                     continue        # quick filter before the joint count
                 joint = 1.0
                 for gid_, k in per.items():
@@ -1216,6 +1221,8 @@ def build_parlays(legs, n_sims=SIMS):
                             b &= l["bits"]
                         joint *= _popcount(b) / n_sims
                 p = prod_cal * (joint / prod_raw if prod_raw else 1.0)
+                if n >= PARLAY_SHAVE_FROM:
+                    p -= PARLAY_SHAVE
                 if need <= p <= need + PARLAY_BAND:
                     cands.append((n, -p, c, p, joint))
         cands.sort(key=lambda x: (x[0], x[1]))
@@ -1331,7 +1338,7 @@ def parlay_record(data, since=None):
                 continue
             seen.add(r["combo_id"])
             T = str(fnum(r["target"]))
-            for k in (T, "all"):
+            for k in (T, "all", f"{T}|{r['legs']}"):
                 b = by[k]
                 b[r["result"]] += 1
                 b["nights"].add(p.stem)

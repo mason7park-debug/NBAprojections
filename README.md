@@ -32,6 +32,16 @@ written by every run from fixed rules (see `LEAN_RULES` in `scripts/nightly.py`)
 The record by source, against the 52.4% needed at -110, is in `docs/data/grade.json` under `leans`
 and on the page under Leans. Tracking only; nothing here feeds a projection.
 
+## Parlays
+
+Every run also builds combos of "X+" lines (10+ points, 6+ rebounds, 2+ threes, and so on), the
+format Kalshi and Polymarket use for player props, aimed at a 1.5x and a 2x payout. Each combo's
+chance is counted on the same 10,000 simulated games as the floors, so legs in the same game move
+together. Legs need 24+ projected minutes, no day-to-day tag and no matchup flag against them.
+Combos go to `data/parlays/<date>.csv`, are frozen at tip like leans, and are graded the next
+morning; the live record is on the page under Parlays. `scripts/backtest_parlays.py` replays past
+nights; the first replay is in `logs/2026-11-30-parlays.md`. Tracking only, not betting advice.
+
 ## Layout
 
 ```

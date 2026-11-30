@@ -871,6 +871,7 @@ def run_project(date, data, docs, now=None, lock=True):
     def tip_of(g):
         return dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
 
+    parlay_legs = []
     for gi, g in enumerate(slate):
         home, away, gid = g["home"], g["away"], g["game_id"]
         started = lock and tip_of(g) <= now
@@ -1013,6 +1014,18 @@ def run_project(date, data, docs, now=None, lock=True):
                     if st["streak"]:
                         st["streak"]["spot"] = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(pb),
                                                            tb["opp_missing"], tb["opp_tired"])
+                    if e["min"] and e["min"] >= PARLAY_MIN_MIN and not e["gtd"]:
+                        n_ = len(vals)
+                        for r_ in PARLAY_RUNGS[s]:
+                            hit = sum(1 for v in vals if v >= r_) / n_
+                            if PARLAY_RAW_LO <= hit <= PARLAY_RAW_HI:
+                                sp_ = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(pb), tb["opp_missing"], tb["opp_tired"])
+                                parlay_legs.append({"gid": gid, "game": f"{away} @ {home}", "tip": g["date"],
+                                                    "player_id": e["id"], "name": e["name"], "team": e["team"],
+                                                    "opp": e["opp"], "stat": s, "line": r_, "p_raw": round(hit, 4),
+                                                    "p": parlay_cal(hit), "expected": st["expected"],
+                                                    "spot_against": sp_["against"],
+                                                    "bits": int("".join("1" if v >= r_ else "0" for v in vals), 2)})
                     if s == "3PM":      # a floor of 0 says little, so threes also get "at least" chances
                         st["at_least"] = {str(k): round(sum(1 for v in vals if v >= k) / len(vals), 3) for k in (1, 2, 3)}
                     # whole-number rounding can push a tiny floor above the expected value
@@ -1116,6 +1129,7 @@ def run_project(date, data, docs, now=None, lock=True):
         },
     }
     payload["leans"] = update_leans(date, data, games_out, payload["run_utc"])
+    payload["parlays"] = update_parlays(date, data, games_out, parlay_legs)
     write_csv(proj_rows, data / "projections" / f"{date}.csv")
     if pred_rows:
         write_csv(pred_rows, data / "gamepreds" / f"{date}.csv")
@@ -1125,6 +1139,222 @@ def run_project(date, data, docs, now=None, lock=True):
     print(f"projected {payload['method']['players']} players in {len(games_out)} games for {date}")
     print(f"floors: {n_log} from player logs, {len(proj_rows) - n_log} flat rule; lines found: {payload['method']['lines_found']}")
 
+
+
+# ------------------------------------------------------------------- parlays
+# Combos of "X+" legs (the format Kalshi and Polymarket use for player props) that the model
+# thinks are fair at a 1.5x or 2x payout. Every leg's chance comes from the same simulation as
+# the floors, so legs in the same game move together (a blowout sinks them all at once) and the
+# combo chance is counted on the joint runs, not by multiplying. The simulation is too sure of
+# itself on lines far from a player's average, so each leg's chance is pulled in by PARLAY_CAL,
+# fitted on the replayed nights before the live record began (see logs/2026-11-30-parlays.md).
+# Tracking only, not betting advice: a combo is only worth taking if the site pays at least
+# the "fair" payout shown, after its fees.
+PARLAY_RUNGS = {"PTS": [10, 15, 20, 25, 30, 35, 40], "REB": [4, 6, 8, 10, 12, 14],
+                "AST": [2, 4, 6, 8, 10, 12], "3PM": [1, 2, 3, 4, 5]}
+PARLAY_TARGETS = (1.5, 2.0)
+PARLAY_MIN_MIN = 24.0            # projected minutes a leg's player needs
+PARLAY_RAW_LO, PARLAY_RAW_HI = 0.60, 0.985
+PARLAY_LEG_LO = 0.70             # calibrated chance a leg needs
+PARLAY_POOL = 60                 # best legs searched
+PARLAY_PER_GAME = 2              # most legs from one game in a combo
+PARLAY_SHOW = 3                  # combos shown per target
+PARLAY_BAND = 0.06               # combo chance may sit this far above 1/payout
+PARLAY_CAL = (float(os.environ.get("NBA_PARLAY_CAL_A", 0.078)), float(os.environ.get("NBA_PARLAY_CAL_B", 0.888)))
+# Points taken off the chance of a combo with PARLAY_SHAVE_FROM or more legs, for the error that comes
+# from picking the best-looking combos out of thousands. Off (0) by default: on the Oct 30-Nov 28 replay
+# the 3- and 4-leg combos did not come in under the model (logs/2026-11-30-parlays.md).
+PARLAY_SHAVE = float(os.environ.get("NBA_PARLAY_SHAVE", 0.0))
+PARLAY_SHAVE_FROM = 3
+PARLAY_SKIP_AGAINST = os.environ.get("NBA_PARLAY_SKIP_AGAINST", "on") == "on"
+PARLAY_FIELDS = ["date", "combo_id", "target", "legs", "p_combo", "p_raw_combo", "fair_payout", "leg",
+                 "game_id", "tip", "player_id", "player", "team", "opp", "stat", "line", "p_leg", "p_raw_leg",
+                 "actual", "leg_result", "result"]
+
+
+def parlay_cal(p):
+    a, b = PARLAY_CAL
+    return round(min(0.97, max(0.01, a + b * p)), 4)
+
+
+def _popcount(x):
+    return bin(x).count("1")
+
+
+def build_parlays(legs, n_sims=SIMS):
+    """For each target payout, the most likely combos whose model chance is just above 1/payout."""
+    from itertools import combinations
+    pool = [l for l in legs if l["p"] >= PARLAY_LEG_LO and not (PARLAY_SKIP_AGAINST and l["spot_against"])]
+    best = {}
+    for l in pool:      # one line per player and stat: keep the hardest line that still qualifies
+        k = (l["player_id"], l["stat"])
+        if k not in best or l["line"] > best[k]["line"]:
+            best[k] = l
+    pool = sorted(best.values(), key=lambda l: -l["p"])[:PARLAY_POOL]
+    out = {}
+    for T in PARLAY_TARGETS:
+        need = 1.0 / T
+        cands = []
+        for n in (2, 3, 4):
+            if len(pool) < n:
+                break
+            for c in combinations(pool, n):
+                if len({l["player_id"] for l in c}) < n:
+                    continue
+                per = defaultdict(int)
+                for l in c:
+                    per[l["gid"]] += 1
+                if max(per.values()) > PARLAY_PER_GAME:
+                    continue
+                prod_raw = math.prod(l["p_raw"] for l in c)
+                prod_cal = math.prod(l["p"] for l in c)
+                if prod_cal > need + 2 * PARLAY_BAND + PARLAY_SHAVE or prod_cal < need - PARLAY_BAND:
+                    continue        # quick filter before the joint count
+                joint = 1.0
+                for gid_, k in per.items():
+                    gl = [l for l in c if l["gid"] == gid_]
+                    if k == 1:
+                        joint *= gl[0]["p_raw"]
+                    else:
+                        b = gl[0]["bits"]
+                        for l in gl[1:]:
+                            b &= l["bits"]
+                        joint *= _popcount(b) / n_sims
+                p = prod_cal * (joint / prod_raw if prod_raw else 1.0)
+                if n >= PARLAY_SHAVE_FROM:
+                    p -= PARLAY_SHAVE
+                if need <= p <= need + PARLAY_BAND:
+                    cands.append((n, -p, c, p, joint))
+        cands.sort(key=lambda x: (x[0], x[1]))
+        picked, used = [], defaultdict(int)
+        for n, _, c, p, joint in cands:
+            if any(used[(l["player_id"], l["stat"])] >= 1 for l in c):
+                continue        # each leg in at most one shown combo, so the list is not one idea three times
+            picked.append({"target": T, "p": round(p, 3), "p_raw": round(joint, 3), "fair": round(1 / p, 2),
+                           "legs": [{k: l[k] for k in ("gid", "game", "tip", "player_id", "name", "team", "opp",
+                                                        "stat", "line", "p", "p_raw", "expected")} for l in c]})
+            for l in c:
+                used[(l["player_id"], l["stat"])] += 1
+            if len(picked) >= PARLAY_SHOW:
+                break
+        out[str(T)] = picked
+    return out
+
+
+def update_parlays(date, data, games_out, legs):
+    """Rebuild combos from games that have not tipped; a combo with a leg in a tipped game is kept as logged."""
+    path = data / "parlays" / f"{date}.csv"
+    locked = {g["game_id"] for g in games_out if g.get("locked")}
+    old = read_csv(path)
+    kept_ids = {r["combo_id"] for r in old if r["game_id"] in locked}
+    keep = [r for r in old if r["combo_id"] in kept_ids]
+    fresh = build_parlays([l for l in legs if l["gid"] not in locked])
+    rows = list(keep)
+    for T, combos in fresh.items():
+        for i, c in enumerate(combos):
+            cid = f"{T}x-{i + 1}-" + "-".join(sorted(f"{l['player_id']}{l['stat']}{l['line']}" for l in c["legs"]))
+            if cid in kept_ids:
+                continue
+            for j, l in enumerate(c["legs"]):
+                rows.append({"date": str(date), "combo_id": cid, "target": T, "legs": len(c["legs"]),
+                             "p_combo": c["p"], "p_raw_combo": c["p_raw"], "fair_payout": c["fair"], "leg": j + 1,
+                             "game_id": l["gid"], "tip": l["tip"], "player_id": l["player_id"], "player": l["name"],
+                             "team": l["team"], "opp": l["opp"], "stat": l["stat"], "line": l["line"],
+                             "p_leg": l["p"], "p_raw_leg": l["p_raw"], "actual": "", "leg_result": "", "result": ""})
+    if rows:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_csv_fields(rows, path, PARLAY_FIELDS)
+    if os.environ.get("NBA_PARLAY_DUMP"):       # replays only: every candidate leg, for fitting PARLAY_CAL
+        write_csv_fields([{k: v for k, v in l.items() if k != "bits" and k != "spot_against"} | {"against": len(l["spot_against"])}
+                          for l in legs], pathlib.Path(os.environ["NBA_PARLAY_DUMP"]) / f"{date}.csv",
+                         ["gid", "game", "tip", "player_id", "name", "team", "opp", "stat", "line", "p_raw", "p",
+                          "expected", "against"])
+    by = defaultdict(list)
+    for r in rows:
+        by[r["combo_id"]].append(r)
+    show = defaultdict(list)
+    for cid, ls in by.items():
+        r0 = ls[0]
+        show[str(r0["target"])].append({"target": fnum(r0["target"]), "p": fnum(r0["p_combo"]), "p_raw": fnum(r0["p_raw_combo"]),
+                                         "fair": fnum(r0["fair_payout"]), "locked": cid in kept_ids,
+                                         "legs": [{"name": r["player"], "team": r["team"], "opp": r["opp"], "stat": r["stat"],
+                                                   "line": fnum(r["line"]), "p": fnum(r["p_leg"]), "gid": r["game_id"]} for r in ls]})
+    return {"targets": [str(t) for t in PARLAY_TARGETS], "combos": dict(show), "cal": list(PARLAY_CAL)}
+
+
+def write_csv_fields(rows, path, fields):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def grade_parlays(date, data):
+    """Fill in each leg and combo for --date. A leg whose player did not play voids that combo (sites differ; most void the leg)."""
+    path = data / "parlays" / f"{date}.csv"
+    rows, box = read_csv(path), read_csv(data / "boxscores" / f"{date}.csv")
+    if not rows or not box:
+        return
+    act = {}
+    for r in box:
+        if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0:
+            act[r["player_id"]] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+                                   "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
+    games = {r["game_id"] for r in box}
+    by = defaultdict(list)
+    for r in rows:
+        by[r["combo_id"]].append(r)
+    for cid, ls in by.items():
+        if any(r["game_id"] not in games for r in ls):
+            continue
+        for r in ls:
+            a = act.get(r["player_id"])
+            if a is None:
+                r["actual"], r["leg_result"] = "", "void"
+            else:
+                r["actual"] = a[r["stat"]]
+                r["leg_result"] = "hit" if a[r["stat"]] >= fnum(r["line"]) else "miss"
+        res = ("loss" if any(r["leg_result"] == "miss" for r in ls)
+               else "void" if any(r["leg_result"] == "void" for r in ls) else "win")
+        for r in ls:
+            r["result"] = res
+    write_csv_fields(rows, path, PARLAY_FIELDS)
+
+
+def parlay_record(data, since=None):
+    """Combos won at their own target payout: units = payout - 1 on a win, -1 on a loss, stake 1."""
+    by = defaultdict(lambda: {"win": 0, "loss": 0, "void": 0, "exp": 0.0, "units": 0.0, "nights": set()})
+    legs = {"hit": 0, "miss": 0, "exp": 0.0}
+    for p in sorted((data / "parlays").glob("*.csv")):
+        if since and dt.date.fromisoformat(p.stem) < since:
+            continue
+        seen = set()
+        for r in read_csv(p):
+            if r.get("leg_result") in ("hit", "miss"):
+                legs[r["leg_result"]] += 1
+                legs["exp"] += fnum(r["p_leg"], 0)
+            if r["combo_id"] in seen or r.get("result") not in ("win", "loss", "void"):
+                continue
+            seen.add(r["combo_id"])
+            T = str(fnum(r["target"]))
+            for k in (T, "all", f"{T}|{r['legs']}"):
+                b = by[k]
+                b[r["result"]] += 1
+                b["nights"].add(p.stem)
+                if r["result"] != "void":
+                    b["exp"] += fnum(r["p_combo"], 0)
+                    b["units"] += (fnum(r["target"]) - 1) if r["result"] == "win" else -1
+    out = {}
+    for k, v in by.items():
+        n = v["win"] + v["loss"]
+        out[k] = {"win": v["win"], "loss": v["loss"], "void": v["void"], "nights": len(v["nights"]),
+                  "win_rate": round(v["win"] / n, 3) if n else None, "expected": round(v["exp"] / n, 3) if n else None,
+                  "units": round(v["units"], 2)}
+    nl = legs["hit"] + legs["miss"]
+    return {"by_target": out, "legs": {"hit": legs["hit"], "miss": legs["miss"],
+                                       "hit_rate": round(legs["hit"] / nl, 3) if nl else None,
+                                       "expected": round(legs["exp"] / nl, 3) if nl else None}}
 
 
 # --------------------------------------------------------------------- leans
@@ -1570,6 +1800,7 @@ def build_report(every, docs):
 
 def run_grade(date, data, docs):
     grade_leans(date, data)
+    grade_parlays(date, data)
     rows = grade_one(date, data)
     if rows is None:
         print(f"nothing to grade for {date} (need projections, box scores and team stats)")
@@ -1598,7 +1829,7 @@ def run_grade(date, data, docs):
                                                       if dt.date.fromisoformat(p.stem) >= LIVE_FROM))
     (docs / "data" / "grade.json").write_text(json.dumps(
         {"last": last, "all": allnights, "live": live, "live_from": str(LIVE_FROM), "model": MODEL_VERSION,
-         "leans": lean_record(data)},
+         "leans": lean_record(data), "parlays": parlay_record(data, LIVE_FROM)},
         separators=(",", ":")))
     build_report(every, docs)
     s = last["stats"].get("PTS", {})

@@ -164,6 +164,32 @@
       '<p class="lead">Each lean is a side on a posted line, logged before tip and graded the next morning. Breaking even at -110 takes ' + (be * 100).toFixed(1) + '%. Tracking only, not betting advice: judge a source after a couple hundred graded leans, not a few nights.</p>' +
       rec + (tonight ? '<div class="grid2" style="margin-top:12px">' + tonight + '</div>' : '<p class="lead" style="margin-top:12px">No leans for tonight\'s open games.</p>') + rules + '</section>';
   }
+  // Parlays: "X+" combos the model rates fair at a 1.5x or 2x payout, built for Kalshi / Polymarket combos.
+  function parlaysBlock(D, G) {
+    var P = D.parlays; if (!P) return '';
+    var R = (G && G.parlays) || null, names = { PTS: 'pts', REB: 'reb', AST: 'ast', '3PM': '3PM' };
+    function combo(c) {
+      return '<div class="tg"><div class="g"><span class="ceilv">' + pc(c.p) + '</span> model chance <span class="date">fair at ' + c.fair.toFixed(2) + 'x' + (c.locked ? ' · locked at tip' : '') + '</span></div>' +
+        c.legs.map(function (l) { return '<a class="mlink p" style="display:block" href="#g-' + l.gid + '">' + esc(l.name) + ' <span class="date">' + esc(l.team) + ' vs ' + esc(l.opp) + '</span> ' + l.line + '+ ' + names[l.stat] + ' <span class="dim">(' + pc(l.p) + ')</span></a>'; }).join('') + '</div>';
+    }
+    var cards = P.targets.map(function (t) {
+      var l = (P.combos && P.combos[t]) || [], need = 1 / parseFloat(t);
+      return '<div class="card"><h3>' + parseFloat(t) + 'x combos <span class="dim">(needs ' + pc(need) + ' to break even)</span></h3><div class="body">' +
+        (l.length ? l.map(combo).join('') : '<p class="dim">No combo reaches it tonight from the open games.</p>') + '</div></div>';
+    }).join('');
+    var rec = '';
+    if (R && R.by_target && Object.keys(R.by_target).length) {
+      rec = '<div class="ceilwrap" style="margin-top:12px"><table class="ceil"><thead><tr><th class="lft">Live record</th><th>W-L</th><th>Hit %</th><th>Model said</th><th>Units</th><th>Nights</th></tr></thead><tbody>' +
+        P.targets.concat(['all']).filter(function (k) { return R.by_target[k]; }).map(function (k) {
+          var v = R.by_target[k];
+          return '<tr><td class="lft">' + (k === 'all' ? 'All' : parseFloat(k) + 'x') + '</td><td>' + v.win + '-' + v.loss + (v.void ? ' (' + v.void + ' void)' : '') + '</td><td>' + pc(v.win_rate) + '</td><td>' + pc(v.expected) + '</td><td>' + (v.units > 0 ? '+' : '') + v.units + '</td><td>' + v.nights + '</td></tr>';
+        }).join('') + '</tbody></table></div>' +
+        (R.legs && R.legs.hit_rate != null ? '<p class="lead" style="margin-top:6px">Legs: ' + R.legs.hit + ' of ' + (R.legs.hit + R.legs.miss) + ' hit (' + pc(R.legs.hit_rate) + '), model said ' + pc(R.legs.expected) + '.</p>' : '');
+    }
+    return '<section id="parlays"><div class="eyebrow">Parlays</div>' +
+      '<p class="lead">Combos of "X+" lines, the format Kalshi and Polymarket use for player props. Each combo\'s chance comes from the same 10,000 simulated games as the floors, so two legs in one game rise and fall together. Take a combo only if the site pays at least the fair number shown, after fees: at 1.5x it has to hit 67% of the time, at 2x 50%. Units assume a 1.5x or 2x payout exactly. Tracking only, not betting advice.</p>' +
+      '<div class="grid2">' + cards + '</div>' + rec + '</section>';
+  }
   function hotSpots(D) {
     var H = D.hot_spots; if (!H) return '';
     var names = { PTS: 'Points', REB: 'Rebounds', AST: 'Assists', '3PM': 'Threes' };
@@ -428,7 +454,7 @@
       '<div class="seg" id="seg" role="group" aria-label="Stat shown">' + ['ALL'].concat(STATS).map(function (s) { return '<button type="button" data-m="' + s + '">' + (s === 'ALL' ? 'All stats' : s) + '</button>'; }).join('') + '</div>' +
       '<button type="button" class="tgl" id="fold">Collapse all</button></div>' +
       '<p class="lead" style="margin-bottom:14px">Expected already accounts for blowout risk. Floor is the number reached in 80% of 10,000 simulated games. Blowout floor is the number reached in 80% of the simulated games where his team loses by 20 or more, which is the case that actually hurts. ★ marks players at 18 or more points a game. ▲ and ▼ mark a soft or tough position matchup for that stat. For threes the page shows the chance of making at least 1, 2 or 3, because a floor of 0 says little.</p>' +
-      '<div id="tables"></div><p class="empty" id="nomatch" hidden>No player on tonight\'s slate matches that name.</p></section>' + ceiling(D) + leansBlock(D, G) + gradeBlock(G) + method(D);
+      '<div id="tables"></div><p class="empty" id="nomatch" hidden>No player on tonight\'s slate matches that name.</p></section>' + ceiling(D) + leansBlock(D, G) + parlaysBlock(D, G) + gradeBlock(G) + method(D);
 
     var tables = document.getElementById('tables'), q = document.getElementById('q'), seg = document.getElementById('seg'), fold = document.getElementById('fold');
     function filter() {

@@ -1,0 +1,5 @@
+{
+ "_error": 404,
+ "_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNBAPTS-26NOV29MINSAC-SACMMONK0-25/candlesticks?start_ts=1792600631&end_ts=1796056631&period_interval=60",
+ "_body": "{\"error\":{\"code\":\"failed_to_get_market_by_ticker:_not_found\",\"message\":\"failed to get market by ticker: not found\"}}"
+}

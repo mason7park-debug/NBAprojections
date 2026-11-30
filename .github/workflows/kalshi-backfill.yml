@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python scripts/fetch_kalshi.py --mode ${{ vars.KALSHI_MODE || 'probe' }} --out data/kalshi
+      - run: python scripts/fetch_kalshi.py --mode history --start 2026-10-30 --end 2026-11-28
       - name: Commit
         run: |
           git config user.name "nba-data-bot"; git config user.email "actions@github.com"

@@ -10,10 +10,10 @@ game_id,team,player_id,player,status,type
 401910062,DET,3157465,Duncan Robinson,Out,Quadriceps
 401910062,DET,4433621,Jalen Duren,Out,Hamstring
 401910062,DET,4432166,Cade Cunningham,Out,Knee
+401910062,DEN,3978,DeMar DeRozan,Out,Back
 401910062,DEN,3064290,Aaron Gordon,Out,Rest
 401910062,DEN,4431767,Christian Braun,Out,Illness
 401910062,DEN,3936299,Jamal Murray,Out,Rest
-401910062,DEN,3978,DeMar DeRozan,Out,Back
 401910062,DEN,4592427,Spencer Jones,Out,Thumb
 401910063,BKN,3150844,Moritz Wagner,Out,Knee
 401910063,BKN,5279130,Nolan Traore,Out,Hamstring
@@ -23,11 +23,11 @@ game_id,team,player_id,player,status,type
 401910063,OKC,4593803,Jalen Williams,Out,Leg
 401910063,OKC,5061603,Thomas Sorber,Out,Knee
 401910064,HOU,4592857,Isaiah Crawford,Out,Knee
-401910065,DAL,4278049,Daniel Gafford,Day-To-Day,Shoulder
-401910065,DAL,3138160,Caleb Martin,Day-To-Day,Ankle
+401910065,DAL,3138160,Caleb Martin,Out,Ankle
 401910065,DAL,5106040,Tobi Lawal,Out,Groin
 401910065,DAL,4683688,Dereck Lively II,Out,Foot
 401910065,DAL,5279129,Sergio de Larrea,Out,Knee
+401910065,DAL,5148538,Tarik Biberovic,Out,Heel
 401910065,BOS,4351852,Mitchell Robinson,Out,Illness
 401910065,BOS,4251,Paul George,Out,Rest
 401910066,MIL,5214640,Kasparas Jakucionis,Out,Ankle

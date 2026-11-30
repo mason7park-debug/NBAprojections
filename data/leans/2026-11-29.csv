@@ -1,66 +1,66 @@
 date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_utc,actual,result
-2026-11-29,401910054,2026-11-29T20:30Z,4278053,Davion Mitchell,MIA,CLE,PTS,14.5,over,rule:model_edge,model 16.9 vs line 14.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,6475,Klay Thompson,MIA,CLE,PTS,12.5,over,rule:model_edge,model 14.8 vs line 12.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,6475,Klay Thompson,MIA,CLE,AST,1.5,over,rule:model_edge,model 2.7 vs line 1.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,3992,James Harden,CLE,MIA,PTS,20.5,over,rule:model_edge,model 24.4 vs line 20.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,3908809,Donovan Mitchell,CLE,MIA,PTS,25.5,over,rule:model_edge,model 30.1 vs line 25.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,3908809,Donovan Mitchell,CLE,MIA,AST,4.5,over,rule:model_edge,model 5.6 vs line 4.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,4576087,Peyton Watson,CLE,MIA,REB,4.5,over,rule:model_edge,model 5.5 vs line 4.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,4683747,Jaylon Tyson,CLE,MIA,PTS,9.5,over,rule:model_edge,model 11.0 vs line 9.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,5041951,Meleek Thomas,CLE,MIA,PTS,8.5,over,rule:model_edge,model 12.6 vs line 8.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910054,2026-11-29T20:30Z,5023693,Tyrese Proctor,CLE,MIA,PTS,7.5,over,rule:model_edge,model 10.5 vs line 7.5,2026-11-29T20:00:47Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,3907498,Matisse Thybulle,LAL,MEM,PTS,5.5,over,rule:model_edge,model 6.8 vs line 5.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4397014,Quentin Grimes,LAL,MEM,PTS,8.5,over,rule:model_edge,model 13.2 vs line 8.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4592691,Jake LaRavia,LAL,MEM,REB,3.5,over,rule:model_edge,model 4.6 vs line 3.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4433137,Ziaire Williams,LAL,MEM,PTS,5.5,over,rule:model_edge,model 8.1 vs line 5.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4065733,Ty Jerome,MEM,LAL,REB,2.5,over,rule:model_edge,model 3.5 vs line 2.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4594326,Kris Murray,MEM,LAL,PTS,6.5,under,rule:model_edge,model 4.2 vs line 6.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4594326,Kris Murray,MEM,LAL,REB,3.5,under,rule:model_edge,model 2.3 vs line 3.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4432810,Isaiah Stewart,MEM,LAL,PTS,8.5,over,rule:model_edge,model 12.7 vs line 8.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4432810,Isaiah Stewart,MEM,LAL,PTS,8.5,over,rule:fill_in,"moved into the starting five, 24.0 min",2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4433083,Cam Spencer,MEM,LAL,PTS,11.5,over,rule:model_edge,model 14.9 vs line 11.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910051,2026-11-29T21:00Z,4433083,Cam Spencer,MEM,LAL,AST,4.5,over,rule:model_edge,model 6.1 vs line 4.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910052,2026-11-29T21:00Z,4066354,Payton Pritchard,BOS,SA,REB,2.5,over,rule:model_edge,model 3.5 vs line 2.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910052,2026-11-29T21:00Z,4845367,Stephon Castle,SA,BOS,AST,5.5,over,rule:model_edge,model 6.5 vs line 5.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910052,2026-11-29T21:00Z,5037871,Dylan Harper,SA,BOS,PTS,12.5,over,rule:model_edge,model 14.7 vs line 12.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910052,2026-11-29T21:00Z,4395723,Keldon Johnson,SA,BOS,REB,3.5,over,rule:model_edge,model 6.1 vs line 3.5,2026-11-29T20:56:31Z,,
-2026-11-29,401910052,2026-11-29T21:00Z,4395723,Keldon Johnson,SA,BOS,REB,3.5,over,rule:hot_spot,"4+ in 5 straight, good spot",2026-11-29T20:56:31Z,,
-2026-11-29,401910053,2026-11-29T22:00Z,4278585,Collin Gillespie,PHX,UTAH,PTS,9.5,over,rule:model_edge,model 11.0 vs line 9.5,2026-11-29T21:39:28Z,,
-2026-11-29,401910053,2026-11-29T22:00Z,3102530,Jusuf Nurkic,UTAH,PHX,PTS,7.5,over,rule:model_edge,model 9.8 vs line 7.5,2026-11-29T21:39:28Z,,
-2026-11-29,401910053,2026-11-29T22:00Z,3102530,Jusuf Nurkic,UTAH,PHX,REB,7.5,over,rule:model_edge,model 9.9 vs line 7.5,2026-11-29T21:39:28Z,,
-2026-11-29,401910053,2026-11-29T22:00Z,3102530,Jusuf Nurkic,UTAH,PHX,AST,4.5,over,rule:model_edge,model 6.3 vs line 4.5,2026-11-29T21:39:28Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,4066320,Desmond Bane,ORL,DET,3PM,2.5,over,rule:model_edge,model 3.7 vs line 2.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,4432165,Jalen Suggs,ORL,DET,PTS,10.5,under,rule:model_edge,model 8.8 vs line 10.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,4702382,Tristan da Silva,ORL,DET,PTS,10.5,over,rule:model_edge,model 12.6 vs line 10.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,5107199,Daniss Jenkins,DET,ORL,AST,6.5,under,rule:model_edge,model 4.6 vs line 6.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,4066372,Kevin Huerter,DET,ORL,PTS,12.5,under,rule:model_edge,model 9.3 vs line 12.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,3908845,John Collins,DET,ORL,PTS,11.5,over,rule:model_edge,model 14.2 vs line 11.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,2596112,Javonte Green,DET,ORL,PTS,8.5,over,rule:model_edge,model 10.5 vs line 8.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,2596112,Javonte Green,DET,ORL,PTS,8.5,over,rule:fill_in,"moved into the starting five, 27.5 min",2026-11-29T22:30:36Z,,
-2026-11-29,401910055,2026-11-29T23:00Z,4278562,Paul Reed,DET,ORL,PTS,10.5,over,rule:model_edge,model 12.3 vs line 10.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910056,2026-11-29T23:00Z,4397183,Aaron Wiggins,ATL,NY,3PM,1.5,over,rule:model_edge,model 2.6 vs line 1.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910057,2026-11-29T23:00Z,4431767,Christian Braun,DEN,TOR,PTS,11.5,over,rule:model_edge,model 13.4 vs line 11.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910057,2026-11-29T23:00Z,4431767,Christian Braun,DEN,TOR,PTS,11.5,over,rule:hot_spot,"15+ in 5 straight, good spot",2026-11-29T22:30:36Z,,
-2026-11-29,401910057,2026-11-29T23:00Z,4431767,Christian Braun,DEN,TOR,AST,2.5,over,rule:hot_spot,"3+ in 6 straight, good spot",2026-11-29T22:30:36Z,,
-2026-11-29,401910057,2026-11-29T23:00Z,4433134,Scottie Barnes,TOR,DEN,PTS,24.5,over,rule:model_edge,model 28.3 vs line 24.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910057,2026-11-29T23:00Z,4684272,Ja'Kobe Walter,TOR,DEN,PTS,12.5,under,rule:model_edge,model 10.6 vs line 12.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910057,2026-11-29T23:00Z,4432241,Jamal Shead,TOR,DEN,PTS,6.5,over,rule:model_edge,model 8.1 vs line 6.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910058,2026-11-29T23:00Z,5061589,Yves Missi,NO,POR,PTS,7.5,under,rule:model_edge,model 6.2 vs line 7.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910058,2026-11-29T23:00Z,5061589,Yves Missi,NO,POR,REB,7.5,over,rule:model_edge,model 9.3 vs line 7.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910058,2026-11-29T23:00Z,4397136,Saddiq Bey,NO,POR,PTS,16.5,under,rule:model_edge,model 13.1 vs line 16.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910058,2026-11-29T23:00Z,4277956,Jordan Poole,NO,POR,PTS,10.5,over,rule:model_edge,model 13.6 vs line 10.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910058,2026-11-29T23:00Z,4683021,Deni Avdija,POR,NO,AST,5.5,over,rule:model_edge,model 6.6 vs line 5.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910058,2026-11-29T23:00Z,5105565,Donovan Clingan,POR,NO,AST,1.5,over,rule:model_edge,model 2.5 vs line 1.5,2026-11-29T22:30:36Z,,
-2026-11-29,401910058,2026-11-29T23:00Z,3995,Jrue Holiday,POR,NO,PTS,14.5,over,rule:fill_in,"moved into the starting five, 30.6 min",2026-11-29T22:30:36Z,,
-2026-11-29,401910059,2026-11-30T01:30Z,3936099,Derrick Jones Jr.,LAC,GS,PTS,7.5,over,rule:model_edge,model 9.2 vs line 7.5,2026-11-30T00:34:39Z,,
-2026-11-29,401910059,2026-11-30T01:30Z,3448,Brook Lopez,LAC,GS,PTS,10.5,over,rule:model_edge,model 14.0 vs line 10.5,2026-11-30T00:34:39Z,,
-2026-11-29,401910059,2026-11-30T01:30Z,5254165,Keaton Wagler,LAC,GS,PTS,8.5,over,rule:model_edge,model 10.1 vs line 8.5,2026-11-30T00:34:39Z,,
-2026-11-29,401910059,2026-11-30T01:30Z,4709138,Brandin Podziemski,GS,LAC,REB,5.5,under,rule:model_edge,model 4.4 vs line 5.5,2026-11-30T00:34:39Z,,
-2026-11-29,401910059,2026-11-30T01:30Z,5175737,Yaxel Lendeborg,GS,LAC,REB,6.5,over,rule:model_edge,model 7.5 vs line 6.5,2026-11-30T00:34:39Z,,
-2026-11-29,401910059,2026-11-30T01:30Z,6589,Draymond Green,GS,LAC,AST,4.5,over,rule:model_edge,model 6.2 vs line 4.5,2026-11-30T00:34:39Z,,
-2026-11-29,401910059,2026-11-30T01:30Z,4897262,Will Richard,GS,LAC,PTS,6.5,over,rule:model_edge,model 7.5 vs line 6.5,2026-11-30T00:34:39Z,,
-2026-11-29,401910060,2026-11-30T02:00Z,4432847,Terrence Shannon Jr.,MIN,SAC,PTS,16.5,over,rule:fill_in,"moved into the starting five, 27.7 min",2026-11-30T01:53:44Z,,
-2026-11-29,401910060,2026-11-30T02:00Z,3155942,Domantas Sabonis,SAC,MIN,PTS,14.5,over,rule:model_edge,model 16.7 vs line 14.5,2026-11-30T01:53:44Z,,
-2026-11-29,401910060,2026-11-30T02:00Z,5106058,Emanuel Sharp,SAC,MIN,PTS,6.5,over,rule:model_edge,model 7.5 vs line 6.5,2026-11-30T01:53:44Z,,
-2026-11-29,401910060,2026-11-30T02:00Z,5106058,Emanuel Sharp,SAC,MIN,PTS,6.5,over,rule:fill_in,"moved into the starting five, 24.9 min",2026-11-30T01:53:44Z,,
-2026-11-29,401910060,2026-11-30T02:00Z,4431679,Precious Achiuwa,SAC,MIN,PTS,6.5,over,rule:model_edge,model 8.9 vs line 6.5,2026-11-30T01:53:44Z,,
+2026-11-29,401910054,2026-11-29T20:30Z,4278053,Davion Mitchell,MIA,CLE,PTS,14.5,over,rule:model_edge,model 16.9 vs line 14.5,2026-11-29T20:00:47Z,14.0,loss
+2026-11-29,401910054,2026-11-29T20:30Z,6475,Klay Thompson,MIA,CLE,PTS,12.5,over,rule:model_edge,model 14.8 vs line 12.5,2026-11-29T20:00:47Z,17.0,win
+2026-11-29,401910054,2026-11-29T20:30Z,6475,Klay Thompson,MIA,CLE,AST,1.5,over,rule:model_edge,model 2.7 vs line 1.5,2026-11-29T20:00:47Z,1.0,loss
+2026-11-29,401910054,2026-11-29T20:30Z,3992,James Harden,CLE,MIA,PTS,20.5,over,rule:model_edge,model 24.4 vs line 20.5,2026-11-29T20:00:47Z,20.0,loss
+2026-11-29,401910054,2026-11-29T20:30Z,3908809,Donovan Mitchell,CLE,MIA,PTS,25.5,over,rule:model_edge,model 30.1 vs line 25.5,2026-11-29T20:00:47Z,27.0,win
+2026-11-29,401910054,2026-11-29T20:30Z,3908809,Donovan Mitchell,CLE,MIA,AST,4.5,over,rule:model_edge,model 5.6 vs line 4.5,2026-11-29T20:00:47Z,9.0,win
+2026-11-29,401910054,2026-11-29T20:30Z,4576087,Peyton Watson,CLE,MIA,REB,4.5,over,rule:model_edge,model 5.5 vs line 4.5,2026-11-29T20:00:47Z,2.0,loss
+2026-11-29,401910054,2026-11-29T20:30Z,4683747,Jaylon Tyson,CLE,MIA,PTS,9.5,over,rule:model_edge,model 11.0 vs line 9.5,2026-11-29T20:00:47Z,4.0,loss
+2026-11-29,401910054,2026-11-29T20:30Z,5041951,Meleek Thomas,CLE,MIA,PTS,8.5,over,rule:model_edge,model 12.6 vs line 8.5,2026-11-29T20:00:47Z,18.0,win
+2026-11-29,401910054,2026-11-29T20:30Z,5023693,Tyrese Proctor,CLE,MIA,PTS,7.5,over,rule:model_edge,model 10.5 vs line 7.5,2026-11-29T20:00:47Z,10.0,win
+2026-11-29,401910051,2026-11-29T21:00Z,3907498,Matisse Thybulle,LAL,MEM,PTS,5.5,over,rule:model_edge,model 6.8 vs line 5.5,2026-11-29T20:56:31Z,3.0,loss
+2026-11-29,401910051,2026-11-29T21:00Z,4397014,Quentin Grimes,LAL,MEM,PTS,8.5,over,rule:model_edge,model 13.2 vs line 8.5,2026-11-29T20:56:31Z,7.0,loss
+2026-11-29,401910051,2026-11-29T21:00Z,4592691,Jake LaRavia,LAL,MEM,REB,3.5,over,rule:model_edge,model 4.6 vs line 3.5,2026-11-29T20:56:31Z,6.0,win
+2026-11-29,401910051,2026-11-29T21:00Z,4433137,Ziaire Williams,LAL,MEM,PTS,5.5,over,rule:model_edge,model 8.1 vs line 5.5,2026-11-29T20:56:31Z,5.0,loss
+2026-11-29,401910051,2026-11-29T21:00Z,4065733,Ty Jerome,MEM,LAL,REB,2.5,over,rule:model_edge,model 3.5 vs line 2.5,2026-11-29T20:56:31Z,3.0,win
+2026-11-29,401910051,2026-11-29T21:00Z,4594326,Kris Murray,MEM,LAL,PTS,6.5,under,rule:model_edge,model 4.2 vs line 6.5,2026-11-29T20:56:31Z,15.0,loss
+2026-11-29,401910051,2026-11-29T21:00Z,4594326,Kris Murray,MEM,LAL,REB,3.5,under,rule:model_edge,model 2.3 vs line 3.5,2026-11-29T20:56:31Z,1.0,win
+2026-11-29,401910051,2026-11-29T21:00Z,4432810,Isaiah Stewart,MEM,LAL,PTS,8.5,over,rule:model_edge,model 12.7 vs line 8.5,2026-11-29T20:56:31Z,14.0,win
+2026-11-29,401910051,2026-11-29T21:00Z,4432810,Isaiah Stewart,MEM,LAL,PTS,8.5,over,rule:fill_in,"moved into the starting five, 24.0 min",2026-11-29T20:56:31Z,14.0,win
+2026-11-29,401910051,2026-11-29T21:00Z,4433083,Cam Spencer,MEM,LAL,PTS,11.5,over,rule:model_edge,model 14.9 vs line 11.5,2026-11-29T20:56:31Z,6.0,loss
+2026-11-29,401910051,2026-11-29T21:00Z,4433083,Cam Spencer,MEM,LAL,AST,4.5,over,rule:model_edge,model 6.1 vs line 4.5,2026-11-29T20:56:31Z,6.0,win
+2026-11-29,401910052,2026-11-29T21:00Z,4066354,Payton Pritchard,BOS,SA,REB,2.5,over,rule:model_edge,model 3.5 vs line 2.5,2026-11-29T20:56:31Z,2.0,loss
+2026-11-29,401910052,2026-11-29T21:00Z,4845367,Stephon Castle,SA,BOS,AST,5.5,over,rule:model_edge,model 6.5 vs line 5.5,2026-11-29T20:56:31Z,9.0,win
+2026-11-29,401910052,2026-11-29T21:00Z,5037871,Dylan Harper,SA,BOS,PTS,12.5,over,rule:model_edge,model 14.7 vs line 12.5,2026-11-29T20:56:31Z,21.0,win
+2026-11-29,401910052,2026-11-29T21:00Z,4395723,Keldon Johnson,SA,BOS,REB,3.5,over,rule:model_edge,model 6.1 vs line 3.5,2026-11-29T20:56:31Z,2.0,loss
+2026-11-29,401910052,2026-11-29T21:00Z,4395723,Keldon Johnson,SA,BOS,REB,3.5,over,rule:hot_spot,"4+ in 5 straight, good spot",2026-11-29T20:56:31Z,2.0,loss
+2026-11-29,401910053,2026-11-29T22:00Z,4278585,Collin Gillespie,PHX,UTAH,PTS,9.5,over,rule:model_edge,model 11.0 vs line 9.5,2026-11-29T21:39:28Z,10.0,win
+2026-11-29,401910053,2026-11-29T22:00Z,3102530,Jusuf Nurkic,UTAH,PHX,PTS,7.5,over,rule:model_edge,model 9.8 vs line 7.5,2026-11-29T21:39:28Z,10.0,win
+2026-11-29,401910053,2026-11-29T22:00Z,3102530,Jusuf Nurkic,UTAH,PHX,REB,7.5,over,rule:model_edge,model 9.9 vs line 7.5,2026-11-29T21:39:28Z,13.0,win
+2026-11-29,401910053,2026-11-29T22:00Z,3102530,Jusuf Nurkic,UTAH,PHX,AST,4.5,over,rule:model_edge,model 6.3 vs line 4.5,2026-11-29T21:39:28Z,13.0,win
+2026-11-29,401910055,2026-11-29T23:00Z,4066320,Desmond Bane,ORL,DET,3PM,2.5,over,rule:model_edge,model 3.7 vs line 2.5,2026-11-29T22:30:36Z,4.0,win
+2026-11-29,401910055,2026-11-29T23:00Z,4432165,Jalen Suggs,ORL,DET,PTS,10.5,under,rule:model_edge,model 8.8 vs line 10.5,2026-11-29T22:30:36Z,11.0,loss
+2026-11-29,401910055,2026-11-29T23:00Z,4702382,Tristan da Silva,ORL,DET,PTS,10.5,over,rule:model_edge,model 12.6 vs line 10.5,2026-11-29T22:30:36Z,9.0,loss
+2026-11-29,401910055,2026-11-29T23:00Z,5107199,Daniss Jenkins,DET,ORL,AST,6.5,under,rule:model_edge,model 4.6 vs line 6.5,2026-11-29T22:30:36Z,4.0,win
+2026-11-29,401910055,2026-11-29T23:00Z,4066372,Kevin Huerter,DET,ORL,PTS,12.5,under,rule:model_edge,model 9.3 vs line 12.5,2026-11-29T22:30:36Z,12.0,win
+2026-11-29,401910055,2026-11-29T23:00Z,3908845,John Collins,DET,ORL,PTS,11.5,over,rule:model_edge,model 14.2 vs line 11.5,2026-11-29T22:30:36Z,5.0,loss
+2026-11-29,401910055,2026-11-29T23:00Z,2596112,Javonte Green,DET,ORL,PTS,8.5,over,rule:model_edge,model 10.5 vs line 8.5,2026-11-29T22:30:36Z,9.0,win
+2026-11-29,401910055,2026-11-29T23:00Z,2596112,Javonte Green,DET,ORL,PTS,8.5,over,rule:fill_in,"moved into the starting five, 27.5 min",2026-11-29T22:30:36Z,9.0,win
+2026-11-29,401910055,2026-11-29T23:00Z,4278562,Paul Reed,DET,ORL,PTS,10.5,over,rule:model_edge,model 12.3 vs line 10.5,2026-11-29T22:30:36Z,16.0,win
+2026-11-29,401910056,2026-11-29T23:00Z,4397183,Aaron Wiggins,ATL,NY,3PM,1.5,over,rule:model_edge,model 2.6 vs line 1.5,2026-11-29T22:30:36Z,3.0,win
+2026-11-29,401910057,2026-11-29T23:00Z,4431767,Christian Braun,DEN,TOR,PTS,11.5,over,rule:model_edge,model 13.4 vs line 11.5,2026-11-29T22:30:36Z,11.0,loss
+2026-11-29,401910057,2026-11-29T23:00Z,4431767,Christian Braun,DEN,TOR,PTS,11.5,over,rule:hot_spot,"15+ in 5 straight, good spot",2026-11-29T22:30:36Z,11.0,loss
+2026-11-29,401910057,2026-11-29T23:00Z,4431767,Christian Braun,DEN,TOR,AST,2.5,over,rule:hot_spot,"3+ in 6 straight, good spot",2026-11-29T22:30:36Z,4.0,win
+2026-11-29,401910057,2026-11-29T23:00Z,4433134,Scottie Barnes,TOR,DEN,PTS,24.5,over,rule:model_edge,model 28.3 vs line 24.5,2026-11-29T22:30:36Z,41.0,win
+2026-11-29,401910057,2026-11-29T23:00Z,4684272,Ja'Kobe Walter,TOR,DEN,PTS,12.5,under,rule:model_edge,model 10.6 vs line 12.5,2026-11-29T22:30:36Z,15.0,loss
+2026-11-29,401910057,2026-11-29T23:00Z,4432241,Jamal Shead,TOR,DEN,PTS,6.5,over,rule:model_edge,model 8.1 vs line 6.5,2026-11-29T22:30:36Z,4.0,loss
+2026-11-29,401910058,2026-11-29T23:00Z,5061589,Yves Missi,NO,POR,PTS,7.5,under,rule:model_edge,model 6.2 vs line 7.5,2026-11-29T22:30:36Z,2.0,win
+2026-11-29,401910058,2026-11-29T23:00Z,5061589,Yves Missi,NO,POR,REB,7.5,over,rule:model_edge,model 9.3 vs line 7.5,2026-11-29T22:30:36Z,5.0,loss
+2026-11-29,401910058,2026-11-29T23:00Z,4397136,Saddiq Bey,NO,POR,PTS,16.5,under,rule:model_edge,model 13.1 vs line 16.5,2026-11-29T22:30:36Z,6.0,win
+2026-11-29,401910058,2026-11-29T23:00Z,4277956,Jordan Poole,NO,POR,PTS,10.5,over,rule:model_edge,model 13.6 vs line 10.5,2026-11-29T22:30:36Z,23.0,win
+2026-11-29,401910058,2026-11-29T23:00Z,4683021,Deni Avdija,POR,NO,AST,5.5,over,rule:model_edge,model 6.6 vs line 5.5,2026-11-29T22:30:36Z,0.0,loss
+2026-11-29,401910058,2026-11-29T23:00Z,5105565,Donovan Clingan,POR,NO,AST,1.5,over,rule:model_edge,model 2.5 vs line 1.5,2026-11-29T22:30:36Z,2.0,win
+2026-11-29,401910058,2026-11-29T23:00Z,3995,Jrue Holiday,POR,NO,PTS,14.5,over,rule:fill_in,"moved into the starting five, 30.6 min",2026-11-29T22:30:36Z,20.0,win
+2026-11-29,401910059,2026-11-30T01:30Z,3936099,Derrick Jones Jr.,LAC,GS,PTS,7.5,over,rule:model_edge,model 9.2 vs line 7.5,2026-11-30T00:34:39Z,16.0,win
+2026-11-29,401910059,2026-11-30T01:30Z,3448,Brook Lopez,LAC,GS,PTS,10.5,over,rule:model_edge,model 14.0 vs line 10.5,2026-11-30T00:34:39Z,14.0,win
+2026-11-29,401910059,2026-11-30T01:30Z,5254165,Keaton Wagler,LAC,GS,PTS,8.5,over,rule:model_edge,model 10.1 vs line 8.5,2026-11-30T00:34:39Z,4.0,loss
+2026-11-29,401910059,2026-11-30T01:30Z,4709138,Brandin Podziemski,GS,LAC,REB,5.5,under,rule:model_edge,model 4.4 vs line 5.5,2026-11-30T00:34:39Z,2.0,win
+2026-11-29,401910059,2026-11-30T01:30Z,5175737,Yaxel Lendeborg,GS,LAC,REB,6.5,over,rule:model_edge,model 7.5 vs line 6.5,2026-11-30T00:34:39Z,8.0,win
+2026-11-29,401910059,2026-11-30T01:30Z,6589,Draymond Green,GS,LAC,AST,4.5,over,rule:model_edge,model 6.2 vs line 4.5,2026-11-30T00:34:39Z,2.0,loss
+2026-11-29,401910059,2026-11-30T01:30Z,4897262,Will Richard,GS,LAC,PTS,6.5,over,rule:model_edge,model 7.5 vs line 6.5,2026-11-30T00:34:39Z,3.0,loss
+2026-11-29,401910060,2026-11-30T02:00Z,4432847,Terrence Shannon Jr.,MIN,SAC,PTS,16.5,over,rule:fill_in,"moved into the starting five, 27.7 min",2026-11-30T01:53:44Z,12.0,loss
+2026-11-29,401910060,2026-11-30T02:00Z,3155942,Domantas Sabonis,SAC,MIN,PTS,14.5,over,rule:model_edge,model 16.7 vs line 14.5,2026-11-30T01:53:44Z,14.0,loss
+2026-11-29,401910060,2026-11-30T02:00Z,5106058,Emanuel Sharp,SAC,MIN,PTS,6.5,over,rule:model_edge,model 7.5 vs line 6.5,2026-11-30T01:53:44Z,9.0,win
+2026-11-29,401910060,2026-11-30T02:00Z,5106058,Emanuel Sharp,SAC,MIN,PTS,6.5,over,rule:fill_in,"moved into the starting five, 24.9 min",2026-11-30T01:53:44Z,9.0,win
+2026-11-29,401910060,2026-11-30T02:00Z,4431679,Precious Achiuwa,SAC,MIN,PTS,6.5,over,rule:model_edge,model 8.9 vs line 6.5,2026-11-30T01:53:44Z,18.0,win

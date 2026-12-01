@@ -14,19 +14,19 @@ game_id,team,player_id,player,status,type
 401910069,MEM,4431785,Scotty Pippen Jr.,Out,Back
 401910069,MEM,5041935,Cameron Boozer,Out,Ankle
 401910069,MEM,2991070,Jerami Grant,Out,Calf
-401910070,MIA,4601025,Pelle Larsson,Day-To-Day,Hip
 401910070,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Lower Leg
+401910070,MIA,4601025,Pelle Larsson,Day-To-Day,Hip
+401910070,ATL,4278039,Nickeil Alexander-Walker,Day-To-Day,Illness
 401910070,ATL,3146557,Jock Landale,Out,Toe
 401910070,ATL,4873201,Asa Newell,Out,Toe
 401910070,ATL,2490149,CJ McCollum,Out,Calf
 401910070,ATL,4712863,Mouhamed Gueye,Out,Foot
-401910070,ATL,5105571,Henri Veesaar,Out,Knee
 401910071,CHI,5044385,Leonard Miller,Day-To-Day,Hamstring
 401910071,CHI,2595516,Norman Powell,Out,Hamstring
 401910071,CHI,5095151,Caleb Wilson,Out,Hand
-401910071,NY,2528426,Jordan Clarkson,Day-To-Day,Foot
+401910071,NY,3062679,Josh Hart,Out,Calf
+401910071,NY,2528426,Jordan Clarkson,Out,Foot
 401910071,NY,6585,Andre Drummond,Out,Concussion
-401910071,NY,3062679,Josh Hart,Day-To-Day,Calf
 401910072,HOU,2991230,Fred VanVleet,Day-To-Day,Rest
 401910072,HOU,4592857,Isaiah Crawford,Day-To-Day,Knee
 401910072,TOR,5149115,Allen Graves,Day-To-Day,Hip

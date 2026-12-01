@@ -114,6 +114,7 @@ game_id,player_id,player,stat,line,source
 401910063,4432194,Day'Ron Sharpe,PTS,9.5,Draft Kings
 401910063,4432194,Day'Ron Sharpe,REB,8.5,Draft Kings
 401910063,4683778,Jared McCain,3PM,2.5,Draft Kings
+401910063,4683778,Jared McCain,AST,1.5,Draft Kings
 401910063,4683778,Jared McCain,PTS,14.5,Draft Kings
 401910063,4683778,Jared McCain,REB,3.5,Draft Kings
 401910063,4712896,Noah Clowney,3PM,1.5,Draft Kings
@@ -130,7 +131,7 @@ game_id,player_id,player,stat,line,source
 401910063,5107173,Danny Wolf,3PM,1.5,Draft Kings
 401910063,5107173,Danny Wolf,PTS,7.5,Draft Kings
 401910063,5107173,Danny Wolf,REB,4.5,Draft Kings
-401910063,5175643,Egor Demin,3PM,2.5,Draft Kings
+401910063,5175643,Egor Demin,3PM,1.5,Draft Kings
 401910063,5175643,Egor Demin,AST,2.5,Draft Kings
 401910063,5175643,Egor Demin,PTS,10.5,Draft Kings
 401910063,5175643,Egor Demin,REB,2.5,Draft Kings
@@ -152,7 +153,7 @@ game_id,player_id,player,stat,line,source
 401910064,3907498,Matisse Thybulle,PTS,5.5,Draft Kings
 401910064,3945274,Luka Doncic,3PM,3.5,Draft Kings
 401910064,3945274,Luka Doncic,AST,6.5,Draft Kings
-401910064,3945274,Luka Doncic,PTS,32.5,Draft Kings
+401910064,3945274,Luka Doncic,PTS,31.5,Draft Kings
 401910064,3945274,Luka Doncic,REB,5.5,Draft Kings
 401910064,4066457,Austin Reaves,3PM,1.5,Draft Kings
 401910064,4066457,Austin Reaves,AST,4.5,Draft Kings
@@ -160,6 +161,7 @@ game_id,player_id,player,stat,line,source
 401910064,4066457,Austin Reaves,REB,3.5,Draft Kings
 401910064,4397014,Quentin Grimes,3PM,1.5,Draft Kings
 401910064,4397014,Quentin Grimes,AST,2.5,Draft Kings
+401910064,4397014,Quentin Grimes,PTS,8.5,Draft Kings
 401910064,4397014,Quentin Grimes,REB,2.5,Draft Kings
 401910064,4432639,Jabari Smith Jr.,3PM,1.5,Draft Kings
 401910064,4432639,Jabari Smith Jr.,AST,1.5,Draft Kings
@@ -281,7 +283,7 @@ game_id,player_id,player,stat,line,source
 401910067,3155942,Domantas Sabonis,PTS,15.5,Draft Kings
 401910067,3155942,Domantas Sabonis,REB,12.5,Draft Kings
 401910067,4065732,De'Andre Hunter,3PM,2.5,Draft Kings
-401910067,4065732,De'Andre Hunter,PTS,16.5,Draft Kings
+401910067,4065732,De'Andre Hunter,PTS,15.5,Draft Kings
 401910067,4065732,De'Andre Hunter,REB,4.5,Draft Kings
 401910067,4066262,Malik Monk,3PM,1.5,Draft Kings
 401910067,4066262,Malik Monk,AST,3.5,Draft Kings
@@ -296,6 +298,8 @@ game_id,player_id,player,stat,line,source
 401910067,4397136,Saddiq Bey,AST,2.5,Draft Kings
 401910067,4397136,Saddiq Bey,PTS,16.5,Draft Kings
 401910067,4397136,Saddiq Bey,REB,5.5,Draft Kings
+401910067,4431679,Precious Achiuwa,PTS,7.5,Draft Kings
+401910067,4431679,Precious Achiuwa,REB,4.5,Draft Kings
 401910067,4594327,Keegan Murray,3PM,1.5,Draft Kings
 401910067,4594327,Keegan Murray,PTS,13.5,Draft Kings
 401910067,4594327,Keegan Murray,REB,4.5,Draft Kings

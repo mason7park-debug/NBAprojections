@@ -5,11 +5,11 @@ game_id,team,player_id,player,status,type
 401910061,WSH,4997537,Tristan Vukcevic,Out,Hip
 401910061,WSH,4432907,Justin Champagnie,Out,Foot
 401910061,WSH,4606840,Jamir Watkins,Out,Knee
-401910062,DET,4278562,Paul Reed,Day-To-Day,Wrist
-401910062,DET,4066372,Kevin Huerter,Day-To-Day,Calf
-401910062,DET,3157465,Duncan Robinson,Out,Quadriceps
+401910062,DET,4278562,Paul Reed,Out,Wrist
+401910062,DET,4066372,Kevin Huerter,Out,Calf
 401910062,DET,4433621,Jalen Duren,Out,Hamstring
 401910062,DET,4432166,Cade Cunningham,Out,Knee
+401910062,DET,5258459,Ebuka Okorie,Out,Oblique
 401910062,DEN,3978,DeMar DeRozan,Out,Back
 401910062,DEN,3064290,Aaron Gordon,Out,Rest
 401910062,DEN,4431767,Christian Braun,Out,Illness

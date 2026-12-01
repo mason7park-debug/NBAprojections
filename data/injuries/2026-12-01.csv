@@ -1,0 +1,55 @@
+game_id,team,player_id,player,status,type
+401910068,CLE,5106268,Nae'Qwan Tomlin,Out,Back
+401910068,CLE,4432158,Evan Mobley,Out,Toe
+401910068,IND,2530530,T.J. McConnell,Day-To-Day,Hamstring
+401910068,IND,4396993,Tyrese Haliburton,Out,Hamstring
+401910068,IND,5157066,Johnny Furphy,Out,Knee
+401910068,IND,4433076,Ben Sheppard,Out,Knee
+401910069,PHI,3912848,Dean Wade,Out,Hamstring
+401910069,PHI,4870562,Dominick Barlow,Day-To-Day,Back
+401910069,PHI,3917376,Jaylen Brown,Out,Hamstring
+401910069,PHI,4871141,Ariel Hukporti,Out,Achilles
+401910069,MEM,4600663,Zach Edey,Out,Ankle
+401910069,MEM,4432810,Isaiah Stewart,Day-To-Day,Hip
+401910069,MEM,4431785,Scotty Pippen Jr.,Out,Back
+401910069,MEM,5041935,Cameron Boozer,Out,Ankle
+401910069,MEM,2991070,Jerami Grant,Out,Calf
+401910070,MIA,4601025,Pelle Larsson,Day-To-Day,Hip
+401910070,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Lower Leg
+401910070,ATL,3146557,Jock Landale,Out,Toe
+401910070,ATL,4873201,Asa Newell,Out,Toe
+401910070,ATL,2490149,CJ McCollum,Out,Calf
+401910070,ATL,4712863,Mouhamed Gueye,Out,Foot
+401910070,ATL,5105571,Henri Veesaar,Out,Knee
+401910071,CHI,5044385,Leonard Miller,Day-To-Day,Hamstring
+401910071,CHI,2595516,Norman Powell,Out,Hamstring
+401910071,CHI,4871145,Josh Giddey,Day-To-Day,Ankle
+401910071,CHI,5095151,Caleb Wilson,Out,Hand
+401910071,NY,2528426,Jordan Clarkson,Day-To-Day,Foot
+401910071,NY,6585,Andre Drummond,Out,Concussion
+401910071,NY,3062679,Josh Hart,Day-To-Day,Calf
+401910072,HOU,4592857,Isaiah Crawford,Out,Knee
+401910072,TOR,5149115,Allen Graves,Day-To-Day,Hip
+401910072,TOR,6450,Kawhi Leonard,Out,Knee
+401910072,TOR,4395625,RJ Barrett,Out,Hamstring
+401910073,PHX,4701232,Mark Williams,Out,Shoulder
+401910073,LAC,5108024,Yanic Konan Niederhauser,Day-To-Day,Toe
+401910073,LAC,6580,Bradley Beal,Out,Knee
+401910073,LAC,4396818,Jordan Miller,Out,Shoulder
+401910075,GS,4997536,Gui Santos,Day-To-Day,Knee
+401910075,GS,4709138,Brandin Podziemski,Day-To-Day,Knee
+401910075,GS,4066436,De'Anthony Melton,Day-To-Day,Ankle
+401910075,GS,3975,Stephen Curry,Out,Abdomen
+401910075,GS,3102531,Kristaps Porzingis,Out,Illness
+401910075,UTAH,3133602,Svi Mykhailiuk,Out,Calf
+401910075,UTAH,4066336,Lauri Markkanen,Out,Hand
+401910075,UTAH,4277961,Jaren Jackson Jr.,Out,Knee
+401910074,POR,4706557,Chris Youngblood,Out,Heel
+401910074,POR,4066211,Robert Williams III,Day-To-Day,Illness
+401910074,POR,5217746,Yang Hansen,Out,Ankle
+401910074,POR,6606,Damian Lillard,Out,Calf
+401910074,POR,4683021,Deni Avdija,Day-To-Day,Quadriceps
+401910074,MIN,4432816,LaMelo Ball,Out,Ankle
+401910074,MIN,4432247,Jaylen Clark,Out,Hamstring
+401910074,MIN,3934673,Donte DiVincenzo,Out,Achilles
+401910074,MIN,4594268,Anthony Edwards,Out,Knee

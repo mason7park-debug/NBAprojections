@@ -186,9 +186,16 @@
       return '<div class="card"><h3>Kalshi ' + parseFloat(t.slice(1)) + 'x+ <span class="dim">(legs priced below the model)</span></h3><div class="body">' +
         (l.length ? l.map(kcombo).join('') : '<p class="dim">No combo tonight where the model beats Kalshi\'s prices by enough.</p>') + '</div></div>';
     }).join('');
-    var fav = null;
-    Object.keys(P.combos || {}).forEach(function (k) { (P.combos[k] || []).forEach(function (c) { if (c.pick) fav = c; }); });
-    var favCard = fav ? '<div class="card" style="border-color:var(--accent);margin-bottom:12px"><h3>★ Tonight\'s favorite 2x' + (fav.kind === 'kalshi' ? '' : ' <span class="dim">(no Kalshi combo cleared the bar, so this is the most likely fair combo)</span>') + '</h3><div class="body">' + (fav.kind === 'kalshi' ? kcombo(fav) : combo(fav)) + '</div></div>' : '';
+    function favList(T, n) {
+      var l = [];
+      Object.keys(P.combos || {}).forEach(function (k) { (P.combos[k] || []).forEach(function (c) { if (c.pick && c.target === T) l.push(c); }); });
+      l.sort(function (a, b) { return a.pick - b.pick; });
+      return '<div class="card" style="border-color:var(--accent)"><h3>★ Top ' + n + ' at ' + T + 'x <span class="dim">(fair combos first, most likely first)</span></h3><div class="body">' +
+        (l.length ? l.map(function (c) {
+          return '<div class="date" style="margin-top:6px">#' + c.pick + (c.kind === 'kalshi' ? ' · Kalshi combo' : ' · fair combo') + (c.kalshi_payout ? ' · Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x' : '') + '</div>' + (c.kind === 'kalshi' ? kcombo(c) : combo(c));
+        }).join('') : '<p class="dim">No open combos at this payout.</p>') + '</div></div>';
+    }
+    var favCard = '<div class="grid2" style="margin-bottom:12px">' + favList(1.5, 5) + favList(2, 3) + '</div>';
     var cards = P.targets.map(function (t) {
       var l = (P.combos && P.combos[t]) || [], need = 1 / parseFloat(t);
       return '<div class="card"><h3>' + parseFloat(t) + 'x combos <span class="dim">(needs ' + pc(need) + ' to break even)</span></h3><div class="body">' +
@@ -202,8 +209,8 @@
         return '<tr><td class="lft' + (dim ? ' dim' : '') + '">' + lab + '</td><td>' + v.win + '-' + v.loss + (v.void ? ' (' + v.void + ' void)' : '') + '</td><td>' + pc(v.win_rate) + '</td><td>' + pc(v.expected) + '</td><td>' + (v.units > 0 ? '+' : '') + v.units + '</td><td>' + v.nights + '</td></tr>';
       }
       function lab(k) { return k[0] === 'k' ? 'Kalshi ' + parseFloat(k.slice(1)) + 'x+' : 'Fair ' + parseFloat(k) + 'x'; }
-      var groups = ['pick'].concat(kt, ['kall'], P.targets, ['all']).map(function (k) {
-        var main = row(k, k === 'pick' ? '★ Favorite 2x' : k === 'all' ? 'All fair combos' : k === 'kall' ? 'All Kalshi combos' : lab(k));
+      var groups = ['fav1.5', 'fav2.0'].concat(kt, ['kall'], P.targets, ['all']).map(function (k) {
+        var main = row(k, k === 'fav1.5' ? '★ Top 5 at 1.5x' : k === 'fav2.0' ? '★ Top 3 at 2x' : k === 'all' ? 'All fair combos' : k === 'kall' ? 'All Kalshi combos' : lab(k));
         var sizes = Object.keys(R.by_target).filter(function (x) { return x.split('|')[0] === k && x.indexOf('|') > 0; }).sort().map(function (x) {
           return row(x, '&nbsp;&nbsp;' + x.split('|')[1] + ' legs', true);
         }).join('');
@@ -220,14 +227,14 @@
           var w = n.combos.filter(function (c) { return c.result === 'win'; }).length, l = n.combos.filter(function (c) { return c.result === 'loss'; }).length;
           return '<details style="margin:6px 0 0 8px"><summary>' + esc(n.date) + (n.replay ? ' <span class="dim">(replay)</span>' : '') + ' · ' + w + '-' + l + '</summary>' +
             n.combos.map(function (c) {
-              var name = (c.pick ? '★ ' : '') + (c.kind === 'kalshi' ? 'Kalshi ' + c.target + 'x+' : 'Fair ' + c.target + 'x');
-              return '<div class="tg" style="margin:4px 0 4px 8px"><div class="g">' + mark[c.result] + ' ' + name + ' <span class="date">pays ' + (c.payout ? c.payout.toFixed(2) : '-') + 'x · model ' + pc(c.p) + '</span></div>' +
+              var name = (c.pick ? '★' + c.pick + ' ' : '') + (c.kind === 'kalshi' ? 'Kalshi ' + c.target + 'x+' : 'Fair ' + c.target + 'x');
+              return '<div class="tg" style="margin:4px 0 4px 8px"><div class="g">' + mark[c.result] + ' ' + name + ' <span class="date">pays ' + (c.payout ? c.payout.toFixed(2) : '-') + 'x' + (c.kalshi_payout && c.kind !== 'kalshi' ? ' (Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x)' : '') + ' · model ' + pc(c.p) + '</span></div>' +
                 c.legs.map(function (l) { return '<div class="p">' + (l.res === 'hit' ? '✓' : l.res === 'miss' ? '✗' : '–') + ' ' + esc(l.name) + ' ' + l.line + '+ ' + names[l.stat] + ' <span class="dim">(' + (l.actual != null ? l.actual : 'DNP') + ')</span></div>'; }).join('') + '</div>';
             }).join('') + '</details>';
         }).join('') + '</details>';
     }
     var rec = recTable(R, 'Live record (from Nov 30)') + recTable(G && G.parlays_replay, 'Replay, Oct 30 to Nov 28') +
-      '<p class="lead" style="margin-top:6px">Replay = the same code run on past nights with only the data it would have had, priced with Kalshi\'s last pre-tip asks. Fair combos are scored at exactly 1.5x / 2x; Kalshi combos and the favorite at their estimated Kalshi payout.</p>' +
+      '<p class="lead" style="margin-top:6px">Replay = the same code run on past nights with only the data it would have had, priced with Kalshi\'s last pre-tip asks. Fair combos are scored at exactly 1.5x / 2x; Kalshi combos and the starred top picks at their estimated Kalshi payout.</p>' +
       history(G && G.parlay_history);
     return '<section id="parlays"><div class="eyebrow">Parlays</div>' +
       '<p class="lead">Combos of "X+" lines, the format Kalshi and Polymarket use for player props. Each combo\'s chance comes from the same 10,000 simulated games as the floors, so two legs in one game rise and fall together. Take a combo only if the site pays at least the fair number shown, after fees: at 1.5x it has to hit 67% of the time, at 2x 50%. Units assume a 1.5x or 2x payout exactly. Tracking only, not betting advice.</p>' +

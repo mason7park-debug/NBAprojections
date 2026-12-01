@@ -1172,7 +1172,7 @@ PARLAY_CAL = (float(os.environ.get("NBA_PARLAY_CAL_A", 0.078)), float(os.environ
 PARLAY_SHAVE = float(os.environ.get("NBA_PARLAY_SHAVE", 0.0))
 PARLAY_SHAVE_FROM = 3
 PARLAY_SKIP_AGAINST = os.environ.get("NBA_PARLAY_SKIP_AGAINST", "on") == "on"
-PARLAY_FIELDS = ["date", "combo_id", "pick", "target", "kind", "payout", "legs", "p_combo", "p_raw_combo", "fair_payout", "leg",
+PARLAY_FIELDS = ["date", "combo_id", "pick", "kalshi_payout", "target", "kind", "payout", "legs", "p_combo", "p_raw_combo", "fair_payout", "leg",
                  "game_id", "tip", "player_id", "player", "team", "opp", "stat", "line", "p_leg", "p_raw_leg",
                  "ask", "ticker", "actual", "leg_result", "result"]
 
@@ -1316,6 +1316,40 @@ def build_parlays(legs, n_sims=SIMS):
     return out
 
 
+# Favorites: the top combos at each payout. Fair combos first, most likely first, then Kalshi combos.
+# On the Oct 30-Nov 28 replay this was the least bad of four orders tried (none made money; see
+# logs/2026-11-30-kalshi.md); ranking by model chance x Kalshi payout put the model's mistakes on top.
+# Records use the payout Kalshi would give (from the legs' asks) when every leg is on Kalshi.
+# A favorite stays once one of its games has tipped; open slots are refilled.
+FAVORITES = {1.5: 5, 2.0: 3}
+
+
+def combo_kalshi_payout(ls):
+    asks = [fnum(r.get("ask")) for r in ls]
+    return round(kalshi_payout(math.prod(asks)), 2) if asks and None not in asks else None
+
+
+def mark_favorites(rows, kept_ids):
+    by = defaultdict(list)
+    for r in rows:
+        by[r["combo_id"]].append(r)
+    for T, n in FAVORITES.items():
+        cs = [ls for ls in by.values() if fnum(ls[0]["target"]) == T]
+        kept = [ls for ls in cs if ls[0]["combo_id"] in kept_ids and str(ls[0].get("pick") or "").isdigit()]
+        open_ = [ls for ls in cs if ls[0]["combo_id"] not in kept_ids]
+        for ls in open_:
+            for r in ls:
+                r["pick"] = ""
+        def score(ls):
+            return (ls[0].get("kind") != "kalshi", fnum(ls[0]["p_combo"]))
+        ranked = sorted(kept, key=lambda ls: int(ls[0]["pick"])) + sorted(open_, key=score, reverse=True)[:max(0, n - len(kept))]
+        for i, ls in enumerate(ranked):
+            kp = combo_kalshi_payout(ls)
+            for r in ls:
+                r["pick"] = str(i + 1)
+                r["kalshi_payout"] = kp if kp else ""
+
+
 def update_parlays(date, data, games_out, legs):
     """Rebuild combos from games that have not tipped; a combo with a leg in a tipped game is kept as logged."""
     path = data / "parlays" / f"{date}.csv"
@@ -1342,20 +1376,7 @@ def update_parlays(date, data, games_out, legs):
                              "team": l["team"], "opp": l["opp"], "stat": l["stat"], "line": l["line"],
                              "p_leg": l["p"], "p_raw_leg": l["p_raw"], "ask": l.get("ask") or "", "ticker": l.get("ticker") or "",
                              "actual": "", "leg_result": "", "result": ""})
-    # Tonight's favorite 2x: kept as is once one of its games has tipped; otherwise the Kalshi 2x+ combo
-    # with the best model chance x payout, or, with no Kalshi combo, the most likely 2x fair combo.
-    if not any(r.get("pick") == "1" and r["combo_id"] in kept_ids for r in rows):
-        for r in rows:
-            r["pick"] = ""
-        def score(r):
-            pay = fnum(r.get("payout")) or fnum(r["target"])
-            return (1 if r.get("kind") == "kalshi" else 0, fnum(r["p_combo"]) * pay if r.get("kind") == "kalshi" else fnum(r["p_combo"]))
-        twos = [r for r in rows if fnum(r["target"]) == 2.0 and r["combo_id"] not in kept_ids]
-        if twos:
-            fav = max(twos, key=score)["combo_id"]
-            for r in rows:
-                if r["combo_id"] == fav:
-                    r["pick"] = "1"
+    mark_favorites(rows, kept_ids)
     if rows:
         path.parent.mkdir(parents=True, exist_ok=True)
         write_csv_fields(rows, path, PARLAY_FIELDS)
@@ -1374,7 +1395,8 @@ def update_parlays(date, data, games_out, legs):
         show[kk].append({"target": fnum(r0["target"]), "p": fnum(r0["p_combo"]), "p_raw": fnum(r0["p_raw_combo"]),
                                          "fair": fnum(r0["fair_payout"]), "locked": cid in kept_ids,
                                          "payout": fnum(r0.get("payout")), "kind": r0.get("kind") or "model",
-                                         "pick": r0.get("pick") == "1",
+                                         "pick": int(r0["pick"]) if str(r0.get("pick") or "").isdigit() else None,
+                                         "kalshi_payout": fnum(r0.get("kalshi_payout")),
                                          "legs": [{"name": r["player"], "team": r["team"], "opp": r["opp"], "stat": r["stat"],
                                                    "line": fnum(r["line"]), "p": fnum(r["p_leg"]), "gid": r["game_id"],
                                                    "ask": fnum(r.get("ask"))} for r in ls]})
@@ -1438,13 +1460,15 @@ def parlay_history(data):
                 if r0.get("result") not in ("win", "loss", "void"):
                     continue
                 kind = r0.get("kind") or "model"
-                combos.append({"kind": kind, "target": fnum(r0["target"]), "pick": r0.get("pick") == "1",
+                combos.append({"kind": kind, "target": fnum(r0["target"]),
+                               "pick": int(r0["pick"]) if str(r0.get("pick") or "").isdigit() else None,
+                               "kalshi_payout": fnum(r0.get("kalshi_payout")),
                                "payout": fnum(r0.get("payout")) or fnum(r0["target"]), "p": fnum(r0["p_combo"]),
                                "result": r0["result"],
                                "legs": [{"name": r["player"], "stat": r["stat"], "line": fnum(r["line"]),
                                          "actual": fnum(r.get("actual")), "res": r.get("leg_result")} for r in ls]})
             if combos:
-                combos.sort(key=lambda c: (not c["pick"], c["kind"] != "kalshi", c["target"], -(c["p"] or 0)))
+                combos.sort(key=lambda c: (c["pick"] is None, c["target"], c["pick"] or 0, c["kind"] != "kalshi", -(c["p"] or 0)))
                 nights.append({"date": p.stem, "replay": replay, "combos": combos})
     return nights
 
@@ -1466,13 +1490,15 @@ def parlay_record(data, since=None, folder="parlays"):
             seen.add(r["combo_id"])
             T = ("k" if r.get("kind") == "kalshi" else "") + str(fnum(r["target"]))
             pay = fnum(r.get("payout")) or fnum(r["target"])
-            for k in (T, "all" if not T.startswith("k") else "kall", f"{T}|{r['legs']}") + (("pick",) if r.get("pick") == "1" else ()):
+            fav = str(r.get("pick") or "").isdigit()
+            for k in (T, "all" if not T.startswith("k") else "kall", f"{T}|{r['legs']}") + ((f"fav{fnum(r['target'])}",) if fav else ()):
                 b = by[k]
                 b[r["result"]] += 1
                 b["nights"].add(p.stem)
                 if r["result"] != "void":
                     b["exp"] += fnum(r["p_combo"], 0)
-                    b["units"] += (pay - 1) if r["result"] == "win" else -1
+                    pk = (fnum(r.get("kalshi_payout")) or pay) if k.startswith("fav") else pay
+                    b["units"] += (pk - 1) if r["result"] == "win" else -1
     out = {}
     for k, v in by.items():
         n = v["win"] + v["loss"]

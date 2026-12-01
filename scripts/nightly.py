@@ -1473,6 +1473,49 @@ def parlay_history(data):
     return nights
 
 
+def parlay_confidence(data, since=None, folder="parlays"):
+    """Did combos hit as often as the model said? Buckets by stated chance, plus Brier scores
+    (average of (chance - result)^2, lower is better) for the model and for Kalshi on the same
+    legs and combos. Kalshi's chance is its ask (a combo's is the product of its legs' asks), which
+    leans a little high because the ask includes the spread."""
+    edges = [0.0, 0.5, 0.6, 0.7, 0.8, 1.01]
+    bk = {g: [{"lo": lo, "hi": min(hi, 1.0), "n": 0, "hit": 0, "said": 0.0} for lo, hi in zip(edges, edges[1:])] for g in ("all", "fav")}
+    br = {k: {"n": 0, "model": 0.0, "kalshi": 0.0} for k in ("legs", "combos")}
+    for p in sorted((data / folder).glob("*.csv")):
+        if since and dt.date.fromisoformat(p.stem) < since:
+            continue
+        by = defaultdict(list)
+        for r in read_csv(p):
+            by[r["combo_id"]].append(r)
+        for ls in by.values():
+            r0 = ls[0]
+            if r0.get("result") not in ("win", "loss"):
+                continue
+            y, pc_ = (1.0 if r0["result"] == "win" else 0.0), fnum(r0["p_combo"], 0)
+            for g in ("all", "fav") if str(r0.get("pick") or "").isdigit() else ("all",):
+                for b in bk[g]:
+                    if b["lo"] <= pc_ < b["hi"]:
+                        b["n"] += 1; b["hit"] += int(y); b["said"] += pc_
+            asks = [fnum(r.get("ask")) for r in ls]
+            for r, a in zip(ls, asks):
+                if a is not None and r.get("leg_result") in ("hit", "miss"):
+                    yl = 1.0 if r["leg_result"] == "hit" else 0.0
+                    br["legs"]["n"] += 1
+                    br["legs"]["model"] += (fnum(r["p_leg"], 0) - yl) ** 2
+                    br["legs"]["kalshi"] += (a - yl) ** 2
+            if asks and None not in asks:
+                br["combos"]["n"] += 1
+                br["combos"]["model"] += (pc_ - y) ** 2
+                br["combos"]["kalshi"] += (math.prod(asks) - y) ** 2
+    out = {"buckets": {g: [{"range": f"{round(b['lo'] * 100)}-{round(b['hi'] * 100)}%", "n": b["n"],
+                             "hit_rate": round(b["hit"] / b["n"], 3) if b["n"] else None,
+                             "said": round(b["said"] / b["n"], 3) if b["n"] else None} for b in v if b["n"]]
+                       for g, v in bk.items()},
+           "brier": {k: {"n": v["n"], "model": round(v["model"] / v["n"], 4) if v["n"] else None,
+                         "kalshi": round(v["kalshi"] / v["n"], 4) if v["n"] else None} for k, v in br.items()}}
+    return out
+
+
 def parlay_record(data, since=None, folder="parlays"):
     """Combos won at their own target payout: units = payout - 1 on a win, -1 on a loss, stake 1."""
     by = defaultdict(lambda: {"win": 0, "loss": 0, "void": 0, "exp": 0.0, "units": 0.0, "nights": set()})
@@ -1984,7 +2027,8 @@ def run_grade(date, data, docs):
     (docs / "data" / "grade.json").write_text(json.dumps(
         {"last": last, "all": allnights, "live": live, "live_from": str(LIVE_FROM), "model": MODEL_VERSION,
          "leans": lean_record(data), "parlays": parlay_record(data, LIVE_FROM),
-         "parlays_replay": parlay_record(data, None, "parlays_replay"), "parlay_history": parlay_history(data)},
+         "parlays_replay": parlay_record(data, None, "parlays_replay"), "parlay_history": parlay_history(data),
+         "parlay_conf": parlay_confidence(data, LIVE_FROM), "parlay_conf_replay": parlay_confidence(data, None, "parlays_replay")},
         separators=(",", ":")))
     build_report(every, docs)
     s = last["stats"].get("PTS", {})

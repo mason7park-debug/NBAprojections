@@ -233,9 +233,30 @@
             }).join('') + '</details>';
         }).join('') + '</details>';
     }
+    function confBlock(C, title) {
+      if (!C || !C.buckets || !(C.buckets.all || []).length) return '<p class="dim" style="margin-top:8px">' + title + ': nothing graded yet.</p>';
+      function rows(l) {
+        return l.map(function (b) {
+          var gap = b.hit_rate - b.said, col = Math.abs(gap) < 0.05 ? 'var(--good,#2a7)' : 'var(--bad,#c44)';
+          return '<tr><td class="lft">' + b.range + '</td><td>' + b.n + '</td><td>' + pc(b.said) + '</td><td>' + pc(b.hit_rate) + '</td><td style="color:' + col + '">' + (gap > 0 ? '+' : '') + Math.round(gap * 100) + '</td></tr>';
+        }).join('');
+      }
+      function brier(k, lab) {
+        var v = C.brier && C.brier[k]; if (!v || !v.n) return '';
+        var better = v.model < v.kalshi ? 'Model' : 'Kalshi';
+        return '<tr><td class="lft">' + lab + '</td><td>' + v.n + '</td><td>' + v.model.toFixed(3) + '</td><td>' + v.kalshi.toFixed(3) + '</td><td><b>' + better + '</b></td></tr>';
+      }
+      var fav = (C.buckets.fav || []).length ? '<tr><td class="lft dim" colspan="5">★ Starred picks only</td></tr>' + rows(C.buckets.fav) : '';
+      return '<div class="ceilwrap" style="margin-top:12px"><table class="ceil"><thead><tr><th class="lft">' + title + ': model said</th><th>Combos</th><th>Avg said</th><th>Hit</th><th>Gap (pts)</th></tr></thead><tbody>' +
+        rows(C.buckets.all) + fav + '</tbody></table></div>' +
+        '<div class="ceilwrap" style="margin-top:8px"><table class="ceil"><thead><tr><th class="lft">Accuracy score (lower is better)</th><th>Count</th><th>Model</th><th>Kalshi</th><th>Closer</th></tr></thead><tbody>' +
+        brier('legs', 'Single legs') + brier('combos', 'Whole combos') + '</tbody></table></div>';
+    }
+    var conf = '<p class="lead" style="margin-top:14px"><b>Confidence check.</b> Combos grouped by the chance the model gave them, against how often they hit. A gap near 0 means the model\'s chances can be trusted; a negative gap means it was too sure. The accuracy score (Brier score) is the average of (chance − result)², counted for the model and for Kalshi\'s price on the same legs and combos: whichever is lower was closer to right. Kalshi\'s side uses its ask, which runs a little high.</p>' +
+      confBlock(G && G.parlay_conf, 'Live') + confBlock(G && G.parlay_conf_replay, 'Replay, Oct 30 to Nov 28');
     var rec = recTable(R, 'Live record (from Nov 30)') + recTable(G && G.parlays_replay, 'Replay, Oct 30 to Nov 28') +
       '<p class="lead" style="margin-top:6px">Replay = the same code run on past nights with only the data it would have had, priced with Kalshi\'s last pre-tip asks. Fair combos are scored at exactly 1.5x / 2x; Kalshi combos and the starred top picks at their estimated Kalshi payout.</p>' +
-      history(G && G.parlay_history);
+      conf + history(G && G.parlay_history);
     return '<section id="parlays"><div class="eyebrow">Parlays</div>' +
       '<p class="lead">Combos of "X+" lines, the format Kalshi and Polymarket use for player props. Each combo\'s chance comes from the same 10,000 simulated games as the floors, so two legs in one game rise and fall together. Take a combo only if the site pays at least the fair number shown, after fees: at 1.5x it has to hit 67% of the time, at 2x 50%. Units assume a 1.5x or 2x payout exactly. Tracking only, not betting advice.</p>' +
       favCard + (kcards ? '<p class="lead" style="margin-top:4px"><b>Kalshi combos</b> use Kalshi\'s own prices, pulled before each run: every leg is one the model rates at least 3 points above its Kalshi ask, one leg per game. The payout is an estimate (the legs\' asks multiplied, plus Kalshi\'s fee), so check the quote Kalshi gives before buying. Units for these use that estimated payout.</p><div class="grid2">' + kcards + '</div>' : '') +

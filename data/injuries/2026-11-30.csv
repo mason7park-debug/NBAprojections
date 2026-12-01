@@ -13,7 +13,7 @@ game_id,team,player_id,player,status,type
 401910062,DEN,3978,DeMar DeRozan,Out,Back
 401910062,DEN,3064290,Aaron Gordon,Out,Rest
 401910062,DEN,4431767,Christian Braun,Out,Illness
-401910062,DEN,3936299,Jamal Murray,Out,Rest
+401910062,DEN,3936299,Jamal Murray,Out,Knee
 401910062,DEN,4592427,Spencer Jones,Out,Thumb
 401910063,BKN,3150844,Moritz Wagner,Out,Knee
 401910063,BKN,5279130,Nolan Traore,Out,Hamstring
@@ -39,8 +39,8 @@ game_id,team,player_id,player,status,type
 401910067,SAC,4898371,Maxime Raynaud,Out,Knee
 401910067,SAC,3064440,Zach LaVine,Out,Knee
 401910067,SAC,3907387,Ben Simmons,Out,Achilles
-401910067,NO,4683634,Bennedict Mathurin,Out,Foot
 401910067,NO,4277813,Herbert Jones,Out,Knee
 401910067,NO,5061589,Yves Missi,Out,Knee
 401910067,NO,4397688,Trey Murphy III,Out,Knee
 401910067,NO,4683742,Julian Reese,Day-To-Day,Knee
+401910067,NO,3907497,Dejounte Murray,Out,Ankle

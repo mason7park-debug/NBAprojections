@@ -281,42 +281,42 @@ game_id,player_id,player,stat,line,source
 401910066,5164559,Nate Ament,REB,3.5,Draft Kings
 401910066,6578,Harrison Barnes,3PM,1.5,Draft Kings
 401910066,6578,Harrison Barnes,PTS,6.5,Draft Kings
-401910067,3155942,Domantas Sabonis,AST,5.5,Draft Kings
-401910067,3155942,Domantas Sabonis,PTS,15.5,Draft Kings
-401910067,3155942,Domantas Sabonis,REB,12.5,Draft Kings
-401910067,4065732,De'Andre Hunter,3PM,2.5,Draft Kings
-401910067,4065732,De'Andre Hunter,PTS,15.5,Draft Kings
-401910067,4065732,De'Andre Hunter,REB,4.5,Draft Kings
-401910067,4066262,Malik Monk,3PM,1.5,Draft Kings
-401910067,4066262,Malik Monk,AST,3.5,Draft Kings
-401910067,4066262,Malik Monk,PTS,10.5,Draft Kings
-401910067,4277956,Jordan Poole,3PM,2.5,Draft Kings
-401910067,4277956,Jordan Poole,AST,3.5,Draft Kings
-401910067,4277956,Jordan Poole,PTS,14.5,Draft Kings
-401910067,4395628,Zion Williamson,AST,2.5,Draft Kings
-401910067,4395628,Zion Williamson,PTS,23.5,Draft Kings
-401910067,4395628,Zion Williamson,REB,5.5,Draft Kings
-401910067,4397136,Saddiq Bey,3PM,2.5,Draft Kings
-401910067,4397136,Saddiq Bey,AST,2.5,Draft Kings
-401910067,4397136,Saddiq Bey,PTS,16.5,Draft Kings
-401910067,4397136,Saddiq Bey,REB,5.5,Draft Kings
-401910067,4431675,,PTS,7.5,Draft Kings
-401910067,4431675,,REB,3.5,Draft Kings
-401910067,4431679,Precious Achiuwa,PTS,7.5,Draft Kings
-401910067,4431679,Precious Achiuwa,REB,4.5,Draft Kings
-401910067,4594327,Keegan Murray,3PM,1.5,Draft Kings
-401910067,4594327,Keegan Murray,PTS,13.5,Draft Kings
-401910067,4594327,Keegan Murray,REB,4.5,Draft Kings
-401910067,4869780,Derik Queen,AST,2.5,Draft Kings
-401910067,4869780,Derik Queen,PTS,12.5,Draft Kings
-401910067,4869780,Derik Queen,REB,8.5,Draft Kings
-401910067,5106058,Emanuel Sharp,3PM,1.5,Draft Kings
-401910067,5106058,Emanuel Sharp,PTS,7.5,Draft Kings
-401910067,5142620,Darius Acuff Jr.,3PM,3.5,Draft Kings
-401910067,5142620,Darius Acuff Jr.,AST,7.5,Draft Kings
-401910067,5142620,Darius Acuff Jr.,PTS,26.5,Draft Kings
-401910067,5142620,Darius Acuff Jr.,REB,3.5,Draft Kings
-401910067,5144091,Jeremiah Fears,3PM,1.5,Draft Kings
-401910067,5144091,Jeremiah Fears,AST,5.5,Draft Kings
-401910067,5144091,Jeremiah Fears,PTS,19.5,Draft Kings
-401910067,5144091,Jeremiah Fears,REB,5.5,Draft Kings
+401910067,3155942,Domantas Sabonis,AST,5.5,DraftKings
+401910067,3155942,Domantas Sabonis,PTS,15.5,DraftKings
+401910067,3155942,Domantas Sabonis,REB,12.5,DraftKings
+401910067,4065732,De'Andre Hunter,3PM,2.5,DraftKings
+401910067,4065732,De'Andre Hunter,PTS,16.5,DraftKings
+401910067,4065732,De'Andre Hunter,REB,4.5,DraftKings
+401910067,4066262,Malik Monk,3PM,1.5,DraftKings
+401910067,4066262,Malik Monk,AST,3.5,DraftKings
+401910067,4066262,Malik Monk,PTS,10.5,DraftKings
+401910067,4277956,Jordan Poole,3PM,2.5,DraftKings
+401910067,4277956,Jordan Poole,AST,3.5,DraftKings
+401910067,4277956,Jordan Poole,PTS,14.5,DraftKings
+401910067,4395628,Zion Williamson,AST,2.5,DraftKings
+401910067,4395628,Zion Williamson,PTS,23.5,DraftKings
+401910067,4395628,Zion Williamson,REB,5.5,DraftKings
+401910067,4397136,Saddiq Bey,3PM,2.5,DraftKings
+401910067,4397136,Saddiq Bey,AST,2.5,DraftKings
+401910067,4397136,Saddiq Bey,PTS,16.5,DraftKings
+401910067,4397136,Saddiq Bey,REB,4.5,DraftKings
+401910067,4431675,,PTS,7.5,DraftKings
+401910067,4431675,,REB,3.5,DraftKings
+401910067,4431679,Precious Achiuwa,PTS,7.5,DraftKings
+401910067,4431679,Precious Achiuwa,REB,4.5,DraftKings
+401910067,4594327,Keegan Murray,3PM,1.5,DraftKings
+401910067,4594327,Keegan Murray,PTS,14.5,DraftKings
+401910067,4594327,Keegan Murray,REB,4.5,DraftKings
+401910067,4869780,Derik Queen,AST,2.5,DraftKings
+401910067,4869780,Derik Queen,PTS,12.5,DraftKings
+401910067,4869780,Derik Queen,REB,8.5,DraftKings
+401910067,5106058,Emanuel Sharp,3PM,1.5,DraftKings
+401910067,5106058,Emanuel Sharp,PTS,7.5,DraftKings
+401910067,5142620,Darius Acuff Jr.,3PM,3.5,DraftKings
+401910067,5142620,Darius Acuff Jr.,AST,7.5,DraftKings
+401910067,5142620,Darius Acuff Jr.,PTS,26.5,DraftKings
+401910067,5142620,Darius Acuff Jr.,REB,3.5,DraftKings
+401910067,5144091,Jeremiah Fears,3PM,1.5,DraftKings
+401910067,5144091,Jeremiah Fears,AST,5.5,DraftKings
+401910067,5144091,Jeremiah Fears,PTS,19.5,DraftKings
+401910067,5144091,Jeremiah Fears,REB,4.5,DraftKings

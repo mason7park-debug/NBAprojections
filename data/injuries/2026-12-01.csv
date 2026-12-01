@@ -1,26 +1,24 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
-401910068,CLE,3992,James Harden,Day-To-Day,Illness,espn,Harden (illness) is listed as questionable for Tuesday's game against the Pacers.,,2026-12-01T22:09Z
+401910068,CLE,3992,James Harden,Out,Illness,espn,Harden (illness) is listed as questionable for Tuesday's game against the Pacers.,,2026-12-01T23:08Z
 401910068,CLE,4702134,Norchad Omier,Out,Foot,espn,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",,2026-12-01T19:07Z
 401910068,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",,2026-11-30T18:16Z
 401910068,CLE,4432158,Evan Mobley,Out,Toe,espn,Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.,,2026-11-30T18:11Z
-401910068,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.,,2026-11-30T22:02Z
 401910068,IND,5157066,Johnny Furphy,Out,Knee,espn,"The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",,2026-11-28T22:22Z
 401910068,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910069,PHI,3912848,Dean Wade,Out,Hamstring,espn,Wade (hamstring) won't play in Tuesday's game against the Grizzlies.,,2026-11-30T22:29Z
-401910069,PHI,4870562,Dominick Barlow,Day-To-Day,Back,espn,Barlow (back) is listed as probable for Tuesday's game against Memphis.,,2026-11-30T22:15Z
 401910069,PHI,3917376,Jaylen Brown,Out,Hamstring,espn,Brown (hamstring) won't play Tuesday against Memphis.,,2026-11-30T22:07Z
 401910069,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
 401910069,MEM,4600663,Zach Edey,Out,Ankle,espn,Edey (ankle) has been ruled out for Tuesday's game against the 76ers.,,2026-11-30T22:24Z
-401910069,MEM,4432810,Isaiah Stewart,Day-To-Day,Hip,espn,Stewart (hip) is questionable for Tuesday's game against the 76ers.,,2026-11-30T22:11Z
+401910069,MEM,4432810,Isaiah Stewart,Day-To-Day,,espn,Stewart (hip) is questionable for Tuesday's game against the 76ers.,,2026-11-30T22:11Z
 401910069,MEM,4431785,Scotty Pippen Jr.,Out,Back,espn,Pippen (back) is out for Wednesday's game against the Clippers.,,2026-11-24T23:04Z
 401910069,MEM,5041935,Cameron Boozer,Out,Ankle,espn,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-23T23:07Z
 401910069,MEM,2991070,Jerami Grant,Out,Calf,espn,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,,2026-11-23T04:04Z
-401910070,ATL,4278039,Nickeil Alexander-Walker,Day-To-Day,Illness,espn,Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.,,2026-12-01T18:09Z
 401910070,ATL,3146557,Jock Landale,Out,Toe,espn,Landale (toe) is out for Tuesday's game against Miami.,,2026-11-30T22:13Z
 401910070,ATL,4873201,Asa Newell,Out,Toe,espn,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
 401910070,ATL,2490149,CJ McCollum,Out,Calf,espn,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",,2026-11-17T21:08Z
 401910070,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,"Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-13T00:06Z
-401910071,CHI,5044385,Leonard Miller,Day-To-Day,Hamstring,espn,Miller (hamstring) is listed as questionable for Tuesday's game against New York.,,2026-11-30T20:41Z
+401910070,ATL,5105571,Henri Veesaar,Out,Knee,espn,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
+401910071,CHI,5044385,Leonard Miller,Out,Hamstring,espn,Miller (hamstring) is listed as questionable for Tuesday's game against New York.,,2026-12-01T23:18Z
 401910071,CHI,2595516,Norman Powell,Out,Hamstring,espn,Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.,,2026-11-30T20:39Z
 401910071,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",,2026-11-12T21:35Z
 401910071,NY,3062679,Josh Hart,Out,Calf,espn,Hart (calf) is out for Tuesday's game against the Bulls.,,2026-12-01T18:42Z
@@ -52,7 +50,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910074,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.,,2026-11-29T19:07Z
 401910074,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,"DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",,2026-11-24T17:10Z
 401910074,MIN,4594268,Anthony Edwards,Out,Knee,espn,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
-401910070,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
 401910075,GS,4432171,Moses Moody,Out,Knee,espn-feed,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",,2026-10-16T16:14Z
 401910075,GS,6430,Jimmy Butler III,Out,Knee,espn-feed,"Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",,2026-10-16T16:11Z
 401910069,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z

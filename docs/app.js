@@ -194,18 +194,41 @@
       return '<div class="card"><h3>' + parseFloat(t) + 'x combos <span class="dim">(needs ' + pc(need) + ' to break even)</span></h3><div class="body">' +
         (l.length ? l.map(combo).join('') : '<p class="dim">No combo reaches it tonight from the open games.</p>') + '</div></div>';
     }).join('');
-    var rec = '';
-    if (R && R.by_target && Object.keys(R.by_target).length) {
-      rec = '<div class="ceilwrap" style="margin-top:12px"><table class="ceil"><thead><tr><th class="lft">Live record</th><th>W-L</th><th>Hit %</th><th>Model said</th><th>Units</th><th>Nights</th></tr></thead><tbody>' +
-        ['pick'].concat(P.targets, ['all'], P.kalshi_targets || [], ['kall']).filter(function (k) { return R.by_target[k]; }).map(function (k) {
-          var v = R.by_target[k], lab = k === 'pick' ? '★ Favorite 2x' : k === 'all' ? 'All fair combos' : k === 'kall' ? 'All Kalshi combos' : k[0] === 'k' ? 'Kalshi ' + parseFloat(k.slice(1)) + 'x+' : parseFloat(k) + 'x';
-          return '<tr><td class="lft">' + lab + '</td><td>' + v.win + '-' + v.loss + (v.void ? ' (' + v.void + ' void)' : '') + '</td><td>' + pc(v.win_rate) + '</td><td>' + pc(v.expected) + '</td><td>' + (v.units > 0 ? '+' : '') + v.units + '</td><td>' + v.nights + '</td></tr>';
-        }).join('') + Object.keys(R.by_target).filter(function (k) { return k.indexOf('|') > 0; }).sort().map(function (k) {
-          var v = R.by_target[k], t = k.split('|');
-          return '<tr><td class="lft dim">' + (t[0][0] === 'k' ? 'Kalshi ' + parseFloat(t[0].slice(1)) : parseFloat(t[0])) + 'x, ' + t[1] + ' legs</td><td>' + v.win + '-' + v.loss + '</td><td>' + pc(v.win_rate) + '</td><td>' + pc(v.expected) + '</td><td>' + (v.units > 0 ? '+' : '') + v.units + '</td><td>' + v.nights + '</td></tr>';
-        }).join('') + '</tbody></table></div>' +
+    function recTable(R, title) {
+      if (!R || !R.by_target || !Object.keys(R.by_target).length) return '<p class="dim" style="margin-top:8px">' + title + ': nothing graded yet.</p>';
+      var kt = P.kalshi_targets || ['k1.5', 'k2.0'];
+      function row(k, lab, dim) {
+        var v = R.by_target[k]; if (!v) return '';
+        return '<tr><td class="lft' + (dim ? ' dim' : '') + '">' + lab + '</td><td>' + v.win + '-' + v.loss + (v.void ? ' (' + v.void + ' void)' : '') + '</td><td>' + pc(v.win_rate) + '</td><td>' + pc(v.expected) + '</td><td>' + (v.units > 0 ? '+' : '') + v.units + '</td><td>' + v.nights + '</td></tr>';
+      }
+      function lab(k) { return k[0] === 'k' ? 'Kalshi ' + parseFloat(k.slice(1)) + 'x+' : 'Fair ' + parseFloat(k) + 'x'; }
+      var groups = ['pick'].concat(kt, ['kall'], P.targets, ['all']).map(function (k) {
+        var main = row(k, k === 'pick' ? '★ Favorite 2x' : k === 'all' ? 'All fair combos' : k === 'kall' ? 'All Kalshi combos' : lab(k));
+        var sizes = Object.keys(R.by_target).filter(function (x) { return x.split('|')[0] === k && x.indexOf('|') > 0; }).sort().map(function (x) {
+          return row(x, '&nbsp;&nbsp;' + x.split('|')[1] + ' legs', true);
+        }).join('');
+        return main + sizes;
+      }).join('');
+      return '<div class="ceilwrap" style="margin-top:12px"><table class="ceil"><thead><tr><th class="lft">' + title + '</th><th>W-L</th><th>Hit %</th><th>Model said</th><th>Units</th><th>Nights</th></tr></thead><tbody>' + groups + '</tbody></table></div>' +
         (R.legs && R.legs.hit_rate != null ? '<p class="lead" style="margin-top:6px">Legs: ' + R.legs.hit + ' of ' + (R.legs.hit + R.legs.miss) + ' hit (' + pc(R.legs.hit_rate) + '), model said ' + pc(R.legs.expected) + '.</p>' : '');
     }
+    function history(H) {
+      if (!H || !H.length) return '';
+      var mark = { win: '<span style="color:var(--good,#2a7)">W</span>', loss: '<span style="color:var(--bad,#c44)">L</span>', void: '<span class="dim">void</span>' };
+      return '<details style="margin-top:12px"><summary><b>Every past parlay, night by night</b> <span class="dim">(' + H.length + ' nights)</span></summary>' +
+        H.map(function (n) {
+          var w = n.combos.filter(function (c) { return c.result === 'win'; }).length, l = n.combos.filter(function (c) { return c.result === 'loss'; }).length;
+          return '<details style="margin:6px 0 0 8px"><summary>' + esc(n.date) + (n.replay ? ' <span class="dim">(replay)</span>' : '') + ' · ' + w + '-' + l + '</summary>' +
+            n.combos.map(function (c) {
+              var name = (c.pick ? '★ ' : '') + (c.kind === 'kalshi' ? 'Kalshi ' + c.target + 'x+' : 'Fair ' + c.target + 'x');
+              return '<div class="tg" style="margin:4px 0 4px 8px"><div class="g">' + mark[c.result] + ' ' + name + ' <span class="date">pays ' + (c.payout ? c.payout.toFixed(2) : '-') + 'x · model ' + pc(c.p) + '</span></div>' +
+                c.legs.map(function (l) { return '<div class="p">' + (l.res === 'hit' ? '✓' : l.res === 'miss' ? '✗' : '–') + ' ' + esc(l.name) + ' ' + l.line + '+ ' + names[l.stat] + ' <span class="dim">(' + (l.actual != null ? l.actual : 'DNP') + ')</span></div>'; }).join('') + '</div>';
+            }).join('') + '</details>';
+        }).join('') + '</details>';
+    }
+    var rec = recTable(R, 'Live record (from Nov 30)') + recTable(G && G.parlays_replay, 'Replay, Oct 30 to Nov 28') +
+      '<p class="lead" style="margin-top:6px">Replay = the same code run on past nights with only the data it would have had, priced with Kalshi\'s last pre-tip asks. Fair combos are scored at exactly 1.5x / 2x; Kalshi combos and the favorite at their estimated Kalshi payout.</p>' +
+      history(G && G.parlay_history);
     return '<section id="parlays"><div class="eyebrow">Parlays</div>' +
       '<p class="lead">Combos of "X+" lines, the format Kalshi and Polymarket use for player props. Each combo\'s chance comes from the same 10,000 simulated games as the floors, so two legs in one game rise and fall together. Take a combo only if the site pays at least the fair number shown, after fees: at 1.5x it has to hit 67% of the time, at 2x 50%. Units assume a 1.5x or 2x payout exactly. Tracking only, not betting advice.</p>' +
       favCard + (kcards ? '<p class="lead" style="margin-top:4px"><b>Kalshi combos</b> use Kalshi\'s own prices, pulled before each run: every leg is one the model rates at least 3 points above its Kalshi ask, one leg per game. The payout is an estimate (the legs\' asks multiplied, plus Kalshi\'s fee), so check the quote Kalshi gives before buying. Units for these use that estimated payout.</p><div class="grid2">' + kcards + '</div>' : '') +

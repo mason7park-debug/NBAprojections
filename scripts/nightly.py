@@ -1422,11 +1422,38 @@ def grade_parlays(date, data):
     write_csv_fields(rows, path, PARLAY_FIELDS)
 
 
-def parlay_record(data, since=None):
+def parlay_history(data):
+    """Every graded combo, newest night first: live nights from data/parlays, replayed ones from data/parlays_replay."""
+    nights = []
+    for folder, replay in (("parlays", False), ("parlays_replay", True)):
+        for p in sorted((data / folder).glob("*.csv"), reverse=True):
+            if not replay and dt.date.fromisoformat(p.stem) < LIVE_FROM:
+                continue
+            by = defaultdict(list)
+            for r in read_csv(p):
+                by[r["combo_id"]].append(r)
+            combos = []
+            for cid, ls in by.items():
+                r0 = ls[0]
+                if r0.get("result") not in ("win", "loss", "void"):
+                    continue
+                kind = r0.get("kind") or "model"
+                combos.append({"kind": kind, "target": fnum(r0["target"]), "pick": r0.get("pick") == "1",
+                               "payout": fnum(r0.get("payout")) or fnum(r0["target"]), "p": fnum(r0["p_combo"]),
+                               "result": r0["result"],
+                               "legs": [{"name": r["player"], "stat": r["stat"], "line": fnum(r["line"]),
+                                         "actual": fnum(r.get("actual")), "res": r.get("leg_result")} for r in ls]})
+            if combos:
+                combos.sort(key=lambda c: (not c["pick"], c["kind"] != "kalshi", c["target"], -(c["p"] or 0)))
+                nights.append({"date": p.stem, "replay": replay, "combos": combos})
+    return nights
+
+
+def parlay_record(data, since=None, folder="parlays"):
     """Combos won at their own target payout: units = payout - 1 on a win, -1 on a loss, stake 1."""
     by = defaultdict(lambda: {"win": 0, "loss": 0, "void": 0, "exp": 0.0, "units": 0.0, "nights": set()})
     legs = {"hit": 0, "miss": 0, "exp": 0.0}
-    for p in sorted((data / "parlays").glob("*.csv")):
+    for p in sorted((data / folder).glob("*.csv")):
         if since and dt.date.fromisoformat(p.stem) < since:
             continue
         seen = set()
@@ -1930,7 +1957,8 @@ def run_grade(date, data, docs):
                                                       if dt.date.fromisoformat(p.stem) >= LIVE_FROM))
     (docs / "data" / "grade.json").write_text(json.dumps(
         {"last": last, "all": allnights, "live": live, "live_from": str(LIVE_FROM), "model": MODEL_VERSION,
-         "leans": lean_record(data), "parlays": parlay_record(data, LIVE_FROM)},
+         "leans": lean_record(data), "parlays": parlay_record(data, LIVE_FROM),
+         "parlays_replay": parlay_record(data, None, "parlays_replay"), "parlay_history": parlay_history(data)},
         separators=(",", ":")))
     build_report(every, docs)
     s = last["stats"].get("PTS", {})

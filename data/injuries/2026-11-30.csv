@@ -5,15 +5,15 @@ game_id,team,player_id,player,status,type
 401910061,WSH,4997537,Tristan Vukcevic,Out,Hip
 401910061,WSH,4432907,Justin Champagnie,Out,Foot
 401910061,WSH,4606840,Jamir Watkins,Out,Knee
-401910062,DET,4278562,Paul Reed,Out,Wrist
-401910062,DET,4066372,Kevin Huerter,Out,Calf
+401910062,DET,4278562,Paul Reed,Day-To-Day,Wrist
+401910062,DET,4066372,Kevin Huerter,Day-To-Day,Calf
 401910062,DET,4433621,Jalen Duren,Out,Hamstring
 401910062,DET,4432166,Cade Cunningham,Out,Knee
 401910062,DET,5258459,Ebuka Okorie,Out,Oblique
-401910062,DEN,3978,DeMar DeRozan,Out,Back
-401910062,DEN,3064290,Aaron Gordon,Out,Rest
-401910062,DEN,4431767,Christian Braun,Out,Illness
-401910062,DEN,3936299,Jamal Murray,Out,Knee
+401910062,DEN,3936299,Jamal Murray,Day-To-Day,Knee
+401910062,DEN,3064290,Aaron Gordon,Day-To-Day,Rest
+401910062,DEN,3978,DeMar DeRozan,Day-To-Day,Back
+401910062,DEN,4431767,Christian Braun,Day-To-Day,Illness
 401910062,DEN,4592427,Spencer Jones,Out,Thumb
 401910063,BKN,3150844,Moritz Wagner,Out,Knee
 401910063,BKN,5279130,Nolan Traore,Out,Hamstring
@@ -23,24 +23,24 @@ game_id,team,player_id,player,status,type
 401910063,OKC,4593803,Jalen Williams,Out,Leg
 401910063,OKC,5061603,Thomas Sorber,Out,Knee
 401910064,HOU,4592857,Isaiah Crawford,Out,Knee
-401910065,DAL,3138160,Caleb Martin,Out,Ankle
+401910065,DAL,3138160,Caleb Martin,Day-To-Day,Ankle
 401910065,DAL,5106040,Tobi Lawal,Out,Groin
 401910065,DAL,4683688,Dereck Lively II,Out,Foot
 401910065,DAL,5279129,Sergio de Larrea,Out,Knee
 401910065,DAL,5148538,Tarik Biberovic,Out,Heel
 401910065,BOS,4251,Paul George,Out,Rest
-401910066,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle
+401910066,MIL,4432848,Jaime Jaquez Jr.,Day-To-Day,Ankle
 401910066,MIL,5214640,Kasparas Jakucionis,Out,Ankle
 401910066,MIL,3133628,Myles Turner,Out,Knee
-401910066,SA,5037871,Dylan Harper,Out,Hip
-401910066,SA,5104157,Victor Wembanyama,Out,Back
+401910066,SA,5104157,Victor Wembanyama,Day-To-Day,Back
+401910066,SA,5037871,Dylan Harper,Day-To-Day,Hip
 401910066,SA,6440,Tobias Harris,Out,Calf
 401910066,SA,5101845,Jayden Quaintance,Out,Knee
 401910067,SAC,4898371,Maxime Raynaud,Out,Knee
 401910067,SAC,3064440,Zach LaVine,Out,Knee
 401910067,SAC,3907387,Ben Simmons,Out,Achilles
-401910067,NO,4277813,Herbert Jones,Out,Knee
+401910067,NO,4397688,Trey Murphy III,Day-To-Day,Knee
+401910067,NO,4277813,Herbert Jones,Day-To-Day,Knee
 401910067,NO,5061589,Yves Missi,Out,Knee
-401910067,NO,4397688,Trey Murphy III,Out,Knee
 401910067,NO,4683742,Julian Reese,Day-To-Day,Knee
 401910067,NO,3907497,Dejounte Murray,Out,Ankle

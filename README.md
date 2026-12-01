@@ -4,11 +4,15 @@ Runs by itself on GitHub Actions and publishes a results page with GitHub Pages.
 
 - **Page:** the `docs/` folder, served by GitHub Pages (Settings, Pages, branch `main`, folder `/docs`).
 - **Run it by hand:** Actions tab, "NBA nightly projections", Run workflow.
-- **Schedule (US Eastern):** projections at about 11:31am, 2:31pm, 5:37pm and 6:27pm. Grading at about 8:43am the next day. A game that has tipped keeps the numbers from the last run before tip.
+- **Schedule (US Eastern):** projections at about 11:31am, 2:31pm, 5:37pm, 6:27pm and 6:41pm, plus 8:13pm and 9:43pm for late games. Grading at about 8:43am the next day. A game that has tipped keeps the numbers from the last run before tip.
 
 ## How it works
 
 1. `scripts/fetch_espn.py` saves the slate, odds, injuries and box scores from ESPN into `data/`.
+   `scripts/fetch_injuries.py` then replaces the injury list with the NBA's official injury report
+   (the newest 15-minute PDF) for every team that has filed, keeps ESPN for any team that has not,
+   and adds ESPN's news comment and a `restriction` flag for minutes-restriction news. The parsed
+   official report is kept in `data/injuries_official/`.
 2. `scripts/nightly.py project` builds everything from those files: player projections, blowout risk, simulated floors, target games and game predictions. It writes `data/projections/`, `data/gamepreds/` and `docs/data/latest.json`.
 3. `scripts/nightly.py grade` compares the last slate with the final box scores and updates the all-nights record in `docs/data/grade.json`.
 4. `scripts/fetch_props.py` is optional. With an `ODDS_API_KEY` secret it adds prop lines. It has not been run with a real key yet.

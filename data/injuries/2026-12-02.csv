@@ -4,16 +4,16 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910076,DET,4278562,Paul Reed,Day-To-Day,Wrist,espn,Reed (wrist) is questionable for Wednesday's game against the Grizzlies.,,2026-12-01T22:22Z
 401910076,DET,4066372,Kevin Huerter,Day-To-Day,Calf,espn,Huerter (calf) is questionable for Wednesday's game against the Grizzlies.,,2026-12-01T22:22Z
 401910076,DET,5258459,Ebuka Okorie,Out,Oblique,espn,"The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",,2026-11-24T18:37Z
-401910076,MEM,4600663,Zach Edey,Day-To-Day,Ankle,espn,Edey (ankle) has been ruled out for Tuesday's game against the 76ers.,,2026-12-02T14:55Z
 401910076,MEM,4431785,Scotty Pippen Jr.,Out,Back,espn,Pippen (back) is out for Wednesday's game against the Clippers.,,2026-11-24T23:04Z
 401910076,MEM,5041935,Cameron Boozer,Out,Ankle,espn,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-23T23:07Z
 401910076,MEM,2991070,Jerami Grant,Out,Calf,espn,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,,2026-11-23T04:04Z
 401910076,MEM,5105550,GG Jackson,Out,Foot,espn,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
-401910077,PHI,3059318,Joel Embiid,Out,Foot,espn,"Embiid registered 14 points (4-12 FG, 0-2 3Pt, 6-7 FT), 11 rebounds, eight assists and three blocks over 35 minutes in Tuesday's 103-97 win over the Grizzlies.",,2026-12-02T18:07Z
-401910077,PHI,1966,LeBron James,Day-To-Day,Back,espn,"James finished with 20 points (9-12 FG, 2-3 3Pt, 0-1 FT), seven rebounds, seven assists and one steal in 38 minutes during Tuesday's 103-97 victory over the Grizzlies.",,2026-12-02T18:03Z
-401910077,PHI,3912848,Dean Wade,Out,Hamstring,espn,Wade (hamstring) won't play in Tuesday's game against the Grizzlies.,,2026-11-30T22:29Z
-401910077,PHI,3917376,Jaylen Brown,Out,Hamstring,espn,Brown (hamstring) won't play Tuesday against Memphis.,,2026-11-30T22:07Z
-401910077,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
+401910076,MEM,5105462,Richie Saunders,Out,Knee,espn,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
+401910077,PHI,4870562,Dominick Barlow,Out,Back,espn,"Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",,2026-12-02T18:13Z
+401910077,PHI,3912848,Dean Wade,Out,Hamstring,espn,Wade (hamstring) has been ruled out for Wednesday's game against Denver.,,2026-12-02T18:11Z
+401910077,PHI,3917376,Jaylen Brown,Out,Hamstring,espn,"Brown (hamstring) has been ruled out for Wednesday's game against Denver,",,2026-12-02T18:09Z
+401910077,PHI,3059318,Joel Embiid,Out,Foot,espn,Embiid (foot) is listed as out for Wednesday's game versus Denver.,,2026-12-02T18:07Z
+401910077,PHI,1966,LeBron James,Day-To-Day,Back,espn,James (back) is doubtful for Wednesday's game against Denver.,,2026-12-02T18:05Z
 401910077,DEN,4431767,Christian Braun,Day-To-Day,Illness,espn,Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.,,2026-12-01T22:13Z
 401910077,DEN,4592427,Spencer Jones,Out,Thumb,espn,Jones (thumb) has been ruled out for Wednesday's game against the 76ers.,,2026-12-01T22:08Z
 401910078,CHA,3032979,Dennis Schroder,Out,Hamstring,espn,Schroder (hamstring) is out for Wednesday's game the Bulls.,,2026-11-24T22:32Z
@@ -46,18 +46,22 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910082,OKC,4433255,Chet Holmgren,Out,Knee,espn,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z
 401910082,BKN,3150844,Moritz Wagner,Out,Knee,espn,"Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",,2026-11-30T23:18Z
 401910082,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910085,ATL,3146557,Jock Landale,Out,Toe,espn,Landale (toe) is out for Tuesday's game against Miami.,,2026-11-30T22:13Z
+401910085,ATL,3146557,Jock Landale,Out,Toe,espn,Landale (toe) is listed as questionable for Wednesday's game against Indiana.,,2026-12-02T18:10Z
 401910085,ATL,4873201,Asa Newell,Out,Toe,espn,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
 401910085,ATL,2490149,CJ McCollum,Out,Calf,espn,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",,2026-11-17T21:08Z
 401910085,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,"Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-13T00:06Z
 401910085,ATL,5105571,Henri Veesaar,Out,Knee,espn,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
+401910085,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",,2026-12-02T03:33Z
+401910085,IND,2530530,T.J. McConnell,Out,Hamstring,espn,"McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",,2026-12-02T18:23Z
 401910085,IND,5157066,Johnny Furphy,Out,Knee,espn,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.,,2026-12-02T15:24Z
-401910085,IND,4396993,Tyrese Haliburton,Out,Rest,espn,"Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",,2026-12-02T03:33Z
 401910085,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910088,SA,4845367,Stephon Castle,Out,Hip,espn,Castle (hip) is listed as out for Wednesday's game against the Raptors.,,2026-12-01T23:16Z
 401910088,SA,4592479,Julian Champagnie,Day-To-Day,Hamstring,espn,Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.,,2026-12-01T23:15Z
 401910088,SA,6440,Tobias Harris,Out,Calf,espn,"Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action ""soon,"" NBA reporter Matthew Tynan reports.",yes,2026-11-29T19:26Z
 401910088,SA,5101845,Jayden Quaintance,Out,Knee,espn,"Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",,2026-10-05T21:43Z
+401910088,TOR,5093267,Collin Murray-Boyles,Out,Lower Leg,espn,"Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",,2026-12-02T18:19Z
+401910088,TOR,4395724,Immanuel Quickley,Out,Foot,espn,"Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",,2026-12-02T18:15Z
+401910088,TOR,4433134,Scottie Barnes,Day-To-Day,Knee,espn,"Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",,2026-12-02T18:15Z
 401910088,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",,2026-12-02T00:22Z
 401910088,TOR,4395625,RJ Barrett,Out,Hamstring,espn,"Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",,2026-12-02T00:20Z
 401910083,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
@@ -72,7 +76,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910084,MIN,4594268,Anthony Edwards,Out,Knee,espn,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
 401910079,DAL,5279129,Sergio de Larrea,Out,Knee,espn-feed,De Larrea (knee) is out for Friday's game against the Suns.,,2026-11-26T23:59Z
 401910076,DET,2990962,Taurean Prince,Out,Knee,espn-feed,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
-401910076,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910081,NO,4683742,Julian Reese,Day-To-Day,Knee,espn-feed,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",,2026-11-25T16:11Z
 401910081,NO,3907497,Dejounte Murray,Out,Ankle,espn-feed,Murray (ankle) is out for Friday's game against Memphis.,,2026-11-13T20:19Z
-401910088,TOR,4433134,Scottie Barnes,Day-To-Day,Knee,espn-feed,"Barnes recorded 39 points (17-32 FG, 2-6 3Pt, 3-3 FT), four rebounds, nine assists, one block and three steals in 38 minutes during Tuesday's 119-114 loss to Houston.",,2026-12-02T18:13Z
+401910077,PHI,4871141,Ariel Hukporti,Out,Achilles,espn-feed,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z

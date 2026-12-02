@@ -15,7 +15,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910077,PHI,3917376,Jaylen Brown,Out,Hamstring,espn,"Brown (hamstring) has been ruled out for Wednesday's game against Denver,",,2026-12-02T18:09Z
 401910077,PHI,3059318,Joel Embiid,Out,Foot,espn,Embiid (foot) is listed as out for Wednesday's game versus Denver.,,2026-12-02T18:07Z
 401910077,DEN,4431767,Christian Braun,Day-To-Day,Illness,espn,Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.,,2026-12-01T22:13Z
-401910077,DEN,4592427,Spencer Jones,Out,Thumb,espn,Jones (thumb) has been ruled out for Wednesday's game against the 76ers.,,2026-12-01T22:08Z
+401910077,DEN,4592427,Spencer Jones,Out,Thumb,espn,"Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",,2026-12-02T22:45Z
 401910078,CHA,3032979,Dennis Schroder,Out,Hamstring,espn,Schroder (hamstring) is out for Wednesday's game the Bulls.,,2026-11-24T22:32Z
 401910078,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.,,2026-11-08T22:31Z
 401910079,DAL,5106040,Tobi Lawal,Out,Groin,espn,Lawal (groin) won't play Wednesday versus the Magic.,,2026-12-01T23:31Z
@@ -66,7 +66,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910088,TOR,4395625,RJ Barrett,Out,Hamstring,espn,"Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",,2026-12-02T00:20Z
 401910083,PHX,4437244,Jalen Green,Day-To-Day,Illness,espn,Green (illness) is listed as questionable for Wednesday's game against Sacramento.,,2026-12-02T20:23Z
 401910083,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
-401910083,SAC,3064440,Zach LaVine,Out,Knee,espn,LaVine (knee) is listed as out for Wednesday's game versus Phoenix.,,2026-12-02T00:36Z
+401910083,SAC,3064440,Zach LaVine,Out,Knee,espn,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",,2026-12-02T22:46Z
 401910083,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
 401910084,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,"Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",,2026-12-02T21:23Z
 401910084,LAC,4066648,Rui Hachimura,Day-To-Day,Hamstring,espn,"Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",,2026-12-02T21:20Z

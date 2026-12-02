@@ -64,13 +64,16 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910088,TOR,4433134,Scottie Barnes,Day-To-Day,Knee,espn,"Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",,2026-12-02T18:15Z
 401910088,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",,2026-12-02T00:22Z
 401910088,TOR,4395625,RJ Barrett,Out,Hamstring,espn,"Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",,2026-12-02T00:20Z
-401910083,PHX,4437244,Jalen Green,Day-To-Day,Illness,espn,,,
+401910083,PHX,4437244,Jalen Green,Day-To-Day,Illness,espn,Green (illness) is listed as questionable for Wednesday's game against Sacramento.,,2026-12-02T20:23Z
 401910083,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401910083,SAC,3064440,Zach LaVine,Out,Knee,espn,LaVine (knee) is listed as out for Wednesday's game versus Phoenix.,,2026-12-02T00:36Z
 401910083,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
-401910084,LAC,5108024,Yanic Konan Niederhauser,Day-To-Day,Toe,espn,"Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",,2026-12-02T14:57Z
+401910084,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,"Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",,2026-12-02T21:23Z
+401910084,LAC,4066648,Rui Hachimura,Day-To-Day,Hamstring,espn,"Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",,2026-12-02T21:20Z
+401910084,LAC,3913176,Brandon Ingram,Out,Achilles,espn,"Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",,2026-12-02T21:18Z
 401910084,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910084,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
+401910084,MIN,3032976,Rudy Gobert,Day-To-Day,Foot,espn,"Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",,2026-12-02T21:04Z
 401910084,MIN,4432816,LaMelo Ball,Out,Ankle,espn,"Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",,2026-12-02T15:51Z
 401910084,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.,,2026-11-29T19:07Z
 401910084,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,"DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",,2026-11-24T17:10Z

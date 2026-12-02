@@ -4,7 +4,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910076,DET,4278562,Paul Reed,Day-To-Day,Wrist,espn,Reed (wrist) is questionable for Wednesday's game against the Grizzlies.,,2026-12-01T22:22Z
 401910076,DET,4066372,Kevin Huerter,Day-To-Day,Calf,espn,Huerter (calf) is questionable for Wednesday's game against the Grizzlies.,,2026-12-01T22:22Z
 401910076,DET,5258459,Ebuka Okorie,Out,Oblique,espn,"The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",,2026-11-24T18:37Z
-401910076,MEM,4600663,Zach Edey,Out,Ankle,espn,Edey (ankle) has been ruled out for Tuesday's game against the 76ers.,,2026-11-30T22:24Z
+401910076,MEM,4600663,Zach Edey,Day-To-Day,Ankle,espn,Edey (ankle) has been ruled out for Tuesday's game against the 76ers.,,2026-12-02T14:55Z
 401910076,MEM,4431785,Scotty Pippen Jr.,Out,Back,espn,Pippen (back) is out for Wednesday's game against the Clippers.,,2026-11-24T23:04Z
 401910076,MEM,5041935,Cameron Boozer,Out,Ankle,espn,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-23T23:07Z
 401910076,MEM,2991070,Jerami Grant,Out,Calf,espn,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,,2026-11-23T04:04Z
@@ -28,8 +28,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910080,MIL,5214640,Kasparas Jakucionis,Out,Ankle,espn,Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.,,2026-12-02T00:00Z
 401910080,MIL,4432848,Jaime Jaquez Jr.,Day-To-Day,Ankle,espn,Jaquez (ankle) is questionable for Wednesday's game against the Knicks.,,2026-12-01T23:17Z
 401910080,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
-401910080,NY,3062679,Josh Hart,Out,Calf,espn,Hart (calf) is out for Tuesday's game against the Bulls.,,2026-12-01T18:42Z
-401910080,NY,2528426,Jordan Clarkson,Out,Foot,espn,Clarkson (foot) has been ruled out for Tuesday's game against Chicago.,,2026-12-01T18:24Z
+401910080,NY,3062679,Josh Hart,Day-To-Day,Calf,espn,Hart (calf) is out for Tuesday's game against the Bulls.,,2026-12-02T14:56Z
+401910080,NY,2528426,Jordan Clarkson,Day-To-Day,Foot,espn,Clarkson (foot) has been ruled out for Tuesday's game against Chicago.,,2026-12-02T14:56Z
 401910080,NY,6585,Andre Drummond,Out,Concussion,espn,Drummond (concussion) has been ruled out for Tuesday's game against Chicago.,,2026-11-30T21:51Z
 401910081,NO,5061589,Yves Missi,Day-To-Day,Knee,espn,Missi (knee) is listed as questionable for Wednesday's game against the Lakers.,,2026-12-01T22:37Z
 401910081,NO,4683634,Bennedict Mathurin,Day-To-Day,Foot,espn,Mathurin (foot) is questionable for Wednesday's game against the Lakers.,,2026-12-01T22:36Z
@@ -61,7 +61,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910083,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401910083,SAC,3064440,Zach LaVine,Out,Knee,espn,LaVine (knee) is listed as out for Wednesday's game versus Phoenix.,,2026-12-02T00:36Z
 401910083,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
-401910084,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,"Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",,2026-12-01T19:05Z
+401910084,LAC,5108024,Yanic Konan Niederhauser,Day-To-Day,Toe,espn,"Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",,2026-12-02T14:57Z
 401910084,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910084,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910084,MIN,4432816,LaMelo Ball,Out,Ankle,espn,Ball (ankle) is out for Tuesday's game against Portland.,,2026-11-30T22:49Z

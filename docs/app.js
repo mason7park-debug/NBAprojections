@@ -195,7 +195,9 @@
           return '<div class="date" style="margin-top:6px">#' + c.pick + (c.kind === 'kalshi' ? ' · Kalshi combo' : ' · fair combo') + (c.kalshi_payout ? ' · Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x' : '') + '</div>' + (c.kind === 'kalshi' ? kcombo(c) : combo(c));
         }).join('') : '<p class="dim">No open combos at this payout.</p>') + '</div></div>';
     }
-    var favCard = '<div class="grid2" style="margin-bottom:12px">' + favList(1.5, 5) + favList(2, 3) + '</div>';
+    var lockNote = P.lock_et ? '<p class="lead" style="margin-bottom:8px"><b>' + (P.frozen ? '🔒 Locked for tonight.' : 'Draft: these change with each run until ' + esc(P.lock_et) + '.') + '</b> ' +
+      (P.frozen ? 'Set at the first run after ' + esc(P.lock_et) + ' and kept as is. A combo is only replaced if one of its players is ruled out.' : 'At ' + esc(P.lock_et) + ' they are rebuilt once from the latest news and prices, then frozen for the night.') + '</p>' : '';
+    var favCard = lockNote + '<div class="grid2" style="margin-bottom:12px">' + favList(1.5, 5) + favList(2, 3) + '</div>';
     var cards = P.targets.map(function (t) {
       var l = (P.combos && P.combos[t]) || [], need = 1 / parseFloat(t);
       return '<div class="card"><h3>' + parseFloat(t) + 'x combos <span class="dim">(needs ' + pc(need) + ' to break even)</span></h3><div class="body">' +

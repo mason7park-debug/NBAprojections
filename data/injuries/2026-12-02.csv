@@ -25,17 +25,16 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910079,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn,Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.,,2026-11-29T18:13Z
 401910079,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) has been ruled out for Sunday's game against the Pistons.,,2026-11-29T18:01Z
 401910079,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Sunday's game against the Pistons.,,2026-11-29T18:00Z
-401910080,MIL,5214640,Kasparas Jakucionis,Out,Ankle,espn,Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.,,2026-12-02T00:00Z
 401910080,MIL,4432848,Jaime Jaquez Jr.,Day-To-Day,Ankle,espn,Jaquez (ankle) is questionable for Wednesday's game against the Knicks.,,2026-12-01T23:17Z
 401910080,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
 401910080,NY,3062679,Josh Hart,Day-To-Day,Calf,espn,Hart (calf) is out for Tuesday's game against the Bulls.,,2026-12-02T14:56Z
 401910080,NY,2528426,Jordan Clarkson,Day-To-Day,Foot,espn,Clarkson (foot) has been ruled out for Tuesday's game against Chicago.,,2026-12-02T14:56Z
 401910080,NY,6585,Andre Drummond,Out,Concussion,espn,Drummond (concussion) has been ruled out for Tuesday's game against Chicago.,,2026-11-30T21:51Z
+401910081,NO,4712862,Malik Dia,Day-To-Day,Hip,espn,Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.,,2026-12-02T15:47Z
 401910081,NO,5061589,Yves Missi,Day-To-Day,Knee,espn,Missi (knee) is listed as questionable for Wednesday's game against the Lakers.,,2026-12-01T22:37Z
 401910081,NO,4683634,Bennedict Mathurin,Day-To-Day,Foot,espn,Mathurin (foot) is questionable for Wednesday's game against the Lakers.,,2026-12-01T22:36Z
 401910081,NO,4397688,Trey Murphy III,Day-To-Day,Knee,espn,Murphy (knees) is probable for Wednesday's game against the Lakers.,,2026-12-01T22:35Z
 401910081,NO,4277813,Herbert Jones,Day-To-Day,Knee,espn,Jones (knee) is questionable for Wednesday's game against the Lakers.,,2026-12-01T22:34Z
-401910081,NO,4683742,Julian Reese,Day-To-Day,Knee,espn,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",,2026-11-25T16:11Z
 401910081,LAL,3907498,Matisse Thybulle,Day-To-Day,Back,espn,Thybulle (back) is listed as questionable for Wednesday's game versus New Orleans.,,2026-12-01T23:24Z
 401910082,OKC,4432823,Jaylin Williams,Out,Back,espn,Williams (back) is listed as out for Wednesday's game against Brooklyn.,,2026-12-01T23:35Z
 401910082,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
@@ -49,8 +48,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910085,ATL,2490149,CJ McCollum,Out,Calf,espn,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",,2026-11-17T21:08Z
 401910085,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,"Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-13T00:06Z
 401910085,ATL,5105571,Henri Veesaar,Out,Knee,espn,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
+401910085,IND,5157066,Johnny Furphy,Out,Knee,espn,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.,,2026-12-02T15:24Z
 401910085,IND,4396993,Tyrese Haliburton,Out,Rest,espn,"Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",,2026-12-02T03:33Z
-401910085,IND,5157066,Johnny Furphy,Out,Knee,espn,"The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",,2026-11-28T22:22Z
 401910085,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910088,SA,4845367,Stephon Castle,Out,Hip,espn,Castle (hip) is listed as out for Wednesday's game against the Raptors.,,2026-12-01T23:16Z
 401910088,SA,4592479,Julian Champagnie,Day-To-Day,Hamstring,espn,Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.,,2026-12-01T23:15Z
@@ -71,4 +70,5 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910079,DAL,5279129,Sergio de Larrea,Out,Knee,espn-feed,De Larrea (knee) is out for Friday's game against the Suns.,,2026-11-26T23:59Z
 401910076,DET,2990962,Taurean Prince,Out,Knee,espn-feed,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
 401910076,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
+401910081,NO,4683742,Julian Reese,Day-To-Day,Knee,espn-feed,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",,2026-11-25T16:11Z
 401910081,NO,3907497,Dejounte Murray,Out,Ankle,espn-feed,Murray (ankle) is out for Friday's game against Memphis.,,2026-11-13T20:19Z

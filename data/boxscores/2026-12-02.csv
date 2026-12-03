@@ -155,7 +155,7 @@ game_id,team,player_id,player,dnp,MIN,PTS,FG,3PT,FT,REB,AST,TO,STL,BLK,OREB,DREB
 401910081,NO,3442,DeAndre Jordan,True,,,,,,,,,,,,,,,False,C
 401910081,NO,5170947,AJ Johnson,True,,,,,,,,,,,,,,,False,G
 401910082,BKN,3064514,Julius Randle,False,37,18,6-14,0-5,6-6,5,7,0,0,0,1,4,3,+12,True,F
-401910082,BKN,4278104,Michael Porter Jr.,False,41,35,12-23,6-12,5-6,7,2,2,0,0,1,6,3,+12,True,F
+401910082,BKN,4278104,Michael Porter Jr.,False,41,35,12-22,6-12,5-6,6,2,2,0,0,0,6,3,+12,True,F
 401910082,BKN,5107173,Danny Wolf,False,27,11,4-8,2-6,1-1,11,1,2,2,1,2,9,2,+7,True,F
 401910082,BKN,4432194,Day'Ron Sharpe,False,28,8,3-6,0-1,2-2,3,8,0,3,0,2,1,6,+18,True,C
 401910082,BKN,5101761,Mikel Brown Jr.,False,29,24,8-14,5-7,3-3,6,3,1,0,1,1,5,5,+23,True,G

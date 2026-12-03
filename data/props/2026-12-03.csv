@@ -51,7 +51,7 @@ game_id,player_id,player,stat,line,source
 401910087,3908809,Donovan Mitchell,REB,4.5,Draft Kings
 401910087,3992,James Harden,3PM,2.5,Draft Kings
 401910087,3992,James Harden,AST,6.5,Draft Kings
-401910087,3992,James Harden,PTS,19.5,Draft Kings
+401910087,3992,James Harden,PTS,18.5,Draft Kings
 401910087,3992,James Harden,REB,4.5,Draft Kings
 401910087,4066328,Jarrett Allen,AST,2.5,Draft Kings
 401910087,4066328,Jarrett Allen,PTS,15.5,Draft Kings
@@ -90,7 +90,7 @@ game_id,player_id,player,stat,line,source
 401910087,4871145,Josh Giddey,3PM,1.5,Draft Kings
 401910087,4871145,Josh Giddey,AST,9.5,Draft Kings
 401910087,4871145,Josh Giddey,PTS,13.5,Draft Kings
-401910087,4871145,Josh Giddey,REB,7.5,Draft Kings
+401910087,4871145,Josh Giddey,REB,6.5,Draft Kings
 401910087,5041951,Meleek Thomas,3PM,1.5,Draft Kings
 401910087,5041951,Meleek Thomas,AST,1.5,Draft Kings
 401910087,5041951,Meleek Thomas,PTS,10.5,Draft Kings

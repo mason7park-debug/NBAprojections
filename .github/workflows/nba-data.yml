@@ -23,11 +23,13 @@ on:
     - cron: "31 18 * * *"
     - cron: "7 20 * * *"
     - cron: "37 21 * * *"
+    - cron: "3 22 * * *"    # ~5:03pm ET: locks the parlays (first run after 5pm ET; see PARLAY_LOCK_HOUR)
     - cron: "27 22 * * *"
     - cron: "17 23 * * *"
     # Late pulls for injury news. 7pm ET tips lock at tip, so these mostly help the
     # 7:30, 8, 9 and 10pm games (times shown are winter ET; an hour later in summer UTC).
     - cron: "41 23 * * *"   # ~6:41pm ET
+    - cron: "7 0 * * *"     # ~7:07pm ET (also logs Kalshi prices on the locked parlays)
     - cron: "13 1 * * *"    # ~8:13pm ET
     - cron: "43 2 * * *"    # ~9:43pm ET
   workflow_dispatch:

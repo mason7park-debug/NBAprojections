@@ -52,13 +52,14 @@ game_id,player_id,player,stat,line,source
 401910087,3908809,Donovan Mitchell,REB,4.5,DraftKings
 401910087,3992,James Harden,3PM,2.5,DraftKings
 401910087,3992,James Harden,AST,6.5,DraftKings
-401910087,3992,James Harden,PTS,20.5,DraftKings
+401910087,3992,James Harden,PTS,19.5,DraftKings
 401910087,3992,James Harden,REB,4.5,DraftKings
 401910087,4066328,Jarrett Allen,AST,1.5,DraftKings
 401910087,4066328,Jarrett Allen,PTS,15.5,DraftKings
 401910087,4066328,Jarrett Allen,REB,9.5,DraftKings
 401910087,4066757,Sam Merrill,3PM,1.5,DraftKings
-401910087,4066757,Sam Merrill,AST,2.5,DraftKings
+401910087,4066757,Sam Merrill,AST,1.5,DraftKings
+401910087,4066757,Sam Merrill,PTS,8.5,DraftKings
 401910087,4066757,Sam Merrill,REB,2.5,DraftKings
 401910087,4278067,,AST,1.5,DraftKings
 401910087,4278067,,PTS,7.5,DraftKings
@@ -93,6 +94,8 @@ game_id,player_id,player,stat,line,source
 401910087,4871145,Josh Giddey,PTS,13.5,DraftKings
 401910087,4871145,Josh Giddey,REB,7.5,DraftKings
 401910087,5041951,Meleek Thomas,3PM,1.5,DraftKings
+401910087,5041951,Meleek Thomas,AST,1.5,DraftKings
+401910087,5041951,Meleek Thomas,PTS,10.5,DraftKings
 401910087,5041951,Meleek Thomas,REB,2.5,DraftKings
 401910089,3102530,,AST,6.5,DraftKings
 401910089,3102530,,PTS,8.5,DraftKings
@@ -121,7 +124,6 @@ game_id,player_id,player,stat,line,source
 401910089,4683678,Scoot Henderson,REB,2.5,DraftKings
 401910089,4873138,Ace Bailey,3PM,1.5,DraftKings
 401910089,4873138,Ace Bailey,AST,1.5,DraftKings
-401910089,4873138,Ace Bailey,PTS,14.5,DraftKings
 401910089,4873138,Ace Bailey,REB,5.5,DraftKings
 401910089,5041955,Darryn Peterson,AST,3.5,DraftKings
 401910089,5041955,Darryn Peterson,PTS,18.5,DraftKings

@@ -281,6 +281,20 @@
       '<p class="lead" style="margin-top:10px">These are the streaks below where nothing about tonight\'s opponent is expected to pull him down. A streak is left out if the model\'s matchup cuts his projection 3% or more, if the defense has allowed 12% or more below average to his position in that stat, or if the game carries High blowout risk. A neutral matchup counts as a good spot. Pluses (a soft defense, a missing rebounder or shot blocker, a tired opponent) are shown but not required.</p></section>';
   }
   // Streaks: the highest ladder line each player has reached in every one of his last 5+ games.
+  // Coin flips: players who land far from their projection, either way, more often than most.
+  function coinFlips(D) {
+    var C = D.coin_flips; if (!C) return '';
+    var names = { PTS: 'Points', REB: 'Rebounds', AST: 'Assists', '3PM': 'Threes' };
+    return '<section id="coinflips"><div class="eyebrow">Coin flips</div><div class="grid2">' + STATS.map(function (s) {
+      var l = C[s] || [];
+      return '<div class="card"><h3>' + names[s] + ' <span class="dim">(' + l.length + ')</span></h3><div class="body">' + (l.length ? l.map(function (x) {
+        return '<a class="tg mlink" href="#g-' + x.gid + '"><div class="g">' + esc(x.name) + ' <span class="date">' + esc(x.team) + ' vs ' + esc(x.opp) + '</span> <span class="ceilv">' + x.score + '</span></div>' +
+          '<div class="m">usually misses by ' + Math.round(x.miss * 100) + '% · off by 30%+ in ' + pc(x.boom) + ' of his last ' + x.games + '</div>' +
+          '<div class="p">tonight: expected ' + x.expected + ' · floor ' + dash(x.floor) + (x.ceiling != null ? ' · ceiling ' + x.ceiling : '') + '</div></a>';
+      }).join('') : '<div class="tg"><div class="p">No one on tonight\'s slate scores 80+ in this stat.</div></div>') + '</div></div>';
+    }).join('') + '</div><p class="lead" style="margin-top:10px">The number is a 0 to 100 score for how unpredictable he has been in that stat, compared with everyone else, over his last 20 graded games (8 needed). It measures how far he lands from his own projection, so swings the model already sees coming (minutes, matchup, blowouts) do not count. Players at 80 or above are listed when tonight\'s projection is at least 10 points, 4 rebounds, 3 assists or 1.2 threes. On Oct 30 to Nov 15, the top 20% missed by 61% over the next two weeks against 42% for the steadiest 20%, on all four stats. Which way he goes is a coin flip for everyone, so the score does not say over or under. Display only: floors already held for these players and their parlay legs hit at or above the model, so nothing else changes.</p></section>';
+  }
+
   function streaks(D) {
     var S = D.streaks; if (!S) return '';
     var names = { PTS: 'Points', REB: 'Rebounds', AST: 'Assists', '3PM': 'Threes' };
@@ -522,7 +536,7 @@
       else if (!open && D.date < todayEt) stale = '<div class="warnbar">Showing ' + esc(D.date) + '. Today\'s games appear after the first run of the day.</div>';
     }
     app.innerHTML = stale + (D.early_run && !stale ? '<div class="warnbar">Early look. Injuries and spreads can still change. This page refreshes at about 2:31pm, 5:37pm and 6:27pm ET, and each game locks at its tip.</div>' : '') +
-      gamesGrid(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + targets(D) + safest(D) +
+      gamesGrid(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + coinFlips(D) + targets(D) + safest(D) +
       '<section id="players"><div class="eyebrow">Players, game by game</div><div class="controls"><input id="q" type="search" placeholder="Find a player" aria-label="Find a player">' +
       '<div class="seg" id="seg" role="group" aria-label="Stat shown">' + ['ALL'].concat(STATS).map(function (s) { return '<button type="button" data-m="' + s + '">' + (s === 'ALL' ? 'All stats' : s) + '</button>'; }).join('') + '</div>' +
       '<button type="button" class="tgl" id="fold">Collapse all</button></div>' +

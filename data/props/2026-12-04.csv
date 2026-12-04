@@ -12,7 +12,7 @@ game_id,player_id,player,stat,line,source
 401909450,3059318,Joel Embiid,REB,9.5,DraftKings
 401909450,4278039,Nickeil Alexander-Walker,3PM,3.5,DraftKings
 401909450,4278039,Nickeil Alexander-Walker,AST,2.5,DraftKings
-401909450,4278039,Nickeil Alexander-Walker,PTS,21.5,DraftKings
+401909450,4278039,Nickeil Alexander-Walker,PTS,20.5,DraftKings
 401909450,4278039,Nickeil Alexander-Walker,REB,3.5,DraftKings
 401909450,4351851,Anfernee Simons,3PM,1.5,DraftKings
 401909450,4351851,Anfernee Simons,PTS,8.5,DraftKings
@@ -22,7 +22,7 @@ game_id,player_id,player,stat,line,source
 401909450,4397183,Aaron Wiggins,3PM,2.5,DraftKings
 401909450,4397183,Aaron Wiggins,AST,1.5,DraftKings
 401909450,4397183,Aaron Wiggins,PTS,11.5,DraftKings
-401909450,4397183,Aaron Wiggins,REB,2.5,DraftKings
+401909450,4397183,Aaron Wiggins,REB,3.5,DraftKings
 401909450,4431678,Tyrese Maxey,3PM,2.5,DraftKings
 401909450,4431678,Tyrese Maxey,AST,5.5,DraftKings
 401909450,4431678,Tyrese Maxey,PTS,25.5,DraftKings
@@ -40,7 +40,7 @@ game_id,player_id,player,stat,line,source
 401909450,4869342,Dyson Daniels,PTS,10.5,DraftKings
 401909450,4869342,Dyson Daniels,REB,8.5,DraftKings
 401909450,4870562,,PTS,8.5,DraftKings
-401909450,4870562,,REB,6.5,DraftKings
+401909450,4870562,,REB,5.5,DraftKings
 401909450,5124612,VJ Edgecombe,3PM,1.5,DraftKings
 401909450,5124612,VJ Edgecombe,AST,4.5,DraftKings
 401909450,5124612,VJ Edgecombe,PTS,13.5,DraftKings
@@ -49,7 +49,7 @@ game_id,player_id,player,stat,line,source
 401909450,5149077,Kingston Flemings,AST,4.5,DraftKings
 401909450,5149077,Kingston Flemings,PTS,7.5,DraftKings
 401909450,5149077,Kingston Flemings,REB,2.5,DraftKings
-401909451,4066259,De'Aaron Fox,3PM,0.5,DraftKings
+401909451,4066259,De'Aaron Fox,3PM,1.5,DraftKings
 401909451,4066259,De'Aaron Fox,AST,5.5,DraftKings
 401909451,4066259,De'Aaron Fox,PTS,12.5,DraftKings
 401909451,4066259,De'Aaron Fox,REB,3.5,DraftKings
@@ -81,14 +81,14 @@ game_id,player_id,player,stat,line,source
 401909451,5037871,Dylan Harper,3PM,1.5,DraftKings
 401909451,5037871,Dylan Harper,AST,4.5,DraftKings
 401909451,5037871,Dylan Harper,PTS,17.5,DraftKings
-401909451,5037871,Dylan Harper,REB,4.5,DraftKings
+401909451,5037871,Dylan Harper,REB,5.5,DraftKings
 401909451,5041939,Cooper Flagg,3PM,1.5,DraftKings
 401909451,5041939,Cooper Flagg,AST,6.5,DraftKings
 401909451,5041939,Cooper Flagg,PTS,24.5,DraftKings
 401909451,5041939,Cooper Flagg,REB,6.5,DraftKings
 401909451,5104157,Victor Wembanyama,3PM,1.5,DraftKings
 401909451,5104157,Victor Wembanyama,AST,2.5,DraftKings
-401909451,5104157,Victor Wembanyama,PTS,29.5,DraftKings
+401909451,5104157,Victor Wembanyama,PTS,30.5,DraftKings
 401909451,5104157,Victor Wembanyama,REB,12.5,DraftKings
 401909451,5211175,Zaccharie Risacher,3PM,0.5,DraftKings
 401909451,5211175,Zaccharie Risacher,PTS,7.5,DraftKings

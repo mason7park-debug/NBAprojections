@@ -1,7 +1,7 @@
 game_id,player_id,player,stat,line,source
 401909450,1966,LeBron James,3PM,1.5,DraftKings
 401909450,1966,LeBron James,AST,7.5,DraftKings
-401909450,1966,LeBron James,PTS,18.5,DraftKings
+401909450,1966,LeBron James,PTS,17.5,DraftKings
 401909450,1966,LeBron James,REB,7.5,DraftKings
 401909450,2581018,Kentavious Caldwell-Pope,3PM,0.5,DraftKings
 401909450,2581018,Kentavious Caldwell-Pope,PTS,4.5,DraftKings
@@ -89,7 +89,7 @@ game_id,player_id,player,stat,line,source
 401909451,5041939,Cooper Flagg,PTS,23.5,DraftKings
 401909451,5041939,Cooper Flagg,REB,6.5,DraftKings
 401909451,5104157,Victor Wembanyama,3PM,1.5,DraftKings
-401909451,5104157,Victor Wembanyama,AST,2.5,DraftKings
+401909451,5104157,Victor Wembanyama,AST,3.5,DraftKings
 401909451,5104157,Victor Wembanyama,PTS,30.5,DraftKings
 401909451,5104157,Victor Wembanyama,REB,12.5,DraftKings
 401909451,5211175,Zaccharie Risacher,3PM,0.5,DraftKings
@@ -97,5 +97,5 @@ game_id,player_id,player,stat,line,source
 401909451,5211175,Zaccharie Risacher,REB,4.5,DraftKings
 401909451,6442,Kyrie Irving,3PM,3.5,DraftKings
 401909451,6442,Kyrie Irving,AST,4.5,DraftKings
-401909451,6442,Kyrie Irving,PTS,21.5,DraftKings
+401909451,6442,Kyrie Irving,PTS,22.5,DraftKings
 401909451,6442,Kyrie Irving,REB,3.5,DraftKings

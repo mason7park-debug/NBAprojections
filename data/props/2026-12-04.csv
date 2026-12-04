@@ -19,7 +19,7 @@ game_id,player_id,player,stat,line,source
 401909450,4397020,Luguentz Dort,3PM,1.5,DraftKings
 401909450,4397020,Luguentz Dort,PTS,9.5,DraftKings
 401909450,4397020,Luguentz Dort,REB,3.5,DraftKings
-401909450,4397183,Aaron Wiggins,3PM,2.5,DraftKings
+401909450,4397183,Aaron Wiggins,3PM,1.5,DraftKings
 401909450,4397183,Aaron Wiggins,AST,1.5,DraftKings
 401909450,4397183,Aaron Wiggins,PTS,10.5,DraftKings
 401909450,4397183,Aaron Wiggins,REB,2.5,DraftKings
@@ -34,7 +34,7 @@ game_id,player_id,player,stat,line,source
 401909450,4701230,Jalen Johnson,3PM,1.5,DraftKings
 401909450,4701230,Jalen Johnson,AST,6.5,DraftKings
 401909450,4701230,Jalen Johnson,PTS,23.5,DraftKings
-401909450,4701230,Jalen Johnson,REB,9.5,DraftKings
+401909450,4701230,Jalen Johnson,REB,10.5,DraftKings
 401909450,4869342,Dyson Daniels,3PM,0.5,DraftKings
 401909450,4869342,Dyson Daniels,AST,5.5,DraftKings
 401909450,4869342,Dyson Daniels,PTS,10.5,DraftKings
@@ -97,5 +97,5 @@ game_id,player_id,player,stat,line,source
 401909451,5211175,Zaccharie Risacher,REB,4.5,DraftKings
 401909451,6442,Kyrie Irving,3PM,3.5,DraftKings
 401909451,6442,Kyrie Irving,AST,4.5,DraftKings
-401909451,6442,Kyrie Irving,PTS,22.5,DraftKings
+401909451,6442,Kyrie Irving,PTS,21.5,DraftKings
 401909451,6442,Kyrie Irving,REB,3.5,DraftKings

@@ -102,50 +102,50 @@ game_id,player_id,player,stat,line,source
 401910087,5041951,Meleek Thomas,AST,1.5,Draft Kings
 401910087,5041951,Meleek Thomas,PTS,9.5,Draft Kings
 401910087,5041951,Meleek Thomas,REB,2.5,Draft Kings
-401910089,3102530,,AST,6.5,Draft Kings
-401910089,3102530,,PTS,8.5,Draft Kings
-401910089,3102530,,REB,8.5,Draft Kings
-401910089,3995,Jrue Holiday,3PM,2.5,Draft Kings
-401910089,3995,Jrue Holiday,AST,4.5,Draft Kings
-401910089,3995,Jrue Holiday,PTS,13.5,Draft Kings
-401910089,3995,Jrue Holiday,REB,3.5,Draft Kings
-401910089,4065663,Josh Okogie,REB,2.5,Draft Kings
-401910089,4279888,,3PM,1.5,Draft Kings
-401910089,4279888,,AST,6.5,Draft Kings
-401910089,4279888,,PTS,18.5,Draft Kings
-401910089,4279888,,REB,3.5,Draft Kings
-401910089,4397077,Jaxson Hayes,PTS,8.5,Draft Kings
-401910089,4397077,Jaxson Hayes,REB,5.5,Draft Kings
-401910089,4431736,Toumani Camara,3PM,2.5,Draft Kings
-401910089,4431736,Toumani Camara,PTS,11.5,Draft Kings
-401910089,4431736,Toumani Camara,REB,4.5,Draft Kings
-401910089,4433627,Keyonte George,3PM,2.5,Draft Kings
-401910089,4433627,Keyonte George,AST,5.5,Draft Kings
-401910089,4433627,Keyonte George,PTS,20.5,Draft Kings
-401910089,4433627,Keyonte George,REB,3.5,Draft Kings
-401910089,4683021,Deni Avdija,3PM,1.5,Draft Kings
-401910089,4683021,Deni Avdija,AST,5.5,Draft Kings
-401910089,4683021,Deni Avdija,PTS,23.5,Draft Kings
-401910089,4683021,Deni Avdija,REB,7.5,Draft Kings
-401910089,4683678,Scoot Henderson,3PM,1.5,Draft Kings
-401910089,4683678,Scoot Henderson,AST,2.5,Draft Kings
-401910089,4683678,Scoot Henderson,PTS,13.5,Draft Kings
-401910089,4683678,Scoot Henderson,REB,2.5,Draft Kings
-401910089,4873138,Ace Bailey,3PM,1.5,Draft Kings
-401910089,4873138,Ace Bailey,AST,1.5,Draft Kings
-401910089,4873138,Ace Bailey,PTS,13.5,Draft Kings
-401910089,4873138,Ace Bailey,REB,5.5,Draft Kings
-401910089,5041955,Darryn Peterson,3PM,2.5,Draft Kings
-401910089,5041955,Darryn Peterson,AST,3.5,Draft Kings
-401910089,5041955,Darryn Peterson,PTS,18.5,Draft Kings
-401910089,5041955,Darryn Peterson,REB,4.5,Draft Kings
-401910089,5081727,Sidy Cissoko,3PM,1.5,Draft Kings
-401910089,5081727,Sidy Cissoko,PTS,7.5,Draft Kings
-401910089,5081727,Sidy Cissoko,REB,3.5,Draft Kings
-401910089,5105565,Donovan Clingan,AST,2.5,Draft Kings
-401910089,5105565,Donovan Clingan,PTS,11.5,Draft Kings
-401910089,5105565,Donovan Clingan,REB,11.5,Draft Kings
-401910089,5105839,Brice Sensabaugh,3PM,2.5,Draft Kings
-401910089,5105839,Brice Sensabaugh,AST,2.5,Draft Kings
-401910089,5105839,Brice Sensabaugh,PTS,15.5,Draft Kings
-401910089,5105839,Brice Sensabaugh,REB,4.5,Draft Kings
+401910089,3102530,,AST,6.5,DraftKings
+401910089,3102530,,PTS,8.5,DraftKings
+401910089,3102530,,REB,8.5,DraftKings
+401910089,3995,Jrue Holiday,3PM,2.5,DraftKings
+401910089,3995,Jrue Holiday,AST,4.5,DraftKings
+401910089,3995,Jrue Holiday,PTS,13.5,DraftKings
+401910089,3995,Jrue Holiday,REB,3.5,DraftKings
+401910089,4065663,Josh Okogie,REB,2.5,DraftKings
+401910089,4279888,,3PM,1.5,DraftKings
+401910089,4279888,,AST,6.5,DraftKings
+401910089,4279888,,PTS,17.5,DraftKings
+401910089,4279888,,REB,3.5,DraftKings
+401910089,4397077,Jaxson Hayes,PTS,8.5,DraftKings
+401910089,4397077,Jaxson Hayes,REB,5.5,DraftKings
+401910089,4431736,Toumani Camara,3PM,2.5,DraftKings
+401910089,4431736,Toumani Camara,PTS,11.5,DraftKings
+401910089,4431736,Toumani Camara,REB,4.5,DraftKings
+401910089,4433627,Keyonte George,3PM,2.5,DraftKings
+401910089,4433627,Keyonte George,AST,5.5,DraftKings
+401910089,4433627,Keyonte George,PTS,20.5,DraftKings
+401910089,4433627,Keyonte George,REB,3.5,DraftKings
+401910089,4683021,Deni Avdija,3PM,1.5,DraftKings
+401910089,4683021,Deni Avdija,AST,5.5,DraftKings
+401910089,4683021,Deni Avdija,PTS,24.5,DraftKings
+401910089,4683021,Deni Avdija,REB,7.5,DraftKings
+401910089,4683678,Scoot Henderson,3PM,1.5,DraftKings
+401910089,4683678,Scoot Henderson,AST,2.5,DraftKings
+401910089,4683678,Scoot Henderson,PTS,13.5,DraftKings
+401910089,4683678,Scoot Henderson,REB,2.5,DraftKings
+401910089,4873138,Ace Bailey,3PM,1.5,DraftKings
+401910089,4873138,Ace Bailey,AST,1.5,DraftKings
+401910089,4873138,Ace Bailey,PTS,13.5,DraftKings
+401910089,4873138,Ace Bailey,REB,5.5,DraftKings
+401910089,5041955,Darryn Peterson,3PM,1.5,DraftKings
+401910089,5041955,Darryn Peterson,AST,3.5,DraftKings
+401910089,5041955,Darryn Peterson,PTS,18.5,DraftKings
+401910089,5041955,Darryn Peterson,REB,4.5,DraftKings
+401910089,5081727,Sidy Cissoko,3PM,1.5,DraftKings
+401910089,5081727,Sidy Cissoko,PTS,7.5,DraftKings
+401910089,5081727,Sidy Cissoko,REB,3.5,DraftKings
+401910089,5105565,Donovan Clingan,AST,2.5,DraftKings
+401910089,5105565,Donovan Clingan,PTS,11.5,DraftKings
+401910089,5105565,Donovan Clingan,REB,11.5,DraftKings
+401910089,5105839,Brice Sensabaugh,3PM,2.5,DraftKings
+401910089,5105839,Brice Sensabaugh,AST,2.5,DraftKings
+401910089,5105839,Brice Sensabaugh,PTS,15.5,DraftKings
+401910089,5105839,Brice Sensabaugh,REB,4.5,DraftKings

@@ -1119,6 +1119,8 @@ def run_project(date, data, docs, now=None, lock=True):
                                                     "spot_against": sp_["against"],
                                                     "ask": kp["ask"] if kp else None, "bid": kp["bid"] if kp else None,
                                                     "ticker": kp["ticker"] if kp else "",
+                                                    "last10": sum(1 for g_ in players[e["id"]]["games"][-10:] if g_[s] >= r_),
+                                                    "n10": len(players[e["id"]]["games"][-10:]),
                                                     "bits": int("".join("1" if v >= r_ else "0" for v in vals), 2)})
                     if s == "3PM":      # a floor of 0 says little, so threes also get "at least" chances
                         st["at_least"] = {str(k): round(sum(1 for v in vals if v >= k) / len(vals), 3) for k in (1, 2, 3)}
@@ -1233,6 +1235,7 @@ def run_project(date, data, docs, now=None, lock=True):
         },
     }
     payload["leans"] = update_leans(date, data, games_out, payload["run_utc"])
+    payload["trusted"] = update_trusted(date, data, games_out, parlay_legs, payload["run_utc"])
     payload["parlays"] = update_parlays(date, data, games_out, parlay_legs, now=now, live=lock,
                                        out_ids=out_ids, kalshi=kalshi, slate=slate)
     write_csv(proj_rows, data / "projections" / f"{date}.csv")
@@ -1894,6 +1897,92 @@ def update_leans(date, data, games_out, run_utc):
     return rows
 
 
+# --------------------------------------------------------------------- trusted props
+# Alternate "X+" lines the model trusts, written each run until tip and graded the next morning.
+# A prop qualifies only if all of these hold (fixed 2026-12-05, owner's request):
+TRUSTED_MIN_P = 0.85        # 1. model chance (corrected, as in the parlays) of at least 85%
+TRUSTED_MIN_LINE = {"PTS": 15, "REB": 6, "AST": 4, "3PM": 2}   # 2. a real line, not "1+ point"...
+TRUSTED_MIN_SHARE = 0.60    #    ...and at least 60% of his projection
+TRUSTED_LAST10 = 8          # 3. he cleared it in 8+ of his last 10 games (with 8+ games played)
+#                             4. 24+ projected minutes, not questionable, no matchup flag against him
+#                             5. one line per player and stat: the highest that passes 1-4
+# Replay of Oct 30 to Dec 4: 199 props, 90.5% hit (live nights 90.4%), about 6 a night;
+# any two of them on the same night both hit 84% of the time. See logs/2026-12-05-trusted-props.md.
+# Tracking only, not betting advice.
+TRUSTED_FIELDS = ["date", "game_id", "tip", "player_id", "player", "team", "opp", "stat", "line", "chance",
+                  "last10", "expected", "ask", "logged_utc", "actual", "result"]
+
+
+def trusted_props(legs):
+    best = {}
+    for l in legs:
+        if (l["p"] >= TRUSTED_MIN_P and l["line"] >= TRUSTED_MIN_LINE[l["stat"]]
+                and l["line"] >= TRUSTED_MIN_SHARE * l["expected"] and l["n10"] >= 8
+                and l["last10"] >= TRUSTED_LAST10 * l["n10"] / 10 and not l["spot_against"]):
+            k = (l["player_id"], l["stat"])
+            if k not in best or l["line"] > best[k]["line"]:
+                best[k] = l
+    return sorted(best.values(), key=lambda l: (l["tip"], l["game"], l["name"], l["stat"]))
+
+
+def update_trusted(date, data, games_out, legs, run_utc):
+    """Rewrite tonight's trusted props for games that have not tipped; keep the ones already locked."""
+    path = data / "trusted" / f"{date}.csv"
+    locked = {g["game_id"] for g in games_out if g.get("locked")}
+    keep = [r for r in read_csv(path) if r.get("game_id") in locked]
+    new = [{"date": str(date), "game_id": l["gid"], "tip": l["tip"], "player_id": l["player_id"], "player": l["name"],
+            "team": l["team"], "opp": l["opp"], "stat": l["stat"], "line": l["line"], "chance": l["p"],
+            "last10": f'{l["last10"]}/{l["n10"]}', "expected": l["expected"], "ask": l["ask"] if l["ask"] is not None else "",
+            "logged_utc": run_utc, "actual": "", "result": ""}
+           for l in trusted_props(legs) if l["gid"] not in locked]
+    rows = keep + new
+    if rows or path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_csv_fields(rows, path, TRUSTED_FIELDS)
+    return rows
+
+
+def grade_trusted(date, data):
+    path = data / "trusted" / f"{date}.csv"
+    rows, box = read_csv(path), read_csv(data / "boxscores" / f"{date}.csv")
+    if not rows or not box:
+        return
+    act = {r["player_id"]: {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+                            "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
+           for r in box if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0}
+    games = {r["game_id"] for r in box}
+    for r in rows:
+        if r.get("game_id") not in games:
+            continue
+        a = act.get(r["player_id"])
+        if a is None:
+            r["actual"], r["result"] = "", "void"          # did not play
+        else:
+            r["actual"] = a[r["stat"]]
+            r["result"] = "hit" if a[r["stat"]] >= fnum(r["line"]) else "miss"
+    write_csv_fields(rows, path, TRUSTED_FIELDS)
+
+
+def trusted_record(data):
+    tot = {"hit": 0, "miss": 0, "void": 0}
+    by_stat = defaultdict(lambda: {"hit": 0, "miss": 0})
+    nights = defaultdict(lambda: [0, 0])
+    for p in sorted((data / "trusted").glob("*.csv")):
+        for r in read_csv(p):
+            res = r.get("result")
+            if res in tot:
+                tot[res] += 1
+            if res in ("hit", "miss"):
+                by_stat[r["stat"]][res] += 1
+                nights[r["date"]][0 if res == "hit" else 1] += 1
+    n = tot["hit"] + tot["miss"]
+    return dict(tot, nights=len(nights), hit_rate=round(tot["hit"] / n, 3) if n else None,
+                perfect_nights=sum(1 for h, m in nights.values() if m == 0), by_stat=dict(by_stat),
+                rule={"min_chance": TRUSTED_MIN_P, "min_line": TRUSTED_MIN_LINE, "min_share": TRUSTED_MIN_SHARE,
+                      "last10": TRUSTED_LAST10},
+                replay={"props": 199, "hit_rate": 0.905, "pairs": 0.838, "from": "2026-10-30", "to": "2026-12-04"})
+
+
 def utc(v):
     return dt.datetime.fromisoformat(v.replace("Z", "+00:00"))
 
@@ -2314,6 +2403,7 @@ def build_report(every, docs):
 
 def run_grade(date, data, docs):
     grade_leans(date, data)
+    grade_trusted(date, data)
     grade_parlays(date, data)
     rows = grade_one(date, data)
     if rows is None:
@@ -2343,7 +2433,7 @@ def run_grade(date, data, docs):
                                                       if dt.date.fromisoformat(p.stem) >= LIVE_FROM))
     (docs / "data" / "grade.json").write_text(json.dumps(
         {"last": last, "all": allnights, "live": live, "live_from": str(LIVE_FROM), "model": MODEL_VERSION,
-         "leans": lean_record(data), "parlays": parlay_record(data, LIVE_FROM),
+         "leans": lean_record(data), "trusted": trusted_record(data), "parlays": parlay_record(data, LIVE_FROM),
          "parlays_as_locked": parlay_record(data, LIVE_FROM, view="as_locked"),
          "parlays_replay": parlay_record(data, None, "parlays_replay"), "parlay_history": parlay_history(data),
          "parlay_conf": parlay_confidence(data, LIVE_FROM), "parlay_conf_replay": parlay_confidence(data, None, "parlays_replay")},

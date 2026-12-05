@@ -469,6 +469,24 @@
     }).join('') + '</div><p class="lead" style="margin-top:10px">Index 1.00 is an average NBA game for that stat. It is what both defenses allow, compared with the league.</p></section>';
   }
 
+  function trusted(D, G) {
+    var T = D.trusted || [], R = G && G.trusted, NM = { PTS: 'points', REB: 'rebounds', AST: 'assists', '3PM': 'threes' };
+    var rec = R && (R.hit + R.miss) ? '<p class="lead"><b>Record:</b> ' + R.hit + ' of ' + (R.hit + R.miss) + ' hit (' + pc(R.hit_rate) + ') over ' + R.nights + (R.nights === 1 ? ' night' : ' nights') +
+      ', every prop hit on ' + R.perfect_nights + ' of them.</p>' : '<p class="lead"><b>Record:</b> starts with tonight\'s games.</p>';
+    var rows = T.map(function (r) {
+      return '<tr><td class="g lft">' + esc(r.player) + ' <span class="date">' + esc(r.team) + ' vs ' + esc(r.opp) + '</span></td><td><b>' + r.line + '+ ' + NM[r.stat] + '</b></td><td>' + pc(+r.chance) + '</td><td>' + esc(r.last10) +
+        '</td><td class="dim">' + r.expected + '</td><td class="dim">' + (r.ask === '' || r.ask == null ? '-' : Math.round(r.ask * 100) + '¢') + '</td>' +
+        (r.result ? '<td class="' + (r.result === 'hit' ? 'up' : 'down') + '">' + r.result + (r.actual !== '' ? ' (' + r.actual + ')' : '') + '</td>' : '<td class="dim">-</td>') + '</tr>';
+    }).join('');
+    return '<section id="trusted"><div class="eyebrow">Trusted props</div>' +
+      '<p class="lead">Alternate lines the model trusts for tonight. A prop makes this list only if <b>all</b> of these hold: the model gives it 85% or better; ' +
+      'it is a real line (15+ points, 6+ rebounds, 4+ assists or 2+ threes) and at least 60% of his projection; he cleared it in 8 or more of his last 10 games; ' +
+      'he is projected for 24+ minutes, is not questionable, and the matchup is not flagged against him. Each player and stat shows only the highest line that passes. ' +
+      'Replayed Oct 30 to Dec 4, these hit 90.5% of the time (199 props, about 6 a night), and two of them together both hit 84%. A higher chance inside the list did not mean a safer prop, so treat them all as about 9 in 10.</p>' + rec +
+      (T.length ? '<div class="ceilwrap"><table class="ceil"><thead><tr><th class="lft">Player</th><th>Prop</th><th>Model chance</th><th>Last 10</th><th>Projection</th><th>Kalshi</th><th>Result</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+        : '<p class="empty">No prop passes every check tonight.</p>') + '</section>';
+  }
+
   function safest(D) {
     if (!D.safest.length) return '';
     var anyLine = D.safest.some(function (r) { return r.line != null; });
@@ -586,7 +604,7 @@
       else if (!open && D.date < todayEt) stale = '<div class="warnbar">Showing ' + esc(D.date) + '. Today\'s games appear after the first run of the day.</div>';
     }
     app.innerHTML = stale + (D.early_run && !stale ? '<div class="warnbar">Early look. Injuries and spreads can still change. This page refreshes at about 2:31pm, 5:37pm and 6:27pm ET, and each game locks at its tip.</div>' : '') +
-      gamesGrid(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + coinFlips(D) + targets(D) + safest(D) +
+      gamesGrid(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + coinFlips(D) + targets(D) + trusted(D, G) + safest(D) +
       '<section id="players"><div class="eyebrow">Players, game by game</div><div class="controls"><input id="q" type="search" placeholder="Find a player" aria-label="Find a player">' +
       '<div class="seg" id="seg" role="group" aria-label="Stat shown">' + ['ALL'].concat(STATS).map(function (s) { return '<button type="button" data-m="' + s + '">' + (s === 'ALL' ? 'All stats' : s) + '</button>'; }).join('') + '</div>' +
       '<button type="button" class="tgl" id="fold">Collapse all</button></div>' +

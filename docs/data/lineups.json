@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-04",
+ "checked_utc": "2026-12-05T03:02:00Z",
+ "teams": {
+  "ATL": {
+   "status": "Confirmed",
+   "source": "nba.com",
+   "starters": [
+    {
+     "name": "Nickeil Alexander-Walker",
+     "pos": "SG"
+    },
+    {
+     "name": "Dyson Daniels",
+     "pos": "SF"
+    },
+    {
+     "name": "Kingston Flemings",
+     "pos": "PG"
+    },
+    {
+     "name": "Jalen Johnson",
+     "pos": "PF"
+    },
+    {
+     "name": "Onyeka Okongwu",
+     "pos": "C"
+    }
+   ]
+  },
+  "DAL": {
+   "status": "Confirmed",
+   "source": "nba.com",
+   "starters": [
+    {
+     "name": "Cooper Flagg",
+     "pos": "SG"
+    },
+    {
+     "name": "Zaccharie Risacher",
+     "pos": "SF"
+    },
+    {
+     "name": "Kyrie Irving",
+     "pos": "PG"
+    },
+    {
+     "name": "P.J. Washington",
+     "pos": "PF"
+    },
+    {
+     "name": "Daniel Gafford",
+     "pos": "C"
+    }
+   ]
+  },
+  "PHI": {
+   "status": "Confirmed",
+   "source": "nba.com",
+   "starters": [
+    {
+     "name": "VJ Edgecombe",
+     "pos": "SG"
+    },
+    {
+     "name": "LeBron James",
+     "pos": "SF"
+    },
+    {
+     "name": "Tyrese Maxey",
+     "pos": "PG"
+    },
+    {
+     "name": "Dominick Barlow",
+     "pos": "PF"
+    },
+    {
+     "name": "Joel Embiid",
+     "pos": "C"
+    }
+   ]
+  },
+  "SA": {
+   "status": "Confirmed",
+   "source": "nba.com",
+   "starters": [
+    {
+     "name": "Dylan Harper",
+     "pos": "SG"
+    },
+    {
+     "name": "Stephon Castle",
+     "pos": "SF"
+    },
+    {
+     "name": "De'Aaron Fox",
+     "pos": "PG"
+    },
+    {
+     "name": "Devin Vassell",
+     "pos": "PF"
+    },
+    {
+     "name": "Victor Wembanyama",
+     "pos": "C"
+    }
+   ]
+  }
+ }
+}

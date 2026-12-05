@@ -13,7 +13,7 @@ def metrics(d):
           minbias=(h.actual_minutes-h.minutes).mean(),minmae=(h.actual_minutes-h.minutes).abs().mean(),
           vsline=w.mean() if len(L) else np.nan)
     return pd.DataFrame(out).T
-for label,cond in [('LIVE 11/12-11/17',lambda d:d.date>='2026-11-12'),('EARLIER 10/30-11/11',lambda d:d.date<'2026-11-12')]:
+for label,cond in [('LIVE 11/12-12/04',lambda d:d.date>='2026-11-12'),('EARLIER 10/30-11/11',lambda d:d.date<'2026-11-12')]:
     print('==',label)
     a,b=load(sys.argv[1]),load(sys.argv[2]); a,b=a[cond(a)],b[cond(b)]
     ma,mb=metrics(a),metrics(b)

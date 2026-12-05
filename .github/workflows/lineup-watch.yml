@@ -1,0 +1,46 @@
+name: Lineup watch
+
+# Checks for confirmed starting lineups every few minutes before tip and reruns the
+# projections when a confirmed five is different from the one the model guessed.
+# See scripts/lineup_watch.py.
+#
+# GitHub starts scheduled runs late on this repo, so one run loops by itself for up to
+# about 5.5 hours instead of relying on a cron every 5 minutes. Several start times are
+# listed so a late or missed start is covered; a second start waits for the first
+# (same concurrency group) and exits quickly once every game has tipped.
+# Times are UTC (winter ET = UTC-5).
+on:
+  schedule:
+    - cron: "47 16 * * 0,6"   # ~11:47am ET, weekends: afternoon games
+    - cron: "33 22 * * *"     # ~5:33pm ET
+    - cron: "3 23 * * *"      # ~6:03pm ET, backup
+    - cron: "53 0 * * *"      # ~7:53pm ET, late games if the earlier run ended
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lineup-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # The injury step reads the NBA's PDF report; same as the nightly workflow.
+      - name: Install PDF reader
+        continue-on-error: true
+        run: pip install --quiet pdfplumber
+
+      - name: Watch lineups
+        run: python scripts/lineup_watch.py

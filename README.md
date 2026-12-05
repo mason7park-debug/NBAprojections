@@ -27,6 +27,28 @@ One more change was made on 2026-11-18 at the owner's request, after 6 live nigh
 
 Nothing here is betting advice. Floors and win chances are estimates from small samples.
 
+## Starting lineups
+
+`scripts/fetch_lineups.py` saves tonight's starters to `data/lineups/<date>.csv` (and
+`docs/data/lineups.json` for the page), each team marked Expected or Confirmed. It reads NBA.com's
+daily lineups feed first and Rotowire's lineups page for any team NBA.com does not have. The NBA
+does not make teams post starters before tip, so most teams confirm about 30 minutes before tip and
+a few only at tip.
+
+Only Confirmed lineups move the model (version `2026-12-04`, at the owner's request). A confirmed
+team starts exactly those five; a confirmed starter counts as playing even if the injury report
+listed him; the fill-in starter minutes work as before; and a healthy regular starter sent to the
+bench gives back the extra minutes his replacement picks up (up to 35% of his own, a first guess).
+Turn it off with `NBA_LINEUPS=off`.
+
+The **Lineup watch** workflow (`.github/workflows/lineup-watch.yml`, `scripts/lineup_watch.py`)
+starts around 5:30pm ET (and late morning on weekends) and loops by itself: from 90 minutes before
+the first open tip it checks the lineups every 5 minutes, every 3 when a tip is under 45 minutes
+away. When a confirmed five differs from the five on the page, it refreshes the slate, injuries and
+Kalshi prices, reruns the projections and publishes. A confirmed five that matches is saved and
+shown as confirmed without a rerun. It stops once every game has tipped. Run it by hand from the
+Actions tab, or check once locally with `python scripts/lineup_watch.py --once`.
+
 ## Leans
 
 `data/leans/<date>.csv` holds sides on posted prop lines, logged before tip and graded the next
@@ -51,6 +73,8 @@ nights; the first replay is in `logs/2026-11-30-parlays.md`. Tracking only, not 
 ```
 .github/workflows/nba-data.yml   scheduled fetch (pregame + results)
 scripts/fetch_espn.py            THE FETCHER -- ESPN, works from Actions
+scripts/fetch_lineups.py         tonight's starters (NBA.com, then Rotowire)
+scripts/lineup_watch.py          reruns projections when a confirmed lineup differs
 scripts/calibrate.py             margin SD and MAE-threshold calculations
 scripts/minutes_by_margin.py     per-player minutes split by final margin
 scripts/fetch_nba_data.py        nba.com fetcher (blocked; kept for retry)

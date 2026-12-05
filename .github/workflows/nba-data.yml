@@ -89,6 +89,11 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_kalshi.py --mode live --out data/kalshi
 
+      # Tonight's starters, Expected or Confirmed. A confirmed five replaces the model's guess.
+      - name: Fetch starting lineups
+        continue-on-error: true
+        run: python scripts/fetch_lineups.py --out data --docs docs
+
       - name: Project today
         id: project
         continue-on-error: true

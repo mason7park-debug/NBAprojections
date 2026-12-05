@@ -29,6 +29,23 @@
       return esc(x[0]) + ' -' + a.minus + ' pts: ' + why.join(', ');
     }).filter(Boolean).join(' · ');
   }
+  // Tonight's starting lineups from docs/data/lineups.json (scripts/fetch_lineups.py), checked every few minutes before tip.
+  var LU = null;
+  function luStatus(team) { var t = LU && LU.teams[team]; return t ? t.status.toLowerCase() : null; }
+  function luCard(g) {
+    if (!LU) return '';
+    var bits = [g.away, g.home].map(function (t) { var s = luStatus(t); return esc(t) + ' ' + (s === 'confirmed' ? '<b class="up">confirmed</b>' : (s || 'not posted')); });
+    return '<div class="gmeta">Lineups: ' + bits.join(' · ') + '</div>';
+  }
+  function luTeam(t) {
+    var l = t.lineup, s = luStatus(t.team), last = function (n) { return esc(n.split(' ').slice(-1)[0]); };
+    if (l) {
+      var ch = l.new.map(function (n) { return last(n) + ' starts'; }).concat(l.benched.map(function (n) { return last(n) + ' to bench'; }));
+      return ' · <span class="up">lineup confirmed' + (ch.length ? ': ' + ch.join(', ') : '') + '</span>' + (l.unknown.length ? ' (no games on file: ' + l.unknown.map(esc).join(', ') + ')' : '');
+    }
+    if (s === 'confirmed') return ' · <span class="up">lineup confirmed, same five as projected</span>';
+    return s === 'expected' ? ' · lineup expected, not confirmed' : '';
+  }
   function tipTxt(g) { return new Date(g.tip).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET'; }
   function fairMl(p) { p = Math.max(0.01, Math.min(0.99, p)); return p >= 0.5 ? Math.round(-100 * p / (1 - p)) : Math.round(100 * (1 - p) / p); }
   function gamesGrid(D) {
@@ -52,7 +69,7 @@
       return '<a class="gc" href="#g-' + g.game_id + '"><div class="gtop"><span class="gtime">' + tipTxt(g) + (g.locked ? ' · locked' : '') + '</span>' + tagEl(g.tag) + '</div>' +
         (p ? '<div class="ghdr"><span class="src">' + src + '</span><span>score</span><span>win</span><span>fair ML</span></div>' : '') + rows +
         '<div class="gmeta">' + line + ' · blowout risk ' + pc(g.p_blowout) + '</div>' + (model ? '<div class="gmeta">' + model + '</div>' : '') +
-        (adj ? '<div class="gmeta adj">Model adjusted: ' + adj + '</div>' : '') + '</a>';
+        (adj ? '<div class="gmeta adj">Model adjusted: ' + adj + '</div>' : '') + luCard(g) + '</a>';
     }).join('') + '</div><p class="lead" style="margin-top:12px">When a betting line is posted, the score and win chance shown are the ones the line implies, because the line has been more accurate than this page\'s own game model (see Record). The model\'s score sits underneath as a second opinion, and it is the main number only when no line is posted. When the two differed by 3 or more points, the line was closer about 2 times in 3. Fair ML is the win chance written as odds with no sportsbook fee. Blowout risk is a weak signal: games tagged Low still ended by 20 or more about 1 time in 5, and High about 1 in 3, so lean on the blowout floor. Tap a game to jump to its players.</p></section>';
   }
 
@@ -433,7 +450,7 @@
     g.teams.forEach(function (t) {
       var a = t.area;
       body += '<tr class="teamsplit"><td colspan="' + cols + '">' + esc(t.team) + ' <span class="vs">vs ' + esc(t.opp) + ' defense: threes ' + rel(a.f3) + ', paint ' + rel(a.fpaint) + ', free throws ' + rel(a.fft) +
-        (oppLine(t) ? ' · <span class="up">' + oppLine(t) + '</span>' : '') + (t.b2b ? ' · back-to-back' : '') + (t.out_scorers.length ? ' · out: ' + t.out_scorers.map(esc).join(', ') : '') + '</span></td></tr>';
+        (oppLine(t) ? ' · <span class="up">' + oppLine(t) + '</span>' : '') + (t.b2b ? ' · back-to-back' : '') + (t.out_scorers.length ? ' · out: ' + t.out_scorers.map(esc).join(', ') : '') + luTeam(t) + '</span></td></tr>';
       var bench = false;
       t.players.forEach(function (p) {
         if (p.role === 'bench' && !bench) { bench = true; body += '<tr class="benchrow"><td colspan="' + cols + '">Bench</td></tr>'; }
@@ -492,13 +509,14 @@
       '<p><b>Runs.</b> About 11:30am, 2:30pm, 5:37pm and 6:27pm ET. A game that has tipped keeps the numbers from the last run before tip' + (m.locked_games ? ' (' + m.locked_games + ' locked now)' : '') + '.</p>' +
       '<p><b>Lines.</b> ' + (m.lines_found ? m.lines_found + ' prop lines loaded from ESPN\'s public odds feed (one sportsbook), matched by player id. Only pregame lines are saved. Since 2026-11-19, where a line exists the projection is one quarter the model and three quarters the line, because on the replay the line was the better projection (points off by 5.05 against 5.28 for the model). Over chance starts from the share of 10,000 simulated games that finished above the line, shrunk to a quarter of its lean, because the raw simulation spread far wider than what happened: players went over about half the time whatever it said. So over chances near 50% are the honest answer, and "check" marks a projection 20% or more away from its line, which is either a real gap or something the line knows that the model does not.' : 'No prop lines loaded for this slate, so Line and Over chance are hidden.') + '</p>' +
       '<p><b>Positions.</b> ESPN lists many centers as forwards. When a team starts no listed center, the starting forward who rebounds and blocks the most is treated as the center' + (m.centers_fixed && m.centers_fixed.length ? '. Currently: ' + m.centers_fixed.map(esc).join(', ') : '') + '.</p>' +
-      '<p><b>Limits.</b> Starters are taken from each team\'s last five games, not from tonight\'s posted lineup. Positions are ESPN\'s three groups. A late scratch after the run is not reflected.</p>' +
+      '<p><b>Limits.</b> Starters are taken from each team\'s last five games until the team\'s lineup is confirmed. From about 90 minutes before tip the lineups are checked every few minutes; when a confirmed five differs from the projected one, the projections are rerun with it. Positions are ESPN\'s three groups. A late scratch after the run is not reflected.</p>' +
       '<p><b>Record.</b> Nights from Oct 30 to Nov 10, 2026 were replayed after the fact, each using only data from before that night. Later nights are graded live.</p>' +
       (m.notes.length ? '<p><b>Notes.</b> ' + m.notes.map(esc).join(' ') + '</p>' : '') + '</div></details></section>';
   }
 
-  Promise.all([load('data/latest.json'), load('data/grade.json')]).then(function (r) {
+  Promise.all([load('data/latest.json'), load('data/grade.json'), load('data/lineups.json')]).then(function (r) {
     var D = r[0], G = r[1], app = document.getElementById('app');
+    LU = r[2] && D && r[2].date === D.date ? r[2] : null;
     if (!D) { app.innerHTML = '<p class="empty">No projections yet. They appear after the first pregame run.</p>'; return; }
     if (D.no_games) {
       var fmt = function (d) { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' }); };

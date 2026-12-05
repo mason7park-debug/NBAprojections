@@ -41,7 +41,7 @@ STAR_PPG = 18.0
 BUMP_PPG = 20.0
 # Settings were frozen on this date. The plan: no changes until 15 live nights are graded,
 # and then only changes that hold up on the live record as well as the replay.
-MODEL_VERSION = "2026-11-19"   # 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
+MODEL_VERSION = "2026-12-04"   # 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
 LIVE_FROM = dt.date(2026, 11, 12)     # first slate projected before tip by the scheduled runs
 # Percentile used for bench players' points floors. Everyone else uses the 20th.
 # The 12th held 81% of 439 bench cases on the replay; the 20th held only 74%.
@@ -129,6 +129,14 @@ SPOT_HELPS = {"PTS": ("blocker", "stealer"), "REB": ("rebounder",), "AST": ("ste
 PROMOTE_A, PROMOTE_B = 17.7, 0.44   # fill-in starter minutes = A + B x usual (fit before 2026-11-12)
 MIN_FILL_ROOM = float(os.environ.get("NBA_MIN_FILL_ROOM", 38.0))   # minutes where a player has no room left
 MIN_FILL_K = float(os.environ.get("NBA_MIN_FILL_K", 1.0))         # share of the freed minutes handed out
+# Confirmed starting lineups (2026-12-04, owner's request). scripts/fetch_lineups.py saves tonight's
+# starters as Expected or Confirmed; only Confirmed ones are used. A confirmed team starts exactly
+# those players, and a confirmed starter counts as playing whatever the injury report said earlier.
+LINEUPS = os.environ.get("NBA_LINEUPS", "on")
+# A healthy regular starter sent to the bench gives back what the player who took his spot gains
+# beyond the minutes injured teammates freed, up to this share of his usual minutes. A first guess,
+# not fit on data: coach's-decision lineup changes have been rare so far.
+LINEUP_BENCH_CUT = float(os.environ.get("NBA_LINEUP_BENCH_CUT", 0.35))
 
 # ============================================================== MODEL (fixed)
 SD = 15.0          # spread of final margin around the point spread
@@ -682,6 +690,35 @@ def run_project(date, data, docs, now=None, lock=True):
 
     promo_hist = {}      # player -> his minutes in earlier starts while tonight's missing starter sat
 
+    # Confirmed lineups: team -> the ESPN ids of the starters we have history for, plus any we do not
+    confirmed, lineup_notes = {}, []
+    if LINEUPS == "on":
+        lu = defaultdict(list)
+        for r in read_csv(data / "lineups" / f"{date}.csv"):
+            if r.get("status") == "Confirmed":
+                lu[r["team"]].append(r["player"])
+        for team, names in lu.items():
+            known = {norm(pr["name"]): pid for pid, pr in by_team.get(team, [])}
+            last = defaultdict(list)    # "Herb Jones" vs "Herbert Jones": same team, same last name, same initial
+            for pid, pr in by_team.get(team, []):
+                w = norm(pr["name"]).split()
+                if w:
+                    last[(w[0][:1], w[-1])].append(pid)
+
+            def match(n):
+                if norm(n) in known:
+                    return known[norm(n)]
+                w = norm(n).split()
+                hit = last.get((w[0][:1], w[-1])) if w else None
+                return hit[0] if hit and len(hit) == 1 else None
+            ids = [match(n) for n in names if match(n)]
+            confirmed[team] = {"ids": ids, "unknown": sorted(n for n in names if not match(n))}
+            out_ids.difference_update(ids)      # starting tonight, so playing
+            gtd_ids.difference_update(ids)
+            if confirmed[team]["unknown"]:
+                lineup_notes.append(f"{team}: confirmed starter(s) with no games on file, not projected: "
+                             + ", ".join(confirmed[team]["unknown"]) + ".")
+
     def health_mult(pid, pr, team):
         """Fewer minutes for a player listed day-to-day, or in his first game back after missing a few."""
         f = 1.0
@@ -771,6 +808,15 @@ def run_project(date, data, docs, now=None, lock=True):
 
     def pool(team):
         cands = available(team)
+        c = confirmed.get(team)
+        if c and len(c["ids"]) >= 4:
+            have = {pid for pid, _ in cands}
+            cands += [(pid, pr) for pid, pr in by_team.get(team, []) if pid in c["ids"] and pid not in have]
+            starters = sorted([x for x in cands if x[0] in c["ids"]], key=lambda x: -x[1]["mpg"])
+            sid = {x[0] for x in starters}
+            bench = sorted([x for x in cands if x[0] not in sid and x[1]["mpg"] >= BENCH_MIN and x[1]["gp"] >= 3],
+                           key=lambda x: -x[1]["mpg"])
+            return starters, bench
         starters = sorted([c for c in cands if c[1]["start_share"] >= 0.5],
                           key=lambda c: (-c[1]["start_share"], -c[1]["mpg"]))[:5]
         sid = {c[0] for c in starters}
@@ -811,6 +857,41 @@ def run_project(date, data, docs, now=None, lock=True):
                        key=lambda c: -c[1]["mpg"])
         return starters, bench
 
+    def lineup_trim(team, starters, fill):
+        """Confirmed lineup only: a healthy regular starter moved to the bench gives back the minutes
+        the player who took his spot gained beyond what injured teammates freed up."""
+        if team not in confirmed:
+            return fill
+        sid = {pid for pid, _ in starters}
+        cands = available(team)
+        usual = {pid: blend(pr["a_mpg"], pr["recent_min"]) for pid, pr in cands}
+        demoted = [pid for pid, pr in cands if pr["start_share"] >= 0.5 and pid not in sid and usual.get(pid)]
+        if not demoted:
+            return fill
+        gained = sum((fill.get(pid, 1.0) - 1.0) * usual.get(pid, 0.0) for pid, pr in starters if pr["start_share"] < 0.5)
+        days = sorted({r["_date"] for r in team_games.get(team, [])})[-4:]
+        cutoff = days[0] if days else date
+        freed = MIN_FILL_K * sum(blend(pr["a_mpg"], pr["recent_min"]) for pid, pr in by_team.get(team, [])
+                                 if pid in out_ids and pr["last_date"] >= cutoff and pr["gp"] >= 3)
+        extra = max(0.0, gained - freed)
+        out = dict(fill)
+        for pid in demoted:
+            m = usual[pid]
+            cut = min(extra / len(demoted), LINEUP_BENCH_CUT * m)
+            out[pid] = out.get(pid, 1.0) * (m - cut) / m
+        return out
+
+    def lineup_info(team, starters):
+        """For the page: what the confirmed lineup changed from the usual starting five."""
+        c = confirmed.get(team)
+        if not c:
+            return None
+        sid = {pid for pid, _ in starters}
+        return {"status": "confirmed",
+                "new": [pr["name"] for pid, pr in starters if pr["start_share"] < 0.5],
+                "benched": [pr["name"] for pid, pr in available(team) if pr["start_share"] >= 0.5 and pid not in sid],
+                "unknown": c["unknown"]}
+
     def out_scorers(team):
         """Scorers this team is missing tonight: on the report as Out, or not seen lately."""
         days = sorted({r["_date"] for r in team_games.get(team, [])})
@@ -850,6 +931,7 @@ def run_project(date, data, docs, now=None, lock=True):
         return max(0.90, min(1.25, b))
 
     games_out, proj_rows, notes, pred_rows = [], [], [], []
+    notes += lineup_notes
     slate = sorted(slate, key=lambda r: (r["date"], r["game_id"]))
 
     # Lock at tip: a game that has started keeps the numbers from the last run before it tipped.
@@ -929,7 +1011,7 @@ def run_project(date, data, docs, now=None, lock=True):
                     for k, src in (("f3", "3PM"), ("fpaint", "PAINT"), ("fft", "FTM"))}
             outs = out_scorers(team)
             starters, bench = pool(team)
-            fill = min_scale(team, starters)
+            fill = lineup_trim(team, starters, min_scale(team, starters))
             rows = []
             for role, group in (("starter", starters), ("bench", bench)):
                 for pid, pr in group:
@@ -970,7 +1052,8 @@ def run_project(date, data, docs, now=None, lock=True):
                                 "dvp": dvp_block(opp), "opp_games": od["games"],
                                 # what the other team is missing tonight, and whether it is the tired one
                                 "opp_missing": adj[opp]["key_out"],
-                                "opp_tired": bool(adj[opp]["b2b"] and not adj[team]["b2b"]), "players": rows})
+                                "opp_tired": bool(adj[opp]["b2b"] and not adj[team]["b2b"]),
+                                "lineup": lineup_info(team, starters), "players": rows})
 
         sims, flags = simulate_game(eff_spread, sim_players, gi)
         for tb in team_blocks:

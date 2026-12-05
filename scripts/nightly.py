@@ -672,6 +672,7 @@ def run_project(date, data, docs, now=None, lock=True):
 
     kalshi = load_kalshi(data, date)
     players, team_games, allowed_pos = load_history(data, date)
+    chaos = chaos_table(data, date)
     raw, lg, lg_pace, dvp = team_tables(team_games, allowed_pos)
     profs = {pid: player_profile(p) for pid, p in players.items() if p["games"]}
     prior_players, prior_teams = load_prior(data)
@@ -971,6 +972,10 @@ def run_project(date, data, docs, now=None, lock=True):
                 if "dvp" not in tb:
                     tb["dvp"] = dvp_block(tb["opp"])
                     tb["opp_games"] = raw.get(tb["opp"], {}).get("games", 0)
+                for e in tb.get("players", []):
+                    for s in STATS:
+                        if s in e.get("stats", {}) and "chaos" not in e["stats"][s]:
+                            e["stats"][s]["chaos"] = chaos.get((e["id"], s))
             games_out.append(kept)
             proj_rows.extend(old_rows[gid])
             if gid in old_preds:
@@ -1095,6 +1100,7 @@ def run_project(date, data, docs, now=None, lock=True):
                     st["streak"] = ({"line": sk[0], "games": sk[1],
                                      "model": round(sum(1 for v in vals if v >= sk[0]) / len(vals), 3),
                                      "last5": [g[s] for g in players[e["id"]]["games"][-5:]]} if sk else None)
+                    st["chaos"] = chaos.get((e["id"], s))
                     if st["streak"]:
                         st["streak"]["spot"] = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(pb),
                                                            tb["opp_missing"], tb["opp_tired"])
@@ -1144,6 +1150,7 @@ def run_project(date, data, docs, now=None, lock=True):
                         "pos": e["pos"], "dvp": st["dvp"], "area3": tb["area"]["f3"], "base_rate": st["base_rate"],
                         "season_avg": st["season_avg"], "model": MODEL_VERSION, "loss_floor": st["loss_floor"],
                         "ceiling": st["ceiling"],
+                        "chaos": st["chaos"]["score"] if st.get("chaos") else None,
                         "p_ge1": st.get("at_least", {}).get("1", ""), "p_ge2": st.get("at_least", {}).get("2", ""),
                         "p_ge3": st.get("at_least", {}).get("3", "")})
         games_out.append({"game_id": gid, "home": home, "away": away, "tip": g["date"],
@@ -1193,6 +1200,15 @@ def run_project(date, data, docs, now=None, lock=True):
     # Hot and in a good spot: streaks where nothing about tonight's opponent should pull him down
     hot_spots = {s: [x for x in streaks[s] if x["spot"]["good"]] for s in STATS}
 
+    # Coin flips: players who land far from their projection, either way, more than most (display only)
+    coin_flips = {s: sorted([{"name": e["name"], "team": e["team"], "opp": e["opp"], "gid": g["game_id"],
+                              "expected": e["stats"][s]["expected"], "floor": e["stats"][s]["floor"],
+                              "ceiling": e["stats"][s].get("ceiling"), **e["stats"][s]["chaos"]}
+                             for g in games_out for tb in g["teams"] for e in tb["players"]
+                             if (e["stats"][s].get("chaos") or {}).get("score", 0) >= CHAOS_FLAG
+                             and e["stats"][s]["expected"] >= CHAOS_LIST_MIN[s]],
+                            key=lambda x: -x["score"]) for s in STATS}
+
     hist_dates = sorted({r["_date"] for rows in team_games.values() for r in rows})
     n_log = sum(1 for r in proj_rows if r["floor_source"] == "log")
     now_et = dt.datetime.now(ET)
@@ -1202,7 +1218,7 @@ def run_project(date, data, docs, now=None, lock=True):
         "date": str(date), "run_time_et": now_et.strftime("%Y-%m-%d %I:%M %p ET"),
         "run_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "model": MODEL_VERSION,
         "early_run": hours_early > 3,
-        "games": games_out, "targets": targets, "safest": safest, "streaks": streaks, "hot_spots": hot_spots,
+        "games": games_out, "targets": targets, "safest": safest, "streaks": streaks, "hot_spots": hot_spots, "coin_flips": coin_flips,
         "method": {
             "history_days": len(hist_dates),
             "history_from": str(hist_dates[0]) if hist_dates else None,
@@ -1964,6 +1980,52 @@ def grade_one(date, data):
         r["team_margin"] = signed.get((r["game_id"], r["team"]), "")      # negative = his team lost
         out.append(r)
     write_csv(out, data / "graded" / f"{date}.csv")
+    return out
+
+
+# Coin flips (2026-12-02, display only). How far a player lands from his OWN projection, per stat,
+# over his last CHAOS_WINDOW graded games. The projection already accounts for minutes, matchup and
+# blowout risk, so what is left is the part nobody saw coming. Score 0-100 = average of two
+# percentiles within the stat: the spread of his misses (as a share of the projection) and how often
+# he lands more than CHAOS_BOOM away from it. Tested on 10/30-11/15 vs 11/16-12/01: the top 20% missed
+# by 61% the next two weeks, the bottom 20% by 42%, on all four stats. Flipping between over and under
+# was also tried and carried no signal (everyone sits near 50%), so it is not in the score.
+CHAOS_WINDOW = 20
+CHAOS_MIN_GAMES = 8
+CHAOS_BOOM = 0.30
+CHAOS_FLAG = 80          # score at or above this lists him under Coin flips
+CHAOS_LIST_MIN = {"PTS": 10.0, "REB": 4.0, "AST": 3.0, "3PM": 1.2}   # listed only when tonight's projection is at least this
+CHAOS_SCALE_MIN = {"PTS": 4.0, "REB": 2.0, "AST": 1.5, "3PM": 0.8}   # so a 0.3-three projection cannot blow up the share
+
+
+def chaos_table(data, before):
+    """{(player_id, stat): {score, miss, boom, games}} from graded nights before `before`."""
+    logs = defaultdict(list)
+    for path in sorted((data / "graded").glob("*.csv")):
+        if dt.date.fromisoformat(path.stem) >= before:
+            continue
+        for r in read_csv(path):
+            a, x = fnum(r.get("actual")), fnum(r.get("expected"))
+            if str(r.get("played")) != "True" or a is None or not x or left_early(r):
+                continue
+            logs[(r["player_id"], r["stat"])].append((a - x) / max(x, CHAOS_SCALE_MIN.get(r["stat"], 1.0)))
+    raw = {}
+    for k, v in logs.items():
+        v = v[-CHAOS_WINDOW:]
+        if len(v) >= CHAOS_MIN_GAMES:
+            raw[k] = {"miss": statistics.pstdev(v), "boom": sum(abs(z) > CHAOS_BOOM for z in v) / len(v), "games": len(v)}
+    out = {}
+    for s in STATS:
+        ks = [k for k in raw if k[1] == s]
+        if not ks:
+            continue
+        def prank(field):
+            vals = sorted(raw[k][field] for k in ks)
+            return {k: (sum(1 for z in vals if z <= raw[k][field])) / len(vals) for k in ks}
+        pm, pb_ = prank("miss"), prank("boom")
+        for k in ks:
+            out[k] = {"score": round(100 * (pm[k] + pb_[k]) / 2), "miss": round(raw[k]["miss"], 2),
+                      "boom": round(raw[k]["boom"], 2), "games": raw[k]["games"]}
     return out
 
 

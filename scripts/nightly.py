@@ -1217,7 +1217,8 @@ def run_project(date, data, docs, now=None, lock=True):
         },
     }
     payload["leans"] = update_leans(date, data, games_out, payload["run_utc"])
-    payload["parlays"] = update_parlays(date, data, games_out, parlay_legs)
+    payload["parlays"] = update_parlays(date, data, games_out, parlay_legs, now=now, live=lock,
+                                       out_ids=out_ids, kalshi=kalshi, slate=slate)
     write_csv(proj_rows, data / "projections" / f"{date}.csv")
     if pred_rows:
         write_csv(pred_rows, data / "gamepreds" / f"{date}.csv")
@@ -1257,7 +1258,22 @@ PARLAY_SHAVE_FROM = 3
 PARLAY_SKIP_AGAINST = os.environ.get("NBA_PARLAY_SKIP_AGAINST", "on") == "on"
 PARLAY_FIELDS = ["date", "combo_id", "pick", "kalshi_payout", "target", "kind", "payout", "legs", "p_combo", "p_raw_combo", "fair_payout", "leg",
                  "game_id", "tip", "player_id", "player", "team", "opp", "stat", "line", "p_leg", "p_raw_leg",
-                 "ask", "ticker", "actual", "leg_result", "result"]
+                 "ask", "ticker", "actual", "leg_result", "result",
+                 "status", "locked_utc", "kalshi_lock", "kalshi_close", "close_utc", "replaces", "swap_reason", "swapped_utc"]
+# Lock: the parlays are a preview until PARLAY_LOCK_HOUR ET (or PARLAY_LOCK_BEFORE minutes before the first
+# tip, if that is earlier). The first run after that freezes them. After the lock a combo changes only when one
+# of its players is ruled out before his game: the old combo stays in the file as "swapped_out" and the new one
+# goes in as "swap_in" with the same star number. Status values:
+#   preview      built before the lock; rewritten every run; never counts toward a record
+#   locked       frozen at the lock
+#   swapped_out  was locked (or swapped in), then replaced because a player was ruled out
+#   swap_in      the replacement
+# The official record counts locked + swap_in (what was live at tip). The "as locked" record counts
+# locked + swapped_out (the original 5pm picks). Rows from before this existed have no status and count in both.
+PARLAY_LOCK_HOUR = 17
+PARLAY_LOCK_BEFORE = 30
+LIVE_STATUSES = ("locked", "swap_in")
+FROZEN_STATUSES = ("locked", "swapped_out", "swap_in")
 
 
 # Kalshi: prices come from scripts/fetch_kalshi.py (data/kalshi/<date>.csv). A Kalshi combo is built only
@@ -1433,33 +1449,152 @@ def mark_favorites(rows, kept_ids):
                 r["kalshi_payout"] = kp if kp else ""
 
 
-def update_parlays(date, data, games_out, legs):
-    """Rebuild combos from games that have not tipped; a combo with a leg in a tipped game is kept as logged."""
+def parlay_lock_time(date, slate):
+    """5pm ET on the slate's date, or PARLAY_LOCK_BEFORE minutes before the first tip if that is earlier."""
+    at = dt.datetime(date.year, date.month, date.day, PARLAY_LOCK_HOUR, tzinfo=ET).astimezone(dt.timezone.utc)
+    tips = [dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00")) for g in slate or []]
+    if tips:
+        at = min(at, min(tips) - dt.timedelta(minutes=PARLAY_LOCK_BEFORE))
+    return at
+
+
+def _sig(legs):
+    return "-".join(sorted(f"{l['player_id']}{l['stat']}{int(fnum(l['line']))}" for l in legs))
+
+
+def _combo_rows(date, key, c, cid, extra):
+    kind = "kalshi" if key.startswith("k") else "model"
+    out = []
+    for j, l in enumerate(c["legs"]):
+        out.append(dict({"date": str(date), "combo_id": cid, "target": key.lstrip("k"), "kind": kind,
+                         "payout": c.get("payout", key.lstrip("k")), "legs": len(c["legs"]),
+                         "p_combo": c["p"], "p_raw_combo": c["p_raw"], "fair_payout": c["fair"], "leg": j + 1,
+                         "game_id": l["gid"], "tip": l["tip"], "player_id": l["player_id"], "player": l["name"],
+                         "team": l["team"], "opp": l["opp"], "stat": l["stat"], "line": l["line"],
+                         "p_leg": l["p"], "p_raw_leg": l["p_raw"], "ask": l.get("ask") or "", "ticker": l.get("ticker") or "",
+                         "actual": "", "leg_result": "", "result": ""}, **extra))
+    return out
+
+
+def _price_now(ls, kalshi):
+    """Estimated Kalshi payout for a combo at the current asks, or None if a leg has no usable price."""
+    asks = []
+    for r in ls:
+        q = (kalshi or {}).get((norm(r["player"]), r["stat"]), {}).get(int(fnum(r["line"], 0)))
+        if not q:
+            return None
+        asks.append(q["ask"])
+    return round(kalshi_payout(math.prod(asks)), 2)
+
+
+def update_parlays(date, data, games_out, legs, now=None, live=False, out_ids=(), kalshi=None, slate=None):
+    """Preview until the lock, frozen after it, with a swap only when a player is ruled out. See PARLAY_LOCK_HOUR."""
     path = data / "parlays" / f"{date}.csv"
-    locked = {g["game_id"] for g in games_out if g.get("locked")}
+    now = now or dt.datetime.now(dt.timezone.utc)
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    lock_at = parlay_lock_time(date, slate)
+    tipped = {g["game_id"] for g in games_out if g.get("locked")}
     old = read_csv(path)
-    kept_ids = {r["combo_id"] for r in old if r["game_id"] in locked}
-    keep = [r for r in old if r["combo_id"] in kept_ids]
-    open_legs = [l for l in legs if l["gid"] not in locked]
-    fresh = build_parlays(open_legs)
-    fresh.update(build_kalshi_parlays(open_legs))
-    rows = list(keep)
-    for key, combos in fresh.items():
-        kind = "kalshi" if key.startswith("k") else "model"
-        T = key.lstrip("k")
-        for i, c in enumerate(combos):
-            cid = f"{key}x-{i + 1}-" + "-".join(sorted(f"{l['player_id']}{l['stat']}{l['line']}" for l in c["legs"]))
-            if cid in kept_ids:
+    frozen = any(r.get("status") in FROZEN_STATUSES for r in old)
+    open_legs = [l for l in legs if l["gid"] not in tipped]
+    swaps = []
+
+    if not live or (not frozen and now >= lock_at):
+        # replay, or the first run after the lock: build once and freeze
+        kept_ids = {r["combo_id"] for r in old if r["game_id"] in tipped and r.get("status") != "preview"} if live else set()
+        rows = [r for r in old if r["combo_id"] in kept_ids]
+        fresh = build_parlays(open_legs)
+        fresh.update(build_kalshi_parlays(open_legs))
+        for key, combos in fresh.items():
+            for i, c in enumerate(combos):
+                cid = f"{key}x-{i + 1}-" + _sig(c["legs"])
+                if cid not in kept_ids:
+                    rows += _combo_rows(date, key, c, cid, {"status": "locked", "locked_utc": stamp})
+        mark_favorites(rows, kept_ids)
+        by = defaultdict(list)
+        for r in rows:
+            by[r["combo_id"]].append(r)
+        for ls in by.values():
+            kp = combo_kalshi_payout(ls)
+            for r in ls:
+                r["kalshi_lock"] = r["kalshi_close"] = kp if kp else ""
+                r["close_utc"] = stamp if kp else ""
+        state = "locked"
+    elif not frozen:
+        # before the lock: a preview, rebuilt every run
+        rows = []
+        fresh = build_parlays(open_legs)
+        fresh.update(build_kalshi_parlays(open_legs))
+        for key, combos in fresh.items():
+            for i, c in enumerate(combos):
+                rows += _combo_rows(date, key, c, f"{key}x-{i + 1}-" + _sig(c["legs"]), {"status": "preview"})
+        mark_favorites(rows, set())
+        state = "preview"
+    else:
+        # locked: keep every row; swap a combo only if one of its players has been ruled out before his game
+        rows, state = old, "locked"
+        by = defaultdict(list)
+        for r in rows:
+            by[r["combo_id"]].append(r)
+        fresh = None
+        present = {_sig(ls) for cid, ls in by.items() if ls[0].get("status") in LIVE_STATUSES}
+        for cid, ls in list(by.items()):
+            r0 = ls[0]
+            if r0.get("status") not in LIVE_STATUSES or any(r["game_id"] in tipped for r in ls):
                 continue
-            for j, l in enumerate(c["legs"]):
-                rows.append({"date": str(date), "combo_id": cid, "target": T, "kind": kind,
-                             "payout": c.get("payout", T), "legs": len(c["legs"]),
-                             "p_combo": c["p"], "p_raw_combo": c["p_raw"], "fair_payout": c["fair"], "leg": j + 1,
-                             "game_id": l["gid"], "tip": l["tip"], "player_id": l["player_id"], "player": l["name"],
-                             "team": l["team"], "opp": l["opp"], "stat": l["stat"], "line": l["line"],
-                             "p_leg": l["p"], "p_raw_leg": l["p_raw"], "ask": l.get("ask") or "", "ticker": l.get("ticker") or "",
-                             "actual": "", "leg_result": "", "result": ""})
-    mark_favorites(rows, kept_ids)
+            gone = [r["player"] for r in ls if r["player_id"] in out_ids]
+            if not gone:
+                continue
+            if fresh is None:
+                fresh = build_parlays(open_legs)
+                fresh.update(build_kalshi_parlays(open_legs))
+            why = ", ".join(gone) + " ruled out"
+            for r in ls:
+                r.update(status="swapped_out", swap_reason=why, swapped_utc=stamp)
+            present.discard(_sig(ls))
+            T, pick = fnum(r0["target"]), r0.get("pick") or ""
+            if pick:        # a starred pick: best open combo at the same payout, fair or Kalshi, ranked like the stars
+                cands = [(k, c) for k, cs in fresh.items() if fnum(k.lstrip("k")) == T for c in cs]
+                cands.sort(key=lambda kc: (kc[0].startswith("k"), -kc[1]["p"]))
+            else:           # an unstarred combo: best open combo of the same kind and payout
+                key = ("k" if r0.get("kind") == "kalshi" else "") + str(T)
+                cands = [(key, c) for c in fresh.get(key, [])]
+            new = next(((k, c) for k, c in cands if _sig(c["legs"]) not in present
+                        and not any(l["player_id"] in out_ids for l in c["legs"])), None)
+            entry = {"why": why, "out": [f"{r['player']} {int(fnum(r['line']))}+ {r['stat']}" for r in ls],
+                     "pick": int(pick) if str(pick).isdigit() else None, "target": T, "time_utc": stamp, "in": None}
+            if new:
+                k, c = new
+                ncid = f"{k}s-{len(by) + 1}-" + _sig(c["legs"])
+                nrows = _combo_rows(date, k, c, ncid, {"status": "swap_in", "locked_utc": r0.get("locked_utc") or "",
+                                                       "replaces": cid, "swap_reason": why, "swapped_utc": stamp, "pick": pick})
+                kp = combo_kalshi_payout(nrows)
+                for r in nrows:
+                    r["kalshi_payout"] = kp if (kp and pick) else ""
+                    r["kalshi_lock"] = r["kalshi_close"] = kp if kp else ""
+                    r["close_utc"] = stamp if kp else ""
+                rows += nrows
+                by[ncid] = nrows
+                present.add(_sig(c["legs"]))
+                entry["in"] = [f"{l['name']} {l['line']}+ {l['stat']}" for l in c["legs"]]
+            swaps.append(entry)
+        # price log: the estimated Kalshi payout for every live combo, each run until its first game tips
+        log = []
+        for cid, ls in by.items():
+            if ls[0].get("status") not in LIVE_STATUSES or any(r["game_id"] in tipped for r in ls):
+                continue
+            kp = _price_now(ls, kalshi)
+            if kp is None:
+                continue
+            for r in ls:
+                r["kalshi_close"], r["close_utc"] = kp, stamp
+            log.append({"run_utc": stamp, "combo_id": cid, "pick": ls[0].get("pick") or "", "target": ls[0]["target"],
+                        "kind": ls[0].get("kind"), "kalshi_lock": ls[0].get("kalshi_lock") or "", "kalshi_now": kp,
+                        "asks": " ".join(str(fnum(r.get("ask"))) for r in ls)})
+        if log:
+            pp = data / "parlays" / "prices" / f"{date}.csv"
+            write_csv_fields(read_csv(pp) + log, pp, ["run_utc", "combo_id", "pick", "target", "kind", "kalshi_lock", "kalshi_now", "asks"])
+
     if rows:
         path.parent.mkdir(parents=True, exist_ok=True)
         write_csv_fields(rows, path, PARLAY_FIELDS)
@@ -1471,20 +1606,28 @@ def update_parlays(date, data, games_out, legs):
     by = defaultdict(list)
     for r in rows:
         by[r["combo_id"]].append(r)
-    show = defaultdict(list)
+    show, gone = defaultdict(list), []
     for cid, ls in by.items():
         r0 = ls[0]
         kk = ("k" if r0.get("kind") == "kalshi" else "") + str(r0["target"])
-        show[kk].append({"target": fnum(r0["target"]), "p": fnum(r0["p_combo"]), "p_raw": fnum(r0["p_raw_combo"]),
-                                         "fair": fnum(r0["fair_payout"]), "locked": cid in kept_ids,
-                                         "payout": fnum(r0.get("payout")), "kind": r0.get("kind") or "model",
-                                         "pick": int(r0["pick"]) if str(r0.get("pick") or "").isdigit() else None,
-                                         "kalshi_payout": fnum(r0.get("kalshi_payout")),
-                                         "legs": [{"name": r["player"], "team": r["team"], "opp": r["opp"], "stat": r["stat"],
-                                                   "line": fnum(r["line"]), "p": fnum(r["p_leg"]), "gid": r["game_id"],
-                                                   "ask": fnum(r.get("ask"))} for r in ls]})
+        c = {"target": fnum(r0["target"]), "p": fnum(r0["p_combo"]), "p_raw": fnum(r0["p_raw_combo"]),
+             "fair": fnum(r0["fair_payout"]), "locked": any(r["game_id"] in tipped for r in ls),
+             "payout": fnum(r0.get("payout")), "kind": r0.get("kind") or "model",
+             "pick": int(r0["pick"]) if str(r0.get("pick") or "").isdigit() else None,
+             "kalshi_payout": fnum(r0.get("kalshi_payout")),
+             "kalshi_lock": fnum(r0.get("kalshi_lock")), "kalshi_close": fnum(r0.get("kalshi_close")),
+             "status": r0.get("status") or "locked", "swap_reason": r0.get("swap_reason") or "",
+             "legs": [{"name": r["player"], "team": r["team"], "opp": r["opp"], "stat": r["stat"],
+                       "line": fnum(r["line"]), "p": fnum(r["p_leg"]), "gid": r["game_id"],
+                       "ask": fnum(r.get("ask"))} for r in ls]}
+        (gone if c["status"] == "swapped_out" else show[kk]).append(c)
+    locked_utc = next((r.get("locked_utc") for r in rows if r.get("locked_utc")), None)
+    for s_ in swaps:
+        print(f"parlay swap: {s_['why']}: {s_['out']} -> {s_['in'] or 'no replacement found'}")
     return {"targets": [str(t) for t in PARLAY_TARGETS], "kalshi_targets": ["k" + str(t) for t in KALSHI_TARGETS],
-            "combos": dict(show), "cal": list(PARLAY_CAL)}
+            "combos": dict(show), "swapped_out": gone, "cal": list(PARLAY_CAL),
+            "state": state if live else "replay", "lock_at_utc": lock_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "locked_utc": locked_utc}
 
 
 def write_csv_fields(rows, path, fields):
@@ -1507,6 +1650,9 @@ def grade_parlays(date, data):
             act[r["player_id"]] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                                    "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
     games = {r["game_id"] for r in box}
+    if rows and all(r.get("status") == "preview" for r in rows):
+        for r in rows:      # no run landed after the lock time: the last preview is what was showing at tip
+            r["status"], r["swap_reason"] = "locked", "no run after the lock time; last preview used"
     by = defaultdict(list)
     for r in rows:
         by[r["combo_id"]].append(r)
@@ -1527,6 +1673,14 @@ def grade_parlays(date, data):
     write_csv_fields(rows, path, PARLAY_FIELDS)
 
 
+def in_view(r, view="live"):
+    """live: what was showing at tip (locked + swap_in). as_locked: the original locked picks (locked + swapped_out)."""
+    st = r.get("status") or ""
+    if st == "preview":
+        return False
+    return st != ("swapped_out" if view == "live" else "swap_in")
+
+
 def parlay_history(data):
     """Every graded combo, newest night first: live nights from data/parlays, replayed ones from data/parlays_replay."""
     nights = []
@@ -1540,10 +1694,12 @@ def parlay_history(data):
             combos = []
             for cid, ls in by.items():
                 r0 = ls[0]
-                if r0.get("result") not in ("win", "loss", "void"):
+                if r0.get("result") not in ("win", "loss", "void") or r0.get("status") == "preview":
                     continue
                 kind = r0.get("kind") or "model"
                 combos.append({"kind": kind, "target": fnum(r0["target"]),
+                               "status": r0.get("status") or "locked", "swap_reason": r0.get("swap_reason") or "",
+                               "kalshi_lock": fnum(r0.get("kalshi_lock")), "kalshi_close": fnum(r0.get("kalshi_close")),
                                "pick": int(r0["pick"]) if str(r0.get("pick") or "").isdigit() else None,
                                "kalshi_payout": fnum(r0.get("kalshi_payout")),
                                "payout": fnum(r0.get("payout")) or fnum(r0["target"]), "p": fnum(r0["p_combo"]),
@@ -1551,7 +1707,8 @@ def parlay_history(data):
                                "legs": [{"name": r["player"], "stat": r["stat"], "line": fnum(r["line"]),
                                          "actual": fnum(r.get("actual")), "res": r.get("leg_result")} for r in ls]})
             if combos:
-                combos.sort(key=lambda c: (c["pick"] is None, c["target"], c["pick"] or 0, c["kind"] != "kalshi", -(c["p"] or 0)))
+                combos.sort(key=lambda c: (c["pick"] is None, c["target"], c["pick"] or 0, c["status"] == "swapped_out",
+                                           c["kind"] != "kalshi", -(c["p"] or 0)))
                 nights.append({"date": p.stem, "replay": replay, "combos": combos})
     return nights
 
@@ -1572,7 +1729,7 @@ def parlay_confidence(data, since=None, folder="parlays"):
             by[r["combo_id"]].append(r)
         for ls in by.values():
             r0 = ls[0]
-            if r0.get("result") not in ("win", "loss"):
+            if r0.get("result") not in ("win", "loss") or not in_view(r0):
                 continue
             y, pc_ = (1.0 if r0["result"] == "win" else 0.0), fnum(r0["p_combo"], 0)
             for g in ("all", "fav") if str(r0.get("pick") or "").isdigit() else ("all",):
@@ -1599,15 +1756,27 @@ def parlay_confidence(data, since=None, folder="parlays"):
     return out
 
 
-def parlay_record(data, since=None, folder="parlays"):
-    """Combos won at their own target payout: units = payout - 1 on a win, -1 on a loss, stake 1."""
+def parlay_record(data, since=None, folder="parlays", view="live"):
+    """Combos won at their own target payout: units = payout - 1 on a win, -1 on a loss, stake 1.
+    view "live" counts what was showing at tip; "as_locked" counts the original locked picks, ignoring swaps."""
     by = defaultdict(lambda: {"win": 0, "loss": 0, "void": 0, "exp": 0.0, "units": 0.0, "nights": set()})
     legs = {"hit": 0, "miss": 0, "exp": 0.0}
+    swaps = 0
+    move = {"n": 0, "cheaper": 0, "dearer": 0, "sum": 0.0}   # starred picks: Kalshi payout at lock vs last price before tip
     for p in sorted((data / folder).glob("*.csv")):
         if since and dt.date.fromisoformat(p.stem) < since:
             continue
         seen = set()
         for r in read_csv(p):
+            if r.get("status") == "swap_in" and r["combo_id"] not in seen and r.get("leg") == "1":
+                swaps += 1
+            if not in_view(r, view):
+                continue
+            if (view == "live" and r.get("leg") == "1" and str(r.get("pick") or "").isdigit()
+                    and fnum(r.get("kalshi_lock")) and fnum(r.get("kalshi_close"))):
+                d = fnum(r["kalshi_close"]) - fnum(r["kalshi_lock"])
+                move["n"] += 1; move["sum"] += d
+                move["cheaper"] += d < -0.005; move["dearer"] += d > 0.005
             if r.get("leg_result") in ("hit", "miss"):
                 legs[r["leg_result"]] += 1
                 legs["exp"] += fnum(r["p_leg"], 0)
@@ -1634,7 +1803,10 @@ def parlay_record(data, since=None, folder="parlays"):
     nl = legs["hit"] + legs["miss"]
     return {"by_target": out, "legs": {"hit": legs["hit"], "miss": legs["miss"],
                                        "hit_rate": round(legs["hit"] / nl, 3) if nl else None,
-                                       "expected": round(legs["exp"] / nl, 3) if nl else None}}
+                                       "expected": round(legs["exp"] / nl, 3) if nl else None},
+            "swaps": swaps,
+            "price_move": {"n": move["n"], "payout_fell": move["cheaper"], "payout_rose": move["dearer"],
+                           "avg_change": round(move["sum"] / move["n"], 3) if move["n"] else None}}
 
 
 # --------------------------------------------------------------------- leans
@@ -2110,6 +2282,7 @@ def run_grade(date, data, docs):
     (docs / "data" / "grade.json").write_text(json.dumps(
         {"last": last, "all": allnights, "live": live, "live_from": str(LIVE_FROM), "model": MODEL_VERSION,
          "leans": lean_record(data), "parlays": parlay_record(data, LIVE_FROM),
+         "parlays_as_locked": parlay_record(data, LIVE_FROM, view="as_locked"),
          "parlays_replay": parlay_record(data, None, "parlays_replay"), "parlay_history": parlay_history(data),
          "parlay_conf": parlay_confidence(data, LIVE_FROM), "parlay_conf_replay": parlay_confidence(data, None, "parlays_replay")},
         separators=(",", ":")))

@@ -190,12 +190,24 @@
       var cost = c.legs.reduce(function (m, l) { return m * l.ask; }, 1);
       return ' · Kalshi ~' + (1 / (cost + 0.07 * cost * (1 - cost))).toFixed(2) + 'x';
     }
+    function etTime(iso) {
+      if (!iso) return '';
+      try { return new Date(iso).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }) + ' ET'; } catch (e) { return iso; }
+    }
+    function moved(c) {   // Kalshi payout when locked vs the latest price before tip
+      if (c.kalshi_lock == null || c.kalshi_close == null || Math.abs(c.kalshi_close - c.kalshi_lock) < 0.005) return '';
+      var down = c.kalshi_close < c.kalshi_lock;
+      return ' · <span style="color:' + (down ? 'var(--good,#2a7)' : 'var(--bad,#c44)') + '">Kalshi ' + c.kalshi_lock.toFixed(2) + 'x → ' + c.kalshi_close.toFixed(2) + 'x</span>';
+    }
+    function swapTag(c) {
+      return c.status === 'swap_in' ? '<div class="date" style="color:var(--accent)">changed: swapped in, ' + esc(c.swap_reason) + '</div>' : '';
+    }
     function combo(c) {
-      return '<div class="tg"><div class="g"><span class="ceilv">' + pc(c.p) + '</span> model chance <span class="date">fair at ' + c.fair.toFixed(2) + 'x' + kpay(c) + (c.locked ? ' · locked at tip' : '') + '</span></div>' +
+      return '<div class="tg">' + swapTag(c) + '<div class="g"><span class="ceilv">' + pc(c.p) + '</span> model chance <span class="date">fair at ' + c.fair.toFixed(2) + 'x' + kpay(c) + moved(c) + (c.locked ? ' · game started' : '') + '</span></div>' +
         c.legs.map(function (l) { return '<a class="mlink p" style="display:block" href="#g-' + l.gid + '">' + esc(l.name) + ' <span class="date">' + esc(l.team) + ' vs ' + esc(l.opp) + '</span> ' + l.line + '+ ' + names[l.stat] + ' <span class="dim">(' + pc(l.p) + ')</span></a>'; }).join('') + '</div>';
     }
     function kcombo(c) {
-      return '<div class="tg"><div class="g"><span class="ceilv">~' + c.payout.toFixed(2) + 'x</span> est. Kalshi payout <span class="date">model ' + pc(c.p) + ', fair ' + c.fair.toFixed(2) + 'x' + (c.locked ? ' · locked at tip' : '') + '</span></div>' +
+      return '<div class="tg">' + swapTag(c) + '<div class="g"><span class="ceilv">~' + c.payout.toFixed(2) + 'x</span> est. Kalshi payout <span class="date">model ' + pc(c.p) + ', fair ' + c.fair.toFixed(2) + 'x' + moved(c) + (c.locked ? ' · game started' : '') + '</span></div>' +
         c.legs.map(function (l) { return '<a class="mlink p" style="display:block" href="#g-' + l.gid + '">' + esc(l.name) + ' <span class="date">' + esc(l.team) + ' vs ' + esc(l.opp) + '</span> ' + l.line + '+ ' + names[l.stat] + ' <span class="dim">(model ' + pc(l.p) + ', Kalshi ' + (l.ask != null ? Math.round(l.ask * 100) + '¢' : '-') + ')</span></a>'; }).join('') + '</div>';
     }
     var kcards = (P.kalshi_targets || []).map(function (t) {
@@ -212,7 +224,19 @@
           return '<div class="date" style="margin-top:6px">#' + c.pick + (c.kind === 'kalshi' ? ' · Kalshi combo' : ' · fair combo') + (c.kalshi_payout ? ' · Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x' : '') + '</div>' + (c.kind === 'kalshi' ? kcombo(c) : combo(c));
         }).join('') : '<p class="dim">No open combos at this payout.</p>') + '</div></div>';
     }
-    var favCard = '<div class="grid2" style="margin-bottom:12px">' + favList(1.5, 5) + favList(2, 3) + '</div>';
+    var banner = '';
+    if (P.state === 'preview') {
+      banner = '<div class="card" style="border-color:var(--bad,#c44);margin-bottom:12px"><div class="body"><b>Preview, not locked.</b> These can still change on every run. They lock at ' + etTime(P.lock_at_utc) +
+        ' (5pm ET, or 30 minutes before the first tip if that is earlier). Only the locked version counts toward the record.</div></div>';
+    } else if (P.state === 'locked') {
+      banner = '<div class="card" style="border-color:var(--good,#2a7);margin-bottom:12px"><div class="body"><b>Locked' + (P.locked_utc ? ' at ' + etTime(P.locked_utc) : '') + '.</b> A pick only changes if one of its players is ruled out before his game; the swap is logged and both versions are graded. Kalshi payouts in green got smaller since the lock (the market moved toward the pick), red got bigger.</div></div>';
+    }
+    var gone = (P.swapped_out || []).length ? '<details style="margin-bottom:12px"><summary><b>Swapped out tonight</b> <span class="dim">(' + P.swapped_out.length + ')</span></summary>' +
+      P.swapped_out.map(function (c) {
+        return '<div class="tg" style="margin:4px 0 4px 8px"><div class="date">' + (c.pick ? '★' + c.pick + ' at ' + c.target + 'x · ' : '') + esc(c.swap_reason) + '</div>' +
+          c.legs.map(function (l) { return '<div class="p dim">' + esc(l.name) + ' ' + l.line + '+ ' + names[l.stat] + '</div>'; }).join('') + '</div>';
+      }).join('') + '</details>' : '';
+    var favCard = banner + '<div class="grid2" style="margin-bottom:12px">' + favList(1.5, 5) + favList(2, 3) + '</div>' + gone;
     var cards = P.targets.map(function (t) {
       var l = (P.combos && P.combos[t]) || [], need = 1 / parseFloat(t);
       return '<div class="card"><h3>' + parseFloat(t) + 'x combos <span class="dim">(needs ' + pc(need) + ' to break even)</span></h3><div class="body">' +
@@ -233,19 +257,24 @@
         }).join('');
         return main + sizes;
       }).join('');
+      var pm = R.price_move && R.price_move.n ? '<p class="lead" style="margin-top:6px">Starred picks, Kalshi price from lock to tip: payout shrank on ' + R.price_move.payout_fell + ' of ' + R.price_move.n +
+        ' (market moved toward the pick), grew on ' + R.price_move.payout_rose + ', average change ' + (R.price_move.avg_change > 0 ? '+' : '') + R.price_move.avg_change.toFixed(2) + 'x.</p>' : '';
       return '<div class="ceilwrap" style="margin-top:12px"><table class="ceil"><thead><tr><th class="lft">' + title + '</th><th>W-L</th><th>Hit %</th><th>Model said</th><th>Units</th><th>Nights</th></tr></thead><tbody>' + groups + '</tbody></table></div>' +
-        (R.legs && R.legs.hit_rate != null ? '<p class="lead" style="margin-top:6px">Legs: ' + R.legs.hit + ' of ' + (R.legs.hit + R.legs.miss) + ' hit (' + pc(R.legs.hit_rate) + '), model said ' + pc(R.legs.expected) + '.</p>' : '');
+        (R.legs && R.legs.hit_rate != null ? '<p class="lead" style="margin-top:6px">Legs: ' + R.legs.hit + ' of ' + (R.legs.hit + R.legs.miss) + ' hit (' + pc(R.legs.hit_rate) + '), model said ' + pc(R.legs.expected) + '.</p>' : '') + pm;
     }
     function history(H) {
       if (!H || !H.length) return '';
       var mark = { win: '<span style="color:var(--good,#2a7)">W</span>', loss: '<span style="color:var(--bad,#c44)">L</span>', void: '<span class="dim">void</span>' };
       return '<details style="margin-top:12px"><summary><b>Every past parlay, night by night</b> <span class="dim">(' + H.length + ' nights)</span></summary>' +
         H.map(function (n) {
-          var w = n.combos.filter(function (c) { return c.result === 'win'; }).length, l = n.combos.filter(function (c) { return c.result === 'loss'; }).length;
+          var live = n.combos.filter(function (c) { return c.status !== 'swapped_out'; });
+          var w = live.filter(function (c) { return c.result === 'win'; }).length, l = live.filter(function (c) { return c.result === 'loss'; }).length;
           return '<details style="margin:6px 0 0 8px"><summary>' + esc(n.date) + (n.replay ? ' <span class="dim">(replay)</span>' : '') + ' · ' + w + '-' + l + '</summary>' +
             n.combos.map(function (c) {
               var name = (c.pick ? '★' + c.pick + ' ' : '') + (c.kind === 'kalshi' ? 'Kalshi ' + c.target + 'x+' : 'Fair ' + c.target + 'x');
-              return '<div class="tg" style="margin:4px 0 4px 8px"><div class="g">' + mark[c.result] + ' ' + name + ' <span class="date">pays ' + (c.payout ? c.payout.toFixed(2) : '-') + 'x' + (c.kalshi_payout && c.kind !== 'kalshi' ? ' (Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x)' : '') + ' · model ' + pc(c.p) + '</span></div>' +
+              var tag = c.status === 'swapped_out' ? ' <span class="dim">(swapped out: ' + esc(c.swap_reason) + '; not in the live record)</span>' :
+                c.status === 'swap_in' ? ' <span style="color:var(--accent)">(swapped in: ' + esc(c.swap_reason) + ')</span>' : '';
+              return '<div class="tg" style="margin:4px 0 4px 8px' + (c.status === 'swapped_out' ? ';opacity:.6' : '') + '"><div class="g">' + mark[c.result] + ' ' + name + tag + ' <span class="date">pays ' + (c.payout ? c.payout.toFixed(2) : '-') + 'x' + (c.kalshi_payout && c.kind !== 'kalshi' ? ' (Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x)' : '') + moved(c) + ' · model ' + pc(c.p) + '</span></div>' +
                 c.legs.map(function (l) { return '<div class="p">' + (l.res === 'hit' ? '✓' : l.res === 'miss' ? '✗' : '–') + ' ' + esc(l.name) + ' ' + l.line + '+ ' + names[l.stat] + ' <span class="dim">(' + (l.actual != null ? l.actual : 'DNP') + ')</span></div>'; }).join('') + '</div>';
             }).join('') + '</details>';
         }).join('') + '</details>';
@@ -271,7 +300,9 @@
     }
     var conf = '<p class="lead" style="margin-top:14px"><b>Confidence check.</b> Combos grouped by the chance the model gave them, against how often they hit. A gap near 0 means the model\'s chances can be trusted; a negative gap means it was too sure. The accuracy score (Brier score) is the average of (chance − result)², counted for the model and for Kalshi\'s price on the same legs and combos: whichever is lower was closer to right. Kalshi\'s side uses its ask, which runs a little high.</p>' +
       confBlock(G && G.parlay_conf, 'Live') + confBlock(G && G.parlay_conf_replay, 'Replay, Oct 30 to Nov 28');
-    var rec = recTable(R, 'Live record (from Nov 30)') + recTable(G && G.parlays_replay, 'Replay, Oct 30 to Nov 28') +
+    var AL = G && G.parlays_as_locked;
+    var asLocked = R && R.swaps ? '<p class="lead" style="margin-top:12px"><b>Swaps.</b> ' + R.swaps + ' pick' + (R.swaps === 1 ? ' was' : 's were') + ' swapped after the lock because a player was ruled out. The live record above counts what was showing at tip; this one counts the original locked picks instead, so you can see whether swapping helped.</p>' + recTable(AL, 'As locked (ignoring swaps)') : '';
+    var rec = recTable(R, 'Live record (from Nov 30)') + asLocked + recTable(G && G.parlays_replay, 'Replay, Oct 30 to Nov 28') +
       '<p class="lead" style="margin-top:6px">Replay = the same code run on past nights with only the data it would have had, priced with Kalshi\'s last pre-tip asks. Fair combos are scored at exactly 1.5x / 2x; Kalshi combos and the starred top picks at their estimated Kalshi payout.</p>' +
       conf + history(G && G.parlay_history);
     return '<section id="parlays"><div class="eyebrow">Parlays</div>' +
@@ -506,6 +537,7 @@
       '<p><b>Game predictions.</b> A missing rotation player costs his team half of what he scores beyond an average teammate in the same minutes, scaled down if the team has already played games without him. A back-to-back costs 1.5 points. On 108 replayed games these two adjustments did not measurably change accuracy, so treat them as reasonable assumptions that the nightly record will confirm or not.</p>' +
       '<p><b>Minutes swing.</b> Minutes are simulated with a night-to-night swing of 6 for bench players, 5 for starters under 18 points a game and 3 for stars. The first two match what the record shows. On the replay that moved bench points floors from 70% to 74% held and non-star starter floors from 76% to 79%.</p>' +
       '<p><b>Missing teammates.</b> When a 15-point scorer is out, each teammate\'s points rate is adjusted by how he has actually scored in games without that player, compared with his season rate, so a long absence is not counted twice. With few such games the number stays close to a small default lift. Assists use the default lift only. On 98 replayed cases this was about even with the old flat 5% rule, so it is not yet proven better.</p>' +
+      '<p><b>Parlays.</b> A preview until 5pm ET (or 30 minutes before the first tip if earlier), then locked by the first run after that. After the lock a pick changes only if a player is ruled out, and both versions are kept and graded. Each later run logs the Kalshi price of every locked pick until its first game tips.</p>' +
       '<p><b>Runs.</b> About 11:30am, 2:30pm, 5:37pm and 6:27pm ET. A game that has tipped keeps the numbers from the last run before tip' + (m.locked_games ? ' (' + m.locked_games + ' locked now)' : '') + '.</p>' +
       '<p><b>Lines.</b> ' + (m.lines_found ? m.lines_found + ' prop lines loaded from ESPN\'s public odds feed (one sportsbook), matched by player id. Only pregame lines are saved. Since 2026-11-19, where a line exists the projection is one quarter the model and three quarters the line, because on the replay the line was the better projection (points off by 5.05 against 5.28 for the model). Over chance starts from the share of 10,000 simulated games that finished above the line, shrunk to a quarter of its lean, because the raw simulation spread far wider than what happened: players went over about half the time whatever it said. So over chances near 50% are the honest answer, and "check" marks a projection 20% or more away from its line, which is either a real gap or something the line knows that the model does not.' : 'No prop lines loaded for this slate, so Line and Over chance are hidden.') + '</p>' +
       '<p><b>Positions.</b> ESPN lists many centers as forwards. When a team starts no listed center, the starting forward who rebounds and blocks the most is treated as the center' + (m.centers_fixed && m.centers_fixed.length ? '. Currently: ' + m.centers_fixed.map(esc).join(', ') : '') + '.</p>' +

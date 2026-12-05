@@ -19,7 +19,7 @@ game_id,player_id,player,stat,line,source
 401909452,4065804,Sam Hauser,REB,2.5,Draft Kings
 401909452,4066354,Payton Pritchard,3PM,2.5,Draft Kings
 401909452,4066354,Payton Pritchard,AST,3.5,Draft Kings
-401909452,4066354,Payton Pritchard,PTS,11.5,Draft Kings
+401909452,4066354,Payton Pritchard,PTS,12.5,Draft Kings
 401909452,4066354,Payton Pritchard,REB,2.5,Draft Kings
 401909452,4066372,Kevin Huerter,3PM,1.5,Draft Kings
 401909452,4066372,Kevin Huerter,AST,2.5,Draft Kings
@@ -38,8 +38,9 @@ game_id,player_id,player,stat,line,source
 401909452,4395702,,AST,2.5,Draft Kings
 401909452,4395702,,PTS,15.5,Draft Kings
 401909452,4395702,,REB,3.5,Draft Kings
+401909452,4397424,Neemias Queta,AST,1.5,Draft Kings
 401909452,4397424,Neemias Queta,PTS,9.5,Draft Kings
-401909452,4397424,Neemias Queta,REB,6.5,Draft Kings
+401909452,4397424,Neemias Queta,REB,7.5,Draft Kings
 401909452,4684742,Ausar Thompson,AST,5.5,Draft Kings
 401909452,4684742,Ausar Thompson,PTS,9.5,Draft Kings
 401909452,4684742,Ausar Thompson,REB,7.5,Draft Kings
@@ -77,16 +78,16 @@ game_id,player_id,player,stat,line,source
 401909453,4683678,Scoot Henderson,AST,3.5,Draft Kings
 401909453,4683678,Scoot Henderson,PTS,15.5,Draft Kings
 401909453,4683678,Scoot Henderson,REB,3.5,Draft Kings
-401909453,4903027,Cedric Coward,3PM,1.5,Draft Kings
+401909453,4903027,Cedric Coward,3PM,2.5,Draft Kings
 401909453,4903027,Cedric Coward,AST,3.5,Draft Kings
 401909453,4903027,Cedric Coward,PTS,17.5,Draft Kings
 401909453,4903027,Cedric Coward,REB,7.5,Draft Kings
 401909453,5081727,Sidy Cissoko,3PM,1.5,Draft Kings
 401909453,5081727,Sidy Cissoko,AST,1.5,Draft Kings
-401909453,5081727,Sidy Cissoko,PTS,8.5,Draft Kings
+401909453,5081727,Sidy Cissoko,PTS,7.5,Draft Kings
 401909453,5081727,Sidy Cissoko,REB,3.5,Draft Kings
 401909453,5105565,Donovan Clingan,3PM,0.5,Draft Kings
-401909453,5105565,Donovan Clingan,PTS,13.5,Draft Kings
+401909453,5105565,Donovan Clingan,PTS,12.5,Draft Kings
 401909453,5105565,Donovan Clingan,REB,12.5,Draft Kings
 401909453,5112087,Jaylen Wells,3PM,1.5,Draft Kings
 401909453,5112087,Jaylen Wells,PTS,9.5,Draft Kings

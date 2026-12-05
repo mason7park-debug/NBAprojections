@@ -1,108 +1,108 @@
 {
- "date": "2026-12-04",
- "checked_utc": "2026-12-05T04:44:10Z",
+ "date": "2026-12-05",
+ "checked_utc": "2026-12-05T09:05:47Z",
  "teams": {
-  "ATL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "BOS": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Nickeil Alexander-Walker",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Dyson Daniels",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kingston Flemings",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jalen Johnson",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Onyeka Okongwu",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "DAL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "DET": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Cooper Flagg",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Zaccharie Risacher",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kyrie Irving",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "P.J. Washington",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Daniel Gafford",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "PHI": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "MEM": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "VJ Edgecombe",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "LeBron James",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Tyrese Maxey",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Dominick Barlow",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Joel Embiid",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "SA": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "POR": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Dylan Harper",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Stephon Castle",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "De'Aaron Fox",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Devin Vassell",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Victor Wembanyama",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   }

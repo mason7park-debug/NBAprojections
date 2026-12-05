@@ -1,4 +1,5 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
+401909450,ATL,4397020,Luguentz Dort,Out,Shoulder,espn,Dort (shoulder) won't return to Friday's game against the 76ers.,,2026-12-05T01:32Z
 401909450,ATL,4873201,Asa Newell,Out,Toe,espn,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
 401909450,ATL,2490149,CJ McCollum,Out,Calf,espn,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",,2026-11-17T21:08Z
 401909450,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,"Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-13T00:06Z
@@ -6,11 +7,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401909450,PHI,3912848,Dean Wade,Out,Hamstring,espn,Wade (hamstring) has been ruled out for Friday's game against Atlanta.,,2026-12-03T22:07Z
 401909450,PHI,3917376,Jaylen Brown,Out,Hamstring,espn,Brown (hamstring) is out for Friday's game against Atlanta.,,2026-12-03T22:04Z
 401909450,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
-401909451,DAL,4432107,Marcus Sasser,Day-To-Day,Leg,espn,Sasser (leg) is listed as doubtful for Friday's game against the Spurs.,,2026-12-03T22:51Z
-401909451,DAL,3138160,Caleb Martin,Day-To-Day,Ankle,espn,Martin (ankle) is doubtful for Friday's game against the Spurs.,,2026-12-03T22:50Z
-401909451,DAL,5106040,Tobi Lawal,Out,Groin,espn,Lawal (groin) is questionable for Friday's game against San Antonio.,,2026-12-03T22:48Z
+401909451,DAL,4432107,Marcus Sasser,Out,Leg,espn,Sasser (leg) won't play Friday against the Spurs.,,2026-12-05T01:44Z
+401909451,DAL,3138160,Caleb Martin,Out,Ankle,espn,Martin (ankle) has been ruled out for Friday's game against the Spurs.,,2026-12-05T01:43Z
 401909451,DAL,5148538,Tarik Biberovic,Out,Heel,espn,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
 401909451,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has been ruled out for Monday's game against Boston.,,2026-11-29T22:57Z
+401909451,DAL,5279129,Sergio de Larrea,Out,Knee,espn,De Larrea (knee) is out for Friday's game against the Suns.,,2026-11-26T23:59Z
 401909451,SA,6440,Tobias Harris,Out,Calf,espn,Harris was assigned to the G League's Austin Spurs and recalled Thursday.,,2026-12-04T15:06Z
 401909451,SA,5101845,Jayden Quaintance,Out,Knee,espn,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,,2026-12-03T23:20Z
-401909451,DAL,5279129,Sergio de Larrea,Out,Knee,espn-feed,De Larrea (knee) is out for Friday's game against the Suns.,,2026-11-26T23:59Z

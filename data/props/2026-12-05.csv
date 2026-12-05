@@ -5,7 +5,7 @@ game_id,player_id,player,stat,line,source
 401909452,3078576,Derrick White,REB,2.5,Draft Kings
 401909452,3157465,Duncan Robinson,3PM,2.5,Draft Kings
 401909452,3157465,Duncan Robinson,AST,1.5,Draft Kings
-401909452,3157465,Duncan Robinson,PTS,13.5,Draft Kings
+401909452,3157465,Duncan Robinson,PTS,12.5,Draft Kings
 401909452,3157465,Duncan Robinson,REB,2.5,Draft Kings
 401909452,3908845,John Collins,3PM,1.5,Draft Kings
 401909452,3908845,John Collins,PTS,10.5,Draft Kings
@@ -50,17 +50,17 @@ game_id,player_id,player,stat,line,source
 401909452,5107199,Daniss Jenkins,AST,5.5,Draft Kings
 401909452,5107199,Daniss Jenkins,PTS,14.5,Draft Kings
 401909452,5107199,Daniss Jenkins,REB,3.5,Draft Kings
-401909453,3995,Jrue Holiday,3PM,1.5,Draft Kings
+401909453,3995,Jrue Holiday,3PM,2.5,Draft Kings
 401909453,3995,Jrue Holiday,AST,3.5,Draft Kings
 401909453,3995,Jrue Holiday,PTS,13.5,Draft Kings
 401909453,3995,Jrue Holiday,REB,3.5,Draft Kings
 401909453,4065733,Ty Jerome,3PM,2.5,Draft Kings
 401909453,4065733,Ty Jerome,AST,4.5,Draft Kings
-401909453,4065733,Ty Jerome,PTS,21.5,Draft Kings
+401909453,4065733,Ty Jerome,PTS,20.5,Draft Kings
 401909453,4065733,Ty Jerome,REB,2.5,Draft Kings
 401909453,4279888,,3PM,1.5,Draft Kings
-401909453,4279888,,AST,6.5,Draft Kings
-401909453,4279888,,PTS,17.5,Draft Kings
+401909453,4279888,,AST,5.5,Draft Kings
+401909453,4279888,,PTS,18.5,Draft Kings
 401909453,4279888,,REB,3.5,Draft Kings
 401909453,4431736,Toumani Camara,3PM,2.5,Draft Kings
 401909453,4431736,Toumani Camara,AST,1.5,Draft Kings

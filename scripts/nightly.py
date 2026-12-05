@@ -133,6 +133,13 @@ MIN_FILL_K = float(os.environ.get("NBA_MIN_FILL_K", 1.0))         # share of the
 # starters as Expected or Confirmed; only Confirmed ones are used. A confirmed team starts exactly
 # those players, and a confirmed starter counts as playing whatever the injury report said earlier.
 LINEUPS = os.environ.get("NBA_LINEUPS", "on")
+# Minutes added by role (2026-12-05 check: starters played 0.7 to 0.9 more than projected and bench
+# players about 0.9 less, on every check since 11/12). 0 = off; see logs/2026-12-05-calibration.md.
+ROLE_MIN_STARTER = float(os.environ.get("NBA_ROLE_MIN_STARTER", 0.0))
+ROLE_MIN_BENCH = float(os.environ.get("NBA_ROLE_MIN_BENCH", 0.0))
+# Games of defense before a matchup factor counts in full (position, then floor area). Lower = more matchup.
+MATCHUP_FULL_AT = float(os.environ.get("NBA_MATCHUP_FULL_AT", 40))
+ZONE_FULL_AT = float(os.environ.get("NBA_ZONE_FULL_AT", 20))
 # A healthy regular starter sent to the bench gives back what the player who took his spot gains
 # beyond the minutes injured teammates freed, up to this share of his usual minutes. A first guess,
 # not fit on data: coach's-decision lineup changes have been rare so far.
@@ -172,9 +179,9 @@ def zone_factor_pts(pts, tp, ft, f3, fpaint, fft):
     return s3 * f3 + s2 * fpaint + sft * fft
 
 def matchup(stat, dvp_factor, opp_games, zone=None):
-    pos = shrink(dvp_factor, opp_games, 40)
+    pos = shrink(dvp_factor, opp_games, MATCHUP_FULL_AT)
     if stat in ('PTS', '3PM') and zone is not None:
-        return cap(0.7 * shrink(zone, opp_games, 20) + 0.3 * pos)
+        return cap(0.7 * shrink(zone, opp_games, ZONE_FULL_AT) + 0.3 * pos)
     return cap(pos)
 
 def blowout_minutes(mpg):
@@ -199,13 +206,15 @@ def p20(values):
     return v[lo] + (v[hi] - v[lo]) * (k - lo)
 
 def project(per_game, mpg, m, pace_factor, pb, stat, bump=1.0, log_rates=None, recent_rate=None, recent_min=None,
-            min_scale=1.0):
+            min_scale=1.0, min_add=0.0):
     rate = blend(per_game / mpg, recent_rate)
     minutes = blend(mpg, recent_min)
     if min_scale > 1.0:
         minutes = max(minutes, min(minutes * min_scale, MIN_FILL_CAP))
     elif min_scale < 1.0:
         minutes *= min_scale
+    if min_add and minutes > 0:
+        minutes = max(1.0, min(minutes + min_add, MIN_FILL_CAP))
     mult = m * pace_factor * bump
     bmin = projected_blowout_minutes(minutes)
     normal = rate * minutes * mult
@@ -1039,7 +1048,8 @@ def run_project(date, data, docs, now=None, lock=True):
                         lr = pr["log_rates"][s] or None
                         rr = pr["recent_rate"][s] if pr["recent_rate"] else None
                         normal, blow, expected, rfloor, src, minutes = project(
-                            pr["a_" + s], pr["a_mpg"], m, pace_factor, pb, s, bump, lr, rr, pr["recent_min"], fill.get(pid, 1.0) * health_mult(pid, pr, team))
+                            pr["a_" + s], pr["a_mpg"], m, pace_factor, pb, s, bump, lr, rr, pr["recent_min"], fill.get(pid, 1.0) * health_mult(pid, pr, team),
+                            ROLE_MIN_STARTER if role == "starter" else ROLE_MIN_BENCH)
                         entry["min"] = minutes
                         entry["stats"][s] = {"normal": normal, "blowout": blow, "expected": expected,
                                              "rule_floor": rfloor, "floor_source": src,

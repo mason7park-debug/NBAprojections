@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "checked_utc": "2026-12-06T23:30:42Z",
+ "checked_utc": "2026-12-06T23:36:19Z",
  "teams": {
   "CLE": {
    "status": "Confirmed",
@@ -81,15 +81,15 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandon Ingram",
+     "name": "Derrick Jones Jr.",
      "pos": "SG"
     },
     {
-     "name": "Derrick Jones Jr.",
+     "name": "Brandon Ingram",
      "pos": "SF"
     },
     {
@@ -107,7 +107,7 @@
    ]
   },
   "LAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -159,23 +159,23 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ayo Dosunmu",
+     "name": "Terrence Shannon Jr",
      "pos": "SG"
     },
     {
-     "name": "Terrence Shannon Jr",
+     "name": "Jonathan Kuminga",
      "pos": "SF"
     },
     {
-     "name": "Bones Hyland",
+     "name": "Ayo Dosunmu",
      "pos": "PG"
     },
     {
-     "name": "Jonathan Kuminga",
+     "name": "Trey Lyles",
      "pos": "PF"
     },
     {
@@ -211,11 +211,11 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Bennett Stirtz",
+     "name": "Jared McCain",
      "pos": "SG"
     },
     {
@@ -227,7 +227,7 @@
      "pos": "PG"
     },
     {
-     "name": "Kenrich Williams",
+     "name": "Alex Caruso",
      "pos": "PF"
     },
     {

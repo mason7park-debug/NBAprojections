@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "checked_utc": "2026-12-06T01:37:54Z",
+ "checked_utc": "2026-12-06T02:36:11Z",
  "teams": {
   "BOS": {
    "status": "Confirmed",
@@ -55,11 +55,11 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Cedric Coward",
+     "name": "Ty Jerome",
      "pos": "SG"
     },
     {
@@ -67,7 +67,7 @@
      "pos": "SF"
     },
     {
-     "name": "Ty Jerome",
+     "name": "Cedric Coward",
      "pos": "PG"
     },
     {
@@ -81,11 +81,11 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Sidy Cissoko",
+     "name": "Deni Avdija",
      "pos": "SG"
     },
     {
@@ -97,7 +97,7 @@
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Sidy Cissoko",
      "pos": "PF"
     },
     {

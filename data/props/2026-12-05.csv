@@ -48,54 +48,55 @@ game_id,player_id,player,stat,line,source
 401909452,5107199,Daniss Jenkins,AST,5.5,Draft Kings
 401909452,5107199,Daniss Jenkins,PTS,14.5,Draft Kings
 401909452,5107199,Daniss Jenkins,REB,3.5,Draft Kings
-401909453,4065733,Ty Jerome,3PM,2.5,DraftKings
-401909453,4065733,Ty Jerome,AST,4.5,DraftKings
-401909453,4065733,Ty Jerome,PTS,20.5,DraftKings
-401909453,4065733,Ty Jerome,REB,2.5,DraftKings
-401909453,4066211,Robert Williams III,PTS,4.5,DraftKings
-401909453,4066211,Robert Williams III,REB,5.5,DraftKings
-401909453,4279888,,3PM,1.5,DraftKings
-401909453,4279888,,AST,6.5,DraftKings
-401909453,4279888,,PTS,19.5,DraftKings
-401909453,4279888,,REB,3.5,DraftKings
-401909453,4431736,Toumani Camara,3PM,2.5,DraftKings
-401909453,4431736,Toumani Camara,AST,1.5,DraftKings
-401909453,4431736,Toumani Camara,PTS,13.5,DraftKings
-401909453,4431736,Toumani Camara,REB,4.5,DraftKings
-401909453,4432810,Isaiah Stewart,PTS,8.5,DraftKings
-401909453,4432810,Isaiah Stewart,REB,4.5,DraftKings
-401909453,4433083,Cam Spencer,3PM,1.5,DraftKings
-401909453,4433083,Cam Spencer,AST,4.5,DraftKings
-401909453,4433083,Cam Spencer,PTS,12.5,DraftKings
-401909453,4433083,Cam Spencer,REB,3.5,DraftKings
-401909453,4594326,Kris Murray,AST,1.5,DraftKings
-401909453,4594326,Kris Murray,PTS,6.5,DraftKings
-401909453,4594326,Kris Murray,REB,4.5,DraftKings
-401909453,4600663,Zach Edey,PTS,8.5,DraftKings
-401909453,4600663,Zach Edey,REB,6.5,DraftKings
-401909453,4683021,Deni Avdija,3PM,1.5,DraftKings
-401909453,4683021,Deni Avdija,AST,6.5,DraftKings
-401909453,4683021,Deni Avdija,PTS,26.5,DraftKings
-401909453,4683021,Deni Avdija,REB,7.5,DraftKings
-401909453,4683678,Scoot Henderson,3PM,1.5,DraftKings
-401909453,4683678,Scoot Henderson,AST,3.5,DraftKings
-401909453,4683678,Scoot Henderson,PTS,15.5,DraftKings
-401909453,4683678,Scoot Henderson,REB,3.5,DraftKings
-401909453,4684806,Taylor Hendricks,3PM,1.5,DraftKings
-401909453,4684806,Taylor Hendricks,PTS,7.5,DraftKings
-401909453,4684806,Taylor Hendricks,REB,4.5,DraftKings
-401909453,4903027,Cedric Coward,3PM,2.5,DraftKings
-401909453,4903027,Cedric Coward,AST,3.5,DraftKings
-401909453,4903027,Cedric Coward,PTS,17.5,DraftKings
-401909453,4903027,Cedric Coward,REB,7.5,DraftKings
-401909453,5081727,Sidy Cissoko,3PM,1.5,DraftKings
-401909453,5081727,Sidy Cissoko,AST,1.5,DraftKings
-401909453,5081727,Sidy Cissoko,PTS,8.5,DraftKings
-401909453,5081727,Sidy Cissoko,REB,3.5,DraftKings
-401909453,5105565,Donovan Clingan,3PM,0.5,DraftKings
-401909453,5105565,Donovan Clingan,AST,2.5,DraftKings
-401909453,5105565,Donovan Clingan,PTS,12.5,DraftKings
-401909453,5105565,Donovan Clingan,REB,12.5,DraftKings
-401909453,5112087,Jaylen Wells,3PM,1.5,DraftKings
-401909453,5112087,Jaylen Wells,PTS,9.5,DraftKings
-401909453,5112087,Jaylen Wells,REB,3.5,DraftKings
+401909453,4065733,Ty Jerome,3PM,2.5,Draft Kings
+401909453,4065733,Ty Jerome,AST,4.5,Draft Kings
+401909453,4065733,Ty Jerome,PTS,20.5,Draft Kings
+401909453,4065733,Ty Jerome,REB,2.5,Draft Kings
+401909453,4066211,Robert Williams III,PTS,4.5,Draft Kings
+401909453,4066211,Robert Williams III,REB,5.5,Draft Kings
+401909453,4279888,,3PM,1.5,Draft Kings
+401909453,4279888,,AST,6.5,Draft Kings
+401909453,4279888,,PTS,19.5,Draft Kings
+401909453,4279888,,REB,3.5,Draft Kings
+401909453,4431736,Toumani Camara,3PM,2.5,Draft Kings
+401909453,4431736,Toumani Camara,AST,1.5,Draft Kings
+401909453,4431736,Toumani Camara,PTS,13.5,Draft Kings
+401909453,4431736,Toumani Camara,REB,4.5,Draft Kings
+401909453,4432810,Isaiah Stewart,3PM,0.5,Draft Kings
+401909453,4432810,Isaiah Stewart,PTS,8.5,Draft Kings
+401909453,4432810,Isaiah Stewart,REB,4.5,Draft Kings
+401909453,4433083,Cam Spencer,3PM,1.5,Draft Kings
+401909453,4433083,Cam Spencer,AST,4.5,Draft Kings
+401909453,4433083,Cam Spencer,PTS,12.5,Draft Kings
+401909453,4433083,Cam Spencer,REB,3.5,Draft Kings
+401909453,4594326,Kris Murray,AST,1.5,Draft Kings
+401909453,4594326,Kris Murray,PTS,6.5,Draft Kings
+401909453,4594326,Kris Murray,REB,4.5,Draft Kings
+401909453,4600663,Zach Edey,PTS,8.5,Draft Kings
+401909453,4600663,Zach Edey,REB,6.5,Draft Kings
+401909453,4683021,Deni Avdija,3PM,1.5,Draft Kings
+401909453,4683021,Deni Avdija,AST,6.5,Draft Kings
+401909453,4683021,Deni Avdija,PTS,26.5,Draft Kings
+401909453,4683021,Deni Avdija,REB,7.5,Draft Kings
+401909453,4683678,Scoot Henderson,3PM,1.5,Draft Kings
+401909453,4683678,Scoot Henderson,AST,3.5,Draft Kings
+401909453,4683678,Scoot Henderson,PTS,15.5,Draft Kings
+401909453,4683678,Scoot Henderson,REB,3.5,Draft Kings
+401909453,4684806,Taylor Hendricks,3PM,1.5,Draft Kings
+401909453,4684806,Taylor Hendricks,PTS,8.5,Draft Kings
+401909453,4684806,Taylor Hendricks,REB,4.5,Draft Kings
+401909453,4903027,Cedric Coward,3PM,2.5,Draft Kings
+401909453,4903027,Cedric Coward,AST,3.5,Draft Kings
+401909453,4903027,Cedric Coward,PTS,17.5,Draft Kings
+401909453,4903027,Cedric Coward,REB,7.5,Draft Kings
+401909453,5081727,Sidy Cissoko,3PM,1.5,Draft Kings
+401909453,5081727,Sidy Cissoko,AST,1.5,Draft Kings
+401909453,5081727,Sidy Cissoko,PTS,8.5,Draft Kings
+401909453,5081727,Sidy Cissoko,REB,3.5,Draft Kings
+401909453,5105565,Donovan Clingan,3PM,0.5,Draft Kings
+401909453,5105565,Donovan Clingan,AST,2.5,Draft Kings
+401909453,5105565,Donovan Clingan,PTS,12.5,Draft Kings
+401909453,5105565,Donovan Clingan,REB,12.5,Draft Kings
+401909453,5112087,Jaylen Wells,3PM,1.5,Draft Kings
+401909453,5112087,Jaylen Wells,PTS,9.5,Draft Kings
+401909453,5112087,Jaylen Wells,REB,3.5,Draft Kings

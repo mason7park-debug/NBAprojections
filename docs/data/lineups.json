@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "checked_utc": "2026-12-06T20:00:47Z",
+ "checked_utc": "2026-12-06T20:30:44Z",
  "teams": {
   "CLE": {
    "status": "Expected",
@@ -55,7 +55,7 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -263,7 +263,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -283,7 +283,7 @@
      "pos": "PF"
     },
     {
-     "name": "Oso Ighodaro",
+     "name": "Khaman Maluach",
      "pos": "C"
     }
    ]

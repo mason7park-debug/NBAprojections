@@ -20,7 +20,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937099,NY,2528426,Jordan Clarkson,Out,Foot,espn,Clarkson (foot) has been ruled out for Sunday's game against Washington.,,2026-12-05T22:13Z
 401937099,NY,3934719,OG Anunoby,Day-To-Day,Hamstring,espn,Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.,,2026-12-05T22:06Z
 401937099,NY,4683730,Jaden Akins,Day-To-Day,Ankle,espn,,,2026-12-05T16:09Z
-401937099,WSH,4278129,Deandre Ayton,Day-To-Day,Illness,espn,Ayton (illness) is listed as questionable for Sunday's game against the Knicks.,,2026-12-05T21:48Z
+401937099,WSH,4278129,Deandre Ayton,Out,Illness,espn,Ayton (illness) has been ruled out for Sunday's game against the Knicks.,,2026-12-06T17:18Z
 401937099,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401937099,WSH,5105841,Felix Okpara,Suspension,Suspension,espn,Okpara (illness) is available for Friday's game against Toronto.,,2026-11-29T22:24Z
 401937099,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
@@ -40,3 +40,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937102,DEN,4592427,Spencer Jones,Out,Thumb,espn,"Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",,2026-12-02T22:45Z
 401937102,SAC,3064440,Zach LaVine,Out,Knee,espn,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",,2026-12-02T22:46Z
 401937102,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
+401937100,MIN,4431671,Jaden McDaniels,Day-To-Day,Illness,espn-feed,"McDaniels closed with 11 points (5-12 FG, 1-4 3Pt), 12 rebounds, seven assists and two steals across 37 minutes during Wednesday's 124-122 victory over the Clippers.",,2026-12-06T17:26Z

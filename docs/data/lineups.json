@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "checked_utc": "2026-12-06T22:30:43Z",
+ "checked_utc": "2026-12-06T22:56:56Z",
  "teams": {
   "CLE": {
    "status": "Confirmed",
@@ -185,15 +185,15 @@
    ]
   },
   "NY": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Landry Shamet",
+     "name": "Mikal Bridges",
      "pos": "SG"
     },
     {
-     "name": "Mikal Bridges",
+     "name": "Mohamed Diawara",
      "pos": "SF"
     },
     {
@@ -237,7 +237,7 @@
    ]
   },
   "ORL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -341,15 +341,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Anthony Davis",
      "pos": "SF"
     },
     {
@@ -357,7 +357,7 @@
      "pos": "PG"
     },
     {
-     "name": "Anthony Davis",
+     "name": "Kyshawn George",
      "pos": "PF"
     },
     {

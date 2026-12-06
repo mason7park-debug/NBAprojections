@@ -5,7 +5,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937097,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
 401937097,UTAH,4066336,Lauri Markkanen,Out,Hand,espn,"Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",,2026-11-11T18:22Z
 401937097,UTAH,4277961,Jaren Jackson Jr.,Out,Knee,espn,"Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",,2026-10-27T19:25Z
-401937097,MIL,5214640,Kasparas Jakucionis,Out,Coach's Decision,espn,Jakucionis (ankle) is listed as probable for Sunday's game against Utah.,,2026-12-05T23:55Z
 401937097,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
 401937098,CLE,5041951,Meleek Thomas,Day-To-Day,Illness,espn,Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.,,2026-12-06T17:49Z
 401937098,CLE,4066328,Jarrett Allen,Day-To-Day,Oblique,espn,Allen (oblique) is listed as questionable for Sunday's game versus Orlando.,,2026-12-05T22:07Z
@@ -16,8 +15,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937098,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Sunday's game at Cleveland.,,2026-12-05T17:15Z
 401937098,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.,,2026-12-05T17:14Z
 401937098,ORL,4432573,Paolo Banchero,Out,Ankle,espn,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",,2026-12-04T17:10Z
+401937099,NY,3934719,OG Anunoby,Out,Hamstring,espn,"Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",,2026-12-06T21:31Z
 401937099,NY,2528426,Jordan Clarkson,Out,Foot,espn,Clarkson (foot) has been ruled out for Sunday's game against Washington.,,2026-12-05T22:13Z
-401937099,NY,3934719,OG Anunoby,Day-To-Day,Hamstring,espn,Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.,,2026-12-05T22:06Z
 401937099,NY,4683730,Jaden Akins,Day-To-Day,Ankle,espn,,,2026-12-05T16:09Z
 401937099,WSH,4278129,Deandre Ayton,Out,Illness,espn,Ayton (illness) has been ruled out for Sunday's game against the Knicks.,,2026-12-06T17:18Z
 401937099,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z

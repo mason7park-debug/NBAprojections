@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "checked_utc": "2026-12-06T20:57:44Z",
+ "checked_utc": "2026-12-06T21:45:30Z",
  "teams": {
   "CLE": {
    "status": "Expected",
@@ -133,7 +133,7 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -189,7 +189,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Josh Hart",
+     "name": "Landry Shamet",
      "pos": "SG"
     },
     {
@@ -201,7 +201,7 @@
      "pos": "PG"
     },
     {
-     "name": "OG Anunoby",
+     "name": "Josh Hart",
      "pos": "PF"
     },
     {
@@ -315,7 +315,7 @@
    ]
   },
   "UTAH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

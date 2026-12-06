@@ -1,13 +1,13 @@
 {
  "date": "2026-12-05",
- "checked_utc": "2026-12-06T00:00:39Z",
+ "checked_utc": "2026-12-06T00:12:12Z",
  "teams": {
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Hugo Gonz\u00e1lez",
+     "name": "Jordan Walsh",
      "pos": "SG"
     },
     {
@@ -29,15 +29,15 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Isaiah Joe",
+     "name": "Duncan Robinson",
      "pos": "SG"
     },
     {
-     "name": "Duncan Robinson",
+     "name": "Ausar Thompson",
      "pos": "SF"
     },
     {
@@ -45,7 +45,7 @@
      "pos": "PG"
     },
     {
-     "name": "Ausar Thompson",
+     "name": "Isaiah Joe",
      "pos": "PF"
     },
     {

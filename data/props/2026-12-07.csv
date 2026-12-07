@@ -1,7 +1,10 @@
 game_id,player_id,player,stat,line,source
+401937103,3064482,Bobby Portis,3PM,1.5,DraftKings
+401937103,3064482,Bobby Portis,PTS,10.5,DraftKings
+401937103,3064482,Bobby Portis,REB,7.5,DraftKings
 401937103,3133603,Kelly Oubre Jr.,3PM,1.5,DraftKings
-401937103,3133603,Kelly Oubre Jr.,PTS,12.5,DraftKings
-401937103,3133603,Kelly Oubre Jr.,REB,3.5,DraftKings
+401937103,3133603,Kelly Oubre Jr.,PTS,11.5,DraftKings
+401937103,3133603,Kelly Oubre Jr.,REB,4.5,DraftKings
 401937103,3149673,Pascal Siakam,3PM,1.5,DraftKings
 401937103,3149673,Pascal Siakam,AST,3.5,DraftKings
 401937103,3149673,Pascal Siakam,PTS,22.5,DraftKings
@@ -15,35 +18,40 @@ game_id,player_id,player,stat,line,source
 401937103,4066261,Bam Adebayo,REB,10.5,DraftKings
 401937103,4278053,Davion Mitchell,3PM,1.5,DraftKings
 401937103,4278053,Davion Mitchell,AST,8.5,DraftKings
-401937103,4278053,Davion Mitchell,PTS,14.5,DraftKings
+401937103,4278053,Davion Mitchell,PTS,15.5,DraftKings
 401937103,4278053,Davion Mitchell,REB,3.5,DraftKings
 401937103,4278355,Obi Toppin,3PM,1.5,DraftKings
 401937103,4278355,Obi Toppin,PTS,9.5,DraftKings
 401937103,4278355,Obi Toppin,REB,3.5,DraftKings
 401937103,4395712,Andrew Nembhard,3PM,1.5,DraftKings
 401937103,4395712,Andrew Nembhard,AST,6.5,DraftKings
-401937103,4395712,Andrew Nembhard,PTS,14.5,DraftKings
+401937103,4395712,Andrew Nembhard,PTS,13.5,DraftKings
 401937103,4395712,Andrew Nembhard,REB,2.5,DraftKings
 401937103,4396909,Aaron Nesmith,3PM,1.5,DraftKings
 401937103,4396909,Aaron Nesmith,AST,1.5,DraftKings
 401937103,4396909,Aaron Nesmith,PTS,12.5,DraftKings
 401937103,4396909,Aaron Nesmith,REB,4.5,DraftKings
 401937103,4396993,,3PM,1.5,DraftKings
-401937103,4396993,,AST,6.5,DraftKings
-401937103,4396993,,PTS,13.5,DraftKings
+401937103,4396993,,AST,7.5,DraftKings
+401937103,4396993,,PTS,12.5,DraftKings
 401937103,4396993,,REB,2.5,DraftKings
+401937103,4601025,Pelle Larsson,3PM,1.5,DraftKings
+401937103,4601025,Pelle Larsson,AST,3.5,DraftKings
+401937103,4601025,Pelle Larsson,PTS,11.5,DraftKings
+401937103,4601025,Pelle Larsson,REB,3.5,DraftKings
 401937103,6475,Klay Thompson,3PM,3.5,DraftKings
 401937103,6475,Klay Thompson,AST,2.5,DraftKings
 401937103,6475,Klay Thompson,PTS,15.5,DraftKings
 401937103,6475,Klay Thompson,REB,2.5,DraftKings
-401937104,3134908,Jakob Poeltl,AST,2.5,DraftKings
+401937104,3134908,Jakob Poeltl,AST,1.5,DraftKings
 401937104,3134908,Jakob Poeltl,PTS,9.5,DraftKings
-401937104,3134908,Jakob Poeltl,REB,6.5,DraftKings
+401937104,3134908,Jakob Poeltl,REB,7.5,DraftKings
 401937104,3135045,Grayson Allen,3PM,2.5,DraftKings
 401937104,3135045,Grayson Allen,AST,2.5,DraftKings
 401937104,3135045,Grayson Allen,PTS,12.5,DraftKings
 401937104,3135045,Grayson Allen,REB,2.5,DraftKings
 401937104,4066218,,3PM,1.5,DraftKings
+401937104,4066218,,AST,1.5,DraftKings
 401937104,4066218,,PTS,6.5,DraftKings
 401937104,4066218,,REB,3.5,DraftKings
 401937104,4395651,Coby White,3PM,2.5,DraftKings
@@ -81,53 +89,44 @@ game_id,player_id,player,stat,line,source
 401937104,5093267,Collin Murray-Boyles,3PM,0.5,DraftKings
 401937104,5093267,Collin Murray-Boyles,AST,1.5,DraftKings
 401937104,5093267,Collin Murray-Boyles,PTS,9.5,DraftKings
-401937104,5093267,Collin Murray-Boyles,REB,4.5,DraftKings
+401937104,5093267,Collin Murray-Boyles,REB,5.5,DraftKings
 401937104,5149115,Allen Graves,3PM,1.5,DraftKings
-401937104,5149115,Allen Graves,PTS,8.5,DraftKings
+401937104,5149115,Allen Graves,AST,1.5,DraftKings
+401937104,5149115,Allen Graves,PTS,9.5,DraftKings
 401937104,5149115,Allen Graves,REB,5.5,DraftKings
 401937105,2990984,Buddy Hield,3PM,3.5,DraftKings
-401937105,2990984,Buddy Hield,AST,2.5,DraftKings
-401937105,2990984,Buddy Hield,PTS,14.5,DraftKings
-401937105,2990984,Buddy Hield,REB,3.5,DraftKings
+401937105,2990984,Buddy Hield,AST,3.5,DraftKings
+401937105,2990984,Buddy Hield,PTS,15.5,DraftKings
+401937105,2990984,Buddy Hield,REB,4.5,DraftKings
 401937105,3064514,Julius Randle,3PM,1.5,DraftKings
 401937105,3064514,Julius Randle,AST,4.5,DraftKings
 401937105,3064514,Julius Randle,PTS,22.5,DraftKings
 401937105,3064514,Julius Randle,REB,5.5,DraftKings
-401937105,4278067,,PTS,6.5,DraftKings
-401937105,4278067,,REB,4.5,DraftKings
 401937105,4278104,Michael Porter Jr.,3PM,3.5,DraftKings
 401937105,4278104,Michael Porter Jr.,AST,2.5,DraftKings
-401937105,4278104,Michael Porter Jr.,PTS,22.5,DraftKings
+401937105,4278104,Michael Porter Jr.,PTS,21.5,DraftKings
 401937105,4278104,Michael Porter Jr.,REB,7.5,DraftKings
-401937105,4395626,Tre Jones,AST,4.5,DraftKings
-401937105,4395626,Tre Jones,PTS,12.5,DraftKings
-401937105,4395626,Tre Jones,REB,2.5,DraftKings
+401937105,4395626,Tre Jones,AST,8.5,DraftKings
+401937105,4395626,Tre Jones,PTS,17.5,DraftKings
+401937105,4395626,Tre Jones,REB,3.5,DraftKings
 401937105,4397189,Jalen Smith,3PM,2.5,DraftKings
 401937105,4397189,Jalen Smith,AST,2.5,DraftKings
-401937105,4397189,Jalen Smith,PTS,14.5,DraftKings
-401937105,4397189,Jalen Smith,REB,7.5,DraftKings
-401937105,4431687,Patrick Williams,PTS,5.5,DraftKings
-401937105,4431687,Patrick Williams,REB,2.5,DraftKings
+401937105,4397189,Jalen Smith,PTS,15.5,DraftKings
 401937105,4432194,Day'Ron Sharpe,3PM,0.5,DraftKings
-401937105,4432194,Day'Ron Sharpe,AST,4.5,DraftKings
+401937105,4432194,Day'Ron Sharpe,AST,3.5,DraftKings
 401937105,4432194,Day'Ron Sharpe,PTS,11.5,DraftKings
 401937105,4432194,Day'Ron Sharpe,REB,8.5,DraftKings
 401937105,4432822,Isaac Okoro,3PM,1.5,DraftKings
 401937105,4432822,Isaac Okoro,AST,1.5,DraftKings
 401937105,4432822,Isaac Okoro,PTS,8.5,DraftKings
-401937105,4432822,Isaac Okoro,REB,2.5,DraftKings
 401937105,4711294,Matas Buzelis,3PM,2.5,DraftKings
-401937105,4711294,Matas Buzelis,AST,1.5,DraftKings
-401937105,4711294,Matas Buzelis,PTS,18.5,DraftKings
+401937105,4711294,Matas Buzelis,AST,2.5,DraftKings
+401937105,4711294,Matas Buzelis,PTS,19.5,DraftKings
 401937105,4711294,Matas Buzelis,REB,5.5,DraftKings
 401937105,4712896,Noah Clowney,3PM,1.5,DraftKings
 401937105,4712896,Noah Clowney,AST,1.5,DraftKings
 401937105,4712896,Noah Clowney,PTS,8.5,DraftKings
 401937105,4712896,Noah Clowney,REB,3.5,DraftKings
-401937105,4871145,Josh Giddey,3PM,1.5,DraftKings
-401937105,4871145,Josh Giddey,AST,8.5,DraftKings
-401937105,4871145,Josh Giddey,PTS,12.5,DraftKings
-401937105,4871145,Josh Giddey,REB,6.5,DraftKings
 401937105,5101761,Mikel Brown Jr.,3PM,2.5,DraftKings
 401937105,5101761,Mikel Brown Jr.,AST,4.5,DraftKings
 401937105,5101761,Mikel Brown Jr.,PTS,15.5,DraftKings

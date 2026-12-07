@@ -143,7 +143,7 @@
     return '<section id="matchups"><div class="eyebrow">Position matchups</div><div class="grid2">' +
       card('▲ Soft spots tonight', soft, 'No defense tonight has been 12% or more above average against a position.') +
       card('▼ Tough spots tonight', tough, 'No defense tonight has been 12% or more below average against a position in rebounds or assists.') + absCard(blocks) + '</div>' + tbl +
-      '<p class="lead" style="margin-top:10px">Percentages are what each defense has allowed to that position so far, against the league average. They are small samples, so read them as a lean. On 1,419 player-games this season about a fifth of the gap carried over to the next game: a defense that had allowed 25% more to a position meant about 5% more for the next player there. Key absences and rest come from two full seasons, each team compared with itself: with the steals leader out the other team scored 1.6 more points, with the top rebounder out it grabbed 1.8 more rebounds and scored 2.2 more in the paint, with the shot blocker out 1.8 more in the paint, and a tired team against a rested one gave up 1.5 more points. Those are whole-team numbers split across about nine players, and they are notes only: they do not change any projection. A missing scorer did not help the other team at all. Points rose against soft spots but did not fall against tough ones, so tough spots are not flagged for points. Threes are in the table but not flagged: so far neither a defense\'s record against a position nor its threes allowed overall has carried over to the next game. The Record section tracks all four stats every night, so this will show if a pattern appears. The projections already include position defense at the strength the record supports.</p></section>';
+      '<p class="lead" style="margin-top:12px">Percentages are what each defense has allowed to that position so far, against the league average. They are small samples, so read them as a lean. On 1,419 player-games this season about a fifth of the gap carried over to the next game: a defense that had allowed 25% more to a position meant about 5% more for the next player there. Key absences and rest come from two full seasons, each team compared with itself: with the steals leader out the other team scored 1.6 more points, with the top rebounder out it grabbed 1.8 more rebounds and scored 2.2 more in the paint, with the shot blocker out 1.8 more in the paint, and a tired team against a rested one gave up 1.5 more points. Those are whole-team numbers split across about nine players, and they are notes only: they do not change any projection. A missing scorer did not help the other team at all. Points rose against soft spots but did not fall against tough ones, so tough spots are not flagged for points. Threes are in the table but not flagged: so far neither a defense\'s record against a position nor its threes allowed overall has carried over to the next game. The Record section tracks all four stats every night, so this will show if a pattern appears. The projections already include position defense at the strength the record supports.</p></section>';
   }
   function mcheck(x) {
     var m = x.matchup_check; if (!m || !Object.keys(m).length) return '';
@@ -176,7 +176,7 @@
         return '<a class="tg mlink" href="#g-' + x.game_id + '"><div class="g">' + esc(x.player) + ' <span class="date">' + esc(x.team) + '</span> <span class="ceilv">' + (x.side === 'over' ? 'Over ' : 'Under ') + x.line + ' ' + x.stat + '</span></div><div class="p">' + esc(x.reason) + '</div></a>';
       }).join('') + '</div></div>';
     }).join('');
-    var rules = R && R.rules ? '<p class="lead" style="margin-top:10px">' + Object.keys(R.rules).map(function (k) { return '<b>' + esc(names[k] || k) + '.</b> ' + esc(R.rules[k]); }).join(' ') + ' Claude leans are written by hand before tip.</p>' : '';
+    var rules = R && R.rules ? '<p class="lead" style="margin-top:12px">' + Object.keys(R.rules).map(function (k) { return '<b>' + esc(names[k] || k) + '.</b> ' + esc(R.rules[k]); }).join(' ') + ' Claude leans are written by hand before tip.</p>' : '';
     return '<section id="leans"><div class="eyebrow">Leans</div>' +
       '<p class="lead">Each lean is a side on a posted line, logged before tip and graded the next morning. Breaking even at -110 takes ' + (be * 100).toFixed(1) + '%. Tracking only, not betting advice: judge a source after a couple hundred graded leans, not a few nights.</p>' +
       rec + (tonight ? '<div class="grid2" style="margin-top:12px">' + tonight + '</div>' : '<p class="lead" style="margin-top:12px">No leans for tonight\'s open games.</p>') + rules + '</section>';
@@ -221,7 +221,7 @@
       l.sort(function (a, b) { return a.pick - b.pick; });
       return '<div class="card" style="border-color:var(--accent)"><h3>★ Top ' + n + ' at ' + T + 'x <span class="dim">(fair combos first, most likely first)</span></h3><div class="body">' +
         (l.length ? l.map(function (c) {
-          return '<div class="date" style="margin-top:6px">#' + c.pick + (c.kind === 'kalshi' ? ' · Kalshi combo' : ' · fair combo') + (c.kalshi_payout ? ' · Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x' : '') + '</div>' + (c.kind === 'kalshi' ? kcombo(c) : combo(c));
+          return '<div class="date" style="margin-top:8px">#' + c.pick + (c.kind === 'kalshi' ? ' · Kalshi combo' : ' · fair combo') + (c.kalshi_payout ? ' · Kalshi ~' + c.kalshi_payout.toFixed(2) + 'x' : '') + '</div>' + (c.kind === 'kalshi' ? kcombo(c) : combo(c));
         }).join('') : '<p class="dim">No open combos at this payout.</p>') + '</div></div>';
     }
     var banner = '';
@@ -257,10 +257,10 @@
         }).join('');
         return main + sizes;
       }).join('');
-      var pm = R.price_move && R.price_move.n ? '<p class="lead" style="margin-top:6px">Starred picks, Kalshi price from lock to tip: payout shrank on ' + R.price_move.payout_fell + ' of ' + R.price_move.n +
+      var pm = R.price_move && R.price_move.n ? '<p class="lead" style="margin-top:8px">Starred picks, Kalshi price from lock to tip: payout shrank on ' + R.price_move.payout_fell + ' of ' + R.price_move.n +
         ' (market moved toward the pick), grew on ' + R.price_move.payout_rose + ', average change ' + (R.price_move.avg_change > 0 ? '+' : '') + R.price_move.avg_change.toFixed(2) + 'x.</p>' : '';
       return '<div class="ceilwrap" style="margin-top:12px"><table class="ceil"><thead><tr><th class="lft">' + title + '</th><th>W-L</th><th>Hit %</th><th>Model said</th><th>Units</th><th>Nights</th></tr></thead><tbody>' + groups + '</tbody></table></div>' +
-        (R.legs && R.legs.hit_rate != null ? '<p class="lead" style="margin-top:6px">Legs: ' + R.legs.hit + ' of ' + (R.legs.hit + R.legs.miss) + ' hit (' + pc(R.legs.hit_rate) + '), model said ' + pc(R.legs.expected) + '.</p>' : '') + pm;
+        (R.legs && R.legs.hit_rate != null ? '<p class="lead" style="margin-top:8px">Legs: ' + R.legs.hit + ' of ' + (R.legs.hit + R.legs.miss) + ' hit (' + pc(R.legs.hit_rate) + '), model said ' + pc(R.legs.expected) + '.</p>' : '') + pm;
     }
     function history(H) {
       if (!H || !H.length) return '';
@@ -269,7 +269,7 @@
         H.map(function (n) {
           var live = n.combos.filter(function (c) { return c.status !== 'swapped_out'; });
           var w = live.filter(function (c) { return c.result === 'win'; }).length, l = live.filter(function (c) { return c.result === 'loss'; }).length;
-          return '<details style="margin:6px 0 0 8px"><summary>' + esc(n.date) + (n.replay ? ' <span class="dim">(replay)</span>' : '') + ' · ' + w + '-' + l + '</summary>' +
+          return '<details style="margin:8px 0 0 8px"><summary>' + esc(n.date) + (n.replay ? ' <span class="dim">(replay)</span>' : '') + ' · ' + w + '-' + l + '</summary>' +
             n.combos.map(function (c) {
               var name = (c.pick ? '★' + c.pick + ' ' : '') + (c.kind === 'kalshi' ? 'Kalshi ' + c.target + 'x+' : 'Fair ' + c.target + 'x');
               var tag = c.status === 'swapped_out' ? ' <span class="dim">(swapped out: ' + esc(c.swap_reason) + '; not in the live record)</span>' :
@@ -298,12 +298,12 @@
         '<div class="ceilwrap" style="margin-top:8px"><table class="ceil"><thead><tr><th class="lft">Accuracy score (lower is better)</th><th>Count</th><th>Model</th><th>Kalshi</th><th>Closer</th></tr></thead><tbody>' +
         brier('legs', 'Single legs') + brier('combos', 'Whole combos') + '</tbody></table></div>';
     }
-    var conf = '<p class="lead" style="margin-top:14px"><b>Confidence check.</b> Combos grouped by the chance the model gave them, against how often they hit. A gap near 0 means the model\'s chances can be trusted; a negative gap means it was too sure. The accuracy score (Brier score) is the average of (chance − result)², counted for the model and for Kalshi\'s price on the same legs and combos: whichever is lower was closer to right. Kalshi\'s side uses its ask, which runs a little high.</p>' +
+    var conf = '<p class="lead" style="margin-top:16px"><b>Confidence check.</b> Combos grouped by the chance the model gave them, against how often they hit. A gap near 0 means the model\'s chances can be trusted; a negative gap means it was too sure. The accuracy score (Brier score) is the average of (chance − result)², counted for the model and for Kalshi\'s price on the same legs and combos: whichever is lower was closer to right. Kalshi\'s side uses its ask, which runs a little high.</p>' +
       confBlock(G && G.parlay_conf, 'Live') + confBlock(G && G.parlay_conf_replay, 'Replay, Oct 30 to Nov 28');
     var AL = G && G.parlays_as_locked;
     var asLocked = R && R.swaps ? '<p class="lead" style="margin-top:12px"><b>Swaps.</b> ' + R.swaps + ' pick' + (R.swaps === 1 ? ' was' : 's were') + ' swapped after the lock because a player was ruled out. The live record above counts what was showing at tip; this one counts the original locked picks instead, so you can see whether swapping helped.</p>' + recTable(AL, 'As locked (ignoring swaps)') : '';
     var rec = recTable(R, 'Live record (from Nov 30)') + asLocked + recTable(G && G.parlays_replay, 'Replay, Oct 30 to Nov 28') +
-      '<p class="lead" style="margin-top:6px">Replay = the same code run on past nights with only the data it would have had, priced with Kalshi\'s last pre-tip asks. Fair combos are scored at exactly 1.5x / 2x; Kalshi combos and the starred top picks at their estimated Kalshi payout.</p>' +
+      '<p class="lead" style="margin-top:8px">Replay = the same code run on past nights with only the data it would have had, priced with Kalshi\'s last pre-tip asks. Fair combos are scored at exactly 1.5x / 2x; Kalshi combos and the starred top picks at their estimated Kalshi payout.</p>' +
       conf + history(G && G.parlay_history);
     return '<section id="parlays"><div class="eyebrow">Parlays</div>' +
       '<p class="lead">Combos of "X+" lines, the format Kalshi and Polymarket use for player props. Each combo\'s chance comes from the same 10,000 simulated games as the floors, so two legs in one game rise and fall together. Take a combo only if the site pays at least the fair number shown, after fees: at 1.5x it has to hit 67% of the time, at 2x 50%. Units assume a 1.5x or 2x payout exactly. Tracking only, not betting advice.</p>' +
@@ -326,7 +326,7 @@
     }).join('');
     return '<section id="hotspots"><div class="eyebrow">Hot and in a good spot</div>' +
       (total ? '' : '<p class="lead">No streak tonight has a clean spot.</p>') + '<div class="grid2">' + cards + '</div>' +
-      '<p class="lead" style="margin-top:10px">These are the streaks below where nothing about tonight\'s opponent is expected to pull him down. A streak is left out if the model\'s matchup cuts his projection 3% or more, if the defense has allowed 12% or more below average to his position in that stat, or if the game carries High blowout risk. A neutral matchup counts as a good spot. Pluses (a soft defense, a missing rebounder or shot blocker, a tired opponent) are shown but not required.</p></section>';
+      '<p class="lead" style="margin-top:12px">These are the streaks below where nothing about tonight\'s opponent is expected to pull him down. A streak is left out if the model\'s matchup cuts his projection 3% or more, if the defense has allowed 12% or more below average to his position in that stat, or if the game carries High blowout risk. A neutral matchup counts as a good spot. Pluses (a soft defense, a missing rebounder or shot blocker, a tired opponent) are shown but not required.</p></section>';
   }
   // Streaks: the highest ladder line each player has reached in every one of his last 5+ games.
   // Coin flips: players who land far from their projection, either way, more often than most.
@@ -340,7 +340,7 @@
           '<div class="m">usually misses by ' + Math.round(x.miss * 100) + '% · off by 30%+ in ' + pc(x.boom) + ' of his last ' + x.games + '</div>' +
           '<div class="p">tonight: expected ' + x.expected + ' · floor ' + dash(x.floor) + (x.ceiling != null ? ' · ceiling ' + x.ceiling : '') + '</div></a>';
       }).join('') : '<div class="tg"><div class="p">No one on tonight\'s slate scores 80+ in this stat.</div></div>') + '</div></div>';
-    }).join('') + '</div><p class="lead" style="margin-top:10px">The number is a 0 to 100 score for how unpredictable he has been in that stat, compared with everyone else, over his last 20 graded games (8 needed). It measures how far he lands from his own projection, so swings the model already sees coming (minutes, matchup, blowouts) do not count. Players at 80 or above are listed when tonight\'s projection is at least 10 points, 4 rebounds, 3 assists or 1.2 threes. On Oct 30 to Nov 15, the top 20% missed by 61% over the next two weeks against 42% for the steadiest 20%, on all four stats. Which way he goes is a coin flip for everyone, so the score does not say over or under. Display only: floors already held for these players and their parlay legs hit at or above the model, so nothing else changes.</p></section>';
+    }).join('') + '</div><p class="lead" style="margin-top:12px">The number is a 0 to 100 score for how unpredictable he has been in that stat, compared with everyone else, over his last 20 graded games (8 needed). It measures how far he lands from his own projection, so swings the model already sees coming (minutes, matchup, blowouts) do not count. Players at 80 or above are listed when tonight\'s projection is at least 10 points, 4 rebounds, 3 assists or 1.2 threes. On Oct 30 to Nov 15, the top 20% missed by 61% over the next two weeks against 42% for the steadiest 20%, on all four stats. Which way he goes is a coin flip for everyone, so the score does not say over or under. Display only: floors already held for these players and their parlay legs hit at or above the model, so nothing else changes.</p></section>';
   }
 
   function streaks(D) {
@@ -355,7 +355,7 @@
           '<div class="p">tonight: expected ' + x.expected + ' · model gives ' + x.line + '+ a ' + pc(x.model) + ' chance' + (x.prop != null ? ' · prop line ' + x.prop : '') + '</div>' +
           (x.spot ? '<div class="p">' + (x.spot.good ? '<span class="up">good spot</span>' : '<span class="down">tough spot: ' + x.spot.against.map(esc).join(', ') + '</span>') + '</div>' : '') + '</a>';
       }).join('') : '<div class="tg"><div class="p">No one on tonight\'s slate has a streak of 5+ games at a line worth listing.</div></div>') + '</div></div>';
-    }).join('') + '</div><p class="lead" style="margin-top:10px">The big number is the highest ladder line he has reached in every one of his last 5 or more games (points 10, 15, 20, 25 and up; rebounds 4, 6, 8, 10; assists 3, 4, 6, 8; threes 1, 2, 3), listed when that line is at least half his season average. Longest streaks first. On this season\'s box scores, a streak meant more than his season numbers alone: among players who had cleared a line 70 to 85% of the time before their last 5 games, those on a streak cleared it next time 83% of the time against 66% for those who were not, and streaks of 10 or more games were cleared 89% of the time. Compare it with the model\'s chance: the model already counts recent games, so when both are high the case is stronger.</p></section>';
+    }).join('') + '</div><p class="lead" style="margin-top:12px">The big number is the highest ladder line he has reached in every one of his last 5 or more games (points 10, 15, 20, 25 and up; rebounds 4, 6, 8, 10; assists 3, 4, 6, 8; threes 1, 2, 3), listed when that line is at least half his season average. Longest streaks first. On this season\'s box scores, a streak meant more than his season numbers alone: among players who had cleared a line 70 to 85% of the time before their last 5 games, those on a streak cleared it next time 83% of the time against 66% for those who were not, and streaks of 10 or more games were cleared 89% of the time. Compare it with the model\'s chance: the model already counts recent games, so when both are high the case is stronger.</p></section>';
   }
 
   // Players who could go off: the highest ceilings tonight. A ceiling is the number reached in the best
@@ -381,7 +381,7 @@
         return '<a class="tg mlink" href="#g-' + x.g.game_id + '"><div class="g">' + esc(x.p.name) + ' <span class="date">' + esc(x.t.team) + '</span> <span class="ceilv">' + st.ceiling + '</span></div>' +
           '<div class="m">expected ' + st.expected + (st.line != null ? ' · line ' + st.line : '') + (w.length ? ' · <span class="up">' + w.join(', ') + '</span>' : '') + '</div></a>';
       }).join('') + '</div></div>';
-    }).join('') + '</div><p class="lead" style="margin-top:10px">The big number is the ceiling: what he reaches in his best 1 game in 20 according to the simulation. On the replay that was reached about 1 time in 10 for points, rebounds and assists (threes run higher because they come in whole numbers). Ranking by ceiling does find the big games: the top tenth of ceilings produced 35 of the 60 games of 30 or more points. The green notes are leans, not guarantees. Ranking players by how far their ceiling sits above their expected value did not pick out who goes off, so the page does not do that.</p></section>';
+    }).join('') + '</div><p class="lead" style="margin-top:12px">The big number is the ceiling: what he reaches in his best 1 game in 20 according to the simulation. On the replay that was reached about 1 time in 10 for points, rebounds and assists (threes run higher because they come in whole numbers). Ranking by ceiling does find the big games: the top tenth of ceilings produced 35 of the 60 games of 30 or more points. The green notes are leans, not guarantees. Ranking players by how far their ceiling sits above their expected value did not pick out who goes off, so the page does not do that.</p></section>';
   }
   function load(u) { return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
 
@@ -466,7 +466,7 @@
           (g.players.length ? '<div class="p">' + g.players.map(function (p) { return esc(p.name) + ' ' + p.expected; }).join(' · ') + '</div>' : '') + '</div>';
       }).join('') : '<div class="tg"><div class="p">No standout game tonight.</div></div>';
       return '<div class="card"><h3>' + s + '</h3><div class="body">' + body + '</div></div>';
-    }).join('') + '</div><p class="lead" style="margin-top:10px">Index 1.00 is an average NBA game for that stat. It is what both defenses allow, compared with the league.</p></section>';
+    }).join('') + '</div><p class="lead" style="margin-top:12px">Index 1.00 is an average NBA game for that stat. It is what both defenses allow, compared with the league.</p></section>';
   }
 
   function trusted(D, G) {
@@ -493,7 +493,7 @@
     return '<section id="floors"><div class="eyebrow">' + (anyLine ? 'Safest lines' : 'Steadiest floors') + '</div><div class="ceilwrap"><table class="ceil"><thead><tr><th class="lft">Player</th><th>Stat</th><th>Expected</th><th>Line</th><th>Over chance</th><th>Floor</th><th>Blowout floor</th></tr></thead><tbody>' +
       D.safest.map(function (r) {
         return '<tr><td class="g lft">' + esc(r.name) + ' <span class="date">' + esc(r.team) + '</span></td><td>' + r.stat + '</td><td>' + r.expected + '</td><td>' + dash(r.line) + '</td><td>' + pc(r.p_over) + '</td><td>' + r.floor + '</td><td>' + dash(bfl(r)) + '</td></tr>';
-      }).join('') + '</tbody></table></div>' + (anyLine ? '' : '<p class="lead" style="margin-top:10px">No prop lines were loaded tonight, so these are the stars whose floor sits closest to their expected value.</p>') + '</section>';
+      }).join('') + '</tbody></table></div>' + (anyLine ? '' : '<p class="lead" style="margin-top:12px">No prop lines were loaded tonight, so these are the stars whose floor sits closest to their expected value.</p>') + '</section>';
   }
 
   function gameTable(g, anyLine, mode) {
@@ -550,7 +550,7 @@
           var v = g.ceiling[s], flag = v != null && (v >= 1.08 || v <= 0.92);
           return '<td><span class="cv" style="' + (flag ? heat(v) : '') + '">' + (v == null ? '-' : v.toFixed(2)) + '</span></td>';
         }).join('') + '<td>' + g.pace.toFixed(2) + '</td></tr>';
-      }).join('') + '</tbody></table></div><p class="lead" style="margin-top:10px">Shaded cells are 8% or more above or below an average game.</p></section>';
+      }).join('') + '</tbody></table></div><p class="lead" style="margin-top:12px">Shaded cells are 8% or more above or below an average game.</p></section>';
   }
 
   function method(D) {
@@ -608,7 +608,7 @@
       '<section id="players"><div class="eyebrow">Players, game by game</div><div class="controls"><input id="q" type="search" placeholder="Find a player" aria-label="Find a player">' +
       '<div class="seg" id="seg" role="group" aria-label="Stat shown">' + ['ALL'].concat(STATS).map(function (s) { return '<button type="button" data-m="' + s + '">' + (s === 'ALL' ? 'All stats' : s) + '</button>'; }).join('') + '</div>' +
       '<button type="button" class="tgl" id="fold">Collapse all</button></div>' +
-      '<p class="lead" style="margin-bottom:14px">Expected already accounts for blowout risk. Floor is the number reached in 80% of 10,000 simulated games. Blowout floor is the number reached in 80% of the simulated games where his team loses by 20 or more, which is the case that actually hurts. ★ marks players at 18 or more points a game. ▲ and ▼ mark a soft or tough position matchup for that stat. For threes the page shows the chance of making at least 1, 2 or 3, because a floor of 0 says little.</p>' +
+      '<p class="lead" style="margin-bottom:16px">Expected already accounts for blowout risk. Floor is the number reached in 80% of 10,000 simulated games. Blowout floor is the number reached in 80% of the simulated games where his team loses by 20 or more, which is the case that actually hurts. ★ marks players at 18 or more points a game. ▲ and ▼ mark a soft or tough position matchup for that stat. For threes the page shows the chance of making at least 1, 2 or 3, because a floor of 0 says little.</p>' +
       '<div id="tables"></div><p class="empty" id="nomatch" hidden>No player on tonight\'s slate matches that name.</p></section>' + ceiling(D) + leansBlock(D, G) + parlaysBlock(D, G) + gradeBlock(G) + method(D);
 
     var tables = document.getElementById('tables'), q = document.getElementById('q'), seg = document.getElementById('seg'), fold = document.getElementById('fold');

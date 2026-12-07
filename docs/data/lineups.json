@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "checked_utc": "2026-12-07T00:30:42Z",
+ "checked_utc": "2026-12-07T01:36:12Z",
  "teams": {
   "CLE": {
    "status": "Confirmed",
@@ -29,7 +29,7 @@
    ]
   },
   "DEN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

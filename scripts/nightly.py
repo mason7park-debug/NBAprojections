@@ -266,6 +266,26 @@ def ladder_streak(games, s):
     return best
 
 
+def long_streak(games, s, season_avg, top):
+    """A longer streak at a lower ladder line than the highest one (top = (line, length)), still at least
+    STREAK_REL of his season average: (line, streak length), or None. Longest first, then the higher line.
+    On this season's box scores (313 cases with both), the longer, lower line was cleared next game 90% of
+    the time against 73% for the highest line; each matched his season rate at that line (92% and 74%)."""
+    if not top:
+        return None
+    vals, best = [g[s] for g in games], None
+    for x in STREAK_LADDER[s]:
+        if x >= top[0] or x < STREAK_REL * season_avg:
+            continue
+        k = 0
+        for v in reversed(vals):
+            if v < x:
+                break
+            k += 1
+        if k > top[1] and (best is None or k > best[1] or (k == best[1] and x > best[0])):
+            best = (x, k)
+    return best
+
 def streak_spot(stat, pos, matchup_f, dvp_f, blow_tag, opp_missing, opp_tired):
     """Is tonight's opponent likely to pull this stat down? Returns good flag, reasons against, pluses."""
     against, plus = [], []
@@ -1106,10 +1126,17 @@ def run_project(date, data, docs, now=None, lock=True):
                         st["loss_floor"] = min(int(pct(lv, 0.20)), res["floor"]) if len(lv) >= 100 else None
                     else:
                         st["loss_floor"] = None
-                    sk = ladder_streak(players[e["id"]]["games"], s)
+                    pg_ = players[e["id"]]["games"]
+                    sk = ladder_streak(pg_, s)
+                    srate = lambda x: round(sum(1 for g_ in pg_ if g_[s] >= x) / len(pg_), 3) if pg_ else None
                     st["streak"] = ({"line": sk[0], "games": sk[1],
                                      "model": round(sum(1 for v in vals if v >= sk[0]) / len(vals), 3),
-                                     "last5": [g[s] for g in players[e["id"]]["games"][-5:]]} if sk else None)
+                                     "season_rate": srate(sk[0]),
+                                     "last5": [g[s] for g in pg_[-5:]]} if sk else None)
+                    lk = long_streak(pg_, s, e["season"][s], sk)
+                    if lk:
+                        st["streak"]["long"] = {"line": lk[0], "games": lk[1], "season_rate": srate(lk[0]),
+                                                "model": round(sum(1 for v in vals if v >= lk[0]) / len(vals), 3)}
                     st["chaos"] = chaos.get((e["id"], s))
                     if st["streak"]:
                         st["streak"]["spot"] = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(pb),

@@ -321,6 +321,8 @@
         var plus = x.spot && x.spot.plus && x.spot.plus.length ? x.spot.plus.map(esc).join(' · ') : 'no drag from the matchup';
         return '<a class="tg mlink" href="#g-' + x.gid + '"><div class="g">' + esc(x.name) + ' <span class="date">' + esc(x.team) + '</span> <span class="ceilv">' + x.line + '+</span></div>' +
           '<div class="m"><span class="up">' + x.games + ' straight</span> · last 5: ' + x.last5.join(', ') + ' · model ' + pc(x.model) + (x.prop != null ? ' · prop ' + x.prop : '') + '</div>' +
+          (x.season_rate != null ? '<div class="p">cleared ' + x.line + '+ in ' + pc(x.season_rate) + ' of his games this season</div>' : '') +
+          (x.long ? '<div class="p">safer line: <b>' + x.long.line + '+</b> in <span class="up">' + x.long.games + ' straight</span> · cleared ' + pc(x.long.season_rate) + ' of his games · model ' + pc(x.long.model) + '</div>' : '') +
           '<div class="p">Spot: ' + plus + '</div></a>';
       }).join('') : '<div class="tg"><div class="p">No streak in this stat has a clean spot tonight.</div></div>') + '</div></div>';
     }).join('');
@@ -351,11 +353,12 @@
       var l = S[s] || [];
       return '<div class="card"><h3>' + names[s] + '</h3><div class="body">' + (l.length ? l.map(function (x) {
         return '<a class="tg mlink" href="#g-' + x.gid + '"><div class="g">' + esc(x.name) + ' <span class="date">' + esc(x.team) + '</span> <span class="ceilv">' + x.line + '+</span></div>' +
-          '<div class="m"><span class="up">' + x.games + ' straight</span> · last 5: ' + x.last5.join(', ') + ' · season ' + x.season + '</div>' +
+          '<div class="m"><span class="up">' + x.games + ' straight</span> · last 5: ' + x.last5.join(', ') + ' · season ' + x.season + (x.season_rate != null ? ' · cleared ' + x.line + '+ in ' + pc(x.season_rate) + ' of his games this season' : '') + '</div>' +
+          (x.long ? '<div class="p">safer line: <b>' + x.long.line + '+</b> in <span class="up">' + x.long.games + ' straight</span> · cleared ' + pc(x.long.season_rate) + ' of his games · model ' + pc(x.long.model) + '</div>' : '') +
           '<div class="p">tonight: expected ' + x.expected + ' · model gives ' + x.line + '+ a ' + pc(x.model) + ' chance' + (x.prop != null ? ' · prop line ' + x.prop : '') + '</div>' +
           (x.spot ? '<div class="p">' + (x.spot.good ? '<span class="up">good spot</span>' : '<span class="down">tough spot: ' + x.spot.against.map(esc).join(', ') + '</span>') + '</div>' : '') + '</a>';
       }).join('') : '<div class="tg"><div class="p">No one on tonight\'s slate has a streak of 5+ games at a line worth listing.</div></div>') + '</div></div>';
-    }).join('') + '</div><p class="lead" style="margin-top:12px">The big number is the highest ladder line he has reached in every one of his last 5 or more games (points 10, 15, 20, 25 and up; rebounds 4, 6, 8, 10; assists 3, 4, 6, 8; threes 1, 2, 3), listed when that line is at least half his season average. Longest streaks first. On this season\'s box scores, a streak meant more than his season numbers alone: among players who had cleared a line 70 to 85% of the time before their last 5 games, those on a streak cleared it next time 83% of the time against 66% for those who were not, and streaks of 10 or more games were cleared 89% of the time. Compare it with the model\'s chance: the model already counts recent games, so when both are high the case is stronger.</p></section>';
+    }).join('') + '</div><p class="lead" style="margin-top:12px">The big number is the highest ladder line he has reached in every one of his last 5 or more games (points 10, 15, 20, 25 and up; rebounds 4, 6, 8, 10; assists 3, 4, 6, 8; threes 1, 2, 3), listed when that line is at least half his season average. Longest streaks first. When he also has a longer streak at a lower line, it shows as the safer line: on this season\'s box scores the longer, lower line was cleared next game 90% of the time against 73% for the highest line, about the same as each player\'s season rate at those lines (92% and 74%), so it is a safer leg rather than extra information, and it pays less. On this season\'s box scores, a streak meant more than his season numbers alone: among players who had cleared a line 70 to 85% of the time before their last 5 games, those on a streak cleared it next time 83% of the time against 66% for those who were not, and streaks of 10 or more games were cleared 89% of the time. Compare it with the model\'s chance: the model already counts recent games, so when both are high the case is stronger.</p></section>';
   }
 
   // Players who could go off: the highest ceilings tonight. A ceiling is the number reached in the best

@@ -487,12 +487,20 @@
         : '<p class="empty">No prop passes every check tonight.</p>') + '</section>';
   }
 
+  // the model's own number against the line, e.g. +14%; colored when 10% or more apart
+  function vsl(x) {
+    if (x.vs_line == null) return '<td class="dim">-</td>';
+    var v = x.vs_line, t = (v > 0 ? '+' : '') + Math.round(v * 100) + '%';
+    var own = x.model_expected != null && x.model_expected !== x.expected ? ' title="model on its own: ' + x.model_expected + '"' : '';
+    return '<td class="' + (Math.abs(v) < 0.10 ? 'dim' : (v > 0 ? 'up' : 'down')) + '"' + own + '>' + t + '</td>';
+  }
+
   function safest(D) {
     if (!D.safest.length) return '';
     var anyLine = D.safest.some(function (r) { return r.line != null; });
-    return '<section id="floors"><div class="eyebrow">' + (anyLine ? 'Safest lines' : 'Steadiest floors') + '</div><div class="ceilwrap"><table class="ceil"><thead><tr><th class="lft">Player</th><th>Stat</th><th>Expected</th><th>Line</th><th>Over chance</th><th>Floor</th><th>Blowout floor</th></tr></thead><tbody>' +
+    return '<section id="floors"><div class="eyebrow">' + (anyLine ? 'Safest lines' : 'Steadiest floors') + '</div><div class="ceilwrap"><table class="ceil"><thead><tr><th class="lft">Player</th><th>Stat</th><th>Expected</th><th>Line</th><th>Model vs line</th><th>Floor</th><th>Blowout floor</th></tr></thead><tbody>' +
       D.safest.map(function (r) {
-        return '<tr><td class="g lft">' + esc(r.name) + ' <span class="date">' + esc(r.team) + '</span></td><td>' + r.stat + '</td><td>' + r.expected + '</td><td>' + dash(r.line) + '</td><td>' + pc(r.p_over) + '</td><td>' + r.floor + '</td><td>' + dash(bfl(r)) + '</td></tr>';
+        return '<tr><td class="g lft">' + esc(r.name) + ' <span class="date">' + esc(r.team) + '</span></td><td>' + r.stat + '</td><td>' + r.expected + '</td><td>' + dash(r.line) + '</td>' + vsl(r) + '<td>' + r.floor + '</td><td>' + dash(bfl(r)) + '</td></tr>';
       }).join('') + '</tbody></table></div>' + (anyLine ? '' : '<p class="lead" style="margin-top:12px">No prop lines were loaded tonight, so these are the stars whose floor sits closest to their expected value.</p>') + '</section>';
   }
 
@@ -501,13 +509,13 @@
     if (all) {
       var per = anyLine ? 4 : 2;
       head = '<tr><th class="lft">Pos</th><th class="lft">Player</th><th>Min</th>' + STATS.map(function (s) { return '<th class="grp" colspan="' + per + '">' + s + '</th>'; }).join('') + '</tr>' +
-        '<tr><th></th><th></th><th></th>' + STATS.map(function (s) { return '<th class="grp">Exp</th><th' + (s === '3PM' ? ' title="Chance of at least one three">1+' : '>Floor') + '</th>' + (anyLine ? '<th>Line</th><th>Over</th>' : ''); }).join('') + '</tr>';
+        '<tr><th></th><th></th><th></th>' + STATS.map(function (s) { return '<th class="grp">Exp</th><th' + (s === '3PM' ? ' title="Chance of at least one three">1+' : '>Floor') + '</th>' + (anyLine ? '<th>Line</th><th title="The model\'s own number against the line">vs line</th>' : ''); }).join('') + '</tr>';
       cols = 3 + per * 4;
     } else if (mode === '3PM') {
-      head = '<tr><th class="lft">Pos</th><th class="lft">Player</th><th>Min</th><th>Season</th><th>Expected</th><th>1 or more</th><th>2 or more</th><th>3 or more</th><th>Normal game</th><th>Blowout game</th>' + (anyLine ? '<th>Line</th><th>Over chance</th>' : '') + '</tr>';
+      head = '<tr><th class="lft">Pos</th><th class="lft">Player</th><th>Min</th><th>Season</th><th>Expected</th><th>1 or more</th><th>2 or more</th><th>3 or more</th><th>Normal game</th><th>Blowout game</th>' + (anyLine ? '<th>Line</th><th>Model vs line</th>' : '') + '</tr>';
       cols = 10 + (anyLine ? 2 : 0);
     } else {
-      head = '<tr><th class="lft">Pos</th><th class="lft">Player</th><th>Min</th><th>Season</th><th>Expected</th><th>Floor</th><th>Blowout floor</th><th>Ceiling</th><th>Normal game</th><th>Blowout game</th><th>Matchup</th>' + (anyLine ? '<th>Line</th><th>Over chance</th>' : '') + '</tr>';
+      head = '<tr><th class="lft">Pos</th><th class="lft">Player</th><th>Min</th><th>Season</th><th>Expected</th><th>Floor</th><th>Blowout floor</th><th>Ceiling</th><th>Normal game</th><th>Blowout game</th><th>Matchup</th>' + (anyLine ? '<th>Line</th><th>Model vs line</th>' : '') + '</tr>';
       cols = 11 + (anyLine ? 2 : 0);
     }
     g.teams.forEach(function (t) {
@@ -522,19 +530,19 @@
         if (all) {
           body += '<tr class="prow' + (p.star ? ' hasub' : '') + '"' + key + '>' + nm + STATS.map(function (s) {
             var x = p.stats[s];
-            return '<td class="ex gl">' + mark(spot(t, p.pos, s)) + x.expected + (x.check ? '<span class="chk">check</span>' : '') + '</td><td class="fl">' + (s === '3PM' ? (x.at_least ? pc(x.at_least['1']) : '-') : x.floor) + '</td>' + (anyLine ? '<td class="dim">' + dash(x.line) + '</td><td>' + pc(x.p_over) + '</td>' : '');
+            return '<td class="ex gl">' + mark(spot(t, p.pos, s)) + x.expected + (x.check ? '<span class="chk">check</span>' : '') + '</td><td class="fl">' + (s === '3PM' ? (x.at_least ? pc(x.at_least['1']) : '-') : x.floor) + '</td>' + (anyLine ? '<td class="dim">' + dash(x.line) + '</td>' + vsl(x) : '');
           }).join('') + '</tr>';
           if (p.star) body += '<tr class="prow"' + key + '><td class="sub"></td><td class="sub" colspan="2">normal / blowout / blowout floor</td>' +
             STATS.map(function (s) { var x = p.stats[s]; return '<td class="sub gl" colspan="' + per + '" style="text-align:right">' + x.normal + ' / ' + x.blowout + ' / ' + dash(bfl(x)) + '</td>'; }).join('') + '</tr>';
         } else if (mode === '3PM') {
           var y = p.stats['3PM'], al = y.at_least || {};
           body += '<tr class="prow"' + key + '>' + nm + '<td class="dim">' + p.season['3PM'] + '</td><td class="ex">' + y.expected + '</td>' + ['1', '2', '3'].map(function (k) { return '<td class="fl">' + (al[k] == null ? '-' : pc(al[k])) + '</td>'; }).join('') +
-            '<td class="dim">' + y.normal + '</td><td class="dim">' + y.blowout + '</td>' + (anyLine ? '<td class="dim">' + dash(y.line) + '</td><td>' + pc(y.p_over) + '</td>' : '') + '</tr>';
+            '<td class="dim">' + y.normal + '</td><td class="dim">' + y.blowout + '</td>' + (anyLine ? '<td class="dim">' + dash(y.line) + '</td>' + vsl(y) : '') + '</tr>';
         } else {
           var x = p.stats[mode], m = x.matchup == null ? null : x.matchup * (x.bump || 1);
           body += '<tr class="prow"' + key + '>' + nm + '<td class="dim">' + p.season[mode] + '</td><td class="ex">' + mark(spot(t, p.pos, mode)) + x.expected + (x.check ? '<span class="chk">check</span>' : '') + '</td><td class="fl">' + x.floor + '</td><td class="fl">' + dash(bfl(x)) +
             '</td><td class="cl">' + dash(x.ceiling) + '</td><td class="dim">' + x.normal + '</td><td class="dim">' + x.blowout + '</td><td class="' + (m == null || Math.abs(m - 1) < 0.03 ? 'dim' : (m > 1 ? 'up' : 'down')) + '">' + (m == null ? '-' : rel(m)) + '</td>' +
-            (anyLine ? '<td class="dim">' + dash(x.line) + '</td><td>' + pc(x.p_over) + '</td>' : '') + '</tr>';
+            (anyLine ? '<td class="dim">' + dash(x.line) + '</td>' + vsl(x) : '') + '</tr>';
         }
       });
     });
@@ -571,7 +579,7 @@
       '<p><b>Missing teammates.</b> When a 15-point scorer is out, each teammate\'s points rate is adjusted by how he has actually scored in games without that player, compared with his season rate, so a long absence is not counted twice. With few such games the number stays close to a small default lift. Assists use the default lift only. On 98 replayed cases this was about even with the old flat 5% rule, so it is not yet proven better.</p>' +
       '<p><b>Parlays.</b> A preview until 5pm ET (or 30 minutes before the first tip if earlier), then locked by the first run after that. After the lock a pick changes only if a player is ruled out, and both versions are kept and graded. Each later run logs the Kalshi price of every locked pick until its first game tips.</p>' +
       '<p><b>Runs.</b> About 11:30am, 2:30pm, 5:37pm and 6:27pm ET. A game that has tipped keeps the numbers from the last run before tip' + (m.locked_games ? ' (' + m.locked_games + ' locked now)' : '') + '.</p>' +
-      '<p><b>Lines.</b> ' + (m.lines_found ? m.lines_found + ' prop lines loaded from ESPN\'s public odds feed (one sportsbook), matched by player id. Only pregame lines are saved. Since 2026-11-19, where a line exists the projection is one quarter the model and three quarters the line, because on the replay the line was the better projection (points off by 5.05 against 5.28 for the model). Over chance starts from the share of 10,000 simulated games that finished above the line, shrunk to a quarter of its lean, because the raw simulation spread far wider than what happened: players went over about half the time whatever it said. So over chances near 50% are the honest answer, and "check" marks a projection 20% or more away from its line, which is either a real gap or something the line knows that the model does not.' : 'No prop lines loaded for this slate, so Line and Over chance are hidden.') + '</p>' +
+      '<p><b>Lines.</b> ' + (m.lines_found ? m.lines_found + ' prop lines loaded from ESPN\'s public odds feed (one sportsbook), matched by player id. Only pregame lines are saved. Rebounds, assists and threes are the model\'s own numbers: replayed on 23 live nights, the model alone was as close as the line and picked the right side of it 52 to 54% of the time. Points are one quarter the model and three quarters the line, because the line was clearly closer on points (off by 4.94 against 5.12). Model vs line is the model\'s own number against the line, before any blend, colored when 10% or more apart. It replaces the over chance, which did worse than calling every prop 50/50. "check" marks a projection 20% or more away from its line, which is either a real gap or something the line knows that the model does not.' : 'No prop lines loaded for this slate, so Line and Over chance are hidden.') + '</p>' +
       '<p><b>Positions.</b> ESPN lists many centers as forwards. When a team starts no listed center, the starting forward who rebounds and blocks the most is treated as the center' + (m.centers_fixed && m.centers_fixed.length ? '. Currently: ' + m.centers_fixed.map(esc).join(', ') : '') + '.</p>' +
       '<p><b>Limits.</b> Starters are taken from each team\'s last five games until the team\'s lineup is confirmed. From about 90 minutes before tip the lineups are checked every few minutes; when a confirmed five differs from the projected one, the projections are rerun with it. Positions are ESPN\'s three groups. A late scratch after the run is not reflected.</p>' +
       '<p><b>Record.</b> Nights from Oct 30 to Nov 10, 2026 were replayed after the fact, each using only data from before that night. Later nights are graded live.</p>' +

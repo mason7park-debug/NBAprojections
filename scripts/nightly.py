@@ -52,6 +52,11 @@ FLOOR_Q_BENCH_PTS = float(os.environ.get("NBA_FLOOR_Q_BENCH", 0.12))
 # projection (points miss 5.05 vs 5.28), and players went over about half the time wherever the line
 # sat against their recent games. 1.0 = off.
 LINE_W = float(os.environ.get("NBA_LINE_W", 0.25))
+# Rebounds, assists and threes use the model alone (2026-12-07). Replayed on the 23 live nights with no
+# line mixed in, the model matched the line on the same players (average miss: rebounds 2.04 vs 2.04,
+# assists 1.67 vs 1.67, threes 1.17 vs 1.18) and picked the right side of the line 52.3%, 54.4% and
+# 54.4% of the time. Points kept the blend: the model alone missed by 5.12 against the line's 4.94.
+LINE_W_OTHER = float(os.environ.get("NBA_LINE_W_OTHER", 1.0))
 # Over chance: the simulation's chance of going over spread far wider than what happened (it said 27%
 # where 47% went over, 64% where 56% did) and leaned under. Shrunk to a quarter of its lean, centered
 # where the results were. "off" shows the raw simulation.
@@ -1076,8 +1081,10 @@ def run_project(date, data, docs, now=None, lock=True):
                 for s in STATS:
                     st = e["stats"][s]
                     vals = sims[e["id"]][s]
-                    if LINE_W < 1.0 and st["line"] is not None and st["expected"] > 0:
-                        target = LINE_W * st["expected"] + (1 - LINE_W) * st["line"]
+                    lw = LINE_W if s == "PTS" else LINE_W_OTHER
+                    st["model_expected"] = st["expected"]
+                    if lw < 1.0 and st["line"] is not None and st["expected"] > 0:
+                        target = lw * st["expected"] + (1 - lw) * st["line"]
                         k = max(0.6, min(1.6, target / st["expected"]))
                         vals = [int(v * k + 0.5) for v in vals]
                         sims[e["id"]][s] = vals
@@ -1141,6 +1148,10 @@ def run_project(date, data, docs, now=None, lock=True):
                     st.update(floor=res["floor"], blowout_floor=res["blowout_floor"],
                               p_over=res["p_over"], sim_mean=res["sim_mean"])
                     st["gap"] = (res["floor"] - st["line"]) if st["line"] is not None else None
+                    # the model's own number against the line, before any blend: shown in place of the over chance,
+                    # which did worse than a flat 50% on the live nights (Brier 0.255 vs 0.250)
+                    st["vs_line"] = (round((st["model_expected"] - st["line"]) / st["line"], 3)
+                                     if st["line"] else None)
                     # 20% away from the line, and at least 1.5 in absolute terms so small numbers do not all flag
                     st["check"] = bool(st["line"] and abs(st["expected"] - st["line"]) / st["line"] >= 0.20
                                        and abs(st["expected"] - st["line"]) >= 1.5)
@@ -1194,10 +1205,13 @@ def run_project(date, data, docs, now=None, lock=True):
 
     # safest lines / floors
     flat = [(e, s, e["stats"][s]) for g in games_out for tb in g["teams"] for e in tb["players"] for s in STATS]
-    with_line = sorted([x for x in flat if x[2]["p_over"] is not None], key=lambda x: -x[2]["p_over"])
+    # safest lines: the floor closest to (or above) the line, then the model's own lead over it
+    with_line = sorted([x for x in flat if x[2]["line"] and x[2]["line"] >= TRUSTED_MIN_LINE[x[1]]],
+                       key=lambda x: (-(x[2]["floor"] / x[2]["line"]), -(x[2]["vs_line"] or 0)))
     no_line = sorted([x for x in flat if x[2]["line"] is None and x[0]["star"] and x[2]["expected"] >= 3],
                      key=lambda x: -(x[2]["floor"] / x[2]["expected"]))
     safest = [{"name": e["name"], "team": e["team"], "stat": s, "line": st["line"], "p_over": st["p_over"],
+               "vs_line": st["vs_line"], "model_expected": st["model_expected"],
                "floor": st["floor"], "blowout_floor": st["blowout_floor"], "loss_floor": st.get("loss_floor"),
                "expected": st["expected"]}
               for e, s, st in (with_line + no_line)[:10]]

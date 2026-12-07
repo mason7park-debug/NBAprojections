@@ -290,13 +290,13 @@ game_id,player_id,player,stat,line,source
 401937101,5241364,Bennett Stirtz,3PM,1.5,DraftKings
 401937101,5241364,Bennett Stirtz,AST,1.5,DraftKings
 401937101,5241364,Bennett Stirtz,PTS,8.5,DraftKings
-401937102,3064290,Aaron Gordon,3PM,1.5,DraftKings
+401937102,3064290,Aaron Gordon,3PM,0.5,DraftKings
 401937102,3064290,Aaron Gordon,AST,1.5,DraftKings
 401937102,3064290,Aaron Gordon,PTS,12.5,DraftKings
 401937102,3064290,Aaron Gordon,REB,4.5,DraftKings
 401937102,3112335,Nikola Jokic,3PM,1.5,DraftKings
 401937102,3112335,Nikola Jokic,AST,9.5,DraftKings
-401937102,3112335,Nikola Jokic,PTS,23.5,DraftKings
+401937102,3112335,Nikola Jokic,PTS,24.5,DraftKings
 401937102,3112335,Nikola Jokic,REB,11.5,DraftKings
 401937102,3138196,Cameron Johnson,3PM,2.5,DraftKings
 401937102,3138196,Cameron Johnson,AST,2.5,DraftKings
@@ -304,7 +304,7 @@ game_id,player_id,player,stat,line,source
 401937102,3138196,Cameron Johnson,REB,3.5,DraftKings
 401937102,3155942,Domantas Sabonis,AST,5.5,DraftKings
 401937102,3155942,Domantas Sabonis,PTS,13.5,DraftKings
-401937102,3155942,Domantas Sabonis,REB,11.5,DraftKings
+401937102,3155942,Domantas Sabonis,REB,10.5,DraftKings
 401937102,3936299,Jamal Murray,3PM,2.5,DraftKings
 401937102,3936299,Jamal Murray,AST,5.5,DraftKings
 401937102,3936299,Jamal Murray,PTS,24.5,DraftKings
@@ -312,7 +312,7 @@ game_id,player_id,player,stat,line,source
 401937102,3978,DeMar DeRozan,PTS,8.5,DraftKings
 401937102,4065732,De'Andre Hunter,3PM,1.5,DraftKings
 401937102,4065732,De'Andre Hunter,PTS,14.5,DraftKings
-401937102,4065732,De'Andre Hunter,REB,4.5,DraftKings
+401937102,4065732,De'Andre Hunter,REB,3.5,DraftKings
 401937102,4431767,Christian Braun,3PM,1.5,DraftKings
 401937102,4431767,Christian Braun,AST,2.5,DraftKings
 401937102,4431767,Christian Braun,PTS,11.5,DraftKings
@@ -320,8 +320,6 @@ game_id,player_id,player,stat,line,source
 401937102,4432181,,PTS,7.5,DraftKings
 401937102,4594327,Keegan Murray,PTS,12.5,DraftKings
 401937102,4594327,Keegan Murray,REB,4.5,DraftKings
-401937102,5106058,Emanuel Sharp,3PM,1.5,DraftKings
-401937102,5106058,Emanuel Sharp,PTS,7.5,DraftKings
 401937102,5142620,Darius Acuff Jr.,3PM,2.5,DraftKings
 401937102,5142620,Darius Acuff Jr.,AST,7.5,DraftKings
 401937102,5142620,Darius Acuff Jr.,PTS,24.5,DraftKings

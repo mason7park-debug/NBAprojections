@@ -321,6 +321,8 @@
         var plus = x.spot && x.spot.plus && x.spot.plus.length ? x.spot.plus.map(esc).join(' · ') : 'no drag from the matchup';
         return '<a class="tg mlink" href="#g-' + x.gid + '"><div class="g">' + esc(x.name) + ' <span class="date">' + esc(x.team) + '</span> <span class="ceilv">' + x.line + '+</span></div>' +
           '<div class="m"><span class="up">' + x.games + ' straight</span> · last 5: ' + x.last5.join(', ') + ' · model ' + pc(x.model) + (x.prop != null ? ' · prop ' + x.prop : '') + '</div>' +
+          (x.season_rate != null ? '<div class="p">cleared ' + x.line + '+ in ' + pc(x.season_rate) + ' of his games this season</div>' : '') +
+          (x.long ? '<div class="p">safer line: <b>' + x.long.line + '+</b> in <span class="up">' + x.long.games + ' straight</span> · cleared ' + pc(x.long.season_rate) + ' of his games · model ' + pc(x.long.model) + '</div>' : '') +
           '<div class="p">Spot: ' + plus + '</div></a>';
       }).join('') : '<div class="tg"><div class="p">No streak in this stat has a clean spot tonight.</div></div>') + '</div></div>';
     }).join('');
@@ -351,7 +353,7 @@
       var l = S[s] || [];
       return '<div class="card"><h3>' + names[s] + '</h3><div class="body">' + (l.length ? l.map(function (x) {
         return '<a class="tg mlink" href="#g-' + x.gid + '"><div class="g">' + esc(x.name) + ' <span class="date">' + esc(x.team) + '</span> <span class="ceilv">' + x.line + '+</span></div>' +
-          '<div class="m"><span class="up">' + x.games + ' straight</span> · last 5: ' + x.last5.join(', ') + ' · season ' + x.season + (x.season_rate != null ? ' · cleared ' + pc(x.season_rate) + ' of his games' : '') + '</div>' +
+          '<div class="m"><span class="up">' + x.games + ' straight</span> · last 5: ' + x.last5.join(', ') + ' · season ' + x.season + (x.season_rate != null ? ' · cleared ' + x.line + '+ in ' + pc(x.season_rate) + ' of his games this season' : '') + '</div>' +
           (x.long ? '<div class="p">safer line: <b>' + x.long.line + '+</b> in <span class="up">' + x.long.games + ' straight</span> · cleared ' + pc(x.long.season_rate) + ' of his games · model ' + pc(x.long.model) + '</div>' : '') +
           '<div class="p">tonight: expected ' + x.expected + ' · model gives ' + x.line + '+ a ' + pc(x.model) + ' chance' + (x.prop != null ? ' · prop line ' + x.prop : '') + '</div>' +
           (x.spot ? '<div class="p">' + (x.spot.good ? '<span class="up">good spot</span>' : '<span class="down">tough spot: ' + x.spot.against.map(esc).join(', ') + '</span>') + '</div>' : '') + '</a>';

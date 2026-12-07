@@ -5,7 +5,7 @@ game_id,player_id,player,stat,line,source
 401937103,3032977,Giannis Antetokounmpo,REB,12.5,Draft Kings
 401937103,3133603,Kelly Oubre Jr.,3PM,1.5,Draft Kings
 401937103,3133603,Kelly Oubre Jr.,PTS,12.5,Draft Kings
-401937103,3133603,Kelly Oubre Jr.,REB,4.5,Draft Kings
+401937103,3133603,Kelly Oubre Jr.,REB,3.5,Draft Kings
 401937103,3149673,Pascal Siakam,3PM,1.5,Draft Kings
 401937103,3149673,Pascal Siakam,AST,3.5,Draft Kings
 401937103,3149673,Pascal Siakam,PTS,23.5,Draft Kings
@@ -24,7 +24,7 @@ game_id,player_id,player,stat,line,source
 401937103,4278355,Obi Toppin,PTS,9.5,Draft Kings
 401937103,4278355,Obi Toppin,REB,3.5,Draft Kings
 401937103,4395712,Andrew Nembhard,3PM,1.5,Draft Kings
-401937103,4395712,Andrew Nembhard,AST,6.5,Draft Kings
+401937103,4395712,Andrew Nembhard,AST,5.5,Draft Kings
 401937103,4395712,Andrew Nembhard,PTS,14.5,Draft Kings
 401937103,4395712,Andrew Nembhard,REB,2.5,Draft Kings
 401937103,4396909,Aaron Nesmith,3PM,1.5,Draft Kings
@@ -39,6 +39,7 @@ game_id,player_id,player,stat,line,source
 401937103,4601025,Pelle Larsson,PTS,9.5,Draft Kings
 401937103,4601025,Pelle Larsson,REB,2.5,Draft Kings
 401937103,6475,Klay Thompson,3PM,3.5,Draft Kings
+401937103,6475,Klay Thompson,AST,2.5,Draft Kings
 401937103,6475,Klay Thompson,PTS,15.5,Draft Kings
 401937103,6475,Klay Thompson,REB,2.5,Draft Kings
 401937104,3134908,Jakob Poeltl,AST,1.5,Draft Kings

@@ -4,14 +4,12 @@ game_id,player_id,player,stat,line,source
 401937103,3032977,Giannis Antetokounmpo,PTS,28.5,DraftKings
 401937103,3032977,Giannis Antetokounmpo,REB,12.5,DraftKings
 401937103,3133603,Kelly Oubre Jr.,3PM,1.5,DraftKings
-401937103,3133603,Kelly Oubre Jr.,AST,1.5,DraftKings
 401937103,3133603,Kelly Oubre Jr.,PTS,11.5,DraftKings
 401937103,3133603,Kelly Oubre Jr.,REB,3.5,DraftKings
 401937103,3149673,Pascal Siakam,3PM,1.5,DraftKings
 401937103,3149673,Pascal Siakam,AST,3.5,DraftKings
-401937103,3149673,Pascal Siakam,PTS,22.5,DraftKings
+401937103,3149673,Pascal Siakam,PTS,23.5,DraftKings
 401937103,3149673,Pascal Siakam,REB,6.5,DraftKings
-401937103,4017837,Ivica Zubac,AST,1.5,DraftKings
 401937103,4017837,Ivica Zubac,PTS,12.5,DraftKings
 401937103,4017837,Ivica Zubac,REB,10.5,DraftKings
 401937103,4066261,Bam Adebayo,3PM,1.5,DraftKings
@@ -30,7 +28,6 @@ game_id,player_id,player,stat,line,source
 401937103,4395712,Andrew Nembhard,PTS,15.5,DraftKings
 401937103,4395712,Andrew Nembhard,REB,2.5,DraftKings
 401937103,4396909,Aaron Nesmith,3PM,1.5,DraftKings
-401937103,4396909,Aaron Nesmith,AST,1.5,DraftKings
 401937103,4396909,Aaron Nesmith,PTS,13.5,DraftKings
 401937103,4396909,Aaron Nesmith,REB,4.5,DraftKings
 401937103,4396993,,3PM,1.5,DraftKings
@@ -42,7 +39,6 @@ game_id,player_id,player,stat,line,source
 401937103,4601025,Pelle Larsson,PTS,9.5,DraftKings
 401937103,4601025,Pelle Larsson,REB,2.5,DraftKings
 401937103,6475,Klay Thompson,3PM,3.5,DraftKings
-401937103,6475,Klay Thompson,AST,2.5,DraftKings
 401937103,6475,Klay Thompson,PTS,15.5,DraftKings
 401937103,6475,Klay Thompson,REB,2.5,DraftKings
 401937104,3134908,Jakob Poeltl,AST,1.5,DraftKings
@@ -54,7 +50,7 @@ game_id,player_id,player,stat,line,source
 401937104,3135045,Grayson Allen,REB,2.5,DraftKings
 401937104,4395625,RJ Barrett,3PM,1.5,DraftKings
 401937104,4395625,RJ Barrett,AST,2.5,DraftKings
-401937104,4395625,RJ Barrett,PTS,16.5,DraftKings
+401937104,4395625,RJ Barrett,PTS,15.5,DraftKings
 401937104,4395625,RJ Barrett,REB,4.5,DraftKings
 401937104,4395651,Coby White,3PM,2.5,DraftKings
 401937104,4395651,Coby White,AST,3.5,DraftKings
@@ -77,10 +73,9 @@ game_id,player_id,player,stat,line,source
 401937104,4433287,Brandon Miller,3PM,2.5,DraftKings
 401937104,4433287,Brandon Miller,AST,2.5,DraftKings
 401937104,4433287,Brandon Miller,PTS,20.5,DraftKings
-401937104,4433287,Brandon Miller,REB,3.5,DraftKings
+401937104,4433287,Brandon Miller,REB,4.5,DraftKings
 401937104,4576060,Ryan Kalkbrenner,PTS,3.5,DraftKings
 401937104,4684272,Ja'Kobe Walter,3PM,2.5,DraftKings
-401937104,4684272,Ja'Kobe Walter,AST,1.5,DraftKings
 401937104,4684272,Ja'Kobe Walter,PTS,11.5,DraftKings
 401937104,4684272,Ja'Kobe Walter,REB,3.5,DraftKings
 401937104,5093267,Collin Murray-Boyles,PTS,9.5,DraftKings
@@ -136,8 +131,8 @@ game_id,player_id,player,stat,line,source
 401937105,5175643,Egor Demin,PTS,9.5,DraftKings
 401937105,5175643,Egor Demin,REB,2.5,DraftKings
 401937106,3975,,3PM,3.5,DraftKings
-401937106,3975,,AST,3.5,DraftKings
-401937106,3975,,PTS,21.5,DraftKings
+401937106,3975,,AST,4.5,DraftKings
+401937106,3975,,PTS,22.5,DraftKings
 401937106,3975,,REB,2.5,DraftKings
 401937106,4066436,De'Anthony Melton,3PM,1.5,DraftKings
 401937106,4066436,De'Anthony Melton,AST,2.5,DraftKings
@@ -147,7 +142,7 @@ game_id,player_id,player,stat,line,source
 401937106,4277813,Herbert Jones,PTS,5.5,DraftKings
 401937106,4277813,Herbert Jones,REB,2.5,DraftKings
 401937106,4395628,Zion Williamson,AST,3.5,DraftKings
-401937106,4395628,Zion Williamson,PTS,21.5,DraftKings
+401937106,4395628,Zion Williamson,PTS,20.5,DraftKings
 401937106,4395628,Zion Williamson,REB,5.5,DraftKings
 401937106,4397136,Saddiq Bey,3PM,1.5,DraftKings
 401937106,4397136,Saddiq Bey,AST,2.5,DraftKings
@@ -157,7 +152,7 @@ game_id,player_id,player,stat,line,source
 401937106,4397688,Trey Murphy III,AST,2.5,DraftKings
 401937106,4397688,Trey Murphy III,PTS,16.5,DraftKings
 401937106,4397688,Trey Murphy III,REB,4.5,DraftKings
-401937106,4397886,Charles Bassey,PTS,11.5,DraftKings
+401937106,4397886,Charles Bassey,PTS,10.5,DraftKings
 401937106,4397886,Charles Bassey,REB,8.5,DraftKings
 401937106,4437244,Jalen Green,3PM,1.5,DraftKings
 401937106,4437244,Jalen Green,AST,2.5,DraftKings

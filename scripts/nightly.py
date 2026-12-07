@@ -1316,6 +1316,11 @@ KALSHI_LEG_EDGE = float(os.environ.get("NBA_KALSHI_LEG_EDGE", 0.03))   # model c
 KALSHI_MIN_EV = float(os.environ.get("NBA_KALSHI_MIN_EV", 1.05))      # model chance x payout, per combo
 KALSHI_PAYOUT_SPAN = 1.35     # payout may run this far above the target (1.5x target: up to about 2x)
 KALSHI_FEE = 0.07             # taker fee: 0.07 x price x (1 - price) per contract
+# Kalshi combos switched off 2026-12-06: on 712 graded legs with a Kalshi price, Kalshi's ask beat the
+# model (Brier 0.151 vs 0.161), and the further the model sat above the ask the worse it did (15+ points
+# above: model 78%, ask 59%, hit 46%). The combos went 63-95 on the replay (model said 64%) and 16-19 live.
+# Fair combos are unchanged and still show their Kalshi price. "on" brings the Kalshi combos back.
+KALSHI_COMBOS = os.environ.get("NBA_KALSHI_COMBOS", "off") == "on"
 
 
 def load_kalshi(data, date):
@@ -1335,6 +1340,8 @@ def kalshi_payout(cost):
 
 def build_kalshi_parlays(legs):
     """Combos of legs priced below the model, with an estimated Kalshi payout at or above each target."""
+    if not KALSHI_COMBOS:
+        return {"k" + str(T): [] for T in KALSHI_TARGETS}
     from itertools import combinations
     pool = [l for l in legs if l.get("ask") and l["p"] - l["ask"] >= KALSHI_LEG_EDGE
             and not (PARLAY_SKIP_AGAINST and l["spot_against"])]
@@ -1653,7 +1660,7 @@ def update_parlays(date, data, games_out, legs, now=None, live=False, out_ids=()
     locked_utc = next((r.get("locked_utc") for r in rows if r.get("locked_utc")), None)
     for s_ in swaps:
         print(f"parlay swap: {s_['why']}: {s_['out']} -> {s_['in'] or 'no replacement found'}")
-    return {"targets": [str(t) for t in PARLAY_TARGETS], "kalshi_targets": ["k" + str(t) for t in KALSHI_TARGETS],
+    return {"targets": [str(t) for t in PARLAY_TARGETS], "kalshi_targets": ["k" + str(t) for t in KALSHI_TARGETS] if KALSHI_COMBOS else [],
             "combos": dict(show), "swapped_out": gone, "cal": list(PARLAY_CAL),
             "state": state if live else "replay", "lock_at_utc": lock_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "locked_utc": locked_utc}

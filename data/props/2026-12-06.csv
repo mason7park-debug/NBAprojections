@@ -302,7 +302,7 @@ game_id,player_id,player,stat,line,source
 401937102,3138196,Cameron Johnson,AST,2.5,DraftKings
 401937102,3138196,Cameron Johnson,PTS,13.5,DraftKings
 401937102,3138196,Cameron Johnson,REB,3.5,DraftKings
-401937102,3155942,Domantas Sabonis,AST,4.5,DraftKings
+401937102,3155942,Domantas Sabonis,AST,5.5,DraftKings
 401937102,3155942,Domantas Sabonis,PTS,13.5,DraftKings
 401937102,3155942,Domantas Sabonis,REB,11.5,DraftKings
 401937102,3936299,Jamal Murray,3PM,2.5,DraftKings
@@ -320,6 +320,8 @@ game_id,player_id,player,stat,line,source
 401937102,4432181,,PTS,7.5,DraftKings
 401937102,4594327,Keegan Murray,PTS,12.5,DraftKings
 401937102,4594327,Keegan Murray,REB,4.5,DraftKings
+401937102,5106058,Emanuel Sharp,3PM,1.5,DraftKings
+401937102,5106058,Emanuel Sharp,PTS,7.5,DraftKings
 401937102,5142620,Darius Acuff Jr.,3PM,2.5,DraftKings
 401937102,5142620,Darius Acuff Jr.,AST,7.5,DraftKings
 401937102,5142620,Darius Acuff Jr.,PTS,24.5,DraftKings

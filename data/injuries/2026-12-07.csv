@@ -4,7 +4,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937103,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401937103,MIA,4601025,Pelle Larsson,Day-To-Day,Ankle,espn,Larsson (ankle) is questionable for Monday's game against the Pacers.,,2026-12-06T20:52Z
 401937103,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Toe,espn,Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.,,2026-12-06T20:51Z
-401937104,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",,2026-12-06T21:14Z
+401937104,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
 401937104,TOR,4395625,RJ Barrett,Out,Hamstring,espn,"Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",,2026-12-06T21:14Z
 401937104,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",,2026-12-04T20:43Z
 401937104,CHA,4395651,Coby White,Day-To-Day,Back,espn,White (back) is listed as questionable for Monday's game in Toronto.,,2026-12-06T22:22Z
@@ -17,6 +17,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937106,NO,4683634,Bennedict Mathurin,Day-To-Day,Foot,espn,Mathurin (foot) is questionable to play in Monday's game against the Warriors.,,2026-12-06T21:29Z
 401937106,NO,4997538,Karlo Matkovic,Day-To-Day,Achilles,espn,Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.,,2026-12-06T21:27Z
 401937106,NO,4683742,Julian Reese,Day-To-Day,Knee,espn,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",,2026-11-25T16:11Z
+401937106,GS,3134903,Gary Payton II,Out,Knee,espn,Payton (knee) has been ruled out for Monday's game against the Pelicans.,,2026-12-07T14:59Z
 401937106,GS,3975,Stephen Curry,Out,Abdomen,espn,"Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",,2026-12-05T21:07Z
 401937106,GS,3102531,Kristaps Porzingis,Out,Illness,espn,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
 401937106,GS,4432171,Moses Moody,Out,Knee,espn,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",,2026-10-16T16:14Z

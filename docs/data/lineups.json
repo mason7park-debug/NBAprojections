@@ -1,17 +1,17 @@
 {
  "date": "2026-12-07",
- "checked_utc": "2026-12-08T00:30:39Z",
+ "checked_utc": "2026-12-08T02:37:01Z",
  "teams": {
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Michael Porter Jr.",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Michael Porter Jr.",
      "pos": "SF"
     },
     {
@@ -55,7 +55,7 @@
    ]
   },
   "CHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Isaac Okoro",
+     "name": "Matas Buzelis",
      "pos": "SF"
     },
     {
@@ -71,7 +71,7 @@
      "pos": "PG"
     },
     {
-     "name": "Matas Buzelis",
+     "name": "Isaac Okoro",
      "pos": "PF"
     },
     {
@@ -81,7 +81,7 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -97,11 +97,11 @@
      "pos": "PG"
     },
     {
-     "name": "Draymond Green",
+     "name": "Gui Santos",
      "pos": "PF"
     },
     {
-     "name": "Charles Bassey",
+     "name": "Draymond Green",
      "pos": "C"
     }
    ]
@@ -159,15 +159,15 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Herbert Jones",
      "pos": "SG"
     },
     {
-     "name": "Herbert Jones",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {

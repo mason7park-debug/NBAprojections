@@ -1,24 +1,24 @@
 team,player,pos,status,source,updated
-BKN,Michael Porter Jr.,SG,Expected,nba.com,2026-12-07T07:03:26
-BKN,Danny Wolf,SF,Expected,nba.com,2026-12-07T07:03:26
-BKN,Mikel Brown Jr.,PG,Expected,nba.com,2026-12-07T07:03:26
-BKN,Julius Randle,PF,Expected,nba.com,2026-12-07T07:03:26
-BKN,Day'Ron Sharpe,C,Expected,nba.com,2026-12-07T07:03:26
+BKN,Danny Wolf,SG,Confirmed,nba.com,2026-12-07T21:21:00
+BKN,Michael Porter Jr.,SF,Confirmed,nba.com,2026-12-07T21:21:00
+BKN,Mikel Brown Jr.,PG,Confirmed,nba.com,2026-12-07T21:21:00
+BKN,Julius Randle,PF,Confirmed,nba.com,2026-12-07T21:21:00
+BKN,Day'Ron Sharpe,C,Confirmed,nba.com,2026-12-07T21:21:00
 CHA,Brandon Miller,SG,Confirmed,nba.com,2026-12-07T19:02:00
 CHA,Grayson Allen,SF,Confirmed,nba.com,2026-12-07T19:02:00
 CHA,Coby White,PG,Confirmed,nba.com,2026-12-07T19:02:00
 CHA,Naz Reid,PF,Confirmed,nba.com,2026-12-07T19:02:00
 CHA,Moussa Diabaté,C,Confirmed,nba.com,2026-12-07T19:02:00
-CHI,Buddy Hield,SG,Expected,nba.com,2026-12-07T18:59:03
-CHI,Isaac Okoro,SF,Expected,nba.com,2026-12-07T18:59:03
-CHI,Tre Jones,PG,Expected,nba.com,2026-12-07T18:59:03
-CHI,Matas Buzelis,PF,Expected,nba.com,2026-12-07T18:59:03
-CHI,Jalen Smith,C,Expected,nba.com,2026-12-07T18:59:03
-GS,Brandin Podziemski,SG,Expected,nba.com,2026-12-07T07:03:27
-GS,Yaxel Lendeborg,SF,Expected,nba.com,2026-12-07T07:03:27
-GS,Stephen Curry,PG,Expected,nba.com,2026-12-07T07:03:27
-GS,Draymond Green,PF,Expected,nba.com,2026-12-07T07:03:27
-GS,Charles Bassey,C,Expected,nba.com,2026-12-07T07:03:27
+CHI,Buddy Hield,SG,Confirmed,nba.com,2026-12-07T21:21:00
+CHI,Matas Buzelis,SF,Confirmed,nba.com,2026-12-07T21:21:00
+CHI,Tre Jones,PG,Confirmed,nba.com,2026-12-07T21:21:00
+CHI,Isaac Okoro,PF,Confirmed,nba.com,2026-12-07T21:21:00
+CHI,Jalen Smith,C,Confirmed,nba.com,2026-12-07T21:21:00
+GS,Brandin Podziemski,SG,Confirmed,nba.com,2026-12-07T20:41:00
+GS,Yaxel Lendeborg,SF,Confirmed,nba.com,2026-12-07T20:41:00
+GS,Stephen Curry,PG,Confirmed,nba.com,2026-12-07T20:41:00
+GS,Gui Santos,PF,Confirmed,nba.com,2026-12-07T20:41:00
+GS,Draymond Green,C,Confirmed,nba.com,2026-12-07T20:41:00
 IND,Andrew Nembhard,SG,Confirmed,nba.com,2026-12-07T18:50:00
 IND,Aaron Nesmith,SF,Confirmed,nba.com,2026-12-07T18:50:00
 IND,Tyrese Haliburton,PG,Confirmed,nba.com,2026-12-07T18:50:00
@@ -29,11 +29,11 @@ MIA,Pelle Larsson,SF,Confirmed,nba.com,2026-12-07T18:50:00
 MIA,Davion Mitchell,PG,Confirmed,nba.com,2026-12-07T18:50:00
 MIA,Bobby Portis Jr.,PF,Confirmed,nba.com,2026-12-07T18:50:00
 MIA,Bam Adebayo,C,Confirmed,nba.com,2026-12-07T18:50:00
-NO,Trey Murphy III,SG,Expected,nba.com,2026-12-07T07:03:27
-NO,Herbert Jones,SF,Expected,nba.com,2026-12-07T07:03:27
-NO,Jeremiah Fears,PG,Expected,nba.com,2026-12-07T07:03:27
-NO,Zion Williamson,PF,Expected,nba.com,2026-12-07T07:03:27
-NO,Yves Missi,C,Expected,nba.com,2026-12-07T07:03:27
+NO,Herbert Jones,SG,Confirmed,nba.com,2026-12-07T20:41:00
+NO,Trey Murphy III,SF,Confirmed,nba.com,2026-12-07T20:41:00
+NO,Jeremiah Fears,PG,Confirmed,nba.com,2026-12-07T20:41:00
+NO,Zion Williamson,PF,Confirmed,nba.com,2026-12-07T20:41:00
+NO,Yves Missi,C,Confirmed,nba.com,2026-12-07T20:41:00
 TOR,Ja'Kobe Walter,SG,Confirmed,nba.com,2026-12-07T19:02:00
 TOR,Scottie Barnes,SF,Confirmed,nba.com,2026-12-07T19:02:00
 TOR,Immanuel Quickley,PG,Confirmed,nba.com,2026-12-07T19:02:00

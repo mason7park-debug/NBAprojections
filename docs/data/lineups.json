@@ -1,9 +1,9 @@
 {
  "date": "2026-12-08",
- "checked_utc": "2026-12-08T23:30:40Z",
+ "checked_utc": "2026-12-08T23:47:35Z",
  "teams": {
   "ATL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -29,7 +29,7 @@
    ]
   },
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -37,7 +37,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jayson Tatum",
+     "name": "Paul George",
      "pos": "SF"
     },
     {
@@ -45,7 +45,7 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Jayson Tatum",
      "pos": "PF"
     },
     {

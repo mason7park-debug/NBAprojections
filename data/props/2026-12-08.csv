@@ -8,7 +8,7 @@ game_id,player_id,player,stat,line,source
 401937079,4065648,Jayson Tatum,PTS,25.5,DraftKings
 401937079,4065648,Jayson Tatum,REB,7.5,DraftKings
 401937079,4065804,Sam Hauser,3PM,1.5,DraftKings
-401937079,4065804,Sam Hauser,PTS,5.5,DraftKings
+401937079,4065804,Sam Hauser,PTS,6.5,DraftKings
 401937079,4065804,Sam Hauser,REB,2.5,DraftKings
 401937079,4066354,Payton Pritchard,3PM,2.5,DraftKings
 401937079,4066354,Payton Pritchard,AST,4.5,DraftKings
@@ -64,10 +64,10 @@ game_id,player_id,player,stat,line,source
 401937080,4066259,De'Aaron Fox,REB,3.5,DraftKings
 401937080,4395630,Devin Vassell,3PM,1.5,DraftKings
 401937080,4395630,Devin Vassell,AST,2.5,DraftKings
-401937080,4395630,Devin Vassell,PTS,10.5,DraftKings
+401937080,4395630,Devin Vassell,PTS,11.5,DraftKings
 401937080,4395630,Devin Vassell,REB,3.5,DraftKings
 401937080,4395723,Keldon Johnson,3PM,0.5,DraftKings
-401937080,4395723,Keldon Johnson,PTS,7.5,DraftKings
+401937080,4395723,Keldon Johnson,PTS,6.5,DraftKings
 401937080,4395723,Keldon Johnson,REB,4.5,DraftKings
 401937080,4432810,Isaiah Stewart,3PM,0.5,DraftKings
 401937080,4432810,Isaiah Stewart,PTS,9.5,DraftKings
@@ -99,7 +99,7 @@ game_id,player_id,player,stat,line,source
 401937080,4903027,Cedric Coward,REB,7.5,DraftKings
 401937080,5037871,Dylan Harper,3PM,1.5,DraftKings
 401937080,5037871,Dylan Harper,AST,4.5,DraftKings
-401937080,5037871,Dylan Harper,PTS,19.5,DraftKings
+401937080,5037871,Dylan Harper,PTS,18.5,DraftKings
 401937080,5037871,Dylan Harper,REB,4.5,DraftKings
 401937080,5104157,Victor Wembanyama,3PM,2.5,DraftKings
 401937080,5104157,Victor Wembanyama,AST,3.5,DraftKings

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "checked_utc": "2026-12-08T00:00:44Z",
+ "checked_utc": "2026-12-08T00:30:39Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -29,15 +29,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -185,7 +185,7 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -193,7 +193,7 @@
      "pos": "SG"
     },
     {
-     "name": "Allen Graves",
+     "name": "Scottie Barnes",
      "pos": "SF"
     },
     {
@@ -201,7 +201,7 @@
      "pos": "PG"
     },
     {
-     "name": "Scottie Barnes",
+     "name": "Allen Graves",
      "pos": "PF"
     },
     {

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "checked_utc": "2026-12-09T01:23:05Z",
+ "checked_utc": "2026-12-09T02:31:47Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -55,7 +55,7 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -81,15 +81,15 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "SF"
     },
     {

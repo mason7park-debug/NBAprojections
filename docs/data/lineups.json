@@ -1,108 +1,108 @@
 {
- "date": "2026-12-08",
- "checked_utc": "2026-12-09T04:42:22Z",
+ "date": "2026-12-09",
+ "checked_utc": "2026-12-09T06:05:32Z",
  "teams": {
   "ATL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Nickeil Alexander-Walker",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Dyson Daniels",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kingston Flemings",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jalen Johnson",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Onyeka Okongwu",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "BOS": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Jordan Walsh",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Paul George",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Derrick White",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jayson Tatum",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Neemias Queta",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "MEM": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Cedric Coward",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jaylen Wells",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Cam Spencer",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kris Murray",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Zach Edey",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "SA": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Dylan Harper",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Stephon Castle",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "De'Aaron Fox",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Devin Vassell",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Victor Wembanyama",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   }

@@ -670,8 +670,10 @@ def write_no_games(date, data, docs):
             nxt = json.loads(p.read_text()).get("next")
         except ValueError:
             nxt = None
+    # The page shows this slate's full report on a no-game day.
+    past = sorted(f.stem for f in (docs / "data").glob("????-??-??.json") if f.stem < str(date))
     payload = {
-        "date": str(date), "no_games": True, "next": nxt, "games": [],
+        "date": str(date), "no_games": True, "next": nxt, "last_slate": past[-1] if past else None, "games": [],
         "run_time_et": dt.datetime.now(ET).strftime("%Y-%m-%d %I:%M %p ET"),
         "run_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "model": MODEL_VERSION,
     }

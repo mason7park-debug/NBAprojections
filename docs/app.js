@@ -589,12 +589,28 @@
       (m.notes.length ? '<p><b>Notes.</b> ' + m.notes.map(esc).join(' ') + '</p>' : '') + '</div></details></section>';
   }
 
+  // On a no-game day latest.json is empty, so show the most recent slate's full report instead.
+  function lastSlate(D) {
+    if (D.last_slate) return load('data/' + D.last_slate + '.json');
+    var d = new Date(D.date + 'T12:00:00'), tries = 0;
+    function step() {
+      if (++tries > 21) return Promise.resolve(null);
+      d.setDate(d.getDate() - 1);
+      return load('data/' + d.toISOString().slice(0, 10) + '.json').then(function (x) { return x && x.games && x.games.length ? x : step(); });
+    }
+    return step();
+  }
+
   Promise.all([load('data/latest.json'), load('data/grade.json'), load('data/lineups.json')]).then(function (r) {
+    var D = r[0];
+    if (!D || !D.no_games) return r;
+    return lastSlate(D).then(function (prev) { if (prev) { prev.no_games_today = D; r[0] = prev; } return r; });
+  }).then(function (r) {
     var D = r[0], G = r[1], app = document.getElementById('app');
     LU = r[2] && D && r[2].date === D.date ? r[2] : null;
     if (!D) { app.innerHTML = '<p class="empty">No projections yet. They appear after the first pregame run.</p>'; return; }
+    var fmt = function (d) { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' }); };
     if (D.no_games) {
-      var fmt = function (d) { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' }); };
       document.getElementById('hdate').textContent = new Date(D.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + ' · no games';
       document.getElementById('hrun').textContent = 'Updated ' + D.run_time_et.replace(/^\d{4}-\d{2}-\d{2} 0?/, '');
       app.innerHTML = '<section id="games"><div class="eyebrow">Tonight</div><p class="lead"><b>No NBA games today.</b> There is nothing to project for ' + esc(fmt(D.date)) + '.' +
@@ -602,13 +618,18 @@
         '</p></section>' + gradeBlock(G);
       return;
     }
+    var NG = D.no_games_today;
     document.getElementById('hdate').textContent = new Date(D.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + ' · ' + D.games.length + ' games';
     document.getElementById('hrun').textContent = 'Updated ' + D.run_time_et.replace(/^\d{4}-\d{2}-\d{2} 0?/, '');
     document.getElementById('nav').hidden = false;
     var anyLine = D.method.lines_found > 0, mode = innerWidth < 760 ? 'PTS' : 'ALL';
     try { var saved = localStorage.getItem('nba-mode'); if (saved && (saved === 'ALL' || STATS.indexOf(saved) >= 0)) mode = saved; } catch (e) {}
     var stale = '';
-    if (D.run_utc) {
+    if (NG) {
+      document.getElementById('hdate').textContent = new Date(NG.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + ' · no games · showing ' + new Date(D.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+      stale = '<div class="warnbar"><b>No NBA games today.</b> This is the full report from the last slate, ' + esc(fmt(D.date)) + ', with ' + D.games.length + (D.games.length === 1 ? ' game' : ' games') + '. "Tonight" below means that night.' +
+        (NG.next ? ' The next slate is ' + esc(fmt(NG.next.date)) + ' with ' + NG.next.games + (NG.next.games === 1 ? ' game' : ' games') + '; its projections appear after that day\'s first run.' : '') + '</div>';
+    } else if (D.run_utc) {
       var age = (Date.now() - Date.parse(D.run_utc)) / 3.6e6, open = D.games.filter(function (g) { return Date.parse(g.tip) > Date.now(); }).length;
       var todayEt = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
       if (open && age > 3) stale = '<div class="warnbar">These numbers are ' + Math.round(age) + ' hours old and ' + open + (open === 1 ? ' game has' : ' games have') + ' not tipped. Late injury news may be missing. To refresh now, open the repo\'s Actions tab, pick "NBA nightly projections" and click Run workflow.</div>';

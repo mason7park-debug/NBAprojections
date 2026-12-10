@@ -61,7 +61,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937114,GS,4432171,Moses Moody,Out,Knee,espn,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",,2026-10-16T16:14Z
 401937114,GS,6430,Jimmy Butler III,Out,Knee,espn,"Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",,2026-10-16T16:11Z
 401937114,DEN,4592427,Spencer Jones,Out,Thumb,espn,"Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",,2026-12-02T22:45Z
-401937115,LAL,5060631,Adou Thiero,Day-To-Day,Illness,espn,Thiero (illness) is listed as questionable for Thursday's game against Utah.,,2026-12-10T01:28Z
 401937115,LAL,3945274,Luka Doncic,Out,Calf,espn,Doncic (calf) has been ruled out for Thursday's game against the Jazz.,,2026-12-10T01:16Z
 401937115,UTAH,4066336,Lauri Markkanen,Out,Hand,espn,Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.,,2026-12-10T01:57Z
 401937115,UTAH,3133602,Svi Mykhailiuk,Out,Calf,espn,Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.,,2026-12-10T01:34Z
@@ -69,12 +68,12 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937115,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
 401937116,SAC,3064440,Zach LaVine,Out,Knee,espn,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",,2026-12-02T22:46Z
 401937116,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
-401937116,MIN,5279133,Joan Beringer,Day-To-Day,Knee,espn,Beringer (knee) is listed as questionable for Thursday's game against the Kings.,,2026-12-10T01:43Z
-401937116,MIN,4432847,Terrence Shannon Jr.,Day-To-Day,Knee,espn,Shannon (knee) is listed as questionable for Thursday's game against the Kings.,,2026-12-10T01:39Z
+401937116,MIN,5279133,Joan Beringer,Out,Knee,espn,Beringer (knee) is listed as out for Thursday's game against the Kings.,,2026-12-10T19:51Z
 401937116,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) is out for Thursday's game in Sacramento.,,2026-12-10T01:23Z
 401937116,MIN,4432816,LaMelo Ball,Out,Ankle,espn,Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.,,2026-12-10T01:21Z
 401937116,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,2026-12-07T20:00Z
+401937116,MIN,4594268,Anthony Edwards,Out,Knee,espn,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
 401937117,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,Niederhauser (toe) is questionable for Thursday's game against the Rockets.,,2026-12-10T01:26Z
 401937117,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401937117,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
-401937116,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
+401937115,LAL,5060631,Adou Thiero,Day-To-Day,Illness,espn-feed,Thiero (illness) is listed as questionable for Thursday's game against Utah.,,2026-12-10T01:28Z

@@ -8,7 +8,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937108,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.,,2026-12-05T17:14Z
 401937108,ORL,4432573,Paolo Banchero,Out,Ankle,espn,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",,2026-12-04T17:10Z
 401937108,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,2026-12-10T16:41Z
-401937109,WSH,5142718,AJ Dybantsa,Day-To-Day,,espn,Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.,,2026-12-10T17:36Z
 401937109,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401937109,WSH,5105841,Felix Okpara,Suspension,Suspension,espn,Okpara (illness) is available for Friday's game against Toronto.,,2026-11-29T22:24Z
 401937109,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
@@ -30,10 +29,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937110,NO,4997538,Karlo Matkovic,Day-To-Day,Achilles,espn,Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.,,2026-12-10T15:39Z
 401937110,NO,4683634,Bennedict Mathurin,Day-To-Day,Foot,espn,Mathurin (foot) is questionable for Thursday's game against the Nets.,,2026-12-09T22:00Z
 401937110,NO,4683742,Julian Reese,Day-To-Day,Knee,espn,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",,2026-11-25T16:11Z
-401937111,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Toe,espn,"Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",,2026-12-09T18:26Z
-401937111,CLE,5041951,Meleek Thomas,Day-To-Day,Illness,espn,Thomas (illness) is doubtful for Thursday's game in Miami.,,2026-12-10T18:04Z
+401937111,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Toe,espn,"Antetokounmpo (toe) was spotted participating in pregame warmups ahead of Thursday's game against Cleveland, Zachary Weinberger of ClutchPoints.com reports.",,2026-12-10T23:05Z
+401937111,CLE,5041951,Meleek Thomas,Out,Illness,espn,"Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",,2026-12-10T23:15Z
 401937111,CLE,4701233,Craig Porter Jr.,Out,Illness,espn,Porter has been ruled out for Thursday's game in Miami due to an illness.,,2026-12-09T22:09Z
-401937111,CLE,4432158,Evan Mobley,Out,Toe,espn,"Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",,2026-12-09T21:49Z
 401937111,CLE,4702134,Norchad Omier,Out,Foot,espn,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",,2026-12-01T19:07Z
 401937111,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",,2026-11-30T18:16Z
 401937112,MIL,4277843,Gary Trent Jr.,Out,Groin,espn,Trent (adductor) is out for Thursday's game against Toronto.,,2026-12-10T20:48Z
@@ -41,8 +39,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937112,TOR,4395625,RJ Barrett,Out,Hamstring,espn,"Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",,2026-12-09T22:32Z
 401937112,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",,2026-12-09T19:14Z
 401937112,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
-401938765,DAL,4896372,Walter Clayton Jr.,Day-To-Day,Knee,espn,Clayton (knee) is questionable for Thursday's game against the Trail Blazers.,,2026-12-09T22:21Z
-401938765,DAL,4278078,P.J. Washington,Day-To-Day,Illness,espn,Washington (illness) is questionable for Thursday's game against Portland.,,2026-12-09T22:19Z
 401938765,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
 401938765,DAL,5148538,Tarik Biberovic,Out,Heel,espn,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
 401938765,DAL,5279129,Sergio de Larrea,Out,Knee,espn,De Larrea (knee) is out for Friday's game against the Suns.,,2026-11-26T23:59Z
@@ -50,7 +46,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401938765,POR,6606,Damian Lillard,Out,Calf,espn,Lillard (calf) is out for Thursday's game against Dallas.,,2026-12-09T22:58Z
 401938765,POR,4578893,Vit Krejci,Out,Ankle,espn,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-11T19:56Z
 401938765,POR,4914336,Shaedon Sharpe,Out,Knee,espn,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,2026-08-24T20:23Z
-401937113,PHX,3913174,Luke Kennard,Day-To-Day,Back,espn,"Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",,2026-12-10T22:45Z
+401937113,PHX,3913174,Luke Kennard,Day-To-Day,Back,espn,"Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",,2026-12-10T23:23Z
 401937113,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401937113,OKC,4432823,Jaylin Williams,Out,Back,espn,Williams (back) has been ruled out for Thursday's game against the Suns.,,2026-12-10T00:07Z
 401937113,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z

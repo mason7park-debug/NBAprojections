@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "checked_utc": "2026-12-10T23:00:51Z",
+ "checked_utc": "2026-12-10T23:30:47Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -419,11 +419,11 @@
    ]
   },
   "NY": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Josh Hart",
+     "name": "Landry Shamet",
      "pos": "SG"
     },
     {
@@ -435,7 +435,7 @@
      "pos": "PG"
     },
     {
-     "name": "Mohamed Diawara",
+     "name": "Josh Hart",
      "pos": "PF"
     },
     {

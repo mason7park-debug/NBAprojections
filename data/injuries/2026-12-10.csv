@@ -8,6 +8,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937108,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.,,2026-12-05T17:14Z
 401937108,ORL,4432573,Paolo Banchero,Out,Ankle,espn,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",,2026-12-04T17:10Z
 401937108,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,2026-12-10T16:41Z
+401937109,WSH,5142718,AJ Dybantsa,Day-To-Day,Illness,espn,Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.,,2026-12-10T17:36Z
 401937109,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401937109,WSH,5105841,Felix Okpara,Suspension,Suspension,espn,Okpara (illness) is available for Friday's game against Toronto.,,2026-11-29T22:24Z
 401937109,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
@@ -30,10 +31,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937110,NO,4997538,Karlo Matkovic,Day-To-Day,Achilles,espn,Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.,,2026-12-10T15:39Z
 401937110,NO,4683634,Bennedict Mathurin,Day-To-Day,Foot,espn,Mathurin (foot) is questionable for Thursday's game against the Nets.,,2026-12-09T22:00Z
 401937110,NO,4683742,Julian Reese,Day-To-Day,Knee,espn,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",,2026-11-25T16:11Z
-401937111,MIA,6475,Klay Thompson,Day-To-Day,Ankle,espn,"Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",,2026-12-09T18:28Z
 401937111,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Toe,espn,"Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",,2026-12-09T18:26Z
+401937111,CLE,5041951,Meleek Thomas,Day-To-Day,Illness,espn,Thomas (illness) is doubtful for Thursday's game in Miami.,,2026-12-10T18:04Z
 401937111,CLE,4701233,Craig Porter Jr.,Out,Illness,espn,Porter has been ruled out for Thursday's game in Miami due to an illness.,,2026-12-09T22:09Z
-401937111,CLE,5041951,Meleek Thomas,Day-To-Day,Illness,espn,Thomas (illness) is questionable for Thursday's game in Miami.,,2026-12-09T22:05Z
 401937111,CLE,4432158,Evan Mobley,Out,Toe,espn,"Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",,2026-12-09T21:49Z
 401937111,CLE,4702134,Norchad Omier,Out,Foot,espn,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",,2026-12-01T19:07Z
 401937111,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",,2026-11-30T18:16Z

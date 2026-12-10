@@ -13,7 +13,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401937109,WSH,5105841,Felix Okpara,Suspension,Suspension,espn,Okpara (illness) is available for Friday's game against Toronto.,,2026-11-29T22:24Z
 401937109,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401937109,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
-401937109,IND,5157066,Johnny Furphy,Out,Knee,espn,Furphy (reconditioning) is out for Thursday's game against the Wizards.,,2026-12-09T22:17Z
 401937109,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401937109,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401938680,PHI,3912848,Dean Wade,Out,Hamstring,espn,Wade (hamstring/illness) won't play in Thursday's game against the Pistons.,,2026-12-09T22:22Z
@@ -27,8 +26,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401938680,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
 401937110,BKN,3150844,Moritz Wagner,Out,Knee,espn,Wagner (knee) has been ruled out for Thursday's game against the Pelicans.,,2026-12-09T21:34Z
 401937110,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
+401937110,NO,3442,DeAndre Jordan,Day-To-Day,Illness,espn,Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.,,2026-12-10T15:43Z
+401937110,NO,4997538,Karlo Matkovic,Day-To-Day,Achilles,espn,Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.,,2026-12-10T15:39Z
 401937110,NO,4683634,Bennedict Mathurin,Day-To-Day,Foot,espn,Mathurin (foot) is questionable for Thursday's game against the Nets.,,2026-12-09T22:00Z
-401937110,NO,4997538,Karlo Matkovic,Day-To-Day,Achilles,espn,Matkovic (Achilles) is probable for Thursday's game against the Nets.,,2026-12-09T21:57Z
 401937110,NO,4683742,Julian Reese,Day-To-Day,Knee,espn,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",,2026-11-25T16:11Z
 401937111,MIA,6475,Klay Thompson,Day-To-Day,Ankle,espn,"Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",,2026-12-09T18:28Z
 401937111,MIA,3032977,Giannis Antetokounmpo,Day-To-Day,Toe,espn,"Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",,2026-12-09T18:26Z

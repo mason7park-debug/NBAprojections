@@ -144,7 +144,6 @@ game_id,player_id,player,stat,line,source
 401938680,2581018,Kentavious Caldwell-Pope,3PM,1.5,DraftKings
 401938680,2581018,Kentavious Caldwell-Pope,PTS,5.5,DraftKings
 401938680,2581018,Kentavious Caldwell-Pope,REB,2.5,DraftKings
-401938680,3059318,Joel Embiid,3PM,0.5,DraftKings
 401938680,3059318,Joel Embiid,AST,4.5,DraftKings
 401938680,3059318,Joel Embiid,PTS,23.5,DraftKings
 401938680,3059318,Joel Embiid,REB,9.5,DraftKings
@@ -435,7 +434,7 @@ game_id,player_id,player,stat,line,source
 401937114,3064290,Aaron Gordon,REB,4.5,DraftKings
 401937114,3112335,Nikola Jokic,3PM,1.5,DraftKings
 401937114,3112335,Nikola Jokic,AST,9.5,DraftKings
-401937114,3112335,Nikola Jokic,PTS,25.5,DraftKings
+401937114,3112335,Nikola Jokic,PTS,24.5,DraftKings
 401937114,3112335,Nikola Jokic,REB,12.5,DraftKings
 401937114,3138196,Cameron Johnson,3PM,1.5,DraftKings
 401937114,3138196,Cameron Johnson,AST,2.5,DraftKings

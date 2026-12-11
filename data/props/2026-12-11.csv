@@ -1,45 +1,45 @@
 game_id,player_id,player,stat,line,source
-401909456,3078576,Derrick White,3PM,1.5,Draft Kings
-401909456,3078576,Derrick White,AST,4.5,Draft Kings
-401909456,3078576,Derrick White,PTS,12.5,Draft Kings
-401909456,3078576,Derrick White,REB,3.5,Draft Kings
-401909456,4065648,Jayson Tatum,3PM,2.5,Draft Kings
-401909456,4065648,Jayson Tatum,AST,6.5,Draft Kings
-401909456,4065648,Jayson Tatum,PTS,25.5,Draft Kings
-401909456,4065648,Jayson Tatum,REB,7.5,Draft Kings
-401909456,4066259,De'Aaron Fox,3PM,1.5,Draft Kings
-401909456,4066259,De'Aaron Fox,AST,5.5,Draft Kings
-401909456,4066259,De'Aaron Fox,PTS,13.5,Draft Kings
-401909456,4066259,De'Aaron Fox,REB,3.5,Draft Kings
-401909456,4066354,Payton Pritchard,3PM,2.5,Draft Kings
-401909456,4066354,Payton Pritchard,AST,3.5,Draft Kings
-401909456,4066354,Payton Pritchard,PTS,12.5,Draft Kings
-401909456,4066354,Payton Pritchard,REB,3.5,Draft Kings
-401909456,4251,Paul George,3PM,2.5,Draft Kings
-401909456,4251,Paul George,AST,3.5,Draft Kings
-401909456,4251,Paul George,PTS,16.5,Draft Kings
-401909456,4251,Paul George,REB,4.5,Draft Kings
-401909456,4351852,Mitchell Robinson,PTS,5.5,Draft Kings
-401909456,4351852,Mitchell Robinson,REB,6.5,Draft Kings
-401909456,4395630,Devin Vassell,3PM,1.5,Draft Kings
-401909456,4395630,Devin Vassell,AST,2.5,Draft Kings
-401909456,4395630,Devin Vassell,PTS,12.5,Draft Kings
-401909456,4395630,Devin Vassell,REB,3.5,Draft Kings
-401909456,4397424,Neemias Queta,AST,1.5,Draft Kings
-401909456,4397424,Neemias Queta,PTS,9.5,Draft Kings
-401909456,4397424,Neemias Queta,REB,6.5,Draft Kings
-401909456,4593841,Baylor Scheierman,3PM,0.5,Draft Kings
-401909456,4593841,Baylor Scheierman,PTS,3.5,Draft Kings
-401909456,4593841,Baylor Scheierman,REB,2.5,Draft Kings
-401909456,4845367,Stephon Castle,3PM,2.5,Draft Kings
-401909456,4845367,Stephon Castle,AST,6.5,Draft Kings
-401909456,4845367,Stephon Castle,PTS,17.5,Draft Kings
-401909456,4845367,Stephon Castle,REB,5.5,Draft Kings
-401909456,5037871,Dylan Harper,3PM,1.5,Draft Kings
-401909456,5037871,Dylan Harper,AST,4.5,Draft Kings
-401909456,5037871,Dylan Harper,PTS,18.5,Draft Kings
-401909456,5037871,Dylan Harper,REB,4.5,Draft Kings
-401909456,5104157,Victor Wembanyama,3PM,2.5,Draft Kings
-401909456,5104157,Victor Wembanyama,AST,3.5,Draft Kings
-401909456,5104157,Victor Wembanyama,PTS,29.5,Draft Kings
-401909456,5104157,Victor Wembanyama,REB,12.5,Draft Kings
+401909456,3078576,Derrick White,3PM,1.5,DraftKings
+401909456,3078576,Derrick White,AST,4.5,DraftKings
+401909456,3078576,Derrick White,PTS,12.5,DraftKings
+401909456,3078576,Derrick White,REB,3.5,DraftKings
+401909456,4065648,Jayson Tatum,3PM,2.5,DraftKings
+401909456,4065648,Jayson Tatum,AST,6.5,DraftKings
+401909456,4065648,Jayson Tatum,PTS,25.5,DraftKings
+401909456,4065648,Jayson Tatum,REB,7.5,DraftKings
+401909456,4066259,De'Aaron Fox,3PM,1.5,DraftKings
+401909456,4066259,De'Aaron Fox,AST,5.5,DraftKings
+401909456,4066259,De'Aaron Fox,PTS,13.5,DraftKings
+401909456,4066259,De'Aaron Fox,REB,3.5,DraftKings
+401909456,4066354,Payton Pritchard,3PM,2.5,DraftKings
+401909456,4066354,Payton Pritchard,AST,4.5,DraftKings
+401909456,4066354,Payton Pritchard,PTS,12.5,DraftKings
+401909456,4066354,Payton Pritchard,REB,3.5,DraftKings
+401909456,4251,Paul George,3PM,2.5,DraftKings
+401909456,4251,Paul George,AST,3.5,DraftKings
+401909456,4251,Paul George,PTS,16.5,DraftKings
+401909456,4251,Paul George,REB,4.5,DraftKings
+401909456,4351852,Mitchell Robinson,PTS,5.5,DraftKings
+401909456,4351852,Mitchell Robinson,REB,6.5,DraftKings
+401909456,4395630,Devin Vassell,3PM,1.5,DraftKings
+401909456,4395630,Devin Vassell,AST,2.5,DraftKings
+401909456,4395630,Devin Vassell,PTS,11.5,DraftKings
+401909456,4395630,Devin Vassell,REB,3.5,DraftKings
+401909456,4397424,Neemias Queta,AST,1.5,DraftKings
+401909456,4397424,Neemias Queta,PTS,9.5,DraftKings
+401909456,4397424,Neemias Queta,REB,6.5,DraftKings
+401909456,4593841,Baylor Scheierman,3PM,0.5,DraftKings
+401909456,4593841,Baylor Scheierman,PTS,3.5,DraftKings
+401909456,4593841,Baylor Scheierman,REB,2.5,DraftKings
+401909456,4845367,Stephon Castle,3PM,2.5,DraftKings
+401909456,4845367,Stephon Castle,AST,6.5,DraftKings
+401909456,4845367,Stephon Castle,PTS,17.5,DraftKings
+401909456,4845367,Stephon Castle,REB,5.5,DraftKings
+401909456,5037871,Dylan Harper,3PM,1.5,DraftKings
+401909456,5037871,Dylan Harper,AST,4.5,DraftKings
+401909456,5037871,Dylan Harper,PTS,18.5,DraftKings
+401909456,5037871,Dylan Harper,REB,4.5,DraftKings
+401909456,5104157,Victor Wembanyama,3PM,2.5,DraftKings
+401909456,5104157,Victor Wembanyama,AST,3.5,DraftKings
+401909456,5104157,Victor Wembanyama,PTS,29.5,DraftKings
+401909456,5104157,Victor Wembanyama,REB,12.5,DraftKings

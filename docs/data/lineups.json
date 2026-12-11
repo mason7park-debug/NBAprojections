@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "checked_utc": "2026-12-10T23:30:47Z",
+ "checked_utc": "2026-12-11T00:00:55Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -29,15 +29,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -55,7 +55,7 @@
    ]
   },
   "CHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Isaac Okoro",
+     "name": "Matas Buzelis",
      "pos": "SF"
     },
     {
@@ -71,7 +71,7 @@
      "pos": "PG"
     },
     {
-     "name": "Matas Buzelis",
+     "name": "Isaac Okoro",
      "pos": "PF"
     },
     {
@@ -159,7 +159,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -237,7 +237,7 @@
    ]
   },
   "IND": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -471,15 +471,15 @@
    ]
   },
   "ORL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Desmond Bane",
+     "name": "Franz Wagner",
      "pos": "SG"
     },
     {
-     "name": "Franz Wagner",
+     "name": "Desmond Bane",
      "pos": "SF"
     },
     {
@@ -497,7 +497,7 @@
    ]
   },
   "PHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -653,15 +653,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Kyshawn George",
      "pos": "SF"
     },
     {

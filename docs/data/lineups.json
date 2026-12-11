@@ -1,17 +1,17 @@
 {
  "date": "2026-12-10",
- "checked_utc": "2026-12-11T00:00:55Z",
+ "checked_utc": "2026-12-11T00:30:45Z",
  "teams": {
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Michael Porter Jr.",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Michael Porter Jr.",
      "pos": "SF"
     },
     {
@@ -81,7 +81,7 @@
    ]
   },
   "CLE": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -89,7 +89,7 @@
      "pos": "SG"
     },
     {
-     "name": "Peyton Watson",
+     "name": "Evan Mobley",
      "pos": "SF"
     },
     {
@@ -97,7 +97,7 @@
      "pos": "PG"
     },
     {
-     "name": "Evan Mobley",
+     "name": "Peyton Watson",
      "pos": "PF"
     },
     {
@@ -315,7 +315,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -393,15 +393,15 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Herbert Jones",
      "pos": "SG"
     },
     {
-     "name": "Herbert Jones",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {

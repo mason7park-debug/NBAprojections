@@ -1,56 +1,56 @@
 {
  "date": "2026-12-11",
- "checked_utc": "2026-12-11T10:08:28Z",
+ "checked_utc": "2026-12-11T11:07:24Z",
  "teams": {
   "BOS": {
    "status": "Expected",
-   "source": "rotowire",
+   "source": "nba.com",
    "starters": [
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Jordan Walsh",
+     "pos": "SG"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Jayson Tatum",
+     "pos": "SF"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Derrick White",
+     "pos": "PG"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Paul George",
+     "pos": "PF"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Neemias Queta",
+     "pos": "C"
     }
    ]
   },
   "SA": {
    "status": "Expected",
-   "source": "rotowire",
+   "source": "nba.com",
    "starters": [
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Stephon Castle",
+     "pos": "SG"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Dylan Harper",
+     "pos": "SF"
     },
     {
-     "name": "Toss Up To Play",
-     "pos": ""
+     "name": "De'Aaron Fox",
+     "pos": "PG"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Devin Vassell",
+     "pos": "PF"
     },
     {
-     "name": "Toss Up To Play",
-     "pos": ""
+     "name": "Victor Wembanyama",
+     "pos": "C"
     }
    ]
   }

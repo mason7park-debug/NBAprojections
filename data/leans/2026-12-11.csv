@@ -1,5 +1,5 @@
 date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_utc,actual,result
-2026-12-11,401909456,2026-12-12T01:00Z,4066259,De'Aaron Fox,SA,BOS,PTS,13.5,under,rule:model_edge,model 11.0 vs line 13.5,2026-12-11T18:41:36Z,,
-2026-12-11,401909456,2026-12-12T01:00Z,3078576,Derrick White,BOS,SA,3PM,1.5,over,rule:hot_spot,"2+ in 8 straight, good spot",2026-12-11T18:41:36Z,,
-2026-12-11,401909456,2026-12-12T01:00Z,4593841,Baylor Scheierman,BOS,SA,PTS,3.5,over,rule:model_edge,model 5.9 vs line 3.5,2026-12-11T18:41:36Z,,
-2026-12-11,401909456,2026-12-12T01:00Z,4593841,Baylor Scheierman,BOS,SA,REB,2.5,over,rule:model_edge,model 4.0 vs line 2.5,2026-12-11T18:41:36Z,,
+2026-12-11,401909456,2026-12-12T01:00Z,4066259,De'Aaron Fox,SA,BOS,PTS,13.5,under,rule:model_edge,model 11.0 vs line 13.5,2026-12-11T19:00:44Z,,
+2026-12-11,401909456,2026-12-12T01:00Z,3078576,Derrick White,BOS,SA,3PM,1.5,over,rule:hot_spot,"2+ in 8 straight, good spot",2026-12-11T19:00:44Z,,
+2026-12-11,401909456,2026-12-12T01:00Z,4593841,Baylor Scheierman,BOS,SA,PTS,3.5,over,rule:model_edge,model 5.9 vs line 3.5,2026-12-11T19:00:44Z,,
+2026-12-11,401909456,2026-12-12T01:00Z,4593841,Baylor Scheierman,BOS,SA,REB,2.5,over,rule:model_edge,model 4.0 vs line 2.5,2026-12-11T19:00:44Z,,

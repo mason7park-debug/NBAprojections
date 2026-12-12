@@ -17,7 +17,7 @@ game_id,player_id,player,stat,line,source
 401910090,4591725,Ryan Rollins,AST,4.5,DraftKings
 401910090,4591725,Ryan Rollins,PTS,13.5,DraftKings
 401910090,4591725,Ryan Rollins,REB,3.5,DraftKings
-401910090,4594326,Kris Murray,PTS,6.5,DraftKings
+401910090,4594326,Kris Murray,PTS,5.5,DraftKings
 401910090,4594326,Kris Murray,REB,3.5,DraftKings
 401910090,4600663,Zach Edey,PTS,9.5,DraftKings
 401910090,4600663,Zach Edey,REB,7.5,DraftKings
@@ -198,7 +198,7 @@ game_id,player_id,player,stat,line,source
 401910094,3136195,Karl-Anthony Towns,3PM,1.5,DraftKings
 401910094,3136195,Karl-Anthony Towns,AST,3.5,DraftKings
 401910094,3136195,Karl-Anthony Towns,PTS,20.5,DraftKings
-401910094,3136195,Karl-Anthony Towns,REB,12.5,DraftKings
+401910094,3136195,Karl-Anthony Towns,REB,11.5,DraftKings
 401910094,3147657,Mikal Bridges,3PM,1.5,DraftKings
 401910094,3147657,Mikal Bridges,AST,2.5,DraftKings
 401910094,3147657,Mikal Bridges,PTS,12.5,DraftKings
@@ -208,7 +208,7 @@ game_id,player_id,player,stat,line,source
 401910094,3914044,Landry Shamet,REB,2.5,DraftKings
 401910094,3934672,Jalen Brunson,3PM,2.5,DraftKings
 401910094,3934672,Jalen Brunson,AST,6.5,DraftKings
-401910094,3934672,Jalen Brunson,PTS,26.5,DraftKings
+401910094,3934672,Jalen Brunson,PTS,25.5,DraftKings
 401910094,3934672,Jalen Brunson,REB,2.5,DraftKings
 401910094,3934719,OG Anunoby,3PM,1.5,DraftKings
 401910094,3934719,OG Anunoby,PTS,15.5,DraftKings
@@ -267,7 +267,7 @@ game_id,player_id,player,stat,line,source
 401910095,4432847,Terrence Shannon Jr.,REB,3.5,DraftKings
 401910095,4433247,Jonathan Kuminga,3PM,1.5,DraftKings
 401910095,4433247,Jonathan Kuminga,AST,2.5,DraftKings
-401910095,4433247,Jonathan Kuminga,PTS,14.5,DraftKings
+401910095,4433247,Jonathan Kuminga,PTS,15.5,DraftKings
 401910095,4433247,Jonathan Kuminga,REB,5.5,DraftKings
 401910095,4592492,Bones Hyland,3PM,2.5,DraftKings
 401910095,4592492,Bones Hyland,AST,4.5,DraftKings
@@ -359,10 +359,10 @@ game_id,player_id,player,stat,line,source
 401910097,5081727,Sidy Cissoko,3PM,1.5,DraftKings
 401910097,5081727,Sidy Cissoko,PTS,7.5,DraftKings
 401910097,5081727,Sidy Cissoko,REB,3.5,DraftKings
-401910097,5105565,Donovan Clingan,3PM,0.5,DraftKings
+401910097,5105565,Donovan Clingan,3PM,1.5,DraftKings
 401910097,5105565,Donovan Clingan,AST,2.5,DraftKings
 401910097,5105565,Donovan Clingan,PTS,12.5,DraftKings
 401910097,5105565,Donovan Clingan,REB,11.5,DraftKings
 401910097,5149077,Kingston Flemings,AST,4.5,DraftKings
-401910097,5149077,Kingston Flemings,PTS,7.5,DraftKings
+401910097,5149077,Kingston Flemings,PTS,8.5,DraftKings
 401910097,5149077,Kingston Flemings,REB,3.5,DraftKings

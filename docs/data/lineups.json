@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "checked_utc": "2026-12-12T20:30:41Z",
+ "checked_utc": "2026-12-12T21:39:08Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -133,7 +133,7 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -185,7 +185,7 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -201,7 +201,7 @@
      "pos": "PG"
     },
     {
-     "name": "Ousmane Dieng",
+     "name": "Pete Nance",
      "pos": "PF"
     },
     {

@@ -63,7 +63,7 @@ game_id,player_id,player,stat,line,source
 401910099,4395724,Immanuel Quickley,REB,3.5,DraftKings
 401910099,4433134,Scottie Barnes,3PM,1.5,DraftKings
 401910099,4433134,Scottie Barnes,AST,5.5,DraftKings
-401910099,4433134,Scottie Barnes,PTS,25.5,DraftKings
+401910099,4433134,Scottie Barnes,PTS,24.5,DraftKings
 401910099,4433134,Scottie Barnes,REB,6.5,DraftKings
 401910099,4683778,Jared McCain,3PM,2.5,DraftKings
 401910099,4683778,Jared McCain,PTS,13.5,DraftKings
@@ -73,7 +73,7 @@ game_id,player_id,player,stat,line,source
 401910099,4684272,Ja'Kobe Walter,REB,3.5,DraftKings
 401910099,4900671,Ajay Mitchell,3PM,0.5,DraftKings
 401910099,4900671,Ajay Mitchell,AST,3.5,DraftKings
-401910099,4900671,Ajay Mitchell,PTS,16.5,DraftKings
+401910099,4900671,Ajay Mitchell,PTS,17.5,DraftKings
 401910099,4900671,Ajay Mitchell,REB,3.5,DraftKings
 401910099,5149115,Allen Graves,3PM,1.5,DraftKings
 401910099,5149115,Allen Graves,PTS,8.5,DraftKings
@@ -81,6 +81,7 @@ game_id,player_id,player,stat,line,source
 401910099,5174983,Aday Mara,PTS,11.5,DraftKings
 401910099,5174983,Aday Mara,REB,9.5,DraftKings
 401910100,3133603,Kelly Oubre Jr.,3PM,1.5,DraftKings
+401910100,3133603,Kelly Oubre Jr.,AST,1.5,DraftKings
 401910100,3133603,Kelly Oubre Jr.,PTS,11.5,DraftKings
 401910100,3133603,Kelly Oubre Jr.,REB,4.5,DraftKings
 401910100,3149673,Pascal Siakam,3PM,1.5,DraftKings
@@ -213,7 +214,7 @@ game_id,player_id,player,stat,line,source
 401910102,4592479,Julian Champagnie,PTS,11.5,DraftKings
 401910102,4592479,Julian Champagnie,REB,5.5,DraftKings
 401910102,4845367,Stephon Castle,3PM,2.5,DraftKings
-401910102,4845367,Stephon Castle,AST,7.5,DraftKings
+401910102,4845367,Stephon Castle,AST,8.5,DraftKings
 401910102,4845367,Stephon Castle,PTS,22.5,DraftKings
 401910102,4845367,Stephon Castle,REB,6.5,DraftKings
 401910102,5254165,Keaton Wagler,3PM,0.5,DraftKings

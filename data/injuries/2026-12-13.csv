@@ -5,6 +5,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910098,BOS,4397424,Neemias Queta,Out,Rest,espn,Queta (rest) is listed as out for Sunday's game versus the Nets.,,2026-12-13T18:58Z
 401910098,BOS,4251,Paul George,Out,Rest,espn,George (rest) is listed as out for Sunday's game versus the Nets.,,2026-12-13T18:54Z
 401910098,BOS,4066354,Payton Pritchard,Out,Personal,espn,Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.,,2026-12-13T15:25Z
+401910099,OKC,4222252,Isaiah Hartenstein,Out,Back,espn,Hartenstein (back) has been ruled out for Sunday's game against the Raptors.,,2026-12-13T19:23Z
 401910099,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
 401910099,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401910099,OKC,4683692,Cason Wallace,Out,Shoulder,espn,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
@@ -36,5 +37,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910103,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
 401910103,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.,,2026-12-13T00:37Z
 401910103,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) is questionable for Sunday's game in Sacramento.,,2026-12-13T00:35Z
-401910099,OKC,4222252,Isaiah Hartenstein,Out,Back,espn-feed,Hartenstein (back) has been ruled out for Sunday's game against the Raptors.,,2026-12-13T19:23Z
 401910102,SA,5101845,Jayden Quaintance,Out,Knee,espn-feed,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,,2026-12-03T23:20Z

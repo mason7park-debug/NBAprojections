@@ -1,7 +1,7 @@
 game_id,player_id,player,stat,line,source
 401910098,3064514,Julius Randle,3PM,1.5,DraftKings
 401910098,3064514,Julius Randle,AST,4.5,DraftKings
-401910098,3064514,Julius Randle,PTS,20.5,DraftKings
+401910098,3064514,Julius Randle,PTS,19.5,DraftKings
 401910098,3064514,Julius Randle,REB,5.5,DraftKings
 401910098,3078576,Derrick White,3PM,2.5,DraftKings
 401910098,3078576,Derrick White,AST,4.5,DraftKings
@@ -219,7 +219,7 @@ game_id,player_id,player,stat,line,source
 401910103,3155942,Domantas Sabonis,PTS,14.5,DraftKings
 401910103,3155942,Domantas Sabonis,REB,11.5,DraftKings
 401910103,4065732,De'Andre Hunter,3PM,1.5,DraftKings
-401910103,4065732,De'Andre Hunter,PTS,15.5,DraftKings
+401910103,4065732,De'Andre Hunter,PTS,14.5,DraftKings
 401910103,4065732,De'Andre Hunter,REB,4.5,DraftKings
 401910103,4277813,Herbert Jones,3PM,0.5,DraftKings
 401910103,4277813,Herbert Jones,AST,1.5,DraftKings
@@ -240,15 +240,15 @@ game_id,player_id,player,stat,line,source
 401910103,4437244,Jalen Green,PTS,14.5,DraftKings
 401910103,4437244,Jalen Green,REB,3.5,DraftKings
 401910103,4594327,Keegan Murray,3PM,1.5,DraftKings
-401910103,4594327,Keegan Murray,PTS,13.5,DraftKings
+401910103,4594327,Keegan Murray,PTS,12.5,DraftKings
 401910103,4594327,Keegan Murray,REB,5.5,DraftKings
 401910103,4869780,Derik Queen,PTS,10.5,DraftKings
 401910103,4869780,Derik Queen,REB,5.5,DraftKings
-401910103,5061589,,PTS,4.5,DraftKings
+401910103,5061589,,PTS,5.5,DraftKings
 401910103,5061589,,REB,5.5,DraftKings
 401910103,5142620,Darius Acuff Jr.,3PM,2.5,DraftKings
 401910103,5142620,Darius Acuff Jr.,AST,7.5,DraftKings
-401910103,5142620,Darius Acuff Jr.,PTS,25.5,DraftKings
+401910103,5142620,Darius Acuff Jr.,PTS,24.5,DraftKings
 401910103,5142620,Darius Acuff Jr.,REB,3.5,DraftKings
 401910103,5144091,Jeremiah Fears,3PM,1.5,DraftKings
 401910103,5144091,Jeremiah Fears,AST,5.5,DraftKings

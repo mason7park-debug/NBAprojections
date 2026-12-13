@@ -348,6 +348,33 @@ def fetch_summaries(game_ids, date, out, want_box):
         write_csv(team_rows, out / "teamstats" / f"{date}.csv", "teamstats")
 
 
+# -------------------------------------------------------------------- rosters
+
+def fetch_rosters(out, today):
+    """Every team's current roster, so a traded player is projected for his new team
+    before he has played a game for it. Writes data/rosters/<date>.csv."""
+    teams = get(f"{SITE}/teams", "teams")
+    if not teams:
+        return
+    try:
+        listed = [t["team"] for t in teams["sports"][0]["leagues"][0]["teams"]]
+    except (KeyError, IndexError):
+        FAILED.append("rosters")
+        return
+    rows = []
+    for t in listed:
+        d = get(f"{SITE}/teams/{t['id']}/roster", f"roster {t['abbreviation']}")
+        if not d:
+            continue
+        abbr = (d.get("team") or {}).get("abbreviation") or t["abbreviation"]
+        for a in d.get("athletes", []):
+            rows.append({"team": abbr, "player_id": str(a.get("id", "")),
+                         "player": a.get("displayName", "")})
+    if len({r["team"] for r in rows}) < 30:
+        print("  rosters incomplete; the model keeps last-game teams for missing ones")
+    write_csv(rows, out / "rosters" / f"{today.isoformat()}.csv", "rosters")
+
+
 # ----------------------------------------------------------------------- main
 
 def pregame(out, today):
@@ -359,6 +386,7 @@ def pregame(out, today):
     else:
         write_next_slate(out, today)
     fetch_baselines(season_year(today), out, today)
+    fetch_rosters(out, today)
 
 
 def write_next_slate(out, today, days=14):

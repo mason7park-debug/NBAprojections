@@ -27,6 +27,17 @@ One more change was made on 2026-11-18 at the owner's request, after 6 live nigh
 
 Nothing here is betting advice. Floors and win chances are estimates from small samples.
 
+## Rosters
+
+The pregame fetch also saves every team's current ESPN roster to `data/rosters/<date>.csv`.
+The model puts each player on the team that roster lists, so a traded player is projected for
+his new team (with his usual minutes and rates) before he has played a game there, and his old
+team stops counting on him. A player on no roster (waived or released) is not projected. The
+page lists the moves under the notes. A traded player's first game skips the "back from
+missing games" minutes cut, since his new team's schedule says nothing about him. Without a
+roster file from the last 3 days, or with fewer than 30 teams in it, every player keeps the team
+of his last game, as before.
+
 ## Starting lineups
 
 `scripts/fetch_lineups.py` saves tonight's starters to `data/lineups/<date>.csv` (and

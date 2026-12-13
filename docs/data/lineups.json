@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "checked_utc": "2026-12-13T21:31:03Z",
+ "checked_utc": "2026-12-13T21:40:05Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -81,7 +81,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -133,7 +133,7 @@
    ]
   },
   "IND": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

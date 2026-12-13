@@ -25,10 +25,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910101,CHI,5044385,Leonard Miller,Out,Illness,espn,Miller (illness) is listed as out for Sunday's game versus Houston.,,2026-12-13T18:07Z
 401910101,CHI,2595516,Norman Powell,Out,Hamstring,espn,Powell (hamstring management) is out for Sunday's game against the Rockets.,,2026-12-12T20:37Z
 401910101,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,2026-12-10T16:41Z
+401910102,SA,5037871,Dylan Harper,Out,Ankle,espn,"Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",,2026-12-13T23:17Z
 401910102,SA,4066259,De'Aaron Fox,Out,Hamstring,espn,"Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",,2026-12-12T23:31Z
-401910102,SA,5037871,Dylan Harper,Day-To-Day,Ankle,espn,"Harper (ankle) is listed as questionable for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",,2026-12-12T23:30Z
-401910102,SA,5104157,Victor Wembanyama,Day-To-Day,Hip,espn,"Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports.",,2026-12-12T23:27Z
-401910102,SA,6440,Tobias Harris,Out,Calf,espn,"Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",yes,2026-12-12T23:24Z
+401910102,SA,5104157,Victor Wembanyama,Day-To-Day,,espn,,,
+401910102,SA,6440,Tobias Harris,Out,,espn,,,
 401910102,SA,4395723,Keldon Johnson,Out,Hamstring,espn,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z
 401910102,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,"Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",,2026-12-11T01:50Z
 401910102,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z

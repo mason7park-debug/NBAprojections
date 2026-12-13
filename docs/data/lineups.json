@@ -1,9 +1,9 @@
 {
  "date": "2026-12-12",
- "checked_utc": "2026-12-13T00:30:34Z",
+ "checked_utc": "2026-12-13T04:56:34Z",
  "teams": {
   "ATL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -55,7 +55,7 @@
    ]
   },
   "CLE": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Peyton Watson",
+     "name": "Meleek Thomas",
      "pos": "SF"
     },
     {
@@ -81,7 +81,7 @@
    ]
   },
   "DEN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -107,7 +107,7 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -159,7 +159,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -211,23 +211,23 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ayo Dosunmu",
+     "name": "Bones Hyland",
      "pos": "SG"
     },
     {
-     "name": "Jonathan Kuminga",
+     "name": "Jaden McDaniels",
      "pos": "SF"
     },
     {
-     "name": "Bones Hyland",
+     "name": "Ayo Dosunmu",
      "pos": "PG"
     },
     {
-     "name": "Jaden McDaniels",
+     "name": "Jonathan Kuminga",
      "pos": "PF"
     },
     {
@@ -237,15 +237,15 @@
    ]
   },
   "NY": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Josh Hart",
+     "name": "Mikal Bridges",
      "pos": "SG"
     },
     {
-     "name": "Mikal Bridges",
+     "name": "Josh Hart",
      "pos": "SF"
     },
     {
@@ -315,7 +315,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -327,7 +327,7 @@
      "pos": "SF"
     },
     {
-     "name": "Dejounte Murray",
+     "name": "Collin Gillespie",
      "pos": "PG"
     },
     {
@@ -341,11 +341,11 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Sidy Cissoko",
+     "name": "Deni Avdija",
      "pos": "SG"
     },
     {
@@ -357,7 +357,7 @@
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Jayson Kent",
      "pos": "PF"
     },
     {
@@ -367,7 +367,7 @@
    ]
   },
   "UTAH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

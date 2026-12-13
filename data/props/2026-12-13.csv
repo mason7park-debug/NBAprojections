@@ -10,7 +10,7 @@ game_id,player_id,player,stat,line,source
 401910098,4065648,Jayson Tatum,3PM,2.5,DraftKings
 401910098,4065648,Jayson Tatum,AST,6.5,DraftKings
 401910098,4065648,Jayson Tatum,PTS,26.5,DraftKings
-401910098,4065648,Jayson Tatum,REB,8.5,DraftKings
+401910098,4065648,Jayson Tatum,REB,7.5,DraftKings
 401910098,4397688,Trey Murphy III,3PM,2.5,DraftKings
 401910098,4397688,Trey Murphy III,AST,2.5,DraftKings
 401910098,4397688,Trey Murphy III,PTS,16.5,DraftKings
@@ -56,7 +56,7 @@ game_id,player_id,player,stat,line,source
 401910099,4433134,Scottie Barnes,REB,6.5,DraftKings
 401910099,4683778,Jared McCain,3PM,2.5,DraftKings
 401910099,4683778,Jared McCain,PTS,13.5,DraftKings
-401910099,4683778,Jared McCain,REB,2.5,DraftKings
+401910099,4683778,Jared McCain,REB,3.5,DraftKings
 401910099,4684272,Ja'Kobe Walter,3PM,1.5,DraftKings
 401910099,4684272,Ja'Kobe Walter,PTS,9.5,DraftKings
 401910099,4684272,Ja'Kobe Walter,REB,3.5,DraftKings
@@ -84,7 +84,7 @@ game_id,player_id,player,stat,line,source
 401910100,3908845,John Collins,REB,5.5,DraftKings
 401910100,4017837,Ivica Zubac,AST,1.5,DraftKings
 401910100,4017837,Ivica Zubac,PTS,11.5,DraftKings
-401910100,4017837,Ivica Zubac,REB,10.5,DraftKings
+401910100,4017837,Ivica Zubac,REB,11.5,DraftKings
 401910100,4066372,Kevin Huerter,3PM,1.5,DraftKings
 401910100,4066372,Kevin Huerter,AST,3.5,DraftKings
 401910100,4066372,Kevin Huerter,PTS,9.5,DraftKings
@@ -112,7 +112,7 @@ game_id,player_id,player,stat,line,source
 401910100,4684742,Ausar Thompson,REB,8.5,DraftKings
 401910100,5107199,Daniss Jenkins,3PM,1.5,DraftKings
 401910100,5107199,Daniss Jenkins,AST,4.5,DraftKings
-401910100,5107199,Daniss Jenkins,PTS,14.5,DraftKings
+401910100,5107199,Daniss Jenkins,PTS,15.5,DraftKings
 401910100,5107199,Daniss Jenkins,REB,3.5,DraftKings
 401910101,2990984,Buddy Hield,3PM,2.5,DraftKings
 401910101,2990984,Buddy Hield,AST,1.5,DraftKings
@@ -128,7 +128,7 @@ game_id,player_id,player,stat,line,source
 401910101,2991230,Fred VanVleet,REB,2.5,DraftKings
 401910101,3202,Kevin Durant,3PM,1.5,DraftKings
 401910101,3202,Kevin Durant,AST,3.5,DraftKings
-401910101,3202,Kevin Durant,PTS,20.5,DraftKings
+401910101,3202,Kevin Durant,PTS,19.5,DraftKings
 401910101,3202,Kevin Durant,REB,5.5,DraftKings
 401910101,4278067,,PTS,6.5,DraftKings
 401910101,4278067,,REB,4.5,DraftKings
@@ -141,7 +141,7 @@ game_id,player_id,player,stat,line,source
 401910101,4397189,Jalen Smith,REB,6.5,DraftKings
 401910101,4432639,Jabari Smith Jr.,3PM,1.5,DraftKings
 401910101,4432639,Jabari Smith Jr.,PTS,13.5,DraftKings
-401910101,4432639,Jabari Smith Jr.,REB,6.5,DraftKings
+401910101,4432639,Jabari Smith Jr.,REB,5.5,DraftKings
 401910101,4432822,Isaac Okoro,3PM,1.5,DraftKings
 401910101,4432822,Isaac Okoro,AST,1.5,DraftKings
 401910101,4432822,Isaac Okoro,PTS,8.5,DraftKings
@@ -152,7 +152,7 @@ game_id,player_id,player,stat,line,source
 401910101,4433192,Tari Eason,REB,5.5,DraftKings
 401910101,4684740,Amen Thompson,AST,3.5,DraftKings
 401910101,4684740,Amen Thompson,PTS,16.5,DraftKings
-401910101,4684740,Amen Thompson,REB,7.5,DraftKings
+401910101,4684740,Amen Thompson,REB,6.5,DraftKings
 401910101,4711272,Reed Sheppard,3PM,1.5,DraftKings
 401910101,4711272,Reed Sheppard,PTS,8.5,DraftKings
 401910101,4711294,Matas Buzelis,3PM,1.5,DraftKings
@@ -240,7 +240,7 @@ game_id,player_id,player,stat,line,source
 401910103,4437244,Jalen Green,PTS,14.5,DraftKings
 401910103,4437244,Jalen Green,REB,3.5,DraftKings
 401910103,4594327,Keegan Murray,3PM,1.5,DraftKings
-401910103,4594327,Keegan Murray,PTS,12.5,DraftKings
+401910103,4594327,Keegan Murray,PTS,13.5,DraftKings
 401910103,4594327,Keegan Murray,REB,5.5,DraftKings
 401910103,4869780,Derik Queen,PTS,10.5,DraftKings
 401910103,4869780,Derik Queen,REB,5.5,DraftKings
@@ -251,6 +251,6 @@ game_id,player_id,player,stat,line,source
 401910103,5142620,Darius Acuff Jr.,PTS,25.5,DraftKings
 401910103,5142620,Darius Acuff Jr.,REB,3.5,DraftKings
 401910103,5144091,Jeremiah Fears,3PM,1.5,DraftKings
-401910103,5144091,Jeremiah Fears,AST,4.5,DraftKings
+401910103,5144091,Jeremiah Fears,AST,5.5,DraftKings
 401910103,5144091,Jeremiah Fears,PTS,14.5,DraftKings
 401910103,5144091,Jeremiah Fears,REB,3.5,DraftKings

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "checked_utc": "2026-12-13T22:30:41Z",
+ "checked_utc": "2026-12-13T22:34:27Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -55,7 +55,7 @@
    ]
   },
   "CHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Isaac Okoro",
+     "name": "Matas Buzelis",
      "pos": "SF"
     },
     {
@@ -71,7 +71,7 @@
      "pos": "PG"
     },
     {
-     "name": "Matas Buzelis",
+     "name": "Isaac Okoro",
      "pos": "PF"
     },
     {
@@ -107,7 +107,7 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

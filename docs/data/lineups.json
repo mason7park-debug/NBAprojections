@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "checked_utc": "2026-12-12T23:30:42Z",
+ "checked_utc": "2026-12-13T00:00:45Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -29,15 +29,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -223,7 +223,7 @@
      "pos": "SF"
     },
     {
-     "name": "Terrence Shannon Jr",
+     "name": "Bones Hyland",
      "pos": "PG"
     },
     {
@@ -393,15 +393,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Kyshawn George",
      "pos": "SF"
     },
     {

@@ -4,11 +4,11 @@ ATL,Dyson Daniels,SF,Expected,nba.com,2026-12-12T06:24:33
 ATL,Kingston Flemings,PG,Expected,nba.com,2026-12-12T06:24:33
 ATL,Jalen Johnson,PF,Expected,nba.com,2026-12-12T06:24:33
 ATL,Onyeka Okongwu,C,Expected,nba.com,2026-12-12T06:24:33
-CHA,Grayson Allen,SG,Expected,nba.com,2026-12-12T06:24:33
-CHA,Brandon Miller,SF,Expected,nba.com,2026-12-12T06:24:33
-CHA,Coby White,PG,Expected,nba.com,2026-12-12T06:24:33
-CHA,Naz Reid,PF,Expected,nba.com,2026-12-12T06:24:33
-CHA,Moussa Diabaté,C,Expected,nba.com,2026-12-12T06:24:33
+CHA,Brandon Miller,SG,Confirmed,nba.com,2026-12-12T18:34:00
+CHA,Grayson Allen,SF,Confirmed,nba.com,2026-12-12T18:34:00
+CHA,Coby White,PG,Confirmed,nba.com,2026-12-12T18:34:00
+CHA,Naz Reid,PF,Confirmed,nba.com,2026-12-12T18:34:00
+CHA,Moussa Diabaté,C,Confirmed,nba.com,2026-12-12T18:34:00
 CLE,Donovan Mitchell,SG,Expected,nba.com,2026-12-12T06:24:33
 CLE,Peyton Watson,SF,Expected,nba.com,2026-12-12T06:24:33
 CLE,James Harden,PG,Expected,nba.com,2026-12-12T06:24:33
@@ -39,11 +39,11 @@ MIL,Jaime Jaquez Jr.,SF,Confirmed,nba.com,2026-12-12T16:34:00
 MIL,Ryan Rollins,PG,Confirmed,nba.com,2026-12-12T16:34:00
 MIL,Pete Nance,PF,Confirmed,nba.com,2026-12-12T16:34:00
 MIL,Kel'el Ware,C,Confirmed,nba.com,2026-12-12T16:34:00
-MIN,Ayo Dosunmu,SG,Expected,nba.com,2026-12-12T06:24:33
-MIN,Jonathan Kuminga,SF,Expected,nba.com,2026-12-12T06:24:33
-MIN,Terrence Shannon Jr,PG,Expected,nba.com,2026-12-12T06:24:33
-MIN,Jaden McDaniels,PF,Expected,nba.com,2026-12-12T06:24:33
-MIN,Rudy Gobert,C,Expected,nba.com,2026-12-12T06:24:33
+MIN,Ayo Dosunmu,SG,Expected,nba.com,2026-12-12T18:55:28
+MIN,Jonathan Kuminga,SF,Expected,nba.com,2026-12-12T18:55:28
+MIN,Bones Hyland,PG,Expected,nba.com,2026-12-12T18:55:28
+MIN,Jaden McDaniels,PF,Expected,nba.com,2026-12-12T18:55:28
+MIN,Rudy Gobert,C,Expected,nba.com,2026-12-12T18:55:28
 NY,Josh Hart,SG,Expected,nba.com,2026-12-12T06:24:33
 NY,Mikal Bridges,SF,Expected,nba.com,2026-12-12T06:24:33
 NY,Jalen Brunson,PG,Expected,nba.com,2026-12-12T06:24:33
@@ -74,8 +74,8 @@ UTAH,Ace Bailey,SF,Expected,nba.com,2026-12-12T06:24:33
 UTAH,Keyonte George,PG,Expected,nba.com,2026-12-12T06:24:33
 UTAH,Lauri Markkanen,PF,Expected,nba.com,2026-12-12T06:24:33
 UTAH,Jusuf Nurkić,C,Expected,nba.com,2026-12-12T06:24:33
-WSH,Kyshawn George,SG,Expected,nba.com,2026-12-12T06:24:33
-WSH,AJ Dybantsa,SF,Expected,nba.com,2026-12-12T06:24:33
-WSH,Trae Young,PG,Expected,nba.com,2026-12-12T06:24:33
-WSH,Anthony Davis,PF,Expected,nba.com,2026-12-12T06:24:33
-WSH,Alex Sarr,C,Expected,nba.com,2026-12-12T06:24:33
+WSH,AJ Dybantsa,SG,Confirmed,nba.com,2026-12-12T18:34:00
+WSH,Kyshawn George,SF,Confirmed,nba.com,2026-12-12T18:34:00
+WSH,Trae Young,PG,Confirmed,nba.com,2026-12-12T18:34:00
+WSH,Anthony Davis,PF,Confirmed,nba.com,2026-12-12T18:34:00
+WSH,Alex Sarr,C,Confirmed,nba.com,2026-12-12T18:34:00

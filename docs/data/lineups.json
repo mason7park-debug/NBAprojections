@@ -1,17 +1,17 @@
 {
  "date": "2026-12-13",
- "checked_utc": "2026-12-13T19:30:40Z",
+ "checked_utc": "2026-12-13T19:36:11Z",
  "teams": {
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -29,15 +29,15 @@
    ]
   },
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jordan Walsh",
+     "name": "Ron Harper Jr.",
      "pos": "SG"
     },
     {
-     "name": "Hugo Gonz\u00e1lez",
+     "name": "Jordan Walsh",
      "pos": "SF"
     },
     {
@@ -49,7 +49,7 @@
      "pos": "PF"
     },
     {
-     "name": "Luka Garza",
+     "name": "Mitchell Robinson",
      "pos": "C"
     }
    ]

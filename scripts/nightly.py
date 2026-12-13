@@ -682,6 +682,38 @@ def write_no_games(date, data, docs):
     print(f"wrote no-games page for {date}" + (f" (next slate {nxt['date']})" if nxt else ""))
 
 
+
+def apply_rosters(profs, data, date):
+    """Put each player on the team ESPN lists him on today, so a traded player is projected
+    for his new team before he has played for it. A player on no roster (waived, released)
+    is dropped. Uses the newest data/rosters file from the last 3 days; without one, or with
+    fewer than 30 teams in it, every player keeps the team of his last game."""
+    files = sorted(f for f in (data / "rosters").glob("????-??-??.csv")
+                   if str(date) >= f.stem >= str(dt.date.fromisoformat(str(date)) - dt.timedelta(days=3)))
+    if not files:
+        return []
+    rows = read_csv(files[-1])
+    if len({r["team"] for r in rows}) < 30:
+        return []
+    team_of = {r["player_id"]: r["team"] for r in rows}
+    moved, gone = [], []
+    for pid in list(profs):
+        pr = profs[pid]
+        now = team_of.get(pid)
+        if now is None:
+            gone.append(f"{pr['name']} ({pr['team']})")
+            del profs[pid]
+        elif now != pr["team"]:
+            pr["traded_from"] = pr["team"]
+            pr["team"] = now
+            moved.append(f"{pr['name']} {pr['traded_from']} to {now}")
+    notes = []
+    if moved:
+        notes.append("Roster moves since their last game: " + ", ".join(sorted(moved)) + ".")
+    if gone:
+        print("not on any roster, not projected: " + ", ".join(sorted(gone)))
+    return notes
+
 def run_project(date, data, docs, now=None, lock=True):
     slate = read_csv(data / "slate" / f"{date}.csv")
     if not slate:
@@ -721,6 +753,7 @@ def run_project(date, data, docs, now=None, lock=True):
             if pri:
                 rate = (pr[s] * pr["gp"] + PRIOR_KMIN * pri["rate"][s]) / (pr["mpg"] * pr["gp"] + PRIOR_KMIN)
             pr["a_" + s] = rate * pr["a_mpg"]
+    roster_notes = apply_rosters(profs, data, date)
     by_team = defaultdict(list)
     for pid, pr in profs.items():
         by_team[pr["team"]].append((pid, pr))
@@ -763,7 +796,7 @@ def run_project(date, data, docs, now=None, lock=True):
             f *= GTD_MIN
         days = sorted({r["_date"] for r in team_games.get(team, [])})
         missed = sum(1 for d_ in days if d_ > pr["last_date"])
-        if 1 <= missed <= 3:
+        if 1 <= missed <= 3 and not pr.get("traded_from"):     # new team's dates say nothing about a traded player
             f *= RETURN_MIN
         return f
 
@@ -968,7 +1001,7 @@ def run_project(date, data, docs, now=None, lock=True):
         return max(0.90, min(1.25, b))
 
     games_out, proj_rows, notes, pred_rows = [], [], [], []
-    notes += lineup_notes
+    notes += lineup_notes + roster_notes
     slate = sorted(slate, key=lambda r: (r["date"], r["game_id"]))
 
     # Lock at tip: a game that has started keeps the numbers from the last run before it tipped.

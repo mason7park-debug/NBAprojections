@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "checked_utc": "2026-12-13T17:30:40Z",
+ "checked_utc": "2026-12-13T18:55:02Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -37,7 +37,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jayson Tatum",
+     "name": "Hugo Gonz\u00e1lez",
      "pos": "SF"
     },
     {
@@ -45,11 +45,11 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Jayson Tatum",
      "pos": "PF"
     },
     {
-     "name": "Neemias Queta",
+     "name": "Luka Garza",
      "pos": "C"
     }
    ]

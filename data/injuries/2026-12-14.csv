@@ -1,11 +1,11 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910104,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,"Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",,2026-12-10T22:44Z
-401910104,TOR,5093267,Collin Murray-Boyles,Day-To-Day,Lower Leg,espn,"Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",,2026-12-14T17:56Z
+401910104,TOR,5093267,Collin Murray-Boyles,Out,Lower Leg,espn,"Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",,2026-12-14T22:38Z
 401910104,TOR,4395625,RJ Barrett,Out,Hamstring,espn,"Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",,2026-12-14T17:51Z
 401910104,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
+401910105,DET,4433621,Jalen Duren,Out,Ankle,espn,Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.,,2026-12-14T22:39Z
 401910105,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) has been ruled out for Monday's game against the Nets.,,2026-12-14T18:25Z
 401910105,DET,4278562,Paul Reed,Out,Ankle,espn,Reed (ankle) has been ruled out for Monday's game against the Nets.,,2026-12-14T18:23Z
-401910105,DET,4433621,Jalen Duren,Out,Ankle,espn,"Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",,2026-12-14T18:20Z
 401910105,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
 401910105,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
 401910105,BKN,4397688,Trey Murphy III,Out,Knee,espn,Murphy (knees) has been ruled out for Monday's game against the Pistons.,,2026-12-14T18:06Z
@@ -54,7 +54,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910111,NY,6585,Andre Drummond,Day-To-Day,Illness,espn,Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.,,2026-12-14T16:32Z
 401910111,NY,3934672,Jalen Brunson,Day-To-Day,Wrist,espn,Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.,,2026-12-14T02:54Z
 401910111,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",,2026-12-11T21:56Z
-401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T22:12Z
+401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T22:36Z
 401910112,PHX,5203685,Khaman Maluach,Day-To-Day,Ankle,espn,"Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",,2026-12-14T00:43Z
 401910112,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401910112,ATL,4397020,Luguentz Dort,Out,Shoulder,espn,Dort (shoulder) is listed as questionable for Monday's game against the Suns.,,2026-12-14T00:11Z

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "checked_utc": "2026-12-14T17:01:07Z",
+ "checked_utc": "2026-12-14T17:31:09Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -137,7 +137,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Cooper Flagg",
+     "name": "Caleb Martin",
      "pos": "SG"
     },
     {
@@ -145,7 +145,7 @@
      "pos": "SF"
     },
     {
-     "name": "Walter Clayton Jr.",
+     "name": "Cooper Flagg",
      "pos": "PG"
     },
     {
@@ -353,7 +353,7 @@
      "pos": "SF"
     },
     {
-     "name": "Bones Hyland",
+     "name": "LaMelo Ball",
      "pos": "PG"
     },
     {

@@ -16,9 +16,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910106,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Sunday's game at Cleveland.,,2026-12-05T17:15Z
 401910106,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.,,2026-12-05T17:14Z
 401910106,ORL,4432573,Paolo Banchero,Out,Ankle,espn,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",,2026-12-04T17:10Z
+401910106,PHI,3917376,Jaylen Brown,Out,Hamstring,espn,"Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",,2026-12-14T20:35Z
 401910106,PHI,3059318,Joel Embiid,Day-To-Day,Hip,espn,"Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",,2026-12-14T17:18Z
 401910106,PHI,4870562,Dominick Barlow,Day-To-Day,Knee,espn,Barlow (knee) is listed as probable for Monday's game against the Magic.,,2026-12-13T22:16Z
-401910106,PHI,3917376,Jaylen Brown,Out,Hamstring,espn,Brown (hamstring) is listed as out for Monday's game versus Orlando.,,2026-12-13T22:14Z
 401910106,PHI,3912848,Dean Wade,Out,Hamstring,espn,Wade (hamstring) won't play in Monday's game against Orlando.,,2026-12-13T22:13Z
 401910106,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
 401910107,BOS,4351852,Mitchell Robinson,Out,Rest,espn,"Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",,2026-12-14T17:43Z
@@ -28,7 +28,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910107,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401910107,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910107,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
-401910108,CHI,5044385,Leonard Miller,Day-To-Day,Illness,espn,Miller (illness) is doubtful for Monday's game against the Heat.,,2026-12-14T16:57Z
+401910108,CHI,5044385,Leonard Miller,Day-To-Day,Illness,espn,Miller (illness) is doubtful for Monday's game against the Heat.,,2026-12-14T21:59Z
 401910108,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,2026-12-10T16:41Z
 401910109,DAL,6442,Kyrie Irving,Day-To-Day,Thumb,espn,Irving (thumb) is doubtful for Monday's game against the Bucks.,,2026-12-13T23:28Z
 401910109,DAL,4701208,Moussa Cisse,Day-To-Day,Shoulder,espn,Cisse (shoulder) is questionable to play in Monday's game against the Bucks.,,2026-12-13T23:25Z
@@ -54,7 +54,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910111,NY,6585,Andre Drummond,Day-To-Day,Illness,espn,Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.,,2026-12-14T16:32Z
 401910111,NY,3934672,Jalen Brunson,Day-To-Day,Wrist,espn,Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.,,2026-12-14T02:54Z
 401910111,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",,2026-12-11T21:56Z
-401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T20:01Z
+401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T21:04Z
 401910112,PHX,5203685,Khaman Maluach,Day-To-Day,Ankle,espn,"Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",,2026-12-14T00:43Z
 401910112,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401910112,ATL,4397020,Luguentz Dort,Out,Shoulder,espn,Dort (shoulder) is listed as questionable for Monday's game against the Suns.,,2026-12-14T00:11Z
@@ -69,9 +69,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910113,MIN,4432816,LaMelo Ball,Out,Ankle,espn,"Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",,2026-12-14T15:43Z
 401910113,MIN,5279133,Joan Beringer,Day-To-Day,Knee,espn,Beringer (knee) is questionable for Monday's game against the Jazz.,,2026-12-13T23:57Z
 401910113,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,2026-12-07T20:00Z
+401910114,LAL,4683774,Bronny James,Out,Illness,espn,"James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",,2026-12-14T21:04Z
 401910114,LAL,3945274,Luka Doncic,Out,Calf,espn,Doncic (calf) is out for Monday's game against the Pelicans.,,2026-12-14T01:05Z
-401910114,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) is out for Sunday's game against the Kings.,,2026-12-14T01:08Z
-401910114,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.,,2026-12-14T01:07Z
+401910114,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) has been ruled out for Monday's game against the Lakers.,,2026-12-14T20:51Z
+401910114,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.,,2026-12-14T20:48Z
 401910112,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
 401910109,DAL,5148538,Tarik Biberovic,Out,Heel,espn-feed,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
 401910113,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z

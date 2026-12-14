@@ -28,10 +28,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910107,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401910107,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910107,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
-401910108,CHI,5044385,Leonard Miller,Day-To-Day,Illness,espn,Miller (illness) is doubtful for Monday's game against the Heat.,,2026-12-14T21:59Z
+401910108,CHI,5044385,Leonard Miller,Out,Illness,espn,Miller (illness) has been ruled out for Monday's game against the Heat.,,2026-12-14T21:58Z
 401910108,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,2026-12-10T16:41Z
+401910109,DAL,4701208,Moussa Cisse,Day-To-Day,Shoulder,espn,Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.,,2026-12-14T22:05Z
 401910109,DAL,6442,Kyrie Irving,Day-To-Day,Thumb,espn,Irving (thumb) is doubtful for Monday's game against the Bucks.,,2026-12-13T23:28Z
-401910109,DAL,4701208,Moussa Cisse,Day-To-Day,Shoulder,espn,Cisse (shoulder) is questionable to play in Monday's game against the Bucks.,,2026-12-13T23:25Z
 401910109,DAL,5279129,Sergio de Larrea,Out,Knee,espn,De Larrea (knee) has been ruled out for Monday's game against the Bucks.,,2026-12-13T23:22Z
 401910109,DAL,5105806,Jett Howard,Day-To-Day,Knee,espn,Howard (calf) is available for Saturday's game against the Spurs.,,2026-12-13T16:32Z
 401910109,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
@@ -54,7 +54,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910111,NY,6585,Andre Drummond,Day-To-Day,Illness,espn,Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.,,2026-12-14T16:32Z
 401910111,NY,3934672,Jalen Brunson,Day-To-Day,Wrist,espn,Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.,,2026-12-14T02:54Z
 401910111,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",,2026-12-11T21:56Z
-401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T21:04Z
+401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T22:12Z
 401910112,PHX,5203685,Khaman Maluach,Day-To-Day,Ankle,espn,"Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",,2026-12-14T00:43Z
 401910112,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401910112,ATL,4397020,Luguentz Dort,Out,Shoulder,espn,Dort (shoulder) is listed as questionable for Monday's game against the Suns.,,2026-12-14T00:11Z

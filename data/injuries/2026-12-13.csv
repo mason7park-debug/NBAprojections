@@ -13,7 +13,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910099,TOR,5093267,Collin Murray-Boyles,Out,Lower Leg,espn,"Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",,2026-12-13T19:13Z
 401910099,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
 401910100,IND,4396993,Tyrese Haliburton,Out,Calf,espn,"Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",,2026-12-13T20:27Z
-401910100,IND,5157066,Johnny Furphy,Out,Knee,espn,Furphy (knee) is out for Sunday's game against the Pistons.,,2026-12-13T16:16Z
 401910100,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910100,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910100,DET,4278562,Paul Reed,Out,Ankle,espn,Reed (ankle) has been ruled out for Sunday's game against the Pacers.,,2026-12-12T21:43Z
@@ -33,5 +32,5 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910102,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910103,SAC,4594327,Keegan Murray,Out,Ankle,espn,Murray (ankle) is listed as out for Sunday's game versus New Orleans.,,2026-12-13T21:29Z
 401910103,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
-401910103,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.,,2026-12-13T20:22Z
-401910103,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) is questionable for Sunday's game in Sacramento.,,2026-12-13T00:35Z
+401910103,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) is out for Sunday's game against the Kings.,,2026-12-14T01:08Z
+401910103,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.,,2026-12-14T01:07Z

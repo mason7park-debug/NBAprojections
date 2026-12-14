@@ -5,7 +5,7 @@ game_id,player_id,player,stat,line,source
 401910104,3134908,Jakob Poeltl,REB,7.5,DraftKings
 401910104,3135045,Grayson Allen,3PM,2.5,DraftKings
 401910104,3135045,Grayson Allen,AST,3.5,DraftKings
-401910104,3135045,Grayson Allen,PTS,12.5,DraftKings
+401910104,3135045,Grayson Allen,PTS,13.5,DraftKings
 401910104,3135045,Grayson Allen,REB,3.5,DraftKings
 401910104,4066218,,3PM,1.5,DraftKings
 401910104,4066218,,PTS,5.5,DraftKings
@@ -23,7 +23,7 @@ game_id,player_id,player,stat,line,source
 401910104,4396971,Naz Reid,PTS,16.5,DraftKings
 401910104,4396971,Naz Reid,REB,7.5,DraftKings
 401910104,4433134,Scottie Barnes,AST,5.5,DraftKings
-401910104,4433134,Scottie Barnes,PTS,25.5,DraftKings
+401910104,4433134,Scottie Barnes,PTS,26.5,DraftKings
 401910104,4433134,Scottie Barnes,REB,6.5,DraftKings
 401910104,4433249,Moussa Diabate,PTS,8.5,DraftKings
 401910104,4433249,Moussa Diabate,REB,10.5,DraftKings
@@ -190,10 +190,10 @@ game_id,player_id,player,stat,line,source
 401910108,4601025,Pelle Larsson,REB,2.5,DraftKings
 401910108,4711294,Matas Buzelis,3PM,2.5,DraftKings
 401910108,4711294,Matas Buzelis,AST,1.5,DraftKings
-401910108,4711294,Matas Buzelis,PTS,15.5,DraftKings
+401910108,4711294,Matas Buzelis,PTS,16.5,DraftKings
 401910108,4711294,Matas Buzelis,REB,5.5,DraftKings
 401910108,4871145,Josh Giddey,3PM,1.5,DraftKings
-401910108,4871145,Josh Giddey,AST,9.5,DraftKings
+401910108,4871145,Josh Giddey,AST,8.5,DraftKings
 401910108,4871145,Josh Giddey,PTS,11.5,DraftKings
 401910108,4871145,Josh Giddey,REB,6.5,DraftKings
 401910108,6475,Klay Thompson,3PM,3.5,DraftKings
@@ -262,10 +262,9 @@ game_id,player_id,player,stat,line,source
 401910110,4433083,Cam Spencer,PTS,17.5,DraftKings
 401910110,4433083,Cam Spencer,REB,3.5,DraftKings
 401910110,4594326,Kris Murray,3PM,0.5,DraftKings
-401910110,4594326,Kris Murray,AST,2.5,DraftKings
+401910110,4594326,Kris Murray,AST,1.5,DraftKings
 401910110,4594326,Kris Murray,PTS,7.5,DraftKings
 401910110,4594326,Kris Murray,REB,3.5,DraftKings
-401910110,4600663,Zach Edey,AST,1.5,DraftKings
 401910110,4600663,Zach Edey,PTS,9.5,DraftKings
 401910110,4600663,Zach Edey,REB,7.5,DraftKings
 401910110,4684806,Taylor Hendricks,3PM,1.5,DraftKings
@@ -370,7 +369,7 @@ game_id,player_id,player,stat,line,source
 401910112,4278585,Collin Gillespie,REB,3.5,DraftKings
 401910112,4397020,Luguentz Dort,3PM,1.5,DraftKings
 401910112,4397020,Luguentz Dort,AST,1.5,DraftKings
-401910112,4397020,Luguentz Dort,PTS,9.5,DraftKings
+401910112,4397020,Luguentz Dort,PTS,8.5,DraftKings
 401910112,4397020,Luguentz Dort,REB,3.5,DraftKings
 401910112,4397183,Aaron Wiggins,3PM,2.5,DraftKings
 401910112,4397183,Aaron Wiggins,AST,2.5,DraftKings

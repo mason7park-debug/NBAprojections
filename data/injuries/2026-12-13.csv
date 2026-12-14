@@ -27,9 +27,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910101,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,2026-12-10T16:41Z
 401910102,SA,5037871,Dylan Harper,Out,Ankle,espn,"Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",,2026-12-13T23:17Z
 401910102,SA,4066259,De'Aaron Fox,Out,Hamstring,espn,"Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",,2026-12-12T23:31Z
-401910102,SA,5104157,Victor Wembanyama,Day-To-Day,,espn,,,
-401910102,SA,6440,Tobias Harris,Out,,espn,,,
 401910102,SA,4395723,Keldon Johnson,Out,Hamstring,espn,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z
+401910102,SA,5101845,Jayden Quaintance,Out,Knee,espn,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,,2026-12-03T23:20Z
 401910102,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,"Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",,2026-12-11T01:50Z
 401910102,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910102,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
@@ -37,4 +36,3 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910103,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
 401910103,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.,,2026-12-13T20:22Z
 401910103,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) is questionable for Sunday's game in Sacramento.,,2026-12-13T00:35Z
-401910102,SA,5101845,Jayden Quaintance,Out,Knee,espn-feed,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,,2026-12-03T23:20Z

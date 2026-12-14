@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "checked_utc": "2026-12-13T23:30:52Z",
+ "checked_utc": "2026-12-14T00:01:14Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -159,7 +159,7 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -237,7 +237,7 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -253,7 +253,7 @@
      "pos": "PG"
     },
     {
-     "name": "Tobias Harris",
+     "name": "Harrison Barnes",
      "pos": "PF"
     },
     {

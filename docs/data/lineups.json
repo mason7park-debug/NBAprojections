@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "checked_utc": "2026-12-14T00:01:14Z",
+ "checked_utc": "2026-12-14T00:30:59Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -163,11 +163,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandon Ingram",
+     "name": "Derrick Jones Jr.",
      "pos": "SG"
     },
     {
-     "name": "Derrick Jones Jr.",
+     "name": "Brandon Ingram",
      "pos": "SF"
     },
     {

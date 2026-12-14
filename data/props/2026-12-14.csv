@@ -250,28 +250,30 @@ game_id,player_id,player,stat,line,source
 401910109,5211175,Zaccharie Risacher,REB,3.5,DraftKings
 401910110,3975,,3PM,4.5,DraftKings
 401910110,3975,,AST,4.5,DraftKings
-401910110,3975,,PTS,23.5,DraftKings
+401910110,3975,,PTS,24.5,DraftKings
 401910110,3975,,REB,3.5,DraftKings
 401910110,4397886,Charles Bassey,AST,1.5,DraftKings
 401910110,4397886,Charles Bassey,PTS,10.5,DraftKings
 401910110,4397886,Charles Bassey,REB,8.5,DraftKings
+401910110,4432810,Isaiah Stewart,PTS,9.5,DraftKings
+401910110,4432810,Isaiah Stewart,REB,4.5,DraftKings
 401910110,4433083,Cam Spencer,3PM,2.5,DraftKings
 401910110,4433083,Cam Spencer,AST,7.5,DraftKings
 401910110,4433083,Cam Spencer,PTS,17.5,DraftKings
 401910110,4433083,Cam Spencer,REB,3.5,DraftKings
 401910110,4594326,Kris Murray,3PM,0.5,DraftKings
-401910110,4594326,Kris Murray,AST,1.5,DraftKings
+401910110,4594326,Kris Murray,AST,2.5,DraftKings
 401910110,4594326,Kris Murray,PTS,7.5,DraftKings
 401910110,4594326,Kris Murray,REB,3.5,DraftKings
 401910110,4600663,Zach Edey,AST,1.5,DraftKings
-401910110,4600663,Zach Edey,PTS,10.5,DraftKings
+401910110,4600663,Zach Edey,PTS,9.5,DraftKings
 401910110,4600663,Zach Edey,REB,7.5,DraftKings
-401910110,4684806,Taylor Hendricks,3PM,0.5,DraftKings
+401910110,4684806,Taylor Hendricks,3PM,1.5,DraftKings
 401910110,4684806,Taylor Hendricks,PTS,8.5,DraftKings
 401910110,4684806,Taylor Hendricks,REB,4.5,DraftKings
 401910110,4709138,Brandin Podziemski,3PM,2.5,DraftKings
 401910110,4709138,Brandin Podziemski,AST,3.5,DraftKings
-401910110,4709138,Brandin Podziemski,PTS,14.5,DraftKings
+401910110,4709138,Brandin Podziemski,PTS,15.5,DraftKings
 401910110,4709138,Brandin Podziemski,REB,4.5,DraftKings
 401910110,4903027,Cedric Coward,3PM,2.5,DraftKings
 401910110,4903027,Cedric Coward,AST,3.5,DraftKings
@@ -296,24 +298,43 @@ game_id,player_id,player,stat,line,source
 401910111,2990992,Marcus Smart,AST,3.5,DraftKings
 401910111,2990992,Marcus Smart,PTS,9.5,DraftKings
 401910111,2990992,Marcus Smart,REB,2.5,DraftKings
+401910111,3062679,Josh Hart,3PM,1.5,DraftKings
+401910111,3062679,Josh Hart,AST,4.5,DraftKings
+401910111,3062679,Josh Hart,PTS,9.5,DraftKings
+401910111,3062679,Josh Hart,REB,6.5,DraftKings
+401910111,3136195,Karl-Anthony Towns,3PM,1.5,DraftKings
+401910111,3136195,Karl-Anthony Towns,AST,3.5,DraftKings
+401910111,3136195,Karl-Anthony Towns,PTS,21.5,DraftKings
+401910111,3136195,Karl-Anthony Towns,REB,11.5,DraftKings
+401910111,3147657,Mikal Bridges,3PM,1.5,DraftKings
+401910111,3147657,Mikal Bridges,AST,2.5,DraftKings
+401910111,3147657,Mikal Bridges,PTS,13.5,DraftKings
+401910111,3147657,Mikal Bridges,REB,3.5,DraftKings
 401910111,3202,Kevin Durant,3PM,1.5,DraftKings
 401910111,3202,Kevin Durant,AST,3.5,DraftKings
-401910111,3202,Kevin Durant,PTS,19.5,DraftKings
+401910111,3202,Kevin Durant,PTS,18.5,DraftKings
 401910111,3202,Kevin Durant,REB,4.5,DraftKings
+401910111,3934672,Jalen Brunson,3PM,2.5,DraftKings
+401910111,3934672,Jalen Brunson,AST,6.5,DraftKings
+401910111,3934672,Jalen Brunson,PTS,24.5,DraftKings
+401910111,3934672,Jalen Brunson,REB,2.5,DraftKings
+401910111,3934719,OG Anunoby,3PM,1.5,DraftKings
+401910111,3934719,OG Anunoby,PTS,16.5,DraftKings
+401910111,3934719,OG Anunoby,REB,4.5,DraftKings
 401910111,4432639,Jabari Smith Jr.,3PM,1.5,DraftKings
 401910111,4432639,Jabari Smith Jr.,AST,1.5,DraftKings
-401910111,4432639,Jabari Smith Jr.,PTS,12.5,DraftKings
+401910111,4432639,Jabari Smith Jr.,PTS,13.5,DraftKings
 401910111,4432639,Jabari Smith Jr.,REB,5.5,DraftKings
 401910111,4433192,Tari Eason,3PM,0.5,DraftKings
 401910111,4433192,Tari Eason,AST,1.5,DraftKings
-401910111,4433192,Tari Eason,PTS,10.5,DraftKings
+401910111,4433192,Tari Eason,PTS,9.5,DraftKings
 401910111,4433192,Tari Eason,REB,5.5,DraftKings
 401910111,4684740,Amen Thompson,AST,3.5,DraftKings
 401910111,4684740,Amen Thompson,PTS,15.5,DraftKings
 401910111,4684740,Amen Thompson,REB,6.5,DraftKings
 401910111,4711272,Reed Sheppard,3PM,2.5,DraftKings
 401910111,4711272,Reed Sheppard,AST,2.5,DraftKings
-401910111,4711272,Reed Sheppard,PTS,10.5,DraftKings
+401910111,4711272,Reed Sheppard,PTS,9.5,DraftKings
 401910111,4711272,Reed Sheppard,REB,2.5,DraftKings
 401910111,4871144,Alperen Sengun,3PM,0.5,DraftKings
 401910111,4871144,Alperen Sengun,AST,6.5,DraftKings

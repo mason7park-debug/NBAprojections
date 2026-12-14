@@ -23,7 +23,7 @@ game_id,player_id,player,stat,line,source
 401910104,4396971,Naz Reid,PTS,16.5,DraftKings
 401910104,4396971,Naz Reid,REB,7.5,DraftKings
 401910104,4433134,Scottie Barnes,AST,5.5,DraftKings
-401910104,4433134,Scottie Barnes,PTS,26.5,DraftKings
+401910104,4433134,Scottie Barnes,PTS,25.5,DraftKings
 401910104,4433134,Scottie Barnes,REB,6.5,DraftKings
 401910104,4433249,Moussa Diabate,PTS,8.5,DraftKings
 401910104,4433249,Moussa Diabate,REB,10.5,DraftKings
@@ -111,13 +111,13 @@ game_id,player_id,player,stat,line,source
 401910106,4702382,Tristan da Silva,3PM,2.5,DraftKings
 401910106,4702382,Tristan da Silva,AST,1.5,DraftKings
 401910106,4702382,Tristan da Silva,PTS,12.5,DraftKings
-401910106,4702382,Tristan da Silva,REB,3.5,DraftKings
+401910106,4702382,Tristan da Silva,REB,4.5,DraftKings
 401910106,4712849,Anthony Black,3PM,1.5,DraftKings
 401910106,4712849,Anthony Black,AST,4.5,DraftKings
-401910106,4712849,Anthony Black,PTS,13.5,DraftKings
+401910106,4712849,Anthony Black,PTS,12.5,DraftKings
 401910106,4712849,Anthony Black,REB,4.5,DraftKings
 401910106,4870562,,PTS,7.5,DraftKings
-401910106,4870562,,REB,4.5,DraftKings
+401910106,4870562,,REB,5.5,DraftKings
 401910106,5124612,VJ Edgecombe,3PM,1.5,DraftKings
 401910106,5124612,VJ Edgecombe,AST,3.5,DraftKings
 401910106,5124612,VJ Edgecombe,PTS,12.5,DraftKings
@@ -190,7 +190,7 @@ game_id,player_id,player,stat,line,source
 401910108,4601025,Pelle Larsson,REB,2.5,DraftKings
 401910108,4711294,Matas Buzelis,3PM,2.5,DraftKings
 401910108,4711294,Matas Buzelis,AST,1.5,DraftKings
-401910108,4711294,Matas Buzelis,PTS,16.5,DraftKings
+401910108,4711294,Matas Buzelis,PTS,15.5,DraftKings
 401910108,4711294,Matas Buzelis,REB,5.5,DraftKings
 401910108,4871145,Josh Giddey,3PM,1.5,DraftKings
 401910108,4871145,Josh Giddey,AST,9.5,DraftKings
@@ -299,7 +299,7 @@ game_id,player_id,player,stat,line,source
 401910111,2990992,Marcus Smart,PTS,9.5,DraftKings
 401910111,2990992,Marcus Smart,REB,2.5,DraftKings
 401910111,3062679,Josh Hart,3PM,1.5,DraftKings
-401910111,3062679,Josh Hart,AST,4.5,DraftKings
+401910111,3062679,Josh Hart,AST,5.5,DraftKings
 401910111,3062679,Josh Hart,PTS,9.5,DraftKings
 401910111,3062679,Josh Hart,REB,6.5,DraftKings
 401910111,3136195,Karl-Anthony Towns,3PM,1.5,DraftKings
@@ -325,7 +325,7 @@ game_id,player_id,player,stat,line,source
 401910111,4432639,Jabari Smith Jr.,AST,1.5,DraftKings
 401910111,4432639,Jabari Smith Jr.,PTS,13.5,DraftKings
 401910111,4432639,Jabari Smith Jr.,REB,5.5,DraftKings
-401910111,4433192,Tari Eason,3PM,0.5,DraftKings
+401910111,4433192,Tari Eason,3PM,1.5,DraftKings
 401910111,4433192,Tari Eason,AST,1.5,DraftKings
 401910111,4433192,Tari Eason,PTS,9.5,DraftKings
 401910111,4433192,Tari Eason,REB,5.5,DraftKings

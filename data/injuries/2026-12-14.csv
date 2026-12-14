@@ -1,14 +1,14 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910104,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,"Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",,2026-12-10T22:44Z
+401910104,TOR,5093267,Collin Murray-Boyles,Day-To-Day,Lower Leg,espn,"Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",,2026-12-14T17:56Z
 401910104,TOR,4395625,RJ Barrett,Out,Hamstring,espn,"Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",,2026-12-14T17:51Z
-401910104,TOR,5093267,Collin Murray-Boyles,Day-To-Day,Lower Leg,espn,"Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",,2026-12-14T15:11Z
 401910104,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
-401910105,DET,4278562,Paul Reed,Day-To-Day,Ankle,espn,Reed (ankle) has been ruled out for Sunday's game against the Pacers.,,2026-12-14T15:09Z
-401910105,DET,2596112,Javonte Green,Day-To-Day,Groin,espn,Green (groin) is out for Sunday's game in Indiana.,,2026-12-14T15:09Z
-401910105,DET,4433621,Jalen Duren,Out,Ankle,espn,Duren (ankle) won't play Sunday against the Pacers.,,2026-12-12T21:40Z
+401910105,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) has been ruled out for Monday's game against the Nets.,,2026-12-14T18:25Z
+401910105,DET,4278562,Paul Reed,Out,Ankle,espn,Reed (ankle) has been ruled out for Monday's game against the Nets.,,2026-12-14T18:23Z
+401910105,DET,4433621,Jalen Duren,Out,Ankle,espn,"Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",,2026-12-14T18:20Z
 401910105,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
 401910105,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
-401910105,BKN,4702670,Grant Nelson,Day-To-Day,Ankle,espn,"Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",,2026-12-14T16:26Z
+401910105,BKN,4397688,Trey Murphy III,Out,Knee,espn,Murphy (knees) has been ruled out for Monday's game against the Pistons.,,2026-12-14T18:06Z
 401910105,BKN,3150844,Moritz Wagner,Out,Knee,espn,Wagner (knee) has been ruled out for Thursday's game against the Pelicans.,,2026-12-09T21:34Z
 401910105,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
 401910106,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",,2026-12-13T21:38Z
@@ -48,11 +48,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910110,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
 401910110,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
 401910110,GS,3102531,Kristaps Porzingis,Out,Illness,espn,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
+401910111,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) has been ruled out for Monday's game against the Rockets.,,2026-12-14T18:39Z
 401910111,NY,6585,Andre Drummond,Day-To-Day,Illness,espn,Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.,,2026-12-14T16:32Z
 401910111,NY,3934672,Jalen Brunson,Day-To-Day,Wrist,espn,Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.,,2026-12-14T02:54Z
-401910111,NY,4431823,Miles McBride,Out,Groin,espn,"McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",,2026-12-11T21:58Z
 401910111,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",,2026-12-11T21:56Z
-401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T17:50Z
+401910112,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",,2026-12-14T18:48Z
 401910112,PHX,5203685,Khaman Maluach,Day-To-Day,Ankle,espn,"Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",,2026-12-14T00:43Z
 401910112,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401910112,ATL,4397020,Luguentz Dort,Out,Shoulder,espn,Dort (shoulder) is listed as questionable for Monday's game against the Suns.,,2026-12-14T00:11Z
@@ -62,10 +62,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910112,ATL,2490149,CJ McCollum,Out,Calf,espn,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",,2026-11-17T21:08Z
 401910113,UTAH,4277961,Jaren Jackson Jr.,Out,Knee,espn,Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.,,2026-12-14T00:08Z
 401910113,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
-401910113,MIN,4432816,LaMelo Ball,Out,Ankle,espn,"Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",,2026-12-14T15:43Z
-401910113,MIN,4432847,Terrence Shannon Jr.,Day-To-Day,Wrist,espn,Shannon (wrist) is listed as questionable for Monday's game against the Jazz.,,2026-12-13T23:58Z
-401910113,MIN,5279133,Joan Beringer,Day-To-Day,Knee,espn,Beringer (knee) is questionable for Monday's game against the Jazz.,,2026-12-13T23:57Z
 401910113,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) is listed as questionable for Monday's game against the Jazz.,,2026-12-13T23:54Z
+401910113,MIN,4432847,Terrence Shannon Jr.,Out,Wrist,espn,Shannon (wrist) has been ruled out for Monday's game against Utah.,,2026-12-14T18:46Z
+401910113,MIN,4432816,LaMelo Ball,Out,Ankle,espn,"Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",,2026-12-14T15:43Z
+401910113,MIN,5279133,Joan Beringer,Day-To-Day,Knee,espn,Beringer (knee) is questionable for Monday's game against the Jazz.,,2026-12-13T23:57Z
 401910113,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,2026-12-07T20:00Z
 401910114,LAL,3945274,Luka Doncic,Out,Calf,espn,Doncic (calf) is out for Monday's game against the Pelicans.,,2026-12-14T01:05Z
 401910114,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) is out for Sunday's game against the Kings.,,2026-12-14T01:08Z

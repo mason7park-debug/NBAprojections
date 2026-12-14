@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "checked_utc": "2026-12-14T18:00:46Z",
+ "checked_utc": "2026-12-14T19:01:26Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -33,11 +33,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Noah Clowney",
      "pos": "SF"
     },
     {

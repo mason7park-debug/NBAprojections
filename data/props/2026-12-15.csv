@@ -13,7 +13,7 @@ game_id,player_id,player,stat,line,source
 401910115,4066757,Sam Merrill,PTS,7.5,DraftKings
 401910115,4066757,Sam Merrill,REB,2.5,DraftKings
 401910115,4395630,Devin Vassell,3PM,2.5,DraftKings
-401910115,4395630,Devin Vassell,AST,2.5,DraftKings
+401910115,4395630,Devin Vassell,AST,3.5,DraftKings
 401910115,4395630,Devin Vassell,PTS,12.5,DraftKings
 401910115,4395630,Devin Vassell,REB,3.5,DraftKings
 401910115,4432158,,3PM,1.5,DraftKings
@@ -35,7 +35,7 @@ game_id,player_id,player,stat,line,source
 401910115,5037871,Dylan Harper,PTS,17.5,DraftKings
 401910115,5037871,Dylan Harper,REB,4.5,DraftKings
 401910115,5041951,Meleek Thomas,3PM,1.5,DraftKings
-401910115,5041951,Meleek Thomas,PTS,8.5,DraftKings
+401910115,5041951,Meleek Thomas,PTS,9.5,DraftKings
 401910115,5104157,Victor Wembanyama,3PM,2.5,DraftKings
 401910115,5104157,Victor Wembanyama,AST,3.5,DraftKings
 401910115,5104157,Victor Wembanyama,PTS,32.5,DraftKings
@@ -52,12 +52,12 @@ game_id,player_id,player,stat,line,source
 401910116,3112335,Nikola Jokic,PTS,25.5,DraftKings
 401910116,3112335,Nikola Jokic,REB,11.5,DraftKings
 401910116,3138196,Cameron Johnson,3PM,1.5,DraftKings
-401910116,3138196,Cameron Johnson,AST,1.5,DraftKings
+401910116,3138196,Cameron Johnson,AST,2.5,DraftKings
 401910116,3138196,Cameron Johnson,PTS,10.5,DraftKings
 401910116,3138196,Cameron Johnson,REB,3.5,DraftKings
 401910116,3936299,Jamal Murray,3PM,2.5,DraftKings
 401910116,3936299,Jamal Murray,AST,5.5,DraftKings
-401910116,3936299,Jamal Murray,PTS,24.5,DraftKings
+401910116,3936299,Jamal Murray,PTS,25.5,DraftKings
 401910116,3936299,Jamal Murray,REB,4.5,DraftKings
 401910116,3978,DeMar DeRozan,PTS,10.5,DraftKings
 401910116,4279888,,3PM,1.5,DraftKings
@@ -89,4 +89,4 @@ game_id,player_id,player,stat,line,source
 401910116,5105565,Donovan Clingan,3PM,0.5,DraftKings
 401910116,5105565,Donovan Clingan,AST,2.5,DraftKings
 401910116,5105565,Donovan Clingan,PTS,12.5,DraftKings
-401910116,5105565,Donovan Clingan,REB,11.5,DraftKings
+401910116,5105565,Donovan Clingan,REB,12.5,DraftKings

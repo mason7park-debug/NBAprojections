@@ -36,6 +36,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # to start the lineup watch
 
 concurrency:
   group: nba-nightly
@@ -119,6 +120,21 @@ jobs:
             exit 0
           fi
           git push || echo "Another run published first. Dropping this copy."
+
+      # GitHub runs the watch's own schedule about 10 hours late, so it is started from here: when the
+      # first open tip is under 2.5 hours away and no watch is running or waiting.
+      - name: Start the lineup watch if it is due
+        if: always() && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(python scripts/lineup_watch.py --due)" != "yes" ]; then echo "Not due."; exit 0; fi
+          active=$(gh run list -R "$GITHUB_REPOSITORY" --workflow lineup-watch.yml --limit 20 --json status \
+                   --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$active" != "0" ]; then echo "A watch is already running."; exit 0; fi
+          gh workflow run lineup-watch.yml --ref main -R "$GITHUB_REPOSITORY"
+          echo "Started the lineup watch."
 
       - name: Report problems
         if: steps.results.outcome == 'failure' || steps.pregame.outcome == 'failure' || steps.project.outcome == 'failure'

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "checked_utc": "2026-12-15T00:01:15Z",
+ "checked_utc": "2026-12-15T00:31:09Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -55,7 +55,7 @@
    ]
   },
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Ron Harper Jr.",
+     "name": "Paul George",
      "pos": "SF"
     },
     {
@@ -71,7 +71,7 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Sam Hauser",
      "pos": "PF"
     },
     {
@@ -549,15 +549,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Kyshawn George",
      "pos": "SF"
     },
     {

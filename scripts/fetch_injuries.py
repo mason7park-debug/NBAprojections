@@ -317,6 +317,22 @@ def name_index(data, date, feed):
     return idx
 
 
+def find_id(idx, team, name):
+    """ESPN id for a name on the official report, or "". A listed player we cannot match would be
+    projected as healthy, so also try the name reversed (Hansen Yang / Yang Hansen) and then the only
+    player on that team with the same last name and first initial (Herb / Herbert Jones)."""
+    n = norm(name)
+    back = " ".join(reversed(n.split()))
+    for k in ((team, n), ("*", n), (team, back)):
+        if k in idx:
+            return idx[k]
+    w = n.split()
+    if len(w) < 2:
+        return ""
+    near = {pid for (t, m), pid in idx.items() if t == team and m.split()[-1:] == w[-1:] and m[:1] == n[:1]}
+    return near.pop() if len(near) == 1 else ""
+
+
 def build(date, data, now_et, use_official=True):
     slate = read_csv(data / "slate" / f"{date}.csv")
     if not slate:
@@ -365,7 +381,7 @@ def build(date, data, now_et, use_official=True):
         if r["status"] == "Available":
             continue
         name = flip_name(r["player"])
-        pid = idx.get((code, norm(name))) or idx.get(("*", norm(name)), "")
+        pid = find_id(idx, code, name)
         reason = r["reason"]
         typ = reason.split(" - ", 1)[1] if " - " in reason else reason
         off_rows.append({
@@ -439,7 +455,7 @@ def check(now, data):
           sum(1 for r in rows if not team_code(r["team"], r["matchup"])))
     idx = name_index(data, now.date(), espn_feed())
     people = [(team_code(r["team"], r["matchup"]), flip_name(r["player"]), r["status"], r["reason"]) for r in rows if r["player"]]
-    lost = [p for p in people if not (idx.get((p[0], norm(p[1]))) or idx.get(("*", norm(p[1]))))]
+    lost = [p for p in people if not find_id(idx, p[0], p[1])]
     print(f"players: {len(people)}, matched to an ESPN id: {len(people) - len(lost)}")
     for p in lost:
         print("  no id:", *p, sep=" | ")

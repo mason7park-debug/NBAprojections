@@ -80,6 +80,16 @@ class Names(unittest.TestCase):
         self.assertEqual(fi.team_code("LosAngelesLakers", "LAL@UTA"), "LAL")
         self.assertEqual(fi.team_code("SanAntonioSpurs", ""), "SA")
 
+    def test_player_ids(self):
+        idx = {("POR", "yang hansen"): "1", ("*", "yang hansen"): "1", ("NO", "herbert jones"): "2", ("*", "herbert jones"): "2",
+               ("OKC", "jalen williams"): "3", ("OKC", "jaylin williams"): "4", ("SA", "dylan harper"): "5", ("*", "dylan harper"): "5"}
+        self.assertEqual(fi.find_id(idx, "SA", "Dylan Harper"), "5")
+        self.assertEqual(fi.find_id(idx, "CLE", "Dylan Harper"), "5")       # ESPN still has him on his old team
+        self.assertEqual(fi.find_id(idx, "POR", "Hansen Yang"), "1")        # names the other way round
+        self.assertEqual(fi.find_id(idx, "NO", "Herb Jones"), "2")          # short first name, only one H. Jones
+        self.assertEqual(fi.find_id(idx, "OKC", "J Williams"), "")          # two of them: do not guess
+        self.assertEqual(fi.find_id(idx, "CHA", "Michael Ajayi"), "")
+
     def test_dates(self):
         for t in ("12/15/2026", "12/15/26", "Dec 15, 2026"):
             self.assertEqual(fi.report_date(t), dt.date(2026, 12, 15))

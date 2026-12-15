@@ -41,7 +41,7 @@ STAR_PPG = 18.0
 BUMP_PPG = 20.0
 # Settings were frozen on this date. The plan: no changes until 15 live nights are graded,
 # and then only changes that hold up on the live record as well as the replay.
-MODEL_VERSION = "2026-12-04"   # 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
+MODEL_VERSION = "2026-12-15"   # 2026-12-15: expected lineups, blowout spread 13.5. 2026-12-07: rebounds, assists and threes use the model alone. 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
 LIVE_FROM = dt.date(2026, 11, 12)     # first slate projected before tip by the scheduled runs
 # Percentile used for bench players' points floors. Everyone else uses the 20th.
 # The 12th held 81% of 439 bench cases on the replay; the 20th held only 74%.
@@ -135,9 +135,13 @@ PROMOTE_A, PROMOTE_B = 17.7, 0.44   # fill-in starter minutes = A + B x usual (f
 MIN_FILL_ROOM = float(os.environ.get("NBA_MIN_FILL_ROOM", 38.0))   # minutes where a player has no room left
 MIN_FILL_K = float(os.environ.get("NBA_MIN_FILL_K", 1.0))         # share of the freed minutes handed out
 # Confirmed starting lineups (2026-12-04, owner's request). scripts/fetch_lineups.py saves tonight's
-# starters as Expected or Confirmed; only Confirmed ones are used. A confirmed team starts exactly
-# those players, and a confirmed starter counts as playing whatever the injury report said earlier.
+# starters as Expected or Confirmed. A confirmed team starts exactly those players, and a confirmed
+# starter counts as playing whatever the injury report said earlier.
 LINEUPS = os.environ.get("NBA_LINEUPS", "on")
+# Expected lineups (2026-12-15) stand in for the model's guess until a team confirms. They never bring
+# back a player ruled out: his spot goes to the usual fill-in. Fewer than 4 usable names = keep the guess.
+# On 12/05 to 12/14 they had 4.8 of 5 starters right against the model's 4.6.
+LINEUPS_EXPECTED = os.environ.get("NBA_LINEUPS_EXPECTED", "on")
 # Minutes added by role (2026-12-05 check: starters played 0.7 to 0.9 more than projected and bench
 # players about 0.9 less, on every check since 11/12). 0 = off; see logs/2026-12-05-calibration.md.
 ROLE_MIN_STARTER = float(os.environ.get("NBA_ROLE_MIN_STARTER", 0.0))
@@ -151,8 +155,9 @@ ZONE_FULL_AT = float(os.environ.get("NBA_ZONE_FULL_AT", 20))
 LINEUP_BENCH_CUT = float(os.environ.get("NBA_LINEUP_BENCH_CUT", 0.35))
 
 # ============================================================== MODEL (fixed)
-SD = 15.0          # spread of final margin around the point spread
-                   # (13.0 until 2026-11-11; 159 games this season fit 14.3 to 16)
+SD = float(os.environ.get("NBA_SD", 13.5))   # spread of final margin around the point spread
+                   # (13.0 until 2026-11-11, 15.0 until 2026-12-15. On 308 games through 12/14 margins landed
+                   # 13.8 from the spread and 19% ended by 20+; 15 said 23%, 13.5 says 20%)
 BLOWOUT = 20       # a blowout is a final margin of 20 or more
 FLOOR = {'PTS': 0.70, 'REB': 0.60, 'AST': 0.60, '3PM': 0.50}   # flat rule
 MIN_LOG_GAMES = 6  # games needed before a player's own log sets his floor
@@ -392,9 +397,11 @@ def norm(name):
     n = re.sub(r"[^a-z ]", "", n)
     return " ".join(w for w in n.split() if w not in ("jr", "sr", "ii", "iii", "iv"))
 
-def tag(pb):
-    # cut points sit at a 5 point and a 10 point spread
-    return "Low" if pb < 0.21 else ("Medium" if pb <= 0.27 else "High")
+def tag(spread):
+    """Blowout tag by the size of the spread: over 5 is Medium, 10 and up is High. Set on the spread, not
+    the percentage, so a change to SD does not move a game to another tag."""
+    s = abs(spread)
+    return "Low" if s <= 5 else ("Medium" if s < 10 else "High")
 
 
 # ------------------------------------------------------------------- history
@@ -760,13 +767,15 @@ def run_project(date, data, docs, now=None, lock=True):
 
     promo_hist = {}      # player -> his minutes in earlier starts while tonight's missing starter sat
 
-    # Confirmed lineups: team -> the ESPN ids of the starters we have history for, plus any we do not
+    # Confirmed or expected lineups: team -> the ESPN ids of the starters we have history for, plus any we do not
     confirmed, lineup_notes = {}, []
     if LINEUPS == "on":
-        lu = defaultdict(list)
+        lu, lu_status = defaultdict(list), {}
         for r in read_csv(data / "lineups" / f"{date}.csv"):
-            if r.get("status") == "Confirmed":
+            if r.get("status") == "Confirmed" or (r.get("status") == "Expected" and LINEUPS_EXPECTED == "on"):
                 lu[r["team"]].append(r["player"])
+                lu_status[r["team"]] = r["status"].lower()
+        out_names = {norm(r.get("player")) for r in inj if r.get("player_id") in out_ids}
         for team, names in lu.items():
             known = {norm(pr["name"]): pid for pid, pr in by_team.get(team, [])}
             last = defaultdict(list)    # "Herb Jones" vs "Herbert Jones": same team, same last name, same initial
@@ -782,11 +791,18 @@ def run_project(date, data, docs, now=None, lock=True):
                 hit = last.get((w[0][:1], w[-1])) if w else None
                 return hit[0] if hit and len(hit) == 1 else None
             ids = [match(n) for n in names if match(n)]
-            confirmed[team] = {"ids": ids, "unknown": sorted(n for n in names if not match(n))}
-            out_ids.difference_update(ids)      # starting tonight, so playing
-            gtd_ids.difference_update(ids)
+            unknown = sorted(n for n in names if not match(n))
+            if lu_status[team] == "expected":
+                ids = [i for i in ids if i not in out_ids]
+                unknown = [n for n in unknown if norm(n) not in out_names]
+                if len(ids) < 4:
+                    continue                    # not enough to go on: keep the model's guess
+            confirmed[team] = {"ids": ids, "unknown": unknown, "status": lu_status[team]}
+            if lu_status[team] == "confirmed":
+                out_ids.difference_update(ids)      # starting tonight, so playing
+                gtd_ids.difference_update(ids)
             if confirmed[team]["unknown"]:
-                lineup_notes.append(f"{team}: confirmed starter(s) with no games on file, not projected: "
+                lineup_notes.append(f"{team}: {lu_status[team]} starter(s) with no games on file, not projected: "
                              + ", ".join(confirmed[team]["unknown"]) + ".")
 
     def health_mult(pid, pr, team):
@@ -886,9 +902,12 @@ def run_project(date, data, docs, now=None, lock=True):
             sid = {x[0] for x in starters}
             bench = sorted([x for x in cands if x[0] not in sid and x[1]["mpg"] >= BENCH_MIN and x[1]["gp"] >= 3],
                            key=lambda x: -x[1]["mpg"])
-            return starters, bench
-        starters = sorted([c for c in cands if c[1]["start_share"] >= 0.5],
-                          key=lambda c: (-c[1]["start_share"], -c[1]["mpg"]))[:5]
+            if len(starters) + len(c["unknown"]) >= 5 or c["status"] == "confirmed":
+                return starters, bench
+            # one of the expected five is ruled out: fill his spot below, the usual way
+        else:
+            starters = sorted([c for c in cands if c[1]["start_share"] >= 0.5],
+                              key=lambda c: (-c[1]["start_share"], -c[1]["mpg"]))[:5]
         sid = {c[0] for c in starters}
         if len(starters) < 5:      # fill open spots with the heaviest-minute players left
             rest = sorted([c for c in cands if c[0] not in sid and c[1]["gp"] >= 3],
@@ -928,7 +947,7 @@ def run_project(date, data, docs, now=None, lock=True):
         return starters, bench
 
     def lineup_trim(team, starters, fill):
-        """Confirmed lineup only: a healthy regular starter moved to the bench gives back the minutes
+        """Confirmed or expected lineup only: a healthy regular starter moved to the bench gives back the minutes
         the player who took his spot gained beyond what injured teammates freed up."""
         if team not in confirmed:
             return fill
@@ -952,12 +971,12 @@ def run_project(date, data, docs, now=None, lock=True):
         return out
 
     def lineup_info(team, starters):
-        """For the page: what the confirmed lineup changed from the usual starting five."""
+        """For the page: what the confirmed or expected lineup changed from the usual starting five."""
         c = confirmed.get(team)
         if not c:
             return None
         sid = {pid for pid, _ in starters}
-        return {"status": "confirmed",
+        return {"status": c["status"],
                 "new": [pr["name"] for pid, pr in starters if pr["start_share"] < 0.5],
                 "benched": [pr["name"] for pid, pr in available(team) if pr["start_share"] >= 0.5 and pid not in sid],
                 "unknown": c["unknown"]}
@@ -1001,6 +1020,8 @@ def run_project(date, data, docs, now=None, lock=True):
         return max(0.90, min(1.25, b))
 
     games_out, proj_rows, notes, pred_rows = [], [], [], []
+    playing = {t for g in slate for t in (g["home"], g["away"])}
+    official = {r.get("team") for r in inj if r.get("source") == "nba-official"} & playing
     notes += lineup_notes + roster_notes
     slate = sorted(slate, key=lambda r: (r["date"], r["game_id"]))
 
@@ -1181,7 +1202,7 @@ def run_project(date, data, docs, now=None, lock=True):
                                                 "model": round(sum(1 for v in vals if v >= lk[0]) / len(vals), 3)}
                     st["chaos"] = chaos.get((e["id"], s))
                     if st["streak"]:
-                        st["streak"]["spot"] = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(pb),
+                        st["streak"]["spot"] = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(eff_spread),
                                                            tb["opp_missing"], tb["opp_tired"])
                     if e["min"] and e["min"] >= PARLAY_MIN_MIN and not e["gtd"]:
                         n_ = len(vals)
@@ -1190,7 +1211,7 @@ def run_project(date, data, docs, now=None, lock=True):
                             hit = sum(1 for v in vals if v >= r_) / n_
                             kp = kq.get(r_)
                             if PARLAY_RAW_LO <= hit <= PARLAY_RAW_HI or (kp and KALSHI_RAW_LO <= hit <= PARLAY_RAW_HI):
-                                sp_ = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(pb), tb["opp_missing"], tb["opp_tired"])
+                                sp_ = streak_spot(s, e["pos"], st["matchup"], st["dvp"], tag(eff_spread), tb["opp_missing"], tb["opp_tired"])
                                 parlay_legs.append({"gid": gid, "game": f"{away} @ {home}", "tip": g["date"],
                                                     "player_id": e["id"], "name": e["name"], "team": e["team"],
                                                     "opp": e["opp"], "stat": s, "line": r_, "p_raw": round(hit, 4),
@@ -1240,7 +1261,7 @@ def run_project(date, data, docs, now=None, lock=True):
                         "p_ge3": st.get("at_least", {}).get("3", "")})
         games_out.append({"game_id": gid, "home": home, "away": away, "tip": g["date"],
                           "spread": spread, "total": total, "favorite": o.get("details"),
-                          "p_blowout": round(pb, 3), "tag": tag(pb), "locked": False, "pred": pred,
+                          "p_blowout": round(pb, 3), "tag": tag(eff_spread), "locked": False, "pred": pred,
                           "pace": round(pace_factor, 3), "ceiling": ceil, "teams": team_blocks})
         if pred:
             pred_rows.append(dict({"date": str(date), "game_id": gid, "home": home, "away": away,
@@ -1265,9 +1286,9 @@ def run_project(date, data, docs, now=None, lock=True):
                           "total": g["total"], "tag": g["tag"], "players": tops})
         targets[s] = picks
 
-    # safest lines / floors
+    # floors closest to the line (called "Safest lines" until 2026-12-15); the payload key stays "safest"
     flat = [(e, s, e["stats"][s]) for g in games_out for tb in g["teams"] for e in tb["players"] for s in STATS]
-    # safest lines: the floor closest to (or above) the line, then the model's own lead over it
+    # the floor closest to (or above) the line, then the model's own lead over it
     with_line = sorted([x for x in flat if x[2]["line"] and x[2]["line"] >= TRUSTED_MIN_LINE[x[1]]],
                        key=lambda x: (-(x[2]["floor"] / x[2]["line"]), -(x[2]["vs_line"] or 0)))
     no_line = sorted([x for x in flat if x[2]["line"] is None and x[0]["star"] and x[2]["expected"] >= 3],
@@ -1316,7 +1337,7 @@ def run_project(date, data, docs, now=None, lock=True):
             "players": len(proj_rows) // len(STATS),
             "locked_games": sum(1 for g in games_out if g.get("locked")),
             "centers_fixed": sorted(p["name"] for p in players.values() if p.get("center_fix")),
-            "sd": SD,
+            "sd": SD, "official_injuries": len(official), "slate_teams": len(playing),
             "notes": notes[:40],
         },
     }
@@ -1759,7 +1780,7 @@ def grade_parlays(date, data):
     act = {}
     for r in box:
         if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0:
-            act[r["player_id"]] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+            act[(r["game_id"], r["player_id"])] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                                    "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
     games = {r["game_id"] for r in box}
     if rows and all(r.get("status") == "preview" for r in rows):
@@ -1772,7 +1793,7 @@ def grade_parlays(date, data):
         if any(r["game_id"] not in games for r in ls):
             continue
         for r in ls:
-            a = act.get(r["player_id"])
+            a = act.get((r["game_id"], r["player_id"]))
             if a is None:
                 r["actual"], r["leg_result"] = "", "void"
             else:
@@ -2040,14 +2061,14 @@ def grade_trusted(date, data):
     rows, box = read_csv(path), read_csv(data / "boxscores" / f"{date}.csv")
     if not rows or not box:
         return
-    act = {r["player_id"]: {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+    act = {(r["game_id"], r["player_id"]): {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                             "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
            for r in box if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0}
     games = {r["game_id"] for r in box}
     for r in rows:
         if r.get("game_id") not in games:
             continue
-        a = act.get(r["player_id"])
+        a = act.get((r["game_id"], r["player_id"]))
         if a is None:
             r["actual"], r["result"] = "", "void"          # did not play
         else:
@@ -2089,13 +2110,13 @@ def grade_leans(date, data):
     act = {}
     for r in box:
         if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0:
-            act[r["player_id"]] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+            act[(r["game_id"], r["player_id"])] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                                    "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
     games = {r["game_id"] for r in box}
     for r in rows:
         if r.get("game_id") not in games:
             continue                      # box score not in yet; try again next run
-        line, a = fnum(r.get("line")), act.get(r.get("player_id"))
+        line, a = fnum(r.get("line")), act.get((r["game_id"], r.get("player_id")))
         if r.get("logged_utc") and r.get("tip") and utc(r["logged_utc"]) > utc(r["tip"]):
             r["result"] = "late"
         elif a is None or line is None:
@@ -2137,6 +2158,13 @@ def lean_record(data):
 
 # --------------------------------------------------------------------- grade
 
+def model_label(r):
+    """The version a row was really made with. Rebounds, assists and threes moved to the model's own
+    numbers on 2026-12-07, but MODEL_VERSION stayed at 2026-12-04 until the label was fixed."""
+    m = r.get("model") or ""
+    return "2026-12-07" if m == "2026-12-04" and r["date"] >= "2026-12-07" else m
+
+
 def grade_one(date, data):
     proj = read_csv(data / "projections" / f"{date}.csv")
     box = read_csv(data / "boxscores" / f"{date}.csv")
@@ -2145,16 +2173,18 @@ def grade_one(date, data):
         return None
     margin = {(r["game_id"], r["team"]): abs(fnum(r["margin"], 0)) for r in teams}
     signed = {(r["game_id"], r["team"]): fnum(r["margin"], 0) for r in teams}
-    act = {}
+    act = {}        # by game too: a player traded that day can be projected for two teams
     for r in box:
         played = str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0
-        act[r["player_id"]] = {"played": played, "MIN": fnum(r.get("MIN"), 0.0),
+        act[(r["game_id"], r["player_id"])] = {"played": played, "MIN": fnum(r.get("MIN"), 0.0),
                                "PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                                "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
     out = []
     for r in proj:
-        a = act.get(r["player_id"])
+        a = act.get((r["game_id"], r["player_id"]))
         r = dict(r)
+        if r.get("model"):
+            r["model"] = model_label(r)
         r["played"] = bool(a and a["played"])
         r["actual"] = a[r["stat"]] if r["played"] else ""
         r["actual_minutes"] = a["MIN"] if r["played"] else ""
@@ -2313,10 +2343,10 @@ def summarize_grades(rows):
                           "line_mae": round(statistics.mean(abs(f(r, "actual") - f(r, "line")) for r in lined), 2)} if lined else None)
     games = {}
     for r in rows:
-        games[(r["date"], r["game_id"])] = (fnum(r["p_blowout"], 0), fnum(r["final_margin"]), r["team"], r["opp"])
+        games[(r["date"], r["game_id"])] = (fnum(r["p_blowout"], 0), fnum(r["final_margin"]), r["team"], r["opp"], fnum(r.get("spread")))
     res["blowout_by_tag"] = {}
     for t in ("Low", "Medium", "High"):
-        z = [g for g in games.values() if tag(g[0]) == t and g[1] is not None]
+        z = [g for g in games.values() if g[4] is not None and tag(g[4]) == t and g[1] is not None]
         res["blowout_by_tag"][t] = {"games": len(z), "ended_by_20": sum(1 for g in z if g[1] >= BLOWOUT)}
     return res, games
 

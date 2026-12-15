@@ -46,19 +46,33 @@ daily lineups feed first and Rotowire's lineups page for any team NBA.com does n
 does not make teams post starters before tip, so most teams confirm about 30 minutes before tip and
 a few only at tip.
 
-Only Confirmed lineups move the model (version `2026-12-04`, at the owner's request). A confirmed
+Until a team confirms, its Expected five replaces the model's own guess (version `2026-12-15`), except
+that a player ruled out never starts: his spot goes to the usual fill-in. With fewer than 4 usable
+names the model's guess stays. Turn that off with `NBA_LINEUPS_EXPECTED=off`.
+
+Confirmed lineups (version `2026-12-04`, at the owner's request) go further. A confirmed
 team starts exactly those five; a confirmed starter counts as playing even if the injury report
 listed him; the fill-in starter minutes work as before; and a healthy regular starter sent to the
 bench gives back the extra minutes his replacement picks up (up to 35% of his own, a first guess).
 Turn it off with `NBA_LINEUPS=off`.
 
 The **Lineup watch** workflow (`.github/workflows/lineup-watch.yml`, `scripts/lineup_watch.py`)
-starts around 5:30pm ET (and late morning on weekends) and loops by itself: from 90 minutes before
+is started by the nightly workflow once the first open tip is under 2.5 hours away (GitHub runs its
+own schedule about 10 hours late, so that is only a backup) and loops by itself: from 90 minutes before
 the first open tip it checks the lineups every 5 minutes, every 3 when a tip is under 45 minutes
 away. When a confirmed five differs from the five on the page, it refreshes the slate, injuries and
 Kalshi prices, reruns the projections and publishes. A confirmed five that matches is saved and
-shown as confirmed without a rerun. It stops once every game has tipped. Run it by hand from the
+shown as confirmed without a rerun. It also refreshes injuries, lines and projections whenever the page
+is 30 minutes old. It stops once every game has tipped, and starts a new run of itself if it reaches
+its time limit with games left. Run it by hand from the
 Actions tab, or check once locally with `python scripts/lineup_watch.py --once`.
+
+## Tests
+
+`python -m unittest discover -s tests` (needs `pip install pdfplumber reportlab`). They cover grading
+traded players, reading the official injury report, and when the lineup watch starts, refreshes and
+stops. The **Tests** workflow runs them on every pull request and also tries to read tonight's real
+injury report with `python scripts/fetch_injuries.py --check`, which writes nothing.
 
 ## Leans
 

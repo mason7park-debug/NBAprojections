@@ -46,7 +46,11 @@ daily lineups feed first and Rotowire's lineups page for any team NBA.com does n
 does not make teams post starters before tip, so most teams confirm about 30 minutes before tip and
 a few only at tip.
 
-Only Confirmed lineups move the model (version `2026-12-04`, at the owner's request). A confirmed
+Until a team confirms, its Expected five replaces the model's own guess (version `2026-12-15`), except
+that a player ruled out never starts: his spot goes to the usual fill-in. With fewer than 4 usable
+names the model's guess stays. Turn that off with `NBA_LINEUPS_EXPECTED=off`.
+
+Confirmed lineups (version `2026-12-04`, at the owner's request) go further. A confirmed
 team starts exactly those five; a confirmed starter counts as playing even if the injury report
 listed him; the fill-in starter minutes work as before; and a healthy regular starter sent to the
 bench gives back the extra minutes his replacement picks up (up to 35% of his own, a first guess).

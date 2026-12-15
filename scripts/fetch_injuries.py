@@ -49,6 +49,7 @@ ESPN_INJ = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injurie
 UA = "nba-projections/1.0 (personal research project)"
 
 LOOKBACK_SLOTS = 48          # 15-minute slots to step back looking for the newest PDF (12 hours)
+WORD_GAP = 1                 # points between words; see parse_pdf
 STATUSES = ("Out", "Doubtful", "Questionable", "Probable", "Available")
 RESTRICTION = re.compile(
     r"minutes? (restriction|limit|cap)|limited minutes|restricted minutes|on a minutes",
@@ -84,6 +85,19 @@ def norm(name):
     return " ".join(w for w in n.split() if w not in ("jr", "sr", "ii", "iii", "iv"))
 
 
+TEAM_KEYS = {norm(k).replace(" ", ""): v for k, v in TEAMS.items()}
+
+
+def report_date(text):
+    """The report's date cell as a date, or None."""
+    for f in ("%m/%d/%Y", "%m/%d/%y", "%b %d, %Y", "%B %d, %Y"):
+        try:
+            return dt.datetime.strptime(text.strip(), f).date()
+        except ValueError:
+            pass
+    return None
+
+
 def flip_name(last_first):
     """'Moore Jr., Wendell' -> 'Wendell Moore Jr.'"""
     if "," not in last_first:
@@ -116,15 +130,15 @@ def http_get(url, timeout=20):
 def latest_pdf(now_et):
     """Step back 15 minutes at a time until a report PDF answers. Returns (bytes, stamp)."""
     t = now_et.replace(minute=now_et.minute - now_et.minute % 15, second=0, microsecond=0)
-    net_errors = 0
+    net_errors, codes = 0, {}
     for _ in range(LOOKBACK_SLOTS):
         stamp = t.strftime("%Y-%m-%d_%I_%M%p")
         try:
             body = http_get(PDF_URL.format(stamp=stamp))
             if body[:4] == b"%PDF":
                 return body, t
-        except urllib.error.HTTPError:
-            pass                                   # that slot was not published; keep going
+        except urllib.error.HTTPError as exc:      # that slot was not published; keep going
+            codes[exc.code] = codes.get(exc.code, 0) + 1
         except Exception as exc:                  # cannot reach the server at all
             net_errors += 1
             print(f"  official report: {exc}", file=sys.stderr)
@@ -132,6 +146,7 @@ def latest_pdf(now_et):
                 return None, None
         time.sleep(0.15)
         t -= dt.timedelta(minutes=15)
+    print(f"  official report: no PDF in the last {LOOKBACK_SLOTS} slots; answers by code: {codes}", file=sys.stderr)
     return None, None
 
 
@@ -144,36 +159,42 @@ def parse_pdf(body):
     team appear on a game's first row) and whose long cells wrap onto the next line, even
     across a page break. A line with a status word starts a new player; any other line
     continues the one above.
+
+    The report sets its words about 2 points apart. pdfplumber joins anything closer than 3 by
+    default, which turned the header into "GameDate" and made every report read as 0 rows until
+    2026-12-15, hence WORD_GAP. The header is matched with or without spaces, and a page without
+    one uses the columns of the page before.
     """
     import pdfplumber
 
-    head_words = ("Game Date", "Game Time", "Matchup", "Team", "Player Name",
-                  "Current Status", "Reason")
+    head_words = ("gamedate", "gametime", "matchup", "team", "playername", "currentstatus", "reason")
     keys = ("date", "time", "matchup", "team", "player", "status", "reason")
-    rows, cur, carry = [], None, dict.fromkeys(keys[:4], "")
+    rows, cur, carry, edges = [], None, dict.fromkeys(keys[:4], ""), None
 
     with pdfplumber.open(io.BytesIO(body)) as pdf:
         for page in pdf.pages:
-            words = page.extract_words(keep_blank_chars=False, use_text_flow=False)
+            words = page.extract_words(keep_blank_chars=False, use_text_flow=False, x_tolerance=WORD_GAP)
             # find the header line and each column's left edge
             starts, head_y = {}, None
             for i, w in enumerate(words):
                 for k, h in zip(keys, head_words):
-                    first, *rest = h.split()
-                    if w["text"] != first or k in starts:
+                    if k in starts:
                         continue
                     nxt = words[i + 1]["text"] if i + 1 < len(words) else ""
-                    if rest and nxt != rest[0]:
+                    if h not in (w["text"].lower(), (w["text"] + nxt).lower()):
                         continue
                     starts[k] = w["x0"]
                     head_y = w["top"] if head_y is None else min(head_y, w["top"])
-            if len(starts) < len(keys):
-                continue
-            edges = sorted((x, k) for k, x in starts.items())
+            if len(starts) == len(keys):
+                edges = sorted((x, k) for k, x in starts.items())
+            elif edges is None:
+                continue                # no table seen yet
+            else:
+                head_y = None           # the table carries on without repeating its header
 
             lines = {}
             for w in words:
-                if w["top"] <= head_y + 4:
+                if head_y is not None and w["top"] <= head_y + 4:
                     continue
                 key = round(w["top"] / 3)
                 lines.setdefault(key, []).append(w)
@@ -186,9 +207,9 @@ def parse_pdf(body):
                             col = k
                     cells[col] = (cells[col] + " " + w["text"]).strip()
                 text = " ".join(cells.values())
-                if re.fullmatch(r"Page \d+ of \d+", text.strip()) or text.startswith("Injury Report:"):
+                if re.fullmatch(r"Page\s*\d+\s*of\s*\d+", text.strip()) or re.match(r"Injury\s*Report:", text.strip()):
                     continue
-                nys = "NOT YET SUBMITTED" in text.upper()
+                nys = "NOTYETSUBMITTED" in text.upper().replace(" ", "")
                 for k in ("date", "time", "matchup"):
                     if cells[k]:
                         carry[k] = cells[k]
@@ -215,11 +236,21 @@ def parse_pdf(body):
     return rows
 
 
+def first_words(body, n=40):
+    """What a PDF we could not read starts with, for the log."""
+    try:
+        import pdfplumber
+        with pdfplumber.open(io.BytesIO(body)) as pdf:
+            return " | ".join(w["text"] for w in pdf.pages[0].extract_words(x_tolerance=WORD_GAP)[:n])
+    except Exception as exc:
+        return f"({exc})"
+
+
 def team_code(team_text, matchup):
     """ESPN abbreviation for a team cell, using the matchup to settle wrapped or odd names."""
     t = norm(team_text)
-    if t in TEAMS:
-        return TEAMS[t]
+    if t.replace(" ", "") in TEAM_KEYS:
+        return TEAM_KEYS[t.replace(" ", "")]
     sides = [NBA_CODE.get(c, c) for c in re.findall(r"[A-Z]{2,4}", matchup or "")]
     best, score = None, 0
     for full, code in TEAMS.items():
@@ -286,6 +317,22 @@ def name_index(data, date, feed):
     return idx
 
 
+def find_id(idx, team, name):
+    """ESPN id for a name on the official report, or "". A listed player we cannot match would be
+    projected as healthy, so also try the name reversed (Hansen Yang / Yang Hansen) and then the only
+    player on that team with the same last name and first initial (Herb / Herbert Jones)."""
+    n = norm(name)
+    back = " ".join(reversed(n.split()))
+    for k in ((team, n), ("*", n), (team, back)):
+        if k in idx:
+            return idx[k]
+    w = n.split()
+    if len(w) < 2:
+        return ""
+    near = {pid for (t, m), pid in idx.items() if t == team and m.split()[-1:] == w[-1:] and m[:1] == n[:1]}
+    return near.pop() if len(near) == 1 else ""
+
+
 def build(date, data, now_et, use_official=True):
     slate = read_csv(data / "slate" / f"{date}.csv")
     if not slate:
@@ -316,10 +363,13 @@ def build(date, data, now_et, use_official=True):
                       file=sys.stderr)
             print(f"  official report {stamp:%Y-%m-%d %I:%M %p} ET: {len(official)} rows")
 
-    today_mdy = f"{date:%m/%d/%Y}"
+            if not official:
+                print("  WARNING: the official report was downloaded but no rows could be read. Its first words: "
+                      + first_words(body), file=sys.stderr)
+
     off_rows, raw = [], []
     for r in official:
-        if r["date"] and r["date"] != today_mdy:
+        if r["date"] and report_date(r["date"]) not in (date, None):
             continue
         code = team_code(r["team"], r["matchup"])
         raw.append(dict(r, team_code=code or "", report=f"{stamp:%Y-%m-%d %H:%M}"))
@@ -331,7 +381,7 @@ def build(date, data, now_et, use_official=True):
         if r["status"] == "Available":
             continue
         name = flip_name(r["player"])
-        pid = idx.get((code, norm(name))) or idx.get(("*", norm(name)), "")
+        pid = find_id(idx, code, name)
         reason = r["reason"]
         typ = reason.split(" - ", 1)[1] if " - " in reason else reason
         off_rows.append({
@@ -351,7 +401,7 @@ def build(date, data, now_et, use_official=True):
         if r.get("team") in filed or r.get("team") not in game_of:
             continue
         seen.add(r.get("player_id"))
-        esp.append(dict(r, source="espn"))
+        esp.append(dict(r, source=r.get("source") or "espn"))
     for pid, f in feed.items():                     # feed players the summary missed
         if pid in seen or f["team"] in filed or f["team"] not in game_of:
             continue
@@ -389,13 +439,41 @@ def build(date, data, now_et, use_official=True):
     return True
 
 
+def check(now, data):
+    """Can the newest official report be read? 0 = yes, 1 = downloaded but unreadable, 0 with a note if none is up."""
+    body, stamp = latest_pdf(now)
+    if body is None:
+        print("no official report could be downloaded, so there is nothing to check")
+        return 0
+    rows = parse_pdf(body)
+    teams = {team_code(r["team"], r["matchup"]) for r in rows}
+    counts = {}
+    for r in rows:
+        counts[r["status"]] = counts.get(r["status"], 0) + 1
+    print(f"report {stamp:%Y-%m-%d %I:%M %p} ET: {len(rows)} rows, {len(teams - {None})} teams, {counts}")
+    print("dates:", sorted({str(report_date(r["date"])) for r in rows}), "| rows with an unknown team:",
+          sum(1 for r in rows if not team_code(r["team"], r["matchup"])))
+    idx = name_index(data, now.date(), espn_feed())
+    people = [(team_code(r["team"], r["matchup"]), flip_name(r["player"]), r["status"], r["reason"]) for r in rows if r["player"]]
+    lost = [p for p in people if not find_id(idx, p[0], p[1])]
+    print(f"players: {len(people)}, matched to an ESPN id: {len(people) - len(lost)}")
+    for p in lost:
+        print("  no id:", *p, sep=" | ")
+    if not rows:
+        print("first words:", first_words(body))
+    return 0 if rows else 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="data")
     ap.add_argument("--date", help="run as if today were this date (YYYY-MM-DD)")
     ap.add_argument("--no-official", action="store_true", help="ESPN only")
+    ap.add_argument("--check", action="store_true", help="download and read the official report, print what it has, write nothing")
     args = ap.parse_args()
     now = dt.datetime.now(ET)
+    if args.check:
+        sys.exit(check(now, pathlib.Path(args.out)))
     date = dt.date.fromisoformat(args.date) if args.date else now.date()
     print(f"injuries for {date}")
     ok = build(date, pathlib.Path(args.out), now, use_official=not args.no_official)

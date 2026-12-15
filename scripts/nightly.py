@@ -41,7 +41,7 @@ STAR_PPG = 18.0
 BUMP_PPG = 20.0
 # Settings were frozen on this date. The plan: no changes until 15 live nights are graded,
 # and then only changes that hold up on the live record as well as the replay.
-MODEL_VERSION = "2026-12-04"   # 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
+MODEL_VERSION = "2026-12-07"   # 2026-12-07: rebounds, assists and threes use the model alone. 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
 LIVE_FROM = dt.date(2026, 11, 12)     # first slate projected before tip by the scheduled runs
 # Percentile used for bench players' points floors. Everyone else uses the 20th.
 # The 12th held 81% of 439 bench cases on the replay; the 20th held only 74%.
@@ -1001,6 +1001,8 @@ def run_project(date, data, docs, now=None, lock=True):
         return max(0.90, min(1.25, b))
 
     games_out, proj_rows, notes, pred_rows = [], [], [], []
+    playing = {t for g in slate for t in (g["home"], g["away"])}
+    official = {r.get("team") for r in inj if r.get("source") == "nba-official"} & playing
     notes += lineup_notes + roster_notes
     slate = sorted(slate, key=lambda r: (r["date"], r["game_id"]))
 
@@ -1265,9 +1267,9 @@ def run_project(date, data, docs, now=None, lock=True):
                           "total": g["total"], "tag": g["tag"], "players": tops})
         targets[s] = picks
 
-    # safest lines / floors
+    # floors closest to the line (called "Safest lines" until 2026-12-15); the payload key stays "safest"
     flat = [(e, s, e["stats"][s]) for g in games_out for tb in g["teams"] for e in tb["players"] for s in STATS]
-    # safest lines: the floor closest to (or above) the line, then the model's own lead over it
+    # the floor closest to (or above) the line, then the model's own lead over it
     with_line = sorted([x for x in flat if x[2]["line"] and x[2]["line"] >= TRUSTED_MIN_LINE[x[1]]],
                        key=lambda x: (-(x[2]["floor"] / x[2]["line"]), -(x[2]["vs_line"] or 0)))
     no_line = sorted([x for x in flat if x[2]["line"] is None and x[0]["star"] and x[2]["expected"] >= 3],
@@ -1316,7 +1318,7 @@ def run_project(date, data, docs, now=None, lock=True):
             "players": len(proj_rows) // len(STATS),
             "locked_games": sum(1 for g in games_out if g.get("locked")),
             "centers_fixed": sorted(p["name"] for p in players.values() if p.get("center_fix")),
-            "sd": SD,
+            "sd": SD, "official_injuries": len(official), "slate_teams": len(playing),
             "notes": notes[:40],
         },
     }
@@ -1759,7 +1761,7 @@ def grade_parlays(date, data):
     act = {}
     for r in box:
         if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0:
-            act[r["player_id"]] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+            act[(r["game_id"], r["player_id"])] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                                    "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
     games = {r["game_id"] for r in box}
     if rows and all(r.get("status") == "preview" for r in rows):
@@ -1772,7 +1774,7 @@ def grade_parlays(date, data):
         if any(r["game_id"] not in games for r in ls):
             continue
         for r in ls:
-            a = act.get(r["player_id"])
+            a = act.get((r["game_id"], r["player_id"]))
             if a is None:
                 r["actual"], r["leg_result"] = "", "void"
             else:
@@ -2040,14 +2042,14 @@ def grade_trusted(date, data):
     rows, box = read_csv(path), read_csv(data / "boxscores" / f"{date}.csv")
     if not rows or not box:
         return
-    act = {r["player_id"]: {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+    act = {(r["game_id"], r["player_id"]): {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                             "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
            for r in box if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0}
     games = {r["game_id"] for r in box}
     for r in rows:
         if r.get("game_id") not in games:
             continue
-        a = act.get(r["player_id"])
+        a = act.get((r["game_id"], r["player_id"]))
         if a is None:
             r["actual"], r["result"] = "", "void"          # did not play
         else:
@@ -2089,13 +2091,13 @@ def grade_leans(date, data):
     act = {}
     for r in box:
         if str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0:
-            act[r["player_id"]] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
+            act[(r["game_id"], r["player_id"])] = {"PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                                    "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
     games = {r["game_id"] for r in box}
     for r in rows:
         if r.get("game_id") not in games:
             continue                      # box score not in yet; try again next run
-        line, a = fnum(r.get("line")), act.get(r.get("player_id"))
+        line, a = fnum(r.get("line")), act.get((r["game_id"], r.get("player_id")))
         if r.get("logged_utc") and r.get("tip") and utc(r["logged_utc"]) > utc(r["tip"]):
             r["result"] = "late"
         elif a is None or line is None:
@@ -2137,6 +2139,13 @@ def lean_record(data):
 
 # --------------------------------------------------------------------- grade
 
+def model_label(r):
+    """The version a row was really made with. Rebounds, assists and threes moved to the model's own
+    numbers on 2026-12-07, but MODEL_VERSION stayed at 2026-12-04 until the label was fixed."""
+    m = r.get("model") or ""
+    return "2026-12-07" if m == "2026-12-04" and r["date"] >= "2026-12-07" else m
+
+
 def grade_one(date, data):
     proj = read_csv(data / "projections" / f"{date}.csv")
     box = read_csv(data / "boxscores" / f"{date}.csv")
@@ -2145,16 +2154,18 @@ def grade_one(date, data):
         return None
     margin = {(r["game_id"], r["team"]): abs(fnum(r["margin"], 0)) for r in teams}
     signed = {(r["game_id"], r["team"]): fnum(r["margin"], 0) for r in teams}
-    act = {}
+    act = {}        # by game too: a player traded that day can be projected for two teams
     for r in box:
         played = str(r.get("dnp", "")).lower() != "true" and fnum(r.get("MIN"), 0) > 0
-        act[r["player_id"]] = {"played": played, "MIN": fnum(r.get("MIN"), 0.0),
+        act[(r["game_id"], r["player_id"])] = {"played": played, "MIN": fnum(r.get("MIN"), 0.0),
                                "PTS": fnum(r.get("PTS"), 0.0), "REB": fnum(r.get("REB"), 0.0),
                                "AST": fnum(r.get("AST"), 0.0), "3PM": made(r.get("3PT"))}
     out = []
     for r in proj:
-        a = act.get(r["player_id"])
+        a = act.get((r["game_id"], r["player_id"]))
         r = dict(r)
+        if r.get("model"):
+            r["model"] = model_label(r)
         r["played"] = bool(a and a["played"])
         r["actual"] = a[r["stat"]] if r["played"] else ""
         r["actual_minutes"] = a["MIN"] if r["played"] else ""

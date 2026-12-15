@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "checked_utc": "2026-12-14T23:31:01Z",
+ "checked_utc": "2026-12-15T00:01:15Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -29,7 +29,7 @@
    ]
   },
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -37,7 +37,7 @@
      "pos": "SG"
     },
     {
-     "name": "Noah Clowney",
+     "name": "Julius Randle",
      "pos": "SF"
     },
     {
@@ -45,7 +45,7 @@
      "pos": "PG"
     },
     {
-     "name": "Julius Randle",
+     "name": "Noah Clowney",
      "pos": "PF"
     },
     {
@@ -81,15 +81,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -141,7 +141,7 @@
      "pos": "SG"
     },
     {
-     "name": "Zaccharie Risacher",
+     "name": "P.J. Washington",
      "pos": "SF"
     },
     {
@@ -149,7 +149,7 @@
      "pos": "PG"
     },
     {
-     "name": "P.J. Washington",
+     "name": "Santi Aldama",
      "pos": "PF"
     },
     {
@@ -159,7 +159,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -419,7 +419,7 @@
    ]
   },
   "ORL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -445,7 +445,7 @@
    ]
   },
   "PHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -453,7 +453,7 @@
      "pos": "SG"
     },
     {
-     "name": "LeBron James",
+     "name": "Kentavious Caldwell-Pope",
      "pos": "SF"
     },
     {
@@ -461,7 +461,7 @@
      "pos": "PG"
     },
     {
-     "name": "Dominick Barlow",
+     "name": "LeBron James",
      "pos": "PF"
     },
     {
@@ -497,7 +497,7 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -505,7 +505,7 @@
      "pos": "SG"
     },
     {
-     "name": "Allen Graves",
+     "name": "Jamison Battle",
      "pos": "SF"
     },
     {

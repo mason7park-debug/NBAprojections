@@ -16,7 +16,7 @@ game_id,player_id,player,stat,line,source
 401910115,4395630,Devin Vassell,3PM,2.5,DraftKings
 401910115,4395630,Devin Vassell,AST,3.5,DraftKings
 401910115,4395630,Devin Vassell,PTS,12.5,DraftKings
-401910115,4395630,Devin Vassell,REB,3.5,DraftKings
+401910115,4395630,Devin Vassell,REB,4.5,DraftKings
 401910115,4432158,,3PM,1.5,DraftKings
 401910115,4432158,,AST,3.5,DraftKings
 401910115,4432158,,PTS,14.5,DraftKings
@@ -55,11 +55,11 @@ game_id,player_id,player,stat,line,source
 401910116,3138196,Cameron Johnson,3PM,1.5,DraftKings
 401910116,3138196,Cameron Johnson,AST,1.5,DraftKings
 401910116,3138196,Cameron Johnson,PTS,11.5,DraftKings
-401910116,3138196,Cameron Johnson,REB,2.5,DraftKings
+401910116,3138196,Cameron Johnson,REB,3.5,DraftKings
 401910116,3936299,Jamal Murray,3PM,2.5,DraftKings
 401910116,3936299,Jamal Murray,AST,4.5,DraftKings
 401910116,3936299,Jamal Murray,PTS,25.5,DraftKings
-401910116,3936299,Jamal Murray,REB,3.5,DraftKings
+401910116,3936299,Jamal Murray,REB,4.5,DraftKings
 401910116,3978,DeMar DeRozan,PTS,9.5,DraftKings
 401910116,4279888,,3PM,1.5,DraftKings
 401910116,4279888,,AST,6.5,DraftKings
@@ -78,7 +78,7 @@ game_id,player_id,player,stat,line,source
 401910116,4432181,,REB,2.5,DraftKings
 401910116,4683021,Deni Avdija,3PM,2.5,DraftKings
 401910116,4683021,Deni Avdija,AST,6.5,DraftKings
-401910116,4683021,Deni Avdija,PTS,24.5,DraftKings
+401910116,4683021,Deni Avdija,PTS,25.5,DraftKings
 401910116,4683021,Deni Avdija,REB,7.5,DraftKings
 401910116,4683678,Scoot Henderson,3PM,2.5,DraftKings
 401910116,4683678,Scoot Henderson,AST,2.5,DraftKings

@@ -423,7 +423,7 @@ def build(date, data, now_et, use_official=True):
     return True
 
 
-def check(now):
+def check(now, data):
     """Can the newest official report be read? 0 = yes, 1 = downloaded but unreadable, 0 with a note if none is up."""
     body, stamp = latest_pdf(now)
     if body is None:
@@ -437,6 +437,12 @@ def check(now):
     print(f"report {stamp:%Y-%m-%d %I:%M %p} ET: {len(rows)} rows, {len(teams - {None})} teams, {counts}")
     print("dates:", sorted({str(report_date(r["date"])) for r in rows}), "| rows with an unknown team:",
           sum(1 for r in rows if not team_code(r["team"], r["matchup"])))
+    idx = name_index(data, now.date(), espn_feed())
+    people = [(team_code(r["team"], r["matchup"]), flip_name(r["player"]), r["status"], r["reason"]) for r in rows if r["player"]]
+    lost = [p for p in people if not (idx.get((p[0], norm(p[1]))) or idx.get(("*", norm(p[1]))))]
+    print(f"players: {len(people)}, matched to an ESPN id: {len(people) - len(lost)}")
+    for p in lost:
+        print("  no id:", *p, sep=" | ")
     if not rows:
         print("first words:", first_words(body))
     return 0 if rows else 1
@@ -451,7 +457,7 @@ def main():
     args = ap.parse_args()
     now = dt.datetime.now(ET)
     if args.check:
-        sys.exit(check(now))
+        sys.exit(check(now, pathlib.Path(args.out)))
     date = dt.date.fromisoformat(args.date) if args.date else now.date()
     print(f"injuries for {date}")
     ok = build(date, pathlib.Path(args.out), now, use_official=not args.no_official)

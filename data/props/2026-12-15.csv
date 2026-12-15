@@ -53,18 +53,19 @@ game_id,player_id,player,stat,line,source
 401910116,3112335,Nikola Jokic,PTS,25.5,DraftKings
 401910116,3112335,Nikola Jokic,REB,11.5,DraftKings
 401910116,3138196,Cameron Johnson,3PM,1.5,DraftKings
-401910116,3138196,Cameron Johnson,AST,1.5,DraftKings
+401910116,3138196,Cameron Johnson,AST,2.5,DraftKings
 401910116,3138196,Cameron Johnson,PTS,11.5,DraftKings
-401910116,3138196,Cameron Johnson,REB,3.5,DraftKings
+401910116,3138196,Cameron Johnson,REB,2.5,DraftKings
 401910116,3936299,Jamal Murray,3PM,2.5,DraftKings
 401910116,3936299,Jamal Murray,AST,4.5,DraftKings
-401910116,3936299,Jamal Murray,PTS,25.5,DraftKings
+401910116,3936299,Jamal Murray,PTS,24.5,DraftKings
 401910116,3936299,Jamal Murray,REB,4.5,DraftKings
+401910116,3978,DeMar DeRozan,AST,1.5,DraftKings
 401910116,3978,DeMar DeRozan,PTS,9.5,DraftKings
 401910116,4279888,,3PM,1.5,DraftKings
 401910116,4279888,,AST,6.5,DraftKings
 401910116,4279888,,PTS,20.5,DraftKings
-401910116,4279888,,REB,2.5,DraftKings
+401910116,4279888,,REB,3.5,DraftKings
 401910116,4431736,Toumani Camara,3PM,2.5,DraftKings
 401910116,4431736,Toumani Camara,AST,1.5,DraftKings
 401910116,4431736,Toumani Camara,PTS,13.5,DraftKings
@@ -74,10 +75,11 @@ game_id,player_id,player,stat,line,source
 401910116,4431767,Christian Braun,PTS,11.5,DraftKings
 401910116,4431767,Christian Braun,REB,4.5,DraftKings
 401910116,4432181,,3PM,1.5,DraftKings
+401910116,4432181,,AST,1.5,DraftKings
 401910116,4432181,,PTS,8.5,DraftKings
 401910116,4432181,,REB,2.5,DraftKings
 401910116,4683021,Deni Avdija,3PM,2.5,DraftKings
-401910116,4683021,Deni Avdija,AST,6.5,DraftKings
+401910116,4683021,Deni Avdija,AST,7.5,DraftKings
 401910116,4683021,Deni Avdija,PTS,25.5,DraftKings
 401910116,4683021,Deni Avdija,REB,7.5,DraftKings
 401910116,4683678,Scoot Henderson,3PM,2.5,DraftKings
@@ -85,9 +87,10 @@ game_id,player_id,player,stat,line,source
 401910116,4683678,Scoot Henderson,PTS,15.5,DraftKings
 401910116,4683678,Scoot Henderson,REB,2.5,DraftKings
 401910116,5081727,Sidy Cissoko,3PM,1.5,DraftKings
+401910116,5081727,Sidy Cissoko,AST,2.5,DraftKings
 401910116,5081727,Sidy Cissoko,PTS,8.5,DraftKings
 401910116,5081727,Sidy Cissoko,REB,3.5,DraftKings
 401910116,5105565,Donovan Clingan,3PM,0.5,DraftKings
 401910116,5105565,Donovan Clingan,AST,2.5,DraftKings
 401910116,5105565,Donovan Clingan,PTS,12.5,DraftKings
-401910116,5105565,Donovan Clingan,REB,11.5,DraftKings
+401910116,5105565,Donovan Clingan,REB,12.5,DraftKings

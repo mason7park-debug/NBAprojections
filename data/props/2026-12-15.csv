@@ -5,7 +5,7 @@ game_id,player_id,player,stat,line,source
 401910115,3908809,Donovan Mitchell,REB,4.5,DraftKings
 401910115,3992,James Harden,3PM,2.5,DraftKings
 401910115,3992,James Harden,AST,6.5,DraftKings
-401910115,3992,James Harden,PTS,17.5,DraftKings
+401910115,3992,James Harden,PTS,16.5,DraftKings
 401910115,3992,James Harden,REB,4.5,DraftKings
 401910115,4066328,Jarrett Allen,PTS,11.5,DraftKings
 401910115,4066328,Jarrett Allen,REB,7.5,DraftKings
@@ -35,7 +35,7 @@ game_id,player_id,player,stat,line,source
 401910115,5037871,Dylan Harper,PTS,17.5,DraftKings
 401910115,5037871,Dylan Harper,REB,4.5,DraftKings
 401910115,5041951,Meleek Thomas,3PM,1.5,DraftKings
-401910115,5041951,Meleek Thomas,PTS,9.5,DraftKings
+401910115,5041951,Meleek Thomas,PTS,8.5,DraftKings
 401910115,5104157,Victor Wembanyama,3PM,2.5,DraftKings
 401910115,5104157,Victor Wembanyama,AST,3.5,DraftKings
 401910115,5104157,Victor Wembanyama,PTS,31.5,DraftKings

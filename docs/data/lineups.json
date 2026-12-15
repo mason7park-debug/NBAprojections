@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "checked_utc": "2026-12-15T23:30:56Z",
+ "checked_utc": "2026-12-15T23:40:02Z",
  "teams": {
   "CLE": {
    "status": "Expected",
@@ -85,19 +85,19 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Julian Champagnie",
      "pos": "SG"
     },
     {
-     "name": "Julian Champagnie",
+     "name": "Devin Vassell",
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Harrison Barnes",
      "pos": "PF"
     },
     {

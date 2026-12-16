@@ -12,7 +12,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910119,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) is out for Wednesday's game versus the Suns.,,2026-12-15T22:15Z
 401910119,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
 401910119,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
-401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",,2026-12-16T23:17Z
+401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",,2026-12-16T23:21Z
 401910119,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:26Z
 401910119,PHX,4278585,Collin Gillespie,Out,Ankle,espn,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:23Z
 401910119,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
@@ -20,7 +20,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910120,IND,5157066,Johnny Furphy,Out,Knee,espn,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.,,2026-12-16T16:24Z
 401910120,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910120,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
-401910120,GS,4066436,De'Anthony Melton,Day-To-Day,Knee,espn,,,
+401910120,GS,4066436,De'Anthony Melton,Day-To-Day,Knee,espn,Melton (knee) has been downgraded to questionable for Wednesday's game against the Pacers.,,2026-12-16T23:18Z
 401910120,GS,3975,Stephen Curry,Out,Elbow,espn,"Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",,2026-12-16T21:34Z
 401910120,GS,6589,Draymond Green,Day-To-Day,Shoulder,espn,Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.,,2026-12-15T22:08Z
 401910120,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
@@ -38,7 +38,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910122,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (calf) is available for Saturday's game against the Spurs.,,2026-12-16T17:46Z
 401910122,DAL,5279129,Sergio de Larrea,Out,Knee,espn,De Larrea (knee) has been ruled out for Wednesday's game against the Nets.,,2026-12-16T17:41Z
 401910122,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
-401910123,TOR,4431893,Jamison Battle,Out,Back,espn,"Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",,2026-12-16T23:09Z
+401910123,TOR,4431893,Jamison Battle,Out,Back,espn,"Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",,2026-12-16T23:13Z
 401910123,TOR,5093267,Collin Murray-Boyles,Out,Lower Leg,espn,"Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",,2026-12-16T22:51Z
 401910123,TOR,6450,Kawhi Leonard,Out,Knee,espn,Leonard (knee) was recalled from the G League's Raptors 905 on Monday.,,2026-12-15T15:07Z
 401910123,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z

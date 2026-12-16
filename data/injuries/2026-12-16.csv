@@ -14,11 +14,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910119,DET,4433621,Jalen Duren,Out,Ankle,espn,Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.,,2026-12-15T22:13Z
 401910119,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
 401910119,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
-401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-16T16:01Z
+401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-16T16:51Z
 401910119,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:26Z
 401910119,PHX,4278585,Collin Gillespie,Out,Ankle,espn,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:23Z
 401910119,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
-401910120,IND,5157066,Johnny Furphy,Out,Knee,espn,Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.,,2026-12-15T22:28Z
+401910120,IND,5157066,Johnny Furphy,Out,Knee,espn,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.,,2026-12-16T16:24Z
 401910120,IND,4396993,Tyrese Haliburton,Day-To-Day,Calf,espn,Haliburton (calf) is questionable for Wednesday's game against the Warriors.,,2026-12-15T22:21Z
 401910120,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910120,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
@@ -58,7 +58,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910125,MEM,4065733,Ty Jerome,Out,Hamstring,espn,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
 401910125,MEM,5041935,Cameron Boozer,Out,Ankle,espn,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-23T23:07Z
 401910125,MEM,5105550,GG Jackson,Out,Foot,espn,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
-401910125,MIA,4997528,Nikola Jovic,Day-To-Day,Elbow,espn,Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.,,2026-12-15T23:08Z
 401910126,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) won't play in Wednesday's game against the Knicks.,,2026-12-15T23:14Z
 401910126,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.,,2026-12-15T23:11Z
 401910126,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.,,2026-12-15T22:52Z

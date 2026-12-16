@@ -1,7 +1,6 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910117,BOS,4066354,Payton Pritchard,Day-To-Day,Personal,espn,"Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",,2026-12-15T20:10Z
 401910117,BOS,3078576,Derrick White,Day-To-Day,Rest,espn,"White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",,2026-12-15T20:03Z
-401910117,WSH,5160992,Alex Sarr,Day-To-Day,Foot,espn,Sarr (foot) is questionable for Wednesday's game against the Celtics.,,2026-12-15T21:48Z
 401910117,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401910117,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910117,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
@@ -14,7 +13,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910119,DET,4433621,Jalen Duren,Out,Ankle,espn,Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.,,2026-12-15T22:13Z
 401910119,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
 401910119,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
-401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-16T16:51Z
+401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-16T17:21Z
 401910119,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:26Z
 401910119,PHX,4278585,Collin Gillespie,Out,Ankle,espn,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:23Z
 401910119,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
@@ -49,7 +48,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910123,SA,5101845,Jayden Quaintance,Out,Knee,espn,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,2026-12-14T22:27Z
 401910123,SA,4066259,De'Aaron Fox,Out,Hamstring,espn,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z
 401910123,SA,4395723,Keldon Johnson,Out,Hamstring,espn,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z
-401910124,CHI,5044385,Leonard Miller,Out,Illness,espn,Miller (illness) is questionable for Wednesday's game against the Jazz.,,2026-12-15T20:21Z
 401910124,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",,2026-12-10T16:41Z
 401910124,UTAH,5041955,Darryn Peterson,Out,Groin,espn,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,2026-12-15T17:32Z
 401910124,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
@@ -83,5 +81,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910129,MIN,4594268,Anthony Edwards,Out,Knee,espn,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
 401910129,LAL,4683774,Bronny James,Out,Illness,espn,James (illness) is out for Wednesday's game in Minnesota.,,2026-12-15T23:09Z
 401910129,LAL,3945274,Luka Doncic,Day-To-Day,Calf,espn,Doncic (calf) is questionable for Wednesday's game in Minnesota.,,2026-12-15T23:08Z
+401910124,CHI,5044385,Leonard Miller,Out,,espn-feed,Miller (illness) is questionable for Wednesday's game against the Jazz.,,2026-12-15T20:21Z
 401910122,DAL,5148538,Tarik Biberovic,Out,Heel,espn-feed,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
 401910125,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
+401910126,NO,5170947,AJ Johnson,Day-To-Day,Knee,espn-feed,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,,2026-12-16T17:28Z

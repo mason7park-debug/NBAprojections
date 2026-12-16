@@ -12,7 +12,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910119,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) is out for Wednesday's game versus the Suns.,,2026-12-15T22:15Z
 401910119,DET,4433621,Jalen Duren,Out,Ankle,espn,Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.,,2026-12-15T22:13Z
 401910119,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
-401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-16T22:24Z
+401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",,2026-12-16T22:44Z
 401910119,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:26Z
 401910119,PHX,4278585,Collin Gillespie,Out,Ankle,espn,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:23Z
 401910119,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
@@ -38,8 +38,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910122,DAL,5279129,Sergio de Larrea,Out,Knee,espn,De Larrea (knee) has been ruled out for Wednesday's game against the Nets.,,2026-12-16T17:41Z
 401910122,DAL,4278078,P.J. Washington,Out,Finger,espn,Washington (finger) has been ruled out for Wednesday's game at Brooklyn.,,2026-12-16T17:36Z
 401910122,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
+401910123,TOR,5093267,Collin Murray-Boyles,Out,Lower Leg,espn,"Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",,2026-12-16T22:51Z
 401910123,TOR,4431893,Jamison Battle,Day-To-Day,Back,espn,"Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",,2026-12-16T18:15Z
-401910123,TOR,5093267,Collin Murray-Boyles,Day-To-Day,Lower Leg,espn,"Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",,2026-12-15T21:20Z
 401910123,TOR,6450,Kawhi Leonard,Out,Knee,espn,Leonard (knee) was recalled from the G League's Raptors 905 on Monday.,,2026-12-15T15:07Z
 401910123,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
 401910123,SA,3064560,Luke Kornet,Out,Personal,espn,"Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",,2026-12-16T18:50Z

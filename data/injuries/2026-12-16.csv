@@ -7,12 +7,12 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910118,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.,,2026-12-16T15:57Z
 401910118,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910118,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
-401910119,DET,4395702,Isaiah Joe,Day-To-Day,Illness,espn,Joe (illness) is probable for Wednesday's game against the Suns.,,2026-12-16T18:05Z
+401910119,DET,4395702,Isaiah Joe,Day-To-Day,Illness,espn,Joe (illness) is questionable for Wednesday's game versus Phoenix.,,2026-12-16T21:21Z
 401910119,DET,4278562,Paul Reed,Out,Ankle,espn,Reed (ankle) won't play in Wednesday's game against the Suns.,,2026-12-15T22:16Z
 401910119,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) is out for Wednesday's game versus the Suns.,,2026-12-15T22:15Z
 401910119,DET,4433621,Jalen Duren,Out,Ankle,espn,Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.,,2026-12-15T22:13Z
 401910119,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
-401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-16T21:21Z
+401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-16T21:52Z
 401910119,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:26Z
 401910119,PHX,4278585,Collin Gillespie,Out,Ankle,espn,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:23Z
 401910119,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
@@ -20,7 +20,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910120,IND,4396993,Tyrese Haliburton,Day-To-Day,Calf,espn,Haliburton (calf) is questionable for Wednesday's game against the Warriors.,,2026-12-15T22:21Z
 401910120,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910120,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
-401910120,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.,,2026-12-16T15:07Z
+401910120,GS,3975,Stephen Curry,Out,Elbow,espn,"Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",,2026-12-16T21:34Z
 401910120,GS,6589,Draymond Green,Day-To-Day,Shoulder,espn,Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.,,2026-12-15T22:08Z
 401910120,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
 401910120,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
@@ -50,11 +50,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910124,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",,2026-12-16T18:57Z
 401910124,UTAH,5041955,Darryn Peterson,Out,Groin,espn,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,2026-12-15T17:32Z
 401910124,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
+401910125,MEM,4593016,Quinten Post,Day-To-Day,Ankle,espn,,,
 401910125,MEM,5231919,Karim Lopez,Out,Hamstring,espn,Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.,,2026-12-15T23:20Z
 401910125,MEM,4596528,Lawson Lovering,Day-To-Day,Toe,espn,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,2026-12-15T15:22Z
 401910125,MEM,4065733,Ty Jerome,Out,Hamstring,espn,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
 401910125,MEM,5041935,Cameron Boozer,Out,Ankle,espn,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-23T23:07Z
-401910125,MEM,5105550,GG Jackson,Out,Foot,espn,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910126,NO,5170947,AJ Johnson,Day-To-Day,Knee,espn,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,,2026-12-16T17:28Z
 401910126,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) won't play in Wednesday's game against the Knicks.,,2026-12-15T23:14Z
 401910126,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.,,2026-12-15T23:11Z
@@ -81,6 +81,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910129,LAL,4683774,Bronny James,Out,Illness,espn,James (illness) is out for Wednesday's game in Minnesota.,,2026-12-15T23:09Z
 401910129,LAL,3945274,Luka Doncic,Day-To-Day,Calf,espn,Doncic (calf) is questionable for Wednesday's game in Minnesota.,,2026-12-15T23:08Z
 401910119,DET,2990962,Taurean Prince,Out,Knee,espn-feed,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
+401910125,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910125,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910129,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
 401910123,SA,4066259,De'Aaron Fox,Out,Hamstring,espn-feed,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z

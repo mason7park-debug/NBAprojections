@@ -33,11 +33,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910121,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
 401910122,BKN,3150844,Moritz Wagner,Out,Knee,espn,Wagner (knee) has been ruled out for Thursday's game against the Pelicans.,,2026-12-09T21:34Z
 401910122,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
+401910122,DAL,5106040,Tobi Lawal,Out,Ankle,espn,Lawal (ankle) has been ruled out for Wednesday's game against the Nets.,,2026-12-16T21:52Z
 401910122,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (calf) is available for Saturday's game against the Spurs.,,2026-12-16T17:46Z
 401910122,DAL,5279129,Sergio de Larrea,Out,Knee,espn,De Larrea (knee) has been ruled out for Wednesday's game against the Nets.,,2026-12-16T17:41Z
 401910122,DAL,4278078,P.J. Washington,Out,Finger,espn,Washington (finger) has been ruled out for Wednesday's game at Brooklyn.,,2026-12-16T17:36Z
 401910122,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
-401910122,DAL,5148538,Tarik Biberovic,Out,Heel,espn,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
 401910123,TOR,4431893,Jamison Battle,Day-To-Day,Back,espn,"Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",,2026-12-16T18:15Z
 401910123,TOR,5093267,Collin Murray-Boyles,Day-To-Day,Lower Leg,espn,"Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",,2026-12-15T21:20Z
 401910123,TOR,6450,Kawhi Leonard,Out,Knee,espn,Leonard (knee) was recalled from the G League's Raptors 905 on Monday.,,2026-12-15T15:07Z
@@ -47,10 +47,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910123,SA,5037871,Dylan Harper,Day-To-Day,Ankle,espn,"Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",,2026-12-16T18:34Z
 401910123,SA,5104157,Victor Wembanyama,Day-To-Day,Lower Body,espn,"Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",,2026-12-16T18:31Z
 401910123,SA,5101845,Jayden Quaintance,Out,Knee,espn,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,2026-12-14T22:27Z
-401910124,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",,2026-12-16T18:57Z
+401910124,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) was recalled from the G League's Windy City Bulls on Wednesday, Joe Cowley of the Chicago Sun-Times reports.",,2026-12-16T21:59Z
 401910124,UTAH,5041955,Darryn Peterson,Out,Groin,espn,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,2026-12-15T17:32Z
 401910124,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
-401910125,MEM,4593016,Quinten Post,Day-To-Day,Ankle,espn,,,
+401910125,MEM,4593016,Quinten Post,Day-To-Day,Ankle,espn,Post (left ankle sprain) is questionable for Wednesday's game against the Heat.,,2026-12-16T21:55Z
 401910125,MEM,5231919,Karim Lopez,Out,Hamstring,espn,Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.,,2026-12-15T23:20Z
 401910125,MEM,4596528,Lawson Lovering,Day-To-Day,Toe,espn,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,2026-12-15T15:22Z
 401910125,MEM,4065733,Ty Jerome,Out,Hamstring,espn,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
@@ -80,6 +80,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910129,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,2026-12-07T20:00Z
 401910129,LAL,4683774,Bronny James,Out,Illness,espn,James (illness) is out for Wednesday's game in Minnesota.,,2026-12-15T23:09Z
 401910129,LAL,3945274,Luka Doncic,Day-To-Day,Calf,espn,Doncic (calf) is questionable for Wednesday's game in Minnesota.,,2026-12-15T23:08Z
+401910122,DAL,5148538,Tarik Biberovic,Out,Heel,espn-feed,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
 401910119,DET,2990962,Taurean Prince,Out,Knee,espn-feed,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
 401910125,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910125,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "checked_utc": "2026-12-16T23:01:11Z",
+ "checked_utc": "2026-12-16T23:25:32Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -107,7 +107,7 @@
    ]
   },
   "CLE": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -115,7 +115,7 @@
      "pos": "SG"
     },
     {
-     "name": "Meleek Thomas",
+     "name": "Sam Merrill",
      "pos": "SF"
     },
     {
@@ -163,7 +163,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Isaiah Joe",
+     "name": "Kevin Huerter",
      "pos": "SG"
     },
     {

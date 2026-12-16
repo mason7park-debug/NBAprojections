@@ -63,13 +63,13 @@ game_id,player_id,player,stat,line,source
 401910119,3157465,Duncan Robinson,PTS,13.5,Draft Kings
 401910119,3157465,Duncan Robinson,REB,2.5,Draft Kings
 401910119,3907497,,3PM,0.5,Draft Kings
-401910119,3907497,,AST,5.5,Draft Kings
+401910119,3907497,,AST,4.5,Draft Kings
 401910119,3907497,,PTS,12.5,Draft Kings
 401910119,3907497,,REB,4.5,Draft Kings
 401910119,3908845,John Collins,3PM,1.5,Draft Kings
 401910119,3908845,John Collins,AST,1.5,Draft Kings
 401910119,3908845,John Collins,PTS,13.5,Draft Kings
-401910119,3908845,John Collins,REB,5.5,Draft Kings
+401910119,3908845,John Collins,REB,4.5,Draft Kings
 401910119,4066372,Kevin Huerter,3PM,1.5,Draft Kings
 401910119,4066372,Kevin Huerter,AST,2.5,Draft Kings
 401910119,4066372,Kevin Huerter,PTS,8.5,Draft Kings
@@ -80,13 +80,13 @@ game_id,player_id,player,stat,line,source
 401910119,4066383,Miles Bridges,REB,6.5,Draft Kings
 401910119,4278402,Jordan Goodwin,3PM,1.5,Draft Kings
 401910119,4278402,Jordan Goodwin,AST,2.5,Draft Kings
-401910119,4278402,Jordan Goodwin,PTS,7.5,Draft Kings
+401910119,4278402,Jordan Goodwin,PTS,8.5,Draft Kings
 401910119,4278402,Jordan Goodwin,REB,4.5,Draft Kings
 401910119,4395702,Isaiah Joe,3PM,2.5,Draft Kings
 401910119,4395702,Isaiah Joe,AST,2.5,Draft Kings
 401910119,4395702,Isaiah Joe,PTS,14.5,Draft Kings
 401910119,4395702,Isaiah Joe,REB,3.5,Draft Kings
-401910119,4433621,,PTS,13.5,Draft Kings
+401910119,4433621,,PTS,12.5,Draft Kings
 401910119,4433621,,REB,6.5,Draft Kings
 401910119,4601023,Oso Ighodaro,AST,2.5,Draft Kings
 401910119,4601023,Oso Ighodaro,PTS,5.5,Draft Kings
@@ -101,7 +101,7 @@ game_id,player_id,player,stat,line,source
 401910119,5203685,Khaman Maluach,PTS,8.5,Draft Kings
 401910119,5203685,Khaman Maluach,REB,6.5,Draft Kings
 401910125,2991070,Jerami Grant,3PM,1.5,Draft Kings
-401910125,2991070,Jerami Grant,PTS,11.5,Draft Kings
+401910125,2991070,Jerami Grant,PTS,12.5,Draft Kings
 401910125,2991070,Jerami Grant,REB,2.5,Draft Kings
 401910125,3032977,Giannis Antetokounmpo,AST,4.5,Draft Kings
 401910125,3032977,Giannis Antetokounmpo,PTS,27.5,Draft Kings
@@ -119,7 +119,7 @@ game_id,player_id,player,stat,line,source
 401910125,4278053,Davion Mitchell,AST,8.5,Draft Kings
 401910125,4278053,Davion Mitchell,PTS,12.5,Draft Kings
 401910125,4278053,Davion Mitchell,REB,2.5,Draft Kings
-401910125,4432810,Isaiah Stewart,PTS,9.5,Draft Kings
+401910125,4432810,Isaiah Stewart,PTS,10.5,Draft Kings
 401910125,4432810,Isaiah Stewart,REB,4.5,Draft Kings
 401910125,4433083,Cam Spencer,3PM,2.5,Draft Kings
 401910125,4433083,Cam Spencer,AST,7.5,Draft Kings

@@ -1,6 +1,6 @@
 game_id,provider,spread,over_under,details
 401910117,DraftKings,-11.5,217.5,BOS -11.5
-401910118,DraftKings,-3.5,211.5,CHA -3.5
+401910118,DraftKings,-3.5,210.5,CHA -3.5
 401910119,DraftKings,-5.5,215.5,DET -5.5
 401910120,DraftKings,-4.5,228.5,IND -4.5
 401910121,DraftKings,-2.5,219.5,ORL -2.5
@@ -11,4 +11,4 @@ game_id,provider,spread,over_under,details
 401910126,DraftKings,6.5,224.5,NY -6.5
 401910127,DraftKings,-13.5,225.5,OKC -13.5
 401910128,DraftKings,-15.5,229.5,HOU -15.5
-401910129,DraftKings,-3.5,224.5,MIN -3.5
+401910129,DraftKings,-3.5,223.5,MIN -3.5

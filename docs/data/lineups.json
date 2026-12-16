@@ -1,9 +1,9 @@
 {
  "date": "2026-12-15",
- "checked_utc": "2026-12-16T00:31:02Z",
+ "checked_utc": "2026-12-16T00:36:13Z",
  "teams": {
   "CLE": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -11,7 +11,7 @@
      "pos": "SG"
     },
     {
-     "name": "Meleek Thomas",
+     "name": "Sam Merrill",
      "pos": "SF"
     },
     {
@@ -81,15 +81,15 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Julian Champagnie",
+     "name": "Devin Vassell",
      "pos": "SG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Julian Champagnie",
      "pos": "SF"
     },
     {
@@ -97,7 +97,7 @@
      "pos": "PG"
     },
     {
-     "name": "Harrison Barnes",
+     "name": "Carter Bryant",
      "pos": "PF"
     },
     {

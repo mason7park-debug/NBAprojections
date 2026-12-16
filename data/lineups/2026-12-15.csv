@@ -1,9 +1,9 @@
 team,player,pos,status,source,updated
-CLE,Donovan Mitchell,SG,Expected,nba.com,2026-12-15T06:15:23
-CLE,Meleek Thomas,SF,Expected,nba.com,2026-12-15T06:15:23
-CLE,James Harden,PG,Expected,nba.com,2026-12-15T06:15:23
-CLE,Evan Mobley,PF,Expected,nba.com,2026-12-15T06:15:23
-CLE,Jarrett Allen,C,Expected,nba.com,2026-12-15T06:15:23
+CLE,Donovan Mitchell,SG,Confirmed,nba.com,2026-12-15T19:35:00
+CLE,Sam Merrill,SF,Confirmed,nba.com,2026-12-15T19:35:00
+CLE,James Harden,PG,Confirmed,nba.com,2026-12-15T19:35:00
+CLE,Evan Mobley,PF,Confirmed,nba.com,2026-12-15T19:35:00
+CLE,Jarrett Allen,C,Confirmed,nba.com,2026-12-15T19:35:00
 DEN,Christian Braun,SG,Expected,nba.com,2026-12-15T06:15:23
 DEN,Cameron Johnson,SF,Expected,nba.com,2026-12-15T06:15:23
 DEN,Jamal Murray,PG,Expected,nba.com,2026-12-15T06:15:23
@@ -14,8 +14,8 @@ POR,Toumani Camara,SF,Expected,nba.com,2026-12-15T06:15:23
 POR,Ja Morant,PG,Expected,nba.com,2026-12-15T06:15:23
 POR,Deni Avdija,PF,Expected,nba.com,2026-12-15T06:15:23
 POR,Donovan Clingan,C,Expected,nba.com,2026-12-15T06:15:23
-SA,Julian Champagnie,SG,Expected,nba.com,2026-12-15T18:35:47
-SA,Devin Vassell,SF,Expected,nba.com,2026-12-15T18:35:47
-SA,Stephon Castle,PG,Expected,nba.com,2026-12-15T18:35:47
-SA,Harrison Barnes,PF,Expected,nba.com,2026-12-15T18:35:47
-SA,Victor Wembanyama,C,Expected,nba.com,2026-12-15T18:35:47
+SA,Devin Vassell,SG,Confirmed,nba.com,2026-12-15T19:35:00
+SA,Julian Champagnie,SF,Confirmed,nba.com,2026-12-15T19:35:00
+SA,Stephon Castle,PG,Confirmed,nba.com,2026-12-15T19:35:00
+SA,Carter Bryant,PF,Confirmed,nba.com,2026-12-15T19:35:00
+SA,Victor Wembanyama,C,Confirmed,nba.com,2026-12-15T19:35:00

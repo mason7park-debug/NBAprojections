@@ -1,108 +1,56 @@
 {
- "date": "2026-12-15",
- "checked_utc": "2026-12-16T00:36:13Z",
+ "date": "2026-12-16",
+ "checked_utc": "2026-12-16T06:08:51Z",
  "teams": {
   "CLE": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Donovan Mitchell",
-     "pos": "SG"
-    },
-    {
-     "name": "Sam Merrill",
-     "pos": "SF"
-    },
-    {
-     "name": "James Harden",
-     "pos": "PG"
-    },
-    {
-     "name": "Evan Mobley",
-     "pos": "PF"
-    },
-    {
-     "name": "Jarrett Allen",
-     "pos": "C"
-    }
-   ]
-  },
-  "DEN": {
    "status": "Expected",
-   "source": "nba.com",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Christian Braun",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Cameron Johnson",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jamal Murray",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Aaron Gordon",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Nikola Joki\u0107",
-     "pos": "C"
-    }
-   ]
-  },
-  "POR": {
-   "status": "Expected",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Sidy Cissoko",
-     "pos": "SG"
-    },
-    {
-     "name": "Toumani Camara",
-     "pos": "SF"
-    },
-    {
-     "name": "Ja Morant",
-     "pos": "PG"
-    },
-    {
-     "name": "Deni Avdija",
-     "pos": "PF"
-    },
-    {
-     "name": "Donovan Clingan",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "SA": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Devin Vassell",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Julian Champagnie",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Stephon Castle",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Carter Bryant",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Victor Wembanyama",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   }

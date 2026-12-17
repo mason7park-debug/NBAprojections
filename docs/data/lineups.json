@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "checked_utc": "2026-12-17T23:01:06Z",
+ "checked_utc": "2026-12-17T23:31:06Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -85,15 +85,15 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Andrew Nembhard",
+     "name": "Aaron Nesmith",
      "pos": "SG"
     },
     {
-     "name": "Aaron Nesmith",
+     "name": "Kelly Oubre Jr.",
      "pos": "SF"
     },
     {
-     "name": "Braden Smith",
+     "name": "Andrew Nembhard",
      "pos": "PG"
     },
     {

@@ -1,8 +1,60 @@
 {
  "date": "2026-12-17",
- "checked_utc": "2026-12-17T07:19:48Z",
+ "checked_utc": "2026-12-17T08:53:54Z",
  "teams": {
+  "ATL": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
   "DAL": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "DEN": {
    "status": "Expected",
    "source": "rotowire",
    "starters": [
@@ -29,6 +81,58 @@
    ]
   },
   "IND": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "PHI": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "POR": {
    "status": "Expected",
    "source": "rotowire",
    "starters": [

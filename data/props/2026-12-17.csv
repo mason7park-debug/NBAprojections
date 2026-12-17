@@ -50,7 +50,7 @@ game_id,player_id,player,stat,line,source
 401910131,1966,LeBron James,3PM,1.5,DraftKings
 401910131,1966,LeBron James,AST,6.5,DraftKings
 401910131,1966,LeBron James,PTS,16.5,DraftKings
-401910131,1966,LeBron James,REB,5.5,DraftKings
+401910131,1966,LeBron James,REB,6.5,DraftKings
 401910131,2581018,Kentavious Caldwell-Pope,3PM,1.5,DraftKings
 401910131,2581018,Kentavious Caldwell-Pope,PTS,5.5,DraftKings
 401910131,3059318,Joel Embiid,3PM,0.5,DraftKings
@@ -60,7 +60,7 @@ game_id,player_id,player,stat,line,source
 401910131,3138160,Caleb Martin,3PM,1.5,DraftKings
 401910131,3138160,Caleb Martin,AST,3.5,DraftKings
 401910131,3138160,Caleb Martin,PTS,7.5,DraftKings
-401910131,3138160,Caleb Martin,REB,4.5,DraftKings
+401910131,3138160,Caleb Martin,REB,3.5,DraftKings
 401910131,3917376,,3PM,1.5,DraftKings
 401910131,3917376,,AST,2.5,DraftKings
 401910131,3917376,,PTS,15.5,DraftKings
@@ -77,7 +77,6 @@ game_id,player_id,player,stat,line,source
 401910131,4431678,Tyrese Maxey,AST,4.5,DraftKings
 401910131,4431678,Tyrese Maxey,PTS,22.5,DraftKings
 401910131,4431678,Tyrese Maxey,REB,3.5,DraftKings
-401910131,4873153,Morez Johnson Jr.,AST,1.5,DraftKings
 401910131,4873153,Morez Johnson Jr.,PTS,10.5,DraftKings
 401910131,4873153,Morez Johnson Jr.,REB,6.5,DraftKings
 401910131,5041939,Cooper Flagg,3PM,1.5,DraftKings
@@ -87,7 +86,7 @@ game_id,player_id,player,stat,line,source
 401910131,5124612,VJ Edgecombe,3PM,1.5,DraftKings
 401910131,5124612,VJ Edgecombe,AST,4.5,DraftKings
 401910131,5124612,VJ Edgecombe,PTS,12.5,DraftKings
-401910131,5124612,VJ Edgecombe,REB,5.5,DraftKings
+401910131,5124612,VJ Edgecombe,REB,4.5,DraftKings
 401910131,5211175,Zaccharie Risacher,3PM,1.5,DraftKings
 401910131,5211175,Zaccharie Risacher,AST,1.5,DraftKings
 401910131,5211175,Zaccharie Risacher,PTS,10.5,DraftKings
@@ -125,8 +124,8 @@ game_id,player_id,player,stat,line,source
 401910132,4431767,Christian Braun,PTS,12.5,DraftKings
 401910132,4431767,Christian Braun,REB,4.5,DraftKings
 401910132,4698719,Trevon Brazile,3PM,0.5,DraftKings
-401910132,4698719,Trevon Brazile,PTS,6.5,DraftKings
-401910132,4698719,Trevon Brazile,REB,6.5,DraftKings
+401910132,4698719,Trevon Brazile,PTS,7.5,DraftKings
+401910132,4698719,Trevon Brazile,REB,5.5,DraftKings
 401910132,4869342,Dyson Daniels,3PM,0.5,DraftKings
 401910132,4869342,Dyson Daniels,AST,6.5,DraftKings
 401910132,4869342,Dyson Daniels,PTS,10.5,DraftKings

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "checked_utc": "2026-12-17T13:31:14Z",
+ "checked_utc": "2026-12-17T16:01:02Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -37,15 +37,15 @@
      "pos": "SG"
     },
     {
-     "name": "Cooper Flagg",
+     "name": "Zaccharie Risacher",
      "pos": "SF"
     },
     {
-     "name": "Kyrie Irving",
+     "name": "Cooper Flagg",
      "pos": "PG"
     },
     {
-     "name": "Santi Aldama",
+     "name": "Morez Johnson Jr.",
      "pos": "PF"
     },
     {
@@ -56,27 +56,27 @@
   },
   "DEN": {
    "status": "Expected",
-   "source": "rotowire",
+   "source": "nba.com",
    "starters": [
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Julian Strawther",
+     "pos": "SG"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Christian Braun",
+     "pos": "SF"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Jamal Murray",
+     "pos": "PG"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Cameron Johnson",
+     "pos": "PF"
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
+     "name": "Nikola Joki\u0107",
+     "pos": "C"
     }
    ]
   },
@@ -93,7 +93,7 @@
      "pos": "SF"
     },
     {
-     "name": "Tyrese Haliburton",
+     "name": "Braden Smith",
      "pos": "PG"
     },
     {
@@ -137,7 +137,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Sidy Cissoko",
+     "name": "Jayson Kent",
      "pos": "SG"
     },
     {

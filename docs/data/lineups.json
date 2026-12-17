@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "checked_utc": "2026-12-17T02:04:22Z",
+ "checked_utc": "2026-12-17T02:40:01Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -289,7 +289,7 @@
    ]
   },
   "LAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -393,7 +393,7 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -401,7 +401,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jonathan Kuminga",
+     "name": "Jaden McDaniels",
      "pos": "SF"
     },
     {
@@ -409,7 +409,7 @@
      "pos": "PG"
     },
     {
-     "name": "Jaden McDaniels",
+     "name": "Jonathan Kuminga",
      "pos": "PF"
     },
     {

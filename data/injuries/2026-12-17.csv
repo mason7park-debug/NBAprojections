@@ -12,15 +12,16 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910131,PHI,4873090,Labaron Philon Jr.,Day-To-Day,Illness,espn,"Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",,2026-12-16T22:14Z
 401910131,PHI,3912848,Dean Wade,Out,Hamstring,espn,"Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",,2026-12-16T22:14Z
 401910131,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
+401910131,DAL,6442,Kyrie Irving,Day-To-Day,Knee,espn,"Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",,2026-12-17T11:54Z
 401910131,DAL,4278078,P.J. Washington,Out,Finger,espn,"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",,2026-12-16T23:07Z
 401910131,DAL,5106040,Tobi Lawal,Out,Ankle,espn,Lawal (ankle) has been ruled out for Wednesday's game against the Nets.,,2026-12-16T21:52Z
 401910131,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (calf) is available for Saturday's game against the Spurs.,,2026-12-16T17:46Z
 401910131,DAL,5279129,Sergio de Larrea,Out,Knee,espn,De Larrea (knee) has been ruled out for Wednesday's game against the Nets.,,2026-12-16T17:41Z
-401910131,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
 401910132,DEN,4592427,Spencer Jones,Out,Thumb,espn,Jones (thumb) has been ruled out for Thursday's game against the Hawks.,,2026-12-17T00:06Z
 401910132,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.,,2026-12-16T15:46Z
 401910132,ATL,2490149,CJ McCollum,Out,Calf,espn,The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.,,2026-12-15T18:49Z
 401910132,ATL,4701230,Jalen Johnson,Out,Ankle,espn,"Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",,2026-12-14T23:24Z
 401910132,ATL,4873201,Asa Newell,Out,Toe,espn,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
 401910132,ATL,5105571,Henri Veesaar,Out,Knee,espn,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
+401910131,DAL,4683688,Dereck Lively II,Out,Foot,espn-feed,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
 401910131,DAL,5148538,Tarik Biberovic,Out,Heel,espn-feed,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z

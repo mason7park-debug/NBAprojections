@@ -11,7 +11,7 @@ game_id,player_id,player,stat,line,source
 401910130,4017837,Ivica Zubac,PTS,14.5,DraftKings
 401910130,4017837,Ivica Zubac,REB,10.5,DraftKings
 401910130,4066211,Robert Williams III,PTS,4.5,DraftKings
-401910130,4066211,Robert Williams III,REB,5.5,DraftKings
+401910130,4066211,Robert Williams III,REB,6.5,DraftKings
 401910130,4278355,Obi Toppin,3PM,1.5,DraftKings
 401910130,4278355,Obi Toppin,PTS,10.5,DraftKings
 401910130,4278355,Obi Toppin,REB,3.5,DraftKings
@@ -101,7 +101,7 @@ game_id,player_id,player,stat,line,source
 401910132,3112335,Nikola Jokic,REB,11.5,DraftKings
 401910132,3138196,Cameron Johnson,3PM,1.5,DraftKings
 401910132,3138196,Cameron Johnson,AST,2.5,DraftKings
-401910132,3138196,Cameron Johnson,PTS,13.5,DraftKings
+401910132,3138196,Cameron Johnson,PTS,12.5,DraftKings
 401910132,3138196,Cameron Johnson,REB,3.5,DraftKings
 401910132,3936299,Jamal Murray,3PM,2.5,DraftKings
 401910132,3936299,Jamal Murray,AST,5.5,DraftKings

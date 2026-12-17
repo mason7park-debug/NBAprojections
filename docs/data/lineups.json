@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "checked_utc": "2026-12-16T23:31:15Z",
+ "checked_utc": "2026-12-17T00:01:11Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -29,7 +29,7 @@
    ]
   },
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -37,7 +37,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jayson Tatum",
+     "name": "Sam Hauser",
      "pos": "SF"
     },
     {
@@ -45,7 +45,7 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Jayson Tatum",
      "pos": "PF"
     },
     {
@@ -55,15 +55,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -159,15 +159,15 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kevin Huerter",
+     "name": "Duncan Robinson",
      "pos": "SG"
     },
     {
-     "name": "Duncan Robinson",
+     "name": "Ausar Thompson",
      "pos": "SF"
     },
     {
@@ -175,7 +175,7 @@
      "pos": "PG"
     },
     {
-     "name": "Ausar Thompson",
+     "name": "John Collins",
      "pos": "PF"
     },
     {
@@ -185,27 +185,27 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandin Podziemski",
+     "name": "Gui Santos",
      "pos": "SG"
     },
     {
-     "name": "Gui Santos",
+     "name": "Yaxel Lendeborg",
      "pos": "SF"
     },
     {
-     "name": "De'Anthony Melton",
+     "name": "Brandin Podziemski",
      "pos": "PG"
     },
     {
-     "name": "Yaxel Lendeborg",
+     "name": "Draymond Green",
      "pos": "PF"
     },
     {
-     "name": "Draymond Green",
+     "name": "Charles Bassey",
      "pos": "C"
     }
    ]
@@ -237,7 +237,7 @@
    ]
   },
   "IND": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -263,15 +263,15 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandon Ingram",
+     "name": "Derrick Jones Jr.",
      "pos": "SG"
     },
     {
-     "name": "Derrick Jones Jr.",
+     "name": "Brandon Ingram",
      "pos": "SF"
     },
     {
@@ -497,7 +497,7 @@
    ]
   },
   "ORL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -523,11 +523,11 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Devin Booker",
+     "name": "Dejounte Murray",
      "pos": "SG"
     },
     {
@@ -535,7 +535,7 @@
      "pos": "SF"
     },
     {
-     "name": "Dejounte Murray",
+     "name": "Devin Booker",
      "pos": "PG"
     },
     {
@@ -549,7 +549,7 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -653,15 +653,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Kyshawn George",
      "pos": "SF"
     },
     {

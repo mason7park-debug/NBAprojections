@@ -27,11 +27,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910120,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
 401910120,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
 401910120,GS,3102531,Kristaps Porzingis,Out,Illness,espn,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
-401910121,ORL,4277847,Wendell Carter Jr.,Day-To-Day,Lower Leg,espn,,,
 401910121,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
 401910121,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
 401910121,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,,2026-12-15T22:33Z
 401910121,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",,2026-12-13T21:38Z
+401910121,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z
 401910121,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
 401910122,BKN,3150844,Moritz Wagner,Out,Knee,espn,"Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",,2026-12-16T22:59Z
 401910122,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
@@ -74,8 +74,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910128,MIL,5214640,Kasparas Jakucionis,Out,Not Injury Related,espn,Jakucionis was assigned to the G League's Wisconsin Herd on Friday.,,2026-12-16T15:17Z
 401910128,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.,,2026-12-15T22:10Z
 401910128,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
+401910129,MIN,4592492,Bones Hyland,Out,Lower Leg,espn,"Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",,2026-12-17T01:49Z
 401910129,MIN,4432847,Terrence Shannon Jr.,Out,Wrist,espn,Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.,,2026-12-16T19:21Z
-401910129,MIN,4592492,Bones Hyland,Day-To-Day,Lower Leg,espn,Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.,,2026-12-17T01:45Z
 401910129,MIN,5279133,Joan Beringer,Out,Knee,espn,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,2026-12-16T17:45Z
 401910129,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,,2026-12-07T20:00Z
 401910129,MIN,4594268,Anthony Edwards,Out,Knee,espn,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
@@ -84,4 +84,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910122,DAL,5148538,Tarik Biberovic,Out,Heel,espn-feed,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
 401910125,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910125,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
-401910121,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn-feed,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z
+401910127,OKC,2991350,Alex Caruso,Day-To-Day,Ankle,espn-feed,"Caruso finished Sunday's 116-110 victory over Toronto with 11 points (2-8 FG, 1-6 3Pt, 6-8 FT), seven rebounds, four assists and one steal over 30 minutes.",,2026-12-17T01:57Z

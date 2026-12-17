@@ -5,11 +5,11 @@ game_id,player_id,player,stat,line,source
 401910130,3133603,Kelly Oubre Jr.,REB,4.5,DraftKings
 401910130,3149673,Pascal Siakam,3PM,1.5,DraftKings
 401910130,3149673,Pascal Siakam,AST,3.5,DraftKings
-401910130,3149673,Pascal Siakam,PTS,21.5,DraftKings
+401910130,3149673,Pascal Siakam,PTS,22.5,DraftKings
 401910130,3149673,Pascal Siakam,REB,5.5,DraftKings
 401910130,4017837,Ivica Zubac,AST,2.5,DraftKings
 401910130,4017837,Ivica Zubac,PTS,14.5,DraftKings
-401910130,4017837,Ivica Zubac,REB,11.5,DraftKings
+401910130,4017837,Ivica Zubac,REB,10.5,DraftKings
 401910130,4066211,Robert Williams III,PTS,4.5,DraftKings
 401910130,4066211,Robert Williams III,REB,5.5,DraftKings
 401910130,4278355,Obi Toppin,3PM,1.5,DraftKings
@@ -21,9 +21,9 @@ game_id,player_id,player,stat,line,source
 401910130,4279888,,REB,3.5,DraftKings
 401910130,4395712,Andrew Nembhard,3PM,1.5,DraftKings
 401910130,4395712,Andrew Nembhard,AST,7.5,DraftKings
-401910130,4395712,Andrew Nembhard,PTS,14.5,DraftKings
+401910130,4395712,Andrew Nembhard,PTS,13.5,DraftKings
 401910130,4395712,Andrew Nembhard,REB,2.5,DraftKings
-401910130,4396909,Aaron Nesmith,3PM,2.5,DraftKings
+401910130,4396909,Aaron Nesmith,3PM,1.5,DraftKings
 401910130,4396909,Aaron Nesmith,AST,2.5,DraftKings
 401910130,4396909,Aaron Nesmith,PTS,13.5,DraftKings
 401910130,4396909,Aaron Nesmith,REB,3.5,DraftKings
@@ -129,7 +129,7 @@ game_id,player_id,player,stat,line,source
 401910132,4431767,Christian Braun,REB,4.5,DraftKings
 401910132,4698719,Trevon Brazile,3PM,0.5,DraftKings
 401910132,4698719,Trevon Brazile,PTS,7.5,DraftKings
-401910132,4698719,Trevon Brazile,REB,5.5,DraftKings
+401910132,4698719,Trevon Brazile,REB,6.5,DraftKings
 401910132,4869342,Dyson Daniels,3PM,0.5,DraftKings
 401910132,4869342,Dyson Daniels,AST,7.5,DraftKings
 401910132,4869342,Dyson Daniels,PTS,11.5,DraftKings

@@ -1,4 +1,5 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
+401910117,BOS,4066354,Payton Pritchard,Out,Personal,espn,"Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports.",,2026-12-17T00:10Z
 401910117,BOS,4251,Paul George,Out,Knee,espn,"George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",,2026-12-16T23:41Z
 401910117,BOS,3078576,Derrick White,Out,Rest,espn,"White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",,2026-12-16T17:52Z
 401910117,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
@@ -13,7 +14,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910119,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) is out for Wednesday's game versus the Suns.,,2026-12-15T22:15Z
 401910119,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
 401910119,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
-401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",,2026-12-16T23:53Z
+401910119,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",,2026-12-17T00:15Z
 401910119,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:26Z
 401910119,PHX,4278585,Collin Gillespie,Out,Ankle,espn,"Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",,2026-12-15T22:23Z
 401910119,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
@@ -44,13 +45,13 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910123,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
 401910123,SA,3064560,Luke Kornet,Out,Personal,espn,"Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",,2026-12-16T18:50Z
 401910123,SA,6440,Tobias Harris,Out,Calf,espn,"Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",,2026-12-16T18:48Z
-401910123,SA,5037871,Dylan Harper,Day-To-Day,,espn,,,
-401910123,SA,5104157,Victor Wembanyama,Day-To-Day,Lower Body,espn,,,
 401910123,SA,5101845,Jayden Quaintance,Out,Knee,espn,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,2026-12-14T22:27Z
+401910123,SA,4066259,De'Aaron Fox,Out,Hamstring,espn,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z
+401910123,SA,4395723,Keldon Johnson,Out,Hamstring,espn,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z
 401910124,CHI,5095151,Caleb Wilson,Out,Hand,espn,"Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",,2026-12-16T22:07Z
 401910124,UTAH,5041955,Darryn Peterson,Out,Groin,espn,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,2026-12-15T17:32Z
 401910124,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
-401910125,MEM,4593016,Quinten Post,Day-To-Day,Ankle,espn,Post (left ankle sprain) is questionable for Wednesday's game against the Heat.,,2026-12-16T21:55Z
+401910125,MEM,4593016,Quinten Post,Out,Ankle,espn,Post (ankle) has been ruled out for Wednesday's game against the Heat.,,2026-12-17T00:04Z
 401910125,MEM,5231919,Karim Lopez,Out,Hamstring,espn,Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.,,2026-12-15T23:20Z
 401910125,MEM,4596528,Lawson Lovering,Day-To-Day,Toe,espn,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,2026-12-15T15:22Z
 401910125,MEM,4065733,Ty Jerome,Out,Hamstring,espn,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
@@ -58,10 +59,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910126,NO,5170947,AJ Johnson,Day-To-Day,Knee,espn,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,,2026-12-16T17:28Z
 401910126,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) won't play in Wednesday's game against the Knicks.,,2026-12-15T23:14Z
 401910126,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.,,2026-12-15T23:11Z
-401910126,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.,,2026-12-15T22:52Z
 401910126,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",,2026-12-16T23:48Z
+401910126,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.,,2026-12-15T22:52Z
 401910126,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) won't play Wednesday in New Orleans.,,2026-12-15T22:48Z
-401910127,OKC,4222252,Isaiah Hartenstein,Day-To-Day,Back,espn,Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.,,2026-12-15T23:18Z
+401910127,OKC,4222252,Isaiah Hartenstein,Out,Back,espn,Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.,,2026-12-17T00:20Z
 401910127,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
 401910127,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401910127,OKC,4683692,Cason Wallace,Out,Shoulder,espn,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
@@ -84,5 +85,3 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910125,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910125,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910129,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z
-401910123,SA,4066259,De'Aaron Fox,Out,Hamstring,espn-feed,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z
-401910123,SA,4395723,Keldon Johnson,Out,Hamstring,espn-feed,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z

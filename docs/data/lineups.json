@@ -1,17 +1,17 @@
 {
  "date": "2026-12-16",
- "checked_utc": "2026-12-17T00:01:11Z",
+ "checked_utc": "2026-12-17T00:26:33Z",
  "teams": {
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -41,7 +41,7 @@
      "pos": "SF"
     },
     {
-     "name": "Payton Pritchard",
+     "name": "Devin Carter",
      "pos": "PG"
     },
     {
@@ -133,15 +133,15 @@
    ]
   },
   "DAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Caleb Martin",
+     "name": "Cooper Flagg",
      "pos": "SG"
     },
     {
-     "name": "Cooper Flagg",
+     "name": "Caleb Martin",
      "pos": "SF"
     },
     {
@@ -149,7 +149,7 @@
      "pos": "PG"
     },
     {
-     "name": "Santi Aldama",
+     "name": "Morez Johnson Jr.",
      "pos": "PF"
     },
     {
@@ -491,7 +491,7 @@
      "pos": "PF"
     },
     {
-     "name": "Isaiah Hartenstein",
+     "name": "Aday Mara",
      "pos": "C"
     }
    ]
@@ -553,7 +553,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
@@ -561,7 +561,7 @@
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "PG"
     },
     {
@@ -601,15 +601,15 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ja'Kobe Walter",
+     "name": "RJ Barrett",
      "pos": "SG"
     },
     {
-     "name": "RJ Barrett",
+     "name": "Scottie Barnes",
      "pos": "SF"
     },
     {
@@ -617,7 +617,7 @@
      "pos": "PG"
     },
     {
-     "name": "Scottie Barnes",
+     "name": "Allen Graves",
      "pos": "PF"
     },
     {

@@ -1,5 +1,5 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
-401910117,BOS,4066354,Payton Pritchard,Out,Personal,espn,"Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports.",,2026-12-17T00:10Z
+401910117,BOS,4066354,Payton Pritchard,Out,Personal,espn,"Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",,2026-12-17T00:12Z
 401910117,BOS,4251,Paul George,Out,Knee,espn,"George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",,2026-12-16T23:41Z
 401910117,BOS,3078576,Derrick White,Out,Rest,espn,"White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",,2026-12-16T17:52Z
 401910117,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
@@ -82,6 +82,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910129,LAL,4683774,Bronny James,Out,Illness,espn,James (illness) is out for Wednesday's game in Minnesota.,,2026-12-15T23:09Z
 401910129,LAL,3945274,Luka Doncic,Day-To-Day,Calf,espn,Doncic (calf) is questionable for Wednesday's game in Minnesota.,,2026-12-15T23:08Z
 401910122,DAL,5148538,Tarik Biberovic,Out,Heel,espn-feed,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,,2026-12-01T23:22Z
+401910129,LAL,5113969,Cameron Carr,Day-To-Day,Illness,espn-feed,Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.,,2026-12-17T00:24Z
 401910125,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910125,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910129,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",,2026-10-29T18:33Z

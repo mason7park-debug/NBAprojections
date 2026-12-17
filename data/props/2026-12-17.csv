@@ -1,11 +1,11 @@
 game_id,player_id,player,stat,line,source
 401910130,3133603,Kelly Oubre Jr.,3PM,1.5,DraftKings
 401910130,3133603,Kelly Oubre Jr.,AST,1.5,DraftKings
-401910130,3133603,Kelly Oubre Jr.,PTS,13.5,DraftKings
+401910130,3133603,Kelly Oubre Jr.,PTS,12.5,DraftKings
 401910130,3133603,Kelly Oubre Jr.,REB,4.5,DraftKings
 401910130,3149673,Pascal Siakam,3PM,1.5,DraftKings
-401910130,3149673,Pascal Siakam,AST,3.5,DraftKings
-401910130,3149673,Pascal Siakam,PTS,22.5,DraftKings
+401910130,3149673,Pascal Siakam,AST,2.5,DraftKings
+401910130,3149673,Pascal Siakam,PTS,21.5,DraftKings
 401910130,3149673,Pascal Siakam,REB,5.5,DraftKings
 401910130,4017837,Ivica Zubac,AST,2.5,DraftKings
 401910130,4017837,Ivica Zubac,PTS,14.5,DraftKings
@@ -13,14 +13,14 @@ game_id,player_id,player,stat,line,source
 401910130,4066211,Robert Williams III,PTS,4.5,DraftKings
 401910130,4066211,Robert Williams III,REB,6.5,DraftKings
 401910130,4278355,Obi Toppin,3PM,1.5,DraftKings
-401910130,4278355,Obi Toppin,PTS,10.5,DraftKings
+401910130,4278355,Obi Toppin,PTS,9.5,DraftKings
 401910130,4278355,Obi Toppin,REB,3.5,DraftKings
 401910130,4279888,,3PM,1.5,DraftKings
 401910130,4279888,,AST,6.5,DraftKings
 401910130,4279888,,PTS,20.5,DraftKings
 401910130,4279888,,REB,3.5,DraftKings
 401910130,4395712,Andrew Nembhard,3PM,1.5,DraftKings
-401910130,4395712,Andrew Nembhard,AST,7.5,DraftKings
+401910130,4395712,Andrew Nembhard,AST,6.5,DraftKings
 401910130,4395712,Andrew Nembhard,PTS,13.5,DraftKings
 401910130,4395712,Andrew Nembhard,REB,2.5,DraftKings
 401910130,4396909,Aaron Nesmith,3PM,1.5,DraftKings
@@ -47,7 +47,7 @@ game_id,player_id,player,stat,line,source
 401910130,5105565,Donovan Clingan,PTS,11.5,DraftKings
 401910130,5105565,Donovan Clingan,REB,11.5,DraftKings
 401910131,1966,LeBron James,3PM,1.5,DraftKings
-401910131,1966,LeBron James,AST,6.5,DraftKings
+401910131,1966,LeBron James,AST,5.5,DraftKings
 401910131,1966,LeBron James,PTS,16.5,DraftKings
 401910131,1966,LeBron James,REB,6.5,DraftKings
 401910131,2581018,Kentavious Caldwell-Pope,3PM,1.5,DraftKings
@@ -63,7 +63,7 @@ game_id,player_id,player,stat,line,source
 401910131,3138160,Caleb Martin,REB,4.5,DraftKings
 401910131,3917376,,3PM,1.5,DraftKings
 401910131,3917376,,AST,2.5,DraftKings
-401910131,3917376,,PTS,15.5,DraftKings
+401910131,3917376,,PTS,16.5,DraftKings
 401910131,3917376,,REB,4.5,DraftKings
 401910131,4278049,Daniel Gafford,3PM,0.5,DraftKings
 401910131,4278049,Daniel Gafford,AST,1.5,DraftKings
@@ -77,7 +77,7 @@ game_id,player_id,player,stat,line,source
 401910131,4351851,Anfernee Simons,PTS,7.5,DraftKings
 401910131,4431678,Tyrese Maxey,3PM,2.5,DraftKings
 401910131,4431678,Tyrese Maxey,AST,4.5,DraftKings
-401910131,4431678,Tyrese Maxey,PTS,23.5,DraftKings
+401910131,4431678,Tyrese Maxey,PTS,22.5,DraftKings
 401910131,4431678,Tyrese Maxey,REB,3.5,DraftKings
 401910131,4593125,Santi Aldama,PTS,6.5,DraftKings
 401910131,4593125,Santi Aldama,REB,3.5,DraftKings

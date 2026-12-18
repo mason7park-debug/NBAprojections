@@ -1,160 +1,628 @@
 {
- "date": "2026-12-17",
- "checked_utc": "2026-12-18T02:45:03Z",
+ "date": "2026-12-18",
+ "checked_utc": "2026-12-18T08:47:33Z",
  "teams": {
-  "ATL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "BKN": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Nickeil Alexander-Walker",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Dyson Daniels",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kingston Flemings",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Luguentz Dort",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Onyeka Okongwu",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "DAL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "BOS": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Caleb Martin",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Zaccharie Risacher",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Cooper Flagg",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Morez Johnson Jr.",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Daniel Gafford",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "DEN": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "CHA": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Christian Braun",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Cameron Johnson",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jamal Murray",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Trevon Brazile",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Nikola Joki\u0107",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "IND": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "CHI": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Andrew Nembhard",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Aaron Nesmith",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Braden Smith",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Pascal Siakam",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ivica Zubac",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "PHI": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "CLE": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "VJ Edgecombe",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jaylen Brown",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Tyrese Maxey",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "LeBron James",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Joel Embiid",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
-  "POR": {
-   "status": "Confirmed",
-   "source": "nba.com",
+  "DET": {
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Deni Avdija",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Toumani Camara",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ja Morant",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jayson Kent",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Donovan Clingan",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "GS": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "HOU": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "LAC": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "LAL": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "MEM": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "MIA": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "MIL": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "MIN": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "NO": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "NY": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "OKC": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "ORL": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "PHX": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "SA": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "SAC": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "TOR": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Toss Up To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "UTAH": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    }
+   ]
+  },
+  "WSH": {
+   "status": "Expected",
+   "source": "rotowire",
+   "starters": [
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
+    },
+    {
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   }

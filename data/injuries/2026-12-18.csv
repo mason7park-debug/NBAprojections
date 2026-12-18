@@ -13,13 +13,13 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910135,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Friday's game against the Wizards.,,2026-12-18T15:23Z
 401910135,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) has been ruled out for Friday's game against the Wizards.,,2026-12-18T15:22Z
 401910135,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",,2026-12-16T23:48Z
-401910139,TOR,5093267,Collin Murray-Boyles,Out,Lower Leg,espn,Murray-Boyles (shin) is questionable for Friday's game against the Warriors.,,2026-12-17T21:22Z
-401910139,TOR,4431893,Jamison Battle,Day-To-Day,Back,espn,Battle (back) is questionable for Friday's game against the Warriors.,,2026-12-17T21:20Z
+401910139,TOR,4431893,Jamison Battle,Out,Back,espn,Battle (back) is questionable for Friday's game against the Warriors.,,2026-12-17T21:20Z
 401910139,TOR,4433134,Scottie Barnes,Out,Knee,espn,Barnes (knee) is out for Friday's game against the Warriors.,,2026-12-17T21:18Z
 401910139,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
 401910139,TOR,4411057,Kevin McCullar Jr.,Day-To-Day,Hamstring,espn,McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.,,2026-12-17T16:15Z
+401910139,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
+401910139,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (knee) has been ruled out for Friday's game at Toronto.,,2026-12-18T22:19Z
 401910139,GS,6589,Draymond Green,Out,Abdomen,espn,Green (abdomen) has been ruled out for Friday's game against the Raptors.,,2026-12-18T17:50Z
-401910139,GS,4066436,De'Anthony Melton,Day-To-Day,Knee,espn,"Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",,2026-12-17T21:48Z
 401910139,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,Curry (right elbow soreness) is questionable for Friday's game against the Raptors.,,2026-12-17T21:35Z
 401910139,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
 401910139,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
@@ -57,7 +57,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910141,MIL,4395725,Tyler Herro,Day-To-Day,Foot,espn,Herro (foot) is listed as questionable for Friday's game against the Suns.,,2026-12-18T00:05Z
 401910141,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) is listed as out for Friday's game versus Phoenix.,,2026-12-17T22:54Z
 401910141,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
-401910141,PHX,3913174,Luke Kennard,Out,Back,espn,Kennard (back) won't play in Friday's game against the Bucks.,,2026-12-18T22:00Z
+401910141,PHX,3913174,Luke Kennard,Out,Back,espn,Kennard (back) won't play in Friday's game against the Bucks.,,2026-12-18T22:18Z
 401910141,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:27Z
 401910141,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:18Z
 401910141,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
@@ -82,4 +82,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910140,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910140,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910137,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn-feed,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z
-401910139,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn-feed,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
+401910139,TOR,5093267,Collin Murray-Boyles,Out,,espn-feed,Murray-Boyles (shin) is questionable for Friday's game against the Warriors.,,2026-12-17T21:22Z

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "checked_utc": "2026-12-18T17:01:06Z",
+ "checked_utc": "2026-12-18T17:31:04Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -215,11 +215,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandon Ingram",
+     "name": "Keaton Wagler",
      "pos": "SG"
     },
     {
-     "name": "Max Strus",
+     "name": "Brandon Ingram",
      "pos": "SF"
     },
     {
@@ -227,7 +227,7 @@
      "pos": "PG"
     },
     {
-     "name": "Kobe Sanders",
+     "name": "Max Strus",
      "pos": "PF"
     },
     {
@@ -565,7 +565,7 @@
      "pos": "PG"
     },
     {
-     "name": "Collin Murray-Boyles",
+     "name": "Allen Graves",
      "pos": "PF"
     },
     {

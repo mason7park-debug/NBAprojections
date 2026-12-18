@@ -183,7 +183,7 @@ game_id,player_id,player,stat,line,source
 401910137,3064514,Julius Randle,REB,6.5,DraftKings
 401910137,4066320,Desmond Bane,3PM,3.5,DraftKings
 401910137,4066320,Desmond Bane,AST,3.5,DraftKings
-401910137,4066320,Desmond Bane,PTS,20.5,DraftKings
+401910137,4066320,Desmond Bane,PTS,21.5,DraftKings
 401910137,4066320,Desmond Bane,REB,3.5,DraftKings
 401910137,4277847,Wendell Carter Jr.,3PM,0.5,DraftKings
 401910137,4277847,Wendell Carter Jr.,PTS,11.5,DraftKings
@@ -203,7 +203,7 @@ game_id,player_id,player,stat,line,source
 401910137,4432165,Jalen Suggs,PTS,14.5,DraftKings
 401910137,4432165,Jalen Suggs,REB,4.5,DraftKings
 401910137,4432194,Day'Ron Sharpe,AST,3.5,DraftKings
-401910137,4432194,Day'Ron Sharpe,PTS,8.5,DraftKings
+401910137,4432194,Day'Ron Sharpe,PTS,9.5,DraftKings
 401910137,4432194,Day'Ron Sharpe,REB,8.5,DraftKings
 401910137,4702382,Tristan da Silva,3PM,2.5,DraftKings
 401910137,4702382,Tristan da Silva,PTS,14.5,DraftKings
@@ -281,7 +281,7 @@ game_id,player_id,player,stat,line,source
 401910134,3448,Brook Lopez,REB,4.5,DraftKings
 401910134,3913176,,3PM,1.5,DraftKings
 401910134,3913176,,AST,4.5,DraftKings
-401910134,3913176,,PTS,21.5,DraftKings
+401910134,3913176,,PTS,20.5,DraftKings
 401910134,3913176,,REB,5.5,DraftKings
 401910134,4065778,Max Strus,3PM,1.5,DraftKings
 401910134,4065778,Max Strus,AST,2.5,DraftKings
@@ -290,7 +290,7 @@ game_id,player_id,player,stat,line,source
 401910134,4066261,Bam Adebayo,3PM,0.5,DraftKings
 401910134,4066261,Bam Adebayo,AST,3.5,DraftKings
 401910134,4066261,Bam Adebayo,PTS,19.5,DraftKings
-401910134,4066261,Bam Adebayo,REB,9.5,DraftKings
+401910134,4066261,Bam Adebayo,REB,8.5,DraftKings
 401910134,4396907,Darius Garland,3PM,2.5,DraftKings
 401910134,4396907,Darius Garland,AST,6.5,DraftKings
 401910134,4396907,Darius Garland,PTS,19.5,DraftKings
@@ -313,9 +313,9 @@ game_id,player_id,player,stat,line,source
 401910134,6475,Klay Thompson,3PM,3.5,DraftKings
 401910134,6475,Klay Thompson,PTS,14.5,DraftKings
 401910134,6475,Klay Thompson,REB,2.5,DraftKings
-401910140,2990992,Marcus Smart,3PM,1.5,DraftKings
+401910140,2990992,Marcus Smart,3PM,0.5,DraftKings
 401910140,2990992,Marcus Smart,AST,2.5,DraftKings
-401910140,2990992,Marcus Smart,PTS,6.5,DraftKings
+401910140,2990992,Marcus Smart,PTS,5.5,DraftKings
 401910140,2990992,Marcus Smart,REB,2.5,DraftKings
 401910140,2991070,Jerami Grant,3PM,1.5,DraftKings
 401910140,2991070,Jerami Grant,AST,1.5,DraftKings
@@ -358,13 +358,12 @@ game_id,player_id,player,stat,line,source
 401910140,5112087,Jaylen Wells,AST,1.5,DraftKings
 401910140,5112087,Jaylen Wells,PTS,8.5,DraftKings
 401910140,5112087,Jaylen Wells,REB,2.5,DraftKings
-401910141,2991043,,PTS,7.5,DraftKings
 401910141,3134907,Kyle Kuzma,3PM,1.5,DraftKings
 401910141,3134907,Kyle Kuzma,AST,2.5,DraftKings
 401910141,3134907,Kyle Kuzma,PTS,13.5,DraftKings
 401910141,3134907,Kyle Kuzma,REB,4.5,DraftKings
 401910141,3136193,Devin Booker,3PM,2.5,DraftKings
-401910141,3136193,Devin Booker,AST,5.5,DraftKings
+401910141,3136193,Devin Booker,AST,4.5,DraftKings
 401910141,3136193,Devin Booker,PTS,25.5,DraftKings
 401910141,3136193,Devin Booker,REB,3.5,DraftKings
 401910141,3155526,Dillon Brooks,3PM,1.5,DraftKings
@@ -467,7 +466,7 @@ game_id,player_id,player,stat,line,source
 401910143,4431679,Precious Achiuwa,REB,5.5,DraftKings
 401910143,4437244,Jalen Green,3PM,1.5,DraftKings
 401910143,4437244,Jalen Green,AST,3.5,DraftKings
-401910143,4437244,Jalen Green,PTS,14.5,DraftKings
+401910143,4437244,Jalen Green,PTS,15.5,DraftKings
 401910143,4437244,Jalen Green,REB,3.5,DraftKings
 401910143,4869780,Derik Queen,AST,2.5,DraftKings
 401910143,4869780,Derik Queen,PTS,11.5,DraftKings
@@ -523,7 +522,7 @@ game_id,player_id,player,stat,line,source
 401910144,4845367,Stephon Castle,REB,5.5,DraftKings
 401910144,4871145,Josh Giddey,3PM,1.5,DraftKings
 401910144,4871145,Josh Giddey,AST,7.5,DraftKings
-401910144,4871145,Josh Giddey,PTS,11.5,DraftKings
+401910144,4871145,Josh Giddey,PTS,10.5,DraftKings
 401910144,4871145,Josh Giddey,REB,6.5,DraftKings
 401910144,5037871,Dylan Harper,3PM,1.5,DraftKings
 401910144,5037871,Dylan Harper,AST,4.5,DraftKings

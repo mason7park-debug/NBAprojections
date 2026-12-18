@@ -1,13 +1,13 @@
 {
  "date": "2026-12-17",
- "checked_utc": "2026-12-18T01:15:27Z",
+ "checked_utc": "2026-12-18T01:38:39Z",
  "teams": {
   "ATL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Nickeil Alexander-Walker",
+     "name": "Aaron Wiggins",
      "pos": "SG"
     },
     {
@@ -23,7 +23,7 @@
      "pos": "PF"
     },
     {
-     "name": "Onyeka Okongwu",
+     "name": "Nickeil Alexander-Walker",
      "pos": "C"
     }
    ]
@@ -55,15 +55,15 @@
    ]
   },
   "DEN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Julian Strawther",
+     "name": "Christian Braun",
      "pos": "SG"
     },
     {
-     "name": "Christian Braun",
+     "name": "Cameron Johnson",
      "pos": "SF"
     },
     {
@@ -71,7 +71,7 @@
      "pos": "PG"
     },
     {
-     "name": "Cameron Johnson",
+     "name": "Trevon Brazile",
      "pos": "PF"
     },
     {

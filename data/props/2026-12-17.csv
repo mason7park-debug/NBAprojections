@@ -113,7 +113,7 @@ game_id,player_id,player,stat,line,source
 401910132,3936299,Jamal Murray,AST,5.5,DraftKings
 401910132,3936299,Jamal Murray,PTS,23.5,DraftKings
 401910132,3936299,Jamal Murray,REB,4.5,DraftKings
-401910132,3978,DeMar DeRozan,PTS,12.5,DraftKings
+401910132,3978,DeMar DeRozan,PTS,11.5,DraftKings
 401910132,4278039,Nickeil Alexander-Walker,3PM,3.5,DraftKings
 401910132,4278039,Nickeil Alexander-Walker,AST,2.5,DraftKings
 401910132,4278039,Nickeil Alexander-Walker,PTS,22.5,DraftKings
@@ -135,7 +135,7 @@ game_id,player_id,player,stat,line,source
 401910132,4431680,Onyeka Okongwu,REB,7.5,DraftKings
 401910132,4431767,Christian Braun,3PM,1.5,DraftKings
 401910132,4431767,Christian Braun,AST,2.5,DraftKings
-401910132,4431767,Christian Braun,PTS,12.5,DraftKings
+401910132,4431767,Christian Braun,PTS,13.5,DraftKings
 401910132,4431767,Christian Braun,REB,4.5,DraftKings
 401910132,4698719,Trevon Brazile,3PM,0.5,DraftKings
 401910132,4698719,Trevon Brazile,PTS,7.5,DraftKings
@@ -147,6 +147,6 @@ game_id,player_id,player,stat,line,source
 401910132,5106262,Zuby Ejiofor,PTS,6.5,DraftKings
 401910132,5106262,Zuby Ejiofor,REB,4.5,DraftKings
 401910132,5149077,Kingston Flemings,3PM,0.5,DraftKings
-401910132,5149077,Kingston Flemings,AST,6.5,DraftKings
+401910132,5149077,Kingston Flemings,AST,7.5,DraftKings
 401910132,5149077,Kingston Flemings,PTS,12.5,DraftKings
 401910132,5149077,Kingston Flemings,REB,3.5,DraftKings

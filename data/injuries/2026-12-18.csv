@@ -9,9 +9,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910135,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401910135,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910135,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
-401910135,NY,5289900,Mohamed Diawara,Day-To-Day,Calf,espn,Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.,,2026-12-17T14:55Z
+401910135,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Friday's game against the Wizards.,,2026-12-18T15:23Z
+401910135,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) has been ruled out for Friday's game against the Wizards.,,2026-12-18T15:22Z
 401910135,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",,2026-12-16T23:48Z
-401910135,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) won't play Wednesday in New Orleans.,,2026-12-15T22:48Z
 401910139,TOR,5093267,Collin Murray-Boyles,Out,Lower Leg,espn,Murray-Boyles (shin) is questionable for Friday's game against the Warriors.,,2026-12-17T21:22Z
 401910139,TOR,4431893,Jamison Battle,Day-To-Day,Back,espn,Battle (back) is questionable for Friday's game against the Warriors.,,2026-12-17T21:20Z
 401910139,TOR,4433134,Scottie Barnes,Out,Knee,espn,Barnes (knee) is out for Friday's game against the Warriors.,,2026-12-17T21:18Z
@@ -26,7 +26,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910136,BOS,4066354,Payton Pritchard,Out,Personal,espn,Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.,,2026-12-17T22:14Z
 401910136,UTAH,5041955,Darryn Peterson,Out,Groin,espn,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,2026-12-15T17:32Z
 401910136,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
-401910137,BKN,3150844,Moritz Wagner,Out,Knee,espn,Wagner (left knee injury management) is probable for Friday's game against the Magic.,,2026-12-17T21:04Z
+401910137,BKN,5175643,Egor Demin,Day-To-Day,Illness,espn,"Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",,2026-12-18T15:33Z
 401910137,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
 401910137,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
 401910137,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
@@ -54,7 +54,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910141,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) is listed as out for Friday's game versus Phoenix.,,2026-12-17T22:54Z
 401910141,MIL,5164559,Nate Ament,Day-To-Day,Back,espn,Ament (back) is listed as doubtful for Friday's game against the Suns.,,2026-12-17T22:53Z
 401910141,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
-401910141,PHX,3913174,Luke Kennard,Out,Back,espn,Kennard (back) won't play in Friday's game against the Bucks.,,2026-12-18T13:00Z
+401910141,PHX,3913174,Luke Kennard,Out,Back,espn,Kennard (back) won't play in Friday's game against the Bucks.,,2026-12-18T15:35Z
 401910141,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:27Z
 401910141,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:18Z
 401910141,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z

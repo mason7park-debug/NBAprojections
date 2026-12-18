@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "checked_utc": "2026-12-18T23:01:13Z",
+ "checked_utc": "2026-12-18T23:31:01Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -449,11 +449,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Desmond Bane",
+     "name": "Anthony Black",
      "pos": "SG"
     },
     {
-     "name": "Tristan da Silva",
+     "name": "Desmond Bane",
      "pos": "SF"
     },
     {
@@ -461,7 +461,7 @@
      "pos": "PG"
     },
     {
-     "name": "Wendell Carter Jr.",
+     "name": "Tristan da Silva",
      "pos": "PF"
     },
     {
@@ -617,7 +617,7 @@
      "pos": "PG"
     },
     {
-     "name": "Anthony Davis",
+     "name": "Will Riley",
      "pos": "PF"
     },
     {

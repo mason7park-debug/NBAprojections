@@ -29,11 +29,11 @@ DET,Ausar Thompson,SF,Expected,nba.com,2026-12-18T07:55:13
 DET,Daniss Jenkins,PG,Expected,nba.com,2026-12-18T07:55:13
 DET,John Collins,PF,Expected,nba.com,2026-12-18T07:55:13
 DET,Jalen Duren,C,Expected,nba.com,2026-12-18T07:55:13
-GS,Brandin Podziemski,SG,Expected,nba.com,2026-12-18T13:40:48
-GS,Gui Santos,SF,Expected,nba.com,2026-12-18T13:40:48
-GS,Stephen Curry,PG,Expected,nba.com,2026-12-18T13:40:48
-GS,Yaxel Lendeborg,PF,Expected,nba.com,2026-12-18T13:40:48
-GS,Charles Bassey,C,Expected,nba.com,2026-12-18T13:40:48
+GS,Stephen Curry,SG,Confirmed,nba.com,2026-12-18T18:34:00
+GS,Gui Santos,SF,Confirmed,nba.com,2026-12-18T18:34:00
+GS,Brandin Podziemski,PG,Confirmed,nba.com,2026-12-18T18:34:00
+GS,Yaxel Lendeborg,PF,Confirmed,nba.com,2026-12-18T18:34:00
+GS,Charles Bassey,C,Confirmed,nba.com,2026-12-18T18:34:00
 HOU,Amen Thompson,SG,Expected,nba.com,2026-12-18T07:55:13
 HOU,Kevin Durant,SF,Expected,nba.com,2026-12-18T07:55:13
 HOU,Fred VanVleet,PG,Expected,nba.com,2026-12-18T07:55:13
@@ -104,11 +104,11 @@ SAC,Leaky Black,SF,Expected,nba.com,2026-12-18T07:55:13
 SAC,Darius Acuff Jr.,PG,Expected,nba.com,2026-12-18T07:55:13
 SAC,De'Andre Hunter,PF,Expected,nba.com,2026-12-18T07:55:13
 SAC,Domantas Sabonis,C,Expected,nba.com,2026-12-18T07:55:13
-TOR,Ja'Kobe Walter,SG,Expected,nba.com,2026-12-18T12:25:41
-TOR,RJ Barrett,SF,Expected,nba.com,2026-12-18T12:25:41
-TOR,Immanuel Quickley,PG,Expected,nba.com,2026-12-18T12:25:41
-TOR,Allen Graves,PF,Expected,nba.com,2026-12-18T12:25:41
-TOR,Jakob Poeltl,C,Expected,nba.com,2026-12-18T12:25:41
+TOR,Immanuel Quickley,SG,Confirmed,nba.com,2026-12-18T18:34:00
+TOR,RJ Barrett,SF,Confirmed,nba.com,2026-12-18T18:34:00
+TOR,Jamal Shead,PG,Confirmed,nba.com,2026-12-18T18:34:00
+TOR,Allen Graves,PF,Confirmed,nba.com,2026-12-18T18:34:00
+TOR,Jakob Poeltl,C,Confirmed,nba.com,2026-12-18T18:34:00
 UTAH,Svi Mykhailiuk,SG,Expected,nba.com,2026-12-18T07:55:13
 UTAH,Ace Bailey,SF,Expected,nba.com,2026-12-18T07:55:13
 UTAH,Keyonte George,PG,Expected,nba.com,2026-12-18T07:55:13

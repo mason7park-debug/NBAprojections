@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "checked_utc": "2026-12-18T23:31:01Z",
+ "checked_utc": "2026-12-18T23:36:02Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -159,11 +159,11 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandin Podziemski",
+     "name": "Stephen Curry",
      "pos": "SG"
     },
     {
@@ -171,7 +171,7 @@
      "pos": "SF"
     },
     {
-     "name": "Stephen Curry",
+     "name": "Brandin Podziemski",
      "pos": "PG"
     },
     {
@@ -549,11 +549,11 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ja'Kobe Walter",
+     "name": "Immanuel Quickley",
      "pos": "SG"
     },
     {
@@ -561,7 +561,7 @@
      "pos": "SF"
     },
     {
-     "name": "Immanuel Quickley",
+     "name": "Jamal Shead",
      "pos": "PG"
     },
     {

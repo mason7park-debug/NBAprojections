@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "checked_utc": "2026-12-18T23:36:02Z",
+ "checked_utc": "2026-12-19T00:01:10Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -55,15 +55,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -163,7 +163,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephen Curry",
+     "name": "Brandin Podziemski",
      "pos": "SG"
     },
     {
@@ -171,7 +171,7 @@
      "pos": "SF"
     },
     {
-     "name": "Brandin Podziemski",
+     "name": "Stephen Curry",
      "pos": "PG"
     },
     {
@@ -215,11 +215,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Keaton Wagler",
+     "name": "Brandon Ingram",
      "pos": "SG"
     },
     {
-     "name": "Brandon Ingram",
+     "name": "Kobe Sanders",
      "pos": "SF"
     },
     {
@@ -227,7 +227,7 @@
      "pos": "PG"
     },
     {
-     "name": "Max Strus",
+     "name": "Isaiah Jackson",
      "pos": "PF"
     },
     {
@@ -393,15 +393,15 @@
    ]
   },
   "NY": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Josh Hart",
+     "name": "Mikal Bridges",
      "pos": "SG"
     },
     {
-     "name": "Mikal Bridges",
+     "name": "Josh Hart",
      "pos": "SF"
     },
     {
@@ -419,7 +419,7 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -435,7 +435,7 @@
      "pos": "PG"
     },
     {
-     "name": "Aday Mara",
+     "name": "Kenrich Williams",
      "pos": "PF"
     },
     {
@@ -601,15 +601,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Will Riley",
      "pos": "SF"
     },
     {
@@ -617,7 +617,7 @@
      "pos": "PG"
     },
     {
-     "name": "Will Riley",
+     "name": "Kyshawn George",
      "pos": "PF"
     },
     {

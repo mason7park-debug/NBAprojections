@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "checked_utc": "2026-12-19T00:31:19Z",
+ "checked_utc": "2026-12-19T00:53:05Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -81,7 +81,7 @@
    ]
   },
   "CHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -89,7 +89,7 @@
      "pos": "SG"
     },
     {
-     "name": "Isaac Okoro",
+     "name": "Matas Buzelis",
      "pos": "SF"
     },
     {
@@ -97,7 +97,7 @@
      "pos": "PG"
     },
     {
-     "name": "Matas Buzelis",
+     "name": "Isaac Okoro",
      "pos": "PF"
     },
     {
@@ -137,11 +137,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Duncan Robinson",
+     "name": "Isaiah Joe",
      "pos": "SG"
     },
     {
-     "name": "Ausar Thompson",
+     "name": "Duncan Robinson",
      "pos": "SF"
     },
     {
@@ -149,11 +149,11 @@
      "pos": "PG"
     },
     {
-     "name": "John Collins",
+     "name": "Ausar Thompson",
      "pos": "PF"
     },
     {
-     "name": "Jalen Duren",
+     "name": "John Collins",
      "pos": "C"
     }
    ]
@@ -185,7 +185,7 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -211,15 +211,15 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandon Ingram",
+     "name": "Kobe Sanders",
      "pos": "SG"
     },
     {
-     "name": "Kobe Sanders",
+     "name": "Brandon Ingram",
      "pos": "SF"
     },
     {
@@ -237,15 +237,15 @@
    ]
   },
   "LAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Austin Reaves",
+     "name": "Matisse Thybulle",
      "pos": "SG"
     },
     {
-     "name": "Matisse Thybulle",
+     "name": "Jake LaRavia",
      "pos": "SF"
     },
     {
@@ -253,7 +253,7 @@
      "pos": "PG"
     },
     {
-     "name": "Jake LaRavia",
+     "name": "Austin Reaves",
      "pos": "PF"
     },
     {
@@ -263,7 +263,7 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -289,7 +289,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -301,7 +301,7 @@
      "pos": "SF"
     },
     {
-     "name": "Ryan Conwell",
+     "name": "Dru Smith",
      "pos": "PG"
     },
     {
@@ -315,11 +315,11 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brayden Burries",
+     "name": "Ryan Rollins",
      "pos": "SG"
     },
     {
@@ -327,7 +327,7 @@
      "pos": "SF"
     },
     {
-     "name": "Ryan Rollins",
+     "name": "Brayden Burries",
      "pos": "PG"
     },
     {
@@ -341,7 +341,7 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -349,7 +349,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jonathan Kuminga",
+     "name": "Jaden McDaniels",
      "pos": "SF"
     },
     {
@@ -357,7 +357,7 @@
      "pos": "PG"
     },
     {
-     "name": "Jaden McDaniels",
+     "name": "Jonathan Kuminga",
      "pos": "PF"
     },
     {
@@ -367,7 +367,7 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -471,7 +471,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -497,11 +497,11 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
@@ -509,7 +509,7 @@
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "PG"
     },
     {
@@ -523,7 +523,7 @@
    ]
   },
   "SAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -531,7 +531,7 @@
      "pos": "SG"
     },
     {
-     "name": "Leaky Black",
+     "name": "Precious Achiuwa",
      "pos": "SF"
     },
     {

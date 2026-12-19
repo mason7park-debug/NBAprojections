@@ -34,6 +34,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910137,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
 401910137,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,,2026-12-15T22:33Z
 401910137,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",,2026-12-13T21:38Z
+401910138,DET,4433621,Jalen Duren,Day-To-Day,Hamstring,espn,"Duren (hamstring/ankle) had 11 points (3-8 FG, 2-2 3Pt, 3-4 FT), six rebounds, three assists and one block over 17 minutes during Wednesday's 120-108 loss to the Suns.",yes,2026-12-19T00:52Z
 401910138,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) has been ruled out for Friday's game against the Cavaliers.,,2026-12-18T18:12Z
 401910138,DET,4278562,Paul Reed,Out,Ankle,espn,Reed (ankle) has been ruled out for Friday's game against the Cavaliers.,,2026-12-18T18:00Z
 401910138,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
@@ -56,7 +57,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910141,MIL,5164559,Nate Ament,Out,Back,espn,Ament (back) is listed as out for Friday's game against the Suns.,,2026-12-18T19:03Z
 401910141,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) is listed as out for Friday's game versus Phoenix.,,2026-12-17T22:54Z
 401910141,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
-401910141,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",,2026-12-19T00:44Z
+401910141,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",,2026-12-19T01:01Z
 401910141,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:27Z
 401910141,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:18Z
 401910141,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z

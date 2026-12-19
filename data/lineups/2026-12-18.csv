@@ -1,14 +1,14 @@
 team,player,pos,status,source,updated
-BKN,Trey Murphy III,SG,Expected,nba.com,2026-12-18T07:55:13
-BKN,Danny Wolf,SF,Expected,nba.com,2026-12-18T07:55:13
-BKN,Mikel Brown Jr.,PG,Expected,nba.com,2026-12-18T07:55:13
-BKN,Julius Randle,PF,Expected,nba.com,2026-12-18T07:55:13
-BKN,Day'Ron Sharpe,C,Expected,nba.com,2026-12-18T07:55:13
-BOS,Jordan Walsh,SG,Expected,nba.com,2026-12-18T07:55:13
-BOS,Jayson Tatum,SF,Expected,nba.com,2026-12-18T07:55:13
-BOS,Derrick White,PG,Expected,nba.com,2026-12-18T07:55:13
-BOS,Paul George,PF,Expected,nba.com,2026-12-18T07:55:13
-BOS,Neemias Queta,C,Expected,nba.com,2026-12-18T07:55:13
+BKN,Danny Wolf,SG,Confirmed,nba.com,2026-12-18T19:07:00
+BKN,Trey Murphy III,SF,Confirmed,nba.com,2026-12-18T19:07:00
+BKN,Mikel Brown Jr.,PG,Confirmed,nba.com,2026-12-18T19:07:00
+BKN,Julius Randle,PF,Confirmed,nba.com,2026-12-18T19:07:00
+BKN,Day'Ron Sharpe,C,Confirmed,nba.com,2026-12-18T19:07:00
+BOS,Jordan Walsh,SG,Confirmed,nba.com,2026-12-18T19:04:00
+BOS,Paul George,SF,Confirmed,nba.com,2026-12-18T19:04:00
+BOS,Derrick White,PG,Confirmed,nba.com,2026-12-18T19:04:00
+BOS,Jayson Tatum,PF,Confirmed,nba.com,2026-12-18T19:04:00
+BOS,Neemias Queta,C,Confirmed,nba.com,2026-12-18T19:04:00
 CHA,Brandon Miller,SG,Confirmed,nba.com,2026-12-18T18:49:00
 CHA,Grayson Allen,SF,Confirmed,nba.com,2026-12-18T18:49:00
 CHA,Dennis Schröder,PG,Confirmed,nba.com,2026-12-18T18:49:00
@@ -19,16 +19,16 @@ CHI,Isaac Okoro,SF,Expected,nba.com,2026-12-18T07:55:13
 CHI,Josh Giddey,PG,Expected,nba.com,2026-12-18T07:55:13
 CHI,Matas Buzelis,PF,Expected,nba.com,2026-12-18T07:55:13
 CHI,Jalen Smith,C,Expected,nba.com,2026-12-18T07:55:13
-CLE,Donovan Mitchell,SG,Expected,nba.com,2026-12-18T07:55:13
-CLE,Sam Merrill,SF,Expected,nba.com,2026-12-18T07:55:13
-CLE,James Harden,PG,Expected,nba.com,2026-12-18T07:55:13
-CLE,Evan Mobley,PF,Expected,nba.com,2026-12-18T07:55:13
-CLE,Jarrett Allen,C,Expected,nba.com,2026-12-18T07:55:13
-DET,Duncan Robinson,SG,Expected,nba.com,2026-12-18T07:55:13
-DET,Ausar Thompson,SF,Expected,nba.com,2026-12-18T07:55:13
-DET,Daniss Jenkins,PG,Expected,nba.com,2026-12-18T07:55:13
-DET,John Collins,PF,Expected,nba.com,2026-12-18T07:55:13
-DET,Jalen Duren,C,Expected,nba.com,2026-12-18T07:55:13
+CLE,Donovan Mitchell,SG,Confirmed,nba.com,2026-12-18T19:06:00
+CLE,Sam Merrill,SF,Confirmed,nba.com,2026-12-18T19:06:00
+CLE,James Harden,PG,Confirmed,nba.com,2026-12-18T19:06:00
+CLE,Evan Mobley,PF,Confirmed,nba.com,2026-12-18T19:06:00
+CLE,Jarrett Allen,C,Confirmed,nba.com,2026-12-18T19:06:00
+DET,Duncan Robinson,SG,Confirmed,nba.com,2026-12-18T19:06:00
+DET,Ausar Thompson,SF,Confirmed,nba.com,2026-12-18T19:06:00
+DET,Daniss Jenkins,PG,Confirmed,nba.com,2026-12-18T19:06:00
+DET,John Collins,PF,Confirmed,nba.com,2026-12-18T19:06:00
+DET,Jalen Duren,C,Confirmed,nba.com,2026-12-18T19:06:00
 GS,Brandin Podziemski,SG,Confirmed,nba.com,2026-12-18T18:40:00
 GS,Gui Santos,SF,Confirmed,nba.com,2026-12-18T18:40:00
 GS,Stephen Curry,PG,Confirmed,nba.com,2026-12-18T18:40:00
@@ -59,11 +59,11 @@ MIA,Pelle Larsson,SF,Expected,nba.com,2026-12-18T13:40:48
 MIA,Ryan Conwell,PG,Expected,nba.com,2026-12-18T13:40:48
 MIA,Giannis Antetokounmpo,PF,Expected,nba.com,2026-12-18T13:40:48
 MIA,Bam Adebayo,C,Expected,nba.com,2026-12-18T13:40:48
-MIL,Tyler Herro,SG,Expected,nba.com,2026-12-18T07:55:13
-MIL,Caris LeVert,SF,Expected,nba.com,2026-12-18T07:55:13
-MIL,Ryan Rollins,PG,Expected,nba.com,2026-12-18T07:55:13
-MIL,Kyle Kuzma,PF,Expected,nba.com,2026-12-18T07:55:13
-MIL,Kel'el Ware,C,Expected,nba.com,2026-12-18T07:55:13
+MIL,Brayden Burries,SG,Expected,nba.com,2026-12-18T19:26:25
+MIL,Ousmane Dieng,SF,Expected,nba.com,2026-12-18T19:26:25
+MIL,Ryan Rollins,PG,Expected,nba.com,2026-12-18T19:26:25
+MIL,Kyle Kuzma,PF,Expected,nba.com,2026-12-18T19:26:25
+MIL,Kel'el Ware,C,Expected,nba.com,2026-12-18T19:26:25
 MIN,Ayo Dosunmu,SG,Expected,nba.com,2026-12-18T07:55:13
 MIN,Jonathan Kuminga,SF,Expected,nba.com,2026-12-18T07:55:13
 MIN,LaMelo Ball,PG,Expected,nba.com,2026-12-18T07:55:13
@@ -84,11 +84,11 @@ OKC,Ajay Mitchell,SF,Confirmed,nba.com,2026-12-18T18:49:00
 OKC,Shai Gilgeous-Alexander,PG,Confirmed,nba.com,2026-12-18T18:49:00
 OKC,Kenrich Williams,PF,Confirmed,nba.com,2026-12-18T18:49:00
 OKC,Isaiah Hartenstein,C,Confirmed,nba.com,2026-12-18T18:49:00
-ORL,Anthony Black,SG,Expected,nba.com,2026-12-18T18:26:18
-ORL,Desmond Bane,SF,Expected,nba.com,2026-12-18T18:26:18
-ORL,Jalen Suggs,PG,Expected,nba.com,2026-12-18T18:26:18
-ORL,Tristan da Silva,PF,Expected,nba.com,2026-12-18T18:26:18
-ORL,Goga Bitadze,C,Expected,nba.com,2026-12-18T18:26:18
+ORL,Desmond Bane,SG,Confirmed,nba.com,2026-12-18T19:07:00
+ORL,Tristan da Silva,SF,Confirmed,nba.com,2026-12-18T19:07:00
+ORL,Jalen Suggs,PG,Confirmed,nba.com,2026-12-18T19:07:00
+ORL,Nikola Vučević,PF,Confirmed,nba.com,2026-12-18T19:07:00
+ORL,Goga Bitadze,C,Confirmed,nba.com,2026-12-18T19:07:00
 PHX,Devin Booker,SG,Expected,nba.com,2026-12-18T07:55:13
 PHX,Dillon Brooks,SF,Expected,nba.com,2026-12-18T07:55:13
 PHX,Dejounte Murray,PG,Expected,nba.com,2026-12-18T07:55:13
@@ -109,11 +109,11 @@ TOR,RJ Barrett,SF,Confirmed,nba.com,2026-12-18T18:34:00
 TOR,Jamal Shead,PG,Confirmed,nba.com,2026-12-18T18:34:00
 TOR,Allen Graves,PF,Confirmed,nba.com,2026-12-18T18:34:00
 TOR,Jakob Poeltl,C,Confirmed,nba.com,2026-12-18T18:34:00
-UTAH,Svi Mykhailiuk,SG,Expected,nba.com,2026-12-18T07:55:13
-UTAH,Ace Bailey,SF,Expected,nba.com,2026-12-18T07:55:13
-UTAH,Keyonte George,PG,Expected,nba.com,2026-12-18T07:55:13
-UTAH,Lauri Markkanen,PF,Expected,nba.com,2026-12-18T07:55:13
-UTAH,Jusuf Nurkić,C,Expected,nba.com,2026-12-18T07:55:13
+UTAH,Isaiah Collier,SG,Confirmed,nba.com,2026-12-18T19:04:00
+UTAH,Ace Bailey,SF,Confirmed,nba.com,2026-12-18T19:04:00
+UTAH,Keyonte George,PG,Confirmed,nba.com,2026-12-18T19:04:00
+UTAH,Lauri Markkanen,PF,Confirmed,nba.com,2026-12-18T19:04:00
+UTAH,Jaxson Hayes,C,Confirmed,nba.com,2026-12-18T19:04:00
 WSH,AJ Dybantsa,SG,Confirmed,nba.com,2026-12-18T18:37:00
 WSH,Will Riley,SF,Confirmed,nba.com,2026-12-18T18:37:00
 WSH,Trae Young,PG,Confirmed,nba.com,2026-12-18T18:37:00

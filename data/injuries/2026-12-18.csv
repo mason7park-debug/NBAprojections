@@ -1,42 +1,42 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
-401910133,CHA,4433287,Brandon Miller,Day-To-Day,Concussion,espn,Miller is questionable to return to Friday's game against the Thunder due to concussion-like symptoms.,,2026-12-19T01:53Z
-401910133,CHA,4395651,Coby White,Out,Calf,espn,"Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",,2026-12-18T22:30Z
+401910133,CHA,4433287,Brandon Miller,Day-To-Day,Head,espn,"Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",,2026-12-19T02:50Z
+401910133,CHA,4395651,Coby White,Out,Calf,espn,,,
 401910133,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,"Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",,2026-12-10T22:44Z
-401910133,OKC,4432823,Jaylin Williams,Day-To-Day,Back,espn,"Williams exited to the locker room in the third quarter of Friday's game against the Hornets due to an apparent back issue, Justin Martinez of The Oklahoman reports.",,2026-12-19T01:47Z
+401910133,OKC,2991350,Alex Caruso,Day-To-Day,Ankle,espn,Caruso (ankle) won't play in Friday's game against the Hornets.,,2026-12-19T04:50Z
+401910133,OKC,4432823,Jaylin Williams,Day-To-Day,Back,espn,"Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes.",,2026-12-19T02:35Z
 401910133,OKC,4900671,Ajay Mitchell,Day-To-Day,Knee,espn,"Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes.",,2026-12-19T02:28Z
-401910133,OKC,2991350,Alex Caruso,Out,Ankle,espn,Caruso (ankle) won't play in Friday's game against the Hornets.,,2026-12-17T22:25Z
 401910133,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
 401910133,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
-401910135,WSH,6583,Anthony Davis,Out,Back,espn,Davis (back) has been ruled out for Friday's game against the Knicks.,,2026-12-18T23:07Z
+401910135,WSH,6583,Anthony Davis,Day-To-Day,Back,espn,Davis (back) has been ruled out for Friday's game against the Knicks.,,2026-12-18T23:07Z
 401910135,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Thursday's game at Miami.,,2026-12-02T20:48Z
 401910135,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910135,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
+401910135,NY,3914044,Landry Shamet,Day-To-Day,Calf,espn,Shamet won't play Friday against the Wizards due to a right calf injury.,,2026-12-19T04:48Z
 401910135,NY,5289900,Mohamed Diawara,Out,Calf,espn,"Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",,2026-12-18T22:56Z
-401910135,NY,3914044,Landry Shamet,Out,Calf,espn,Shamet won't play Friday against the Wizards due to a right calf injury.,,2026-12-18T22:49Z
 401910135,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) has been ruled out for Friday's game against the Wizards.,,2026-12-18T15:22Z
 401910135,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",,2026-12-16T23:48Z
+401910139,TOR,4431893,Jamison Battle,Day-To-Day,Back,espn,"Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",,2026-12-18T22:25Z
+401910139,TOR,4433134,Scottie Barnes,Day-To-Day,Knee,espn,Barnes (knee) is out for Friday's game against the Warriors.,,2026-12-17T21:18Z
 401910139,TOR,3134908,Jakob Poeltl,Day-To-Day,Oblique,espn,"Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports.",,2026-12-19T01:37Z
-401910139,TOR,4431893,Jamison Battle,Out,Back,espn,"Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",,2026-12-18T22:25Z
-401910139,TOR,4433134,Scottie Barnes,Out,Knee,espn,Barnes (knee) is out for Friday's game against the Warriors.,,2026-12-17T21:18Z
 401910139,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
 401910139,TOR,4411057,Kevin McCullar Jr.,Day-To-Day,Hamstring,espn,McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.,,2026-12-17T16:15Z
-401910139,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (knee) has been ruled out for Friday's game at Toronto.,,2026-12-18T22:19Z
-401910139,GS,6589,Draymond Green,Out,Abdomen,espn,Green (abdomen) has been ruled out for Friday's game against the Raptors.,,2026-12-18T17:50Z
+401910139,GS,4066436,De'Anthony Melton,Day-To-Day,Knee,espn,Melton (knee) has been ruled out for Friday's game at Toronto.,,2026-12-19T04:47Z
+401910139,GS,6589,Draymond Green,Day-To-Day,Abdomen,espn,Green (abdomen) has been ruled out for Friday's game against the Raptors.,,2026-12-19T04:47Z
 401910139,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
 401910139,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
 401910139,GS,3102531,Kristaps Porzingis,Out,Illness,espn,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
-401910136,BOS,4397424,Neemias Queta,Day-To-Day,Knee,espn,"Queta entered the locker room during Friday's game against the Jazz due to an apparent foot injury, Sean Grande of NBC Sports Boston reports.",,2026-12-19T02:09Z
+401910136,BOS,4397424,Neemias Queta,Day-To-Day,Knee,espn,"Queta (knee) won't return to Friday's game against the Jazz, Bobby Manning of CLNS Media Network reports.",,2026-12-19T02:35Z
 401910136,BOS,4593841,Baylor Scheierman,Out,Rest,espn,"Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",,2026-12-18T23:29Z
 401910136,UTAH,5041955,Darryn Peterson,Out,Groin,espn,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,2026-12-15T17:32Z
 401910136,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
 401910137,BKN,5175643,Egor Demin,Out,Illness,espn,"Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",,2026-12-18T22:43Z
 401910137,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910137,ORL,4277847,Wendell Carter Jr.,Out,Ankle,espn,Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.,,2026-12-18T23:07Z
+401910137,ORL,4277847,Wendell Carter Jr.,Day-To-Day,Ankle,espn,Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.,,2026-12-18T23:07Z
 401910137,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
 401910137,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
 401910137,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,,2026-12-15T22:33Z
 401910137,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",,2026-12-13T21:38Z
-401910138,DET,4433621,Jalen Duren,Day-To-Day,Hamstring,espn,"Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports.",,2026-12-19T00:53Z
+401910138,DET,4433621,Jalen Duren,Day-To-Day,Hamstring,espn,"Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports.",,2026-12-19T03:37Z
 401910138,DET,2596112,Javonte Green,Out,Groin,espn,Green (adductor) has been ruled out for Friday's game against the Cavaliers.,,2026-12-18T18:12Z
 401910138,DET,4278562,Paul Reed,Out,Ankle,espn,Reed (ankle) has been ruled out for Friday's game against the Cavaliers.,,2026-12-18T18:00Z
 401910138,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
@@ -44,7 +44,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910138,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
 401910134,MIA,4278053,Davion Mitchell,Out,Hamstring,espn,"Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",,2026-12-18T23:20Z
 401910134,MIA,3059319,Andrew Wiggins,Out,Personal,espn,Wiggins (personal) is out for Friday's game against the Clippers.,,2026-12-18T18:06Z
-401910134,LAC,3913176,Brandon Ingram,Day-To-Day,Face,espn,"Ingram exited to the locker room in the first half of Friday's game against the Heat due to an apparent facial injury, NBA writer Justin Russo reports.",,2026-12-19T02:10Z
+401910134,LAC,3913176,Brandon Ingram,Day-To-Day,Head,espn,"Ingram won't return to Friday's game against the Heat after suffering a head contusion, Tomer Azarly of ClutchPoints.com reports.",,2026-12-19T03:00Z
 401910134,LAC,4432170,Isaiah Jackson,Day-To-Day,Head,espn,"Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",,2026-12-19T02:03Z
 401910134,LAC,3064290,Aaron Gordon,Out,Not Injury Related,espn,"Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",,2026-12-18T22:43Z
 401910134,LAC,4431690,Zeke Nnaji,Out,Not Injury Related,espn,"Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",,2026-12-17T22:16Z
@@ -60,7 +60,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910141,MIL,5164559,Nate Ament,Out,Back,espn,Ament (back) is listed as out for Friday's game against the Suns.,,2026-12-18T19:03Z
 401910141,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) is listed as out for Friday's game versus Phoenix.,,2026-12-17T22:54Z
 401910141,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
-401910141,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",,2026-12-19T02:31Z
+401910141,PHX,3913174,Luke Kennard,Out,Back,espn,"Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",,2026-12-19T04:50Z
 401910141,PHX,3155526,Dillon Brooks,Day-To-Day,Knee,espn,"Brooks (knee) has been ruled out for the remainder of Friday's game against Milwaukee, Duane Rankin of The Arizona Republic reports.",,2026-12-19T02:24Z
 401910141,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:27Z
 401910141,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) has been ruled out for Friday's game against the Bucks.,,2026-12-17T23:18Z
@@ -77,7 +77,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910143,NO,5170947,AJ Johnson,Day-To-Day,Knee,espn,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,,2026-12-16T17:28Z
 401910143,SAC,4594327,Keegan Murray,Out,Ankle,espn,Murray (ankle) is listed as out for Friday's game against New Orleans.,,2026-12-17T22:52Z
 401910143,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
-401910144,SA,5037871,Dylan Harper,Day-To-Day,Hand,espn,"Harper exited to the locker room in the second quarter of Friday's game against the Bulls due to an apparent left hand injury, per NBA reporter Matthew Tynan.",,2026-12-19T02:05Z
 401910144,SA,5101845,Jayden Quaintance,Out,Knee,espn,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,2026-12-14T22:27Z
 401910144,SA,4066259,De'Aaron Fox,Out,Hamstring,espn,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z
 401910144,SA,4395723,Keldon Johnson,Out,Hamstring,espn,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z

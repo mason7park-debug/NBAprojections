@@ -18,10 +18,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910147,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (knee) has been ruled out for Saturday's game against the Bulls.,,2026-12-18T23:18Z
 401910147,DAL,6442,Kyrie Irving,Out,Knee,espn,Irving (knee) has been ruled out for Saturday's game against the Bulls.,,2026-12-18T22:56Z
 401910147,DAL,4278078,P.J. Washington,Out,Finger,espn,"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",,2026-12-16T23:07Z
+401910147,CHI,4395626,Tre Jones,Day-To-Day,Illness,espn,Jones is questionable for Saturday's game against Dallas due to an illness.,,2026-12-19T19:40Z
 401910147,CHI,2595516,Norman Powell,Day-To-Day,Illness,espn,Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.,,2026-12-19T19:47Z
 401910147,CHI,4431687,Patrick Williams,Day-To-Day,Hamstring,espn,Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.,,2026-12-19T19:44Z
 401910147,CHI,4397189,Jalen Smith,Day-To-Day,Calf,espn,Smith (calf) is listed as doubtful for Saturday's game versus Dallas.,,2026-12-19T19:43Z
-401910147,CHI,4395626,Tre Jones,Day-To-Day,Illness,espn,Jones is questionable for Saturday's game against Dallas due to an illness.,,2026-12-19T19:40Z
 401910147,CHI,5242496,Noa Essengue,Day-To-Day,Pelvis,espn,Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.,,2026-12-19T19:36Z
 401910148,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.,,2026-12-19T00:20Z
 401910148,LAL,5060631,Adou Thiero,Day-To-Day,Face,espn,"Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",,2026-12-19T20:17Z
@@ -32,4 +32,3 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910147,CHI,4871145,Josh Giddey,Day-To-Day,Shoulder,espn-feed,Giddey (shoulder) is listed as probable for Saturday's game in Dallas.,,2026-12-19T19:36Z
 401910147,CHI,5095151,Caleb Wilson,Out,Hand,espn-feed,"Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",,2026-12-16T22:07Z
 401910147,DAL,4683688,Dereck Lively II,Out,Foot,espn-feed,Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.,,2026-12-07T15:11Z
-401910146,ORL,4277847,Wendell Carter Jr.,Day-To-Day,Ankle,espn-feed,Carter (ankle) is listed as questionable for Saturday's game in Atlanta.,,2026-12-19T18:22Z

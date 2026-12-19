@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "checked_utc": "2026-12-19T22:31:04Z",
+ "checked_utc": "2026-12-19T22:39:11Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -29,15 +29,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -185,11 +185,11 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jayson Kent",
+     "name": "Deni Avdija",
      "pos": "SG"
     },
     {
@@ -201,7 +201,7 @@
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Jayson Kent",
      "pos": "PF"
     },
     {

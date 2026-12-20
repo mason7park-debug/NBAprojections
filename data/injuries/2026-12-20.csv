@@ -8,7 +8,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910150,TOR,4433134,Scottie Barnes,Out,Knee,espn,"Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",,2026-12-20T19:05Z
 401910150,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
 401910150,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
-401910150,HOU,4432639,Jabari Smith Jr.,Day-To-Day,Ankle,espn,"Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",,2026-12-20T21:30Z
+401910150,HOU,4432639,Jabari Smith Jr.,Day-To-Day,Ankle,espn,"Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",,2026-12-20T22:10Z
 401910150,HOU,2991235,Steven Adams,Out,Back,espn,Adams (back) won't play Sunday in Toronto.,,2026-12-19T22:26Z
 401910151,MEM,5041935,Cameron Boozer,Out,Ankle,espn,Boozer (ankle) has been ruled out for Sunday's game against the Suns.,,2026-12-20T16:03Z
 401910151,MEM,5231919,Karim Lopez,Out,Hamstring,espn,Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.,,2026-12-19T23:30Z
@@ -22,6 +22,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910152,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
 401910152,UTAH,5041955,Darryn Peterson,Out,Groin,espn,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",,2026-12-15T17:32Z
 401910152,UTAH,4432811,Josh Green,Out,Ankle,espn,"Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",,2026-12-05T21:34Z
+401910153,MIA,3059319,Andrew Wiggins,Out,Back,espn,Wiggins (personal) is available for Sunday's game against the Kings.,,2026-12-20T22:18Z
 401910153,SAC,4594327,Keegan Murray,Out,Ankle,espn,Murray (ankle) has been ruled out for Sunday's game against the Heat.,,2026-12-19T22:22Z
 401910153,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
 401910154,ATL,4397183,Aaron Wiggins,Out,Achilles,espn,"Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",,2026-12-19T21:43Z

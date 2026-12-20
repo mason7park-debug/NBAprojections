@@ -1,20 +1,20 @@
 game_id,player_id,player,stat,line,source
 401910149,3064514,Julius Randle,3PM,1.5,DraftKings
 401910149,3064514,Julius Randle,AST,4.5,DraftKings
-401910149,3064514,Julius Randle,PTS,23.5,DraftKings
+401910149,3064514,Julius Randle,PTS,22.5,DraftKings
 401910149,3064514,Julius Randle,REB,6.5,DraftKings
 401910149,4277905,Trae Young,3PM,2.5,DraftKings
 401910149,4277905,Trae Young,AST,8.5,DraftKings
-401910149,4277905,Trae Young,PTS,17.5,DraftKings
+401910149,4277905,Trae Young,PTS,16.5,DraftKings
 401910149,4277905,Trae Young,REB,2.5,DraftKings
 401910149,4397688,Trey Murphy III,3PM,2.5,DraftKings
 401910149,4397688,Trey Murphy III,AST,2.5,DraftKings
-401910149,4397688,Trey Murphy III,PTS,17.5,DraftKings
+401910149,4397688,Trey Murphy III,PTS,16.5,DraftKings
 401910149,4397688,Trey Murphy III,REB,4.5,DraftKings
 401910149,4432194,Day'Ron Sharpe,3PM,0.5,DraftKings
 401910149,4432194,Day'Ron Sharpe,AST,3.5,DraftKings
 401910149,4432194,Day'Ron Sharpe,PTS,10.5,DraftKings
-401910149,4432194,Day'Ron Sharpe,REB,8.5,DraftKings
+401910149,4432194,Day'Ron Sharpe,REB,9.5,DraftKings
 401910149,4712896,Noah Clowney,3PM,1.5,DraftKings
 401910149,4712896,Noah Clowney,PTS,7.5,DraftKings
 401910149,4712896,Noah Clowney,REB,3.5,DraftKings
@@ -28,7 +28,7 @@ game_id,player_id,player,stat,line,source
 401910149,5142718,AJ Dybantsa,3PM,1.5,DraftKings
 401910149,5142718,AJ Dybantsa,AST,2.5,DraftKings
 401910149,5142718,AJ Dybantsa,PTS,18.5,DraftKings
-401910149,5142718,AJ Dybantsa,REB,6.5,DraftKings
+401910149,5142718,AJ Dybantsa,REB,7.5,DraftKings
 401910149,5160992,Alex Sarr,3PM,1.5,DraftKings
 401910149,5160992,Alex Sarr,PTS,10.5,DraftKings
 401910149,5160992,Alex Sarr,REB,6.5,DraftKings
@@ -78,7 +78,7 @@ game_id,player_id,player,stat,line,source
 401910150,4433192,Tari Eason,REB,5.5,DraftKings
 401910150,4684740,Amen Thompson,3PM,0.5,DraftKings
 401910150,4684740,Amen Thompson,AST,3.5,DraftKings
-401910150,4684740,Amen Thompson,PTS,15.5,DraftKings
+401910150,4684740,Amen Thompson,PTS,16.5,DraftKings
 401910150,4684740,Amen Thompson,REB,6.5,DraftKings
 401910150,4711272,Reed Sheppard,3PM,1.5,DraftKings
 401910150,4711272,Reed Sheppard,AST,1.5,DraftKings
@@ -104,7 +104,7 @@ game_id,player_id,player,stat,line,source
 401910151,3907497,,REB,4.5,DraftKings
 401910151,4066383,Miles Bridges,3PM,1.5,DraftKings
 401910151,4066383,Miles Bridges,AST,2.5,DraftKings
-401910151,4066383,Miles Bridges,PTS,16.5,DraftKings
+401910151,4066383,Miles Bridges,PTS,15.5,DraftKings
 401910151,4066383,Miles Bridges,REB,6.5,DraftKings
 401910151,4278402,Jordan Goodwin,3PM,1.5,DraftKings
 401910151,4278402,Jordan Goodwin,AST,3.5,DraftKings
@@ -148,7 +148,7 @@ game_id,player_id,player,stat,line,source
 401910152,3908809,Donovan Mitchell,REB,4.5,DraftKings
 401910152,3992,James Harden,3PM,2.5,DraftKings
 401910152,3992,James Harden,AST,6.5,DraftKings
-401910152,3992,James Harden,PTS,19.5,DraftKings
+401910152,3992,James Harden,PTS,18.5,DraftKings
 401910152,3992,James Harden,REB,4.5,DraftKings
 401910152,4066328,Jarrett Allen,PTS,12.5,DraftKings
 401910152,4066328,Jarrett Allen,REB,8.5,DraftKings
@@ -181,11 +181,11 @@ game_id,player_id,player,stat,line,source
 401910152,5041951,Meleek Thomas,3PM,1.5,DraftKings
 401910152,5041951,Meleek Thomas,PTS,8.5,DraftKings
 401910152,5041951,Meleek Thomas,REB,2.5,DraftKings
-401910152,5105839,Brice Sensabaugh,3PM,2.5,DraftKings
+401910152,5105839,Brice Sensabaugh,3PM,1.5,DraftKings
 401910152,5105839,Brice Sensabaugh,PTS,11.5,DraftKings
-401910153,3032977,Giannis Antetokounmpo,AST,4.5,DraftKings
-401910153,3032977,Giannis Antetokounmpo,PTS,28.5,DraftKings
-401910153,3032977,Giannis Antetokounmpo,REB,12.5,DraftKings
+401910153,3032977,Giannis Antetokounmpo,AST,5.5,DraftKings
+401910153,3032977,Giannis Antetokounmpo,PTS,27.5,DraftKings
+401910153,3032977,Giannis Antetokounmpo,REB,11.5,DraftKings
 401910153,3059319,Andrew Wiggins,3PM,0.5,DraftKings
 401910153,3059319,Andrew Wiggins,PTS,6.5,DraftKings
 401910153,3059319,Andrew Wiggins,REB,2.5,DraftKings
@@ -194,7 +194,7 @@ game_id,player_id,player,stat,line,source
 401910153,3064440,Zach LaVine,PTS,17.5,DraftKings
 401910153,3064440,Zach LaVine,REB,3.5,DraftKings
 401910153,3064482,Bobby Portis,3PM,1.5,DraftKings
-401910153,3064482,Bobby Portis,PTS,8.5,DraftKings
+401910153,3064482,Bobby Portis,PTS,7.5,DraftKings
 401910153,3064482,Bobby Portis,REB,4.5,DraftKings
 401910153,3155942,Domantas Sabonis,AST,3.5,DraftKings
 401910153,3155942,Domantas Sabonis,PTS,12.5,DraftKings
@@ -204,10 +204,10 @@ game_id,player_id,player,stat,line,source
 401910153,4065732,De'Andre Hunter,REB,4.5,DraftKings
 401910153,4066261,Bam Adebayo,3PM,0.5,DraftKings
 401910153,4066261,Bam Adebayo,AST,3.5,DraftKings
-401910153,4066261,Bam Adebayo,PTS,20.5,DraftKings
+401910153,4066261,Bam Adebayo,PTS,18.5,DraftKings
 401910153,4066261,Bam Adebayo,REB,8.5,DraftKings
 401910153,4278053,Davion Mitchell,3PM,1.5,DraftKings
-401910153,4278053,Davion Mitchell,AST,7.5,DraftKings
+401910153,4278053,Davion Mitchell,AST,8.5,DraftKings
 401910153,4278053,Davion Mitchell,PTS,13.5,DraftKings
 401910153,4278053,Davion Mitchell,REB,2.5,DraftKings
 401910153,4431679,Precious Achiuwa,PTS,10.5,DraftKings
@@ -215,28 +215,28 @@ game_id,player_id,player,stat,line,source
 401910153,4601025,Pelle Larsson,3PM,0.5,DraftKings
 401910153,4601025,Pelle Larsson,AST,2.5,DraftKings
 401910153,4601025,Pelle Larsson,PTS,10.5,DraftKings
-401910153,4601025,Pelle Larsson,REB,2.5,DraftKings
+401910153,4601025,Pelle Larsson,REB,3.5,DraftKings
 401910153,5107157,Ryan Conwell,3PM,1.5,DraftKings
-401910153,5107157,Ryan Conwell,PTS,8.5,DraftKings
+401910153,5107157,Ryan Conwell,PTS,7.5,DraftKings
 401910153,5142620,Darius Acuff Jr.,3PM,2.5,DraftKings
 401910153,5142620,Darius Acuff Jr.,AST,7.5,DraftKings
 401910153,5142620,Darius Acuff Jr.,PTS,24.5,DraftKings
 401910153,5142620,Darius Acuff Jr.,REB,3.5,DraftKings
 401910153,6475,Klay Thompson,3PM,3.5,DraftKings
-401910153,6475,Klay Thompson,PTS,14.5,DraftKings
+401910153,6475,Klay Thompson,PTS,13.5,DraftKings
 401910154,3133626,Kenrich Williams,3PM,1.5,DraftKings
 401910154,3133626,Kenrich Williams,PTS,10.5,DraftKings
 401910154,3133626,Kenrich Williams,REB,4.5,DraftKings
 401910154,4222252,Isaiah Hartenstein,AST,3.5,DraftKings
 401910154,4222252,Isaiah Hartenstein,PTS,9.5,DraftKings
-401910154,4222252,Isaiah Hartenstein,REB,11.5,DraftKings
+401910154,4222252,Isaiah Hartenstein,REB,10.5,DraftKings
 401910154,4278039,Nickeil Alexander-Walker,3PM,3.5,DraftKings
 401910154,4278039,Nickeil Alexander-Walker,AST,3.5,DraftKings
 401910154,4278039,Nickeil Alexander-Walker,PTS,22.5,DraftKings
 401910154,4278039,Nickeil Alexander-Walker,REB,3.5,DraftKings
-401910154,4278073,Shai Gilgeous-Alexander,3PM,1.5,DraftKings
+401910154,4278073,Shai Gilgeous-Alexander,3PM,2.5,DraftKings
 401910154,4278073,Shai Gilgeous-Alexander,AST,5.5,DraftKings
-401910154,4278073,Shai Gilgeous-Alexander,PTS,31.5,DraftKings
+401910154,4278073,Shai Gilgeous-Alexander,PTS,32.5,DraftKings
 401910154,4278073,Shai Gilgeous-Alexander,REB,4.5,DraftKings
 401910154,4280151,Corey Kispert,3PM,2.5,DraftKings
 401910154,4280151,Corey Kispert,PTS,14.5,DraftKings
@@ -250,30 +250,30 @@ game_id,player_id,player,stat,line,source
 401910154,4431680,Onyeka Okongwu,REB,7.5,DraftKings
 401910154,4683778,Jared McCain,3PM,2.5,DraftKings
 401910154,4683778,Jared McCain,AST,1.5,DraftKings
-401910154,4683778,Jared McCain,PTS,16.5,DraftKings
+401910154,4683778,Jared McCain,PTS,17.5,DraftKings
 401910154,4683778,Jared McCain,REB,3.5,DraftKings
 401910154,4869342,Dyson Daniels,AST,6.5,DraftKings
 401910154,4869342,Dyson Daniels,PTS,10.5,DraftKings
 401910154,4869342,Dyson Daniels,REB,8.5,DraftKings
 401910154,5106262,Zuby Ejiofor,PTS,7.5,DraftKings
-401910154,5106262,Zuby Ejiofor,REB,4.5,DraftKings
+401910154,5106262,Zuby Ejiofor,REB,3.5,DraftKings
 401910154,5149077,Kingston Flemings,3PM,0.5,DraftKings
-401910154,5149077,Kingston Flemings,AST,6.5,DraftKings
+401910154,5149077,Kingston Flemings,AST,5.5,DraftKings
 401910154,5149077,Kingston Flemings,PTS,12.5,DraftKings
 401910154,5149077,Kingston Flemings,REB,3.5,DraftKings
 401910154,5174983,Aday Mara,AST,1.5,DraftKings
 401910154,5174983,Aday Mara,PTS,12.5,DraftKings
-401910154,5174983,Aday Mara,REB,8.5,DraftKings
+401910154,5174983,Aday Mara,REB,7.5,DraftKings
 401910154,5241364,Bennett Stirtz,3PM,2.5,DraftKings
 401910154,5241364,Bennett Stirtz,PTS,10.5,DraftKings
-401910155,4277813,Herbert Jones,PTS,4.5,DraftKings
+401910155,4277813,Herbert Jones,PTS,5.5,DraftKings
 401910155,4277813,Herbert Jones,REB,2.5,DraftKings
 401910155,4278104,Michael Porter Jr.,3PM,2.5,DraftKings
 401910155,4278104,Michael Porter Jr.,AST,1.5,DraftKings
 401910155,4278104,Michael Porter Jr.,PTS,17.5,DraftKings
 401910155,4278104,Michael Porter Jr.,REB,6.5,DraftKings
 401910155,4395628,Zion Williamson,3PM,0.5,DraftKings
-401910155,4395628,Zion Williamson,AST,3.5,DraftKings
+401910155,4395628,Zion Williamson,AST,2.5,DraftKings
 401910155,4395628,Zion Williamson,PTS,20.5,DraftKings
 401910155,4395628,Zion Williamson,REB,5.5,DraftKings
 401910155,4395630,Devin Vassell,3PM,1.5,DraftKings
@@ -290,7 +290,7 @@ game_id,player_id,player,stat,line,source
 401910155,4592479,Julian Champagnie,REB,5.5,DraftKings
 401910155,4845367,Stephon Castle,3PM,1.5,DraftKings
 401910155,4845367,Stephon Castle,AST,8.5,DraftKings
-401910155,4845367,Stephon Castle,PTS,17.5,DraftKings
+401910155,4845367,Stephon Castle,PTS,16.5,DraftKings
 401910155,4845367,Stephon Castle,REB,5.5,DraftKings
 401910155,4869780,Derik Queen,AST,2.5,DraftKings
 401910155,4869780,Derik Queen,PTS,10.5,DraftKings
@@ -352,31 +352,16 @@ game_id,player_id,player,stat,line,source
 401910156,5107199,Daniss Jenkins,AST,4.5,DraftKings
 401910156,5107199,Daniss Jenkins,PTS,15.5,DraftKings
 401910156,5107199,Daniss Jenkins,REB,3.5,DraftKings
-401910157,3134907,Kyle Kuzma,3PM,1.5,DraftKings
-401910157,3134907,Kyle Kuzma,AST,2.5,DraftKings
-401910157,3134907,Kyle Kuzma,PTS,12.5,DraftKings
-401910157,3134907,Kyle Kuzma,REB,4.5,DraftKings
 401910157,3975,,3PM,4.5,DraftKings
 401910157,3975,,AST,4.5,DraftKings
-401910157,3975,,PTS,26.5,DraftKings
+401910157,3975,,PTS,25.5,DraftKings
 401910157,3975,,REB,3.5,DraftKings
-401910157,4395725,Tyler Herro,3PM,2.5,DraftKings
-401910157,4395725,Tyler Herro,AST,4.5,DraftKings
-401910157,4395725,Tyler Herro,PTS,22.5,DraftKings
-401910157,4395725,Tyler Herro,REB,3.5,DraftKings
 401910157,4397886,Charles Bassey,PTS,9.5,DraftKings
 401910157,4397886,Charles Bassey,REB,6.5,DraftKings
-401910157,4591725,Ryan Rollins,3PM,2.5,DraftKings
-401910157,4591725,Ryan Rollins,AST,4.5,DraftKings
-401910157,4591725,Ryan Rollins,PTS,15.5,DraftKings
-401910157,4591725,Ryan Rollins,REB,3.5,DraftKings
 401910157,4709138,Brandin Podziemski,3PM,2.5,DraftKings
 401910157,4709138,Brandin Podziemski,AST,4.5,DraftKings
 401910157,4709138,Brandin Podziemski,PTS,17.5,DraftKings
 401910157,4709138,Brandin Podziemski,REB,4.5,DraftKings
-401910157,5105623,Kel'el Ware,AST,1.5,DraftKings
-401910157,5105623,Kel'el Ware,PTS,14.5,DraftKings
-401910157,5105623,Kel'el Ware,REB,9.5,DraftKings
 401910157,5175737,Yaxel Lendeborg,3PM,1.5,DraftKings
 401910157,5175737,Yaxel Lendeborg,AST,4.5,DraftKings
 401910157,5175737,Yaxel Lendeborg,PTS,19.5,DraftKings
@@ -396,7 +381,7 @@ game_id,player_id,player,stat,line,source
 401910158,3448,Brook Lopez,REB,4.5,DraftKings
 401910158,3913176,,3PM,1.5,DraftKings
 401910158,3913176,,AST,3.5,DraftKings
-401910158,3913176,,PTS,20.5,DraftKings
+401910158,3913176,,PTS,19.5,DraftKings
 401910158,3913176,,REB,5.5,DraftKings
 401910158,4017837,Ivica Zubac,AST,2.5,DraftKings
 401910158,4017837,Ivica Zubac,PTS,14.5,DraftKings
@@ -404,14 +389,14 @@ game_id,player_id,player,stat,line,source
 401910158,4065778,Max Strus,3PM,2.5,DraftKings
 401910158,4065778,Max Strus,AST,3.5,DraftKings
 401910158,4065778,Max Strus,PTS,10.5,DraftKings
-401910158,4065778,Max Strus,REB,5.5,DraftKings
+401910158,4065778,Max Strus,REB,4.5,DraftKings
 401910158,4278355,Obi Toppin,3PM,1.5,DraftKings
 401910158,4278355,Obi Toppin,AST,1.5,DraftKings
 401910158,4278355,Obi Toppin,PTS,10.5,DraftKings
 401910158,4278355,Obi Toppin,REB,3.5,DraftKings
 401910158,4395712,Andrew Nembhard,3PM,1.5,DraftKings
 401910158,4395712,Andrew Nembhard,AST,7.5,DraftKings
-401910158,4395712,Andrew Nembhard,PTS,12.5,DraftKings
+401910158,4395712,Andrew Nembhard,PTS,13.5,DraftKings
 401910158,4395712,Andrew Nembhard,REB,3.5,DraftKings
 401910158,4396907,Darius Garland,3PM,2.5,DraftKings
 401910158,4396907,Darius Garland,AST,6.5,DraftKings

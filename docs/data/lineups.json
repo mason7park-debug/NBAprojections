@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-20T20:34:10Z",
+ "checked_utc": "2026-12-20T20:37:12Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -237,7 +237,7 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -367,7 +367,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -375,7 +375,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jordan Goodwin",
+     "name": "Ryan Dunn",
      "pos": "SF"
     },
     {

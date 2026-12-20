@@ -8,12 +8,13 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910150,TOR,4433134,Scottie Barnes,Out,Knee,espn,"Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",,2026-12-20T19:05Z
 401910150,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
 401910150,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",,2026-12-07T15:38Z
+401910150,HOU,4432639,Jabari Smith Jr.,Day-To-Day,Ankle,espn,"Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",,2026-12-20T21:30Z
 401910150,HOU,2991235,Steven Adams,Out,Back,espn,Adams (back) won't play Sunday in Toronto.,,2026-12-19T22:26Z
-401910151,MEM,4595400,Olivier-Maxence Prosper,Day-To-Day,Head,espn,Prosper (head) has been downgraded to questionable for Sunday's game against Phoenix.,,2026-12-20T19:21Z
 401910151,MEM,5041935,Cameron Boozer,Out,Ankle,espn,Boozer (ankle) has been ruled out for Sunday's game against the Suns.,,2026-12-20T16:03Z
 401910151,MEM,5231919,Karim Lopez,Out,Hamstring,espn,Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.,,2026-12-19T23:30Z
 401910151,MEM,4593016,Quinten Post,Out,Ankle,espn,Post (ankle) has been ruled out for Sunday's game against the Suns.,,2026-12-19T23:29Z
 401910151,MEM,4596528,Lawson Lovering,Day-To-Day,Toe,espn,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,2026-12-15T15:22Z
+401910151,MEM,4065733,Ty Jerome,Out,Hamstring,espn,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
 401910151,PHX,3155526,Dillon Brooks,Out,Knee,espn,"Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",,2026-12-20T19:47Z
 401910151,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) has been ruled out for Sunday's game against the Grizzlies.,,2026-12-19T23:57Z
 401910151,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) has been ruled out for Sunday's game against Memphis.,,2026-12-19T23:55Z
@@ -57,9 +58,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910157,GS,4066436,De'Anthony Melton,Day-To-Day,Knee,espn,Melton (knee) is listed as questionable for Sunday's game against the Bucks.,,2026-12-19T23:09Z
 401910157,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,Curry (elbow) is questionable for Sunday's game against the Bucks.,,2026-12-19T22:59Z
 401910157,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
-401910158,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers.,,2026-12-20T01:43Z
+401910158,LAC,5108024,Yanic Konan Niederhauser,Out,Toe,espn,"Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",,2026-12-20T20:33Z
+401910158,LAC,3913176,Brandon Ingram,Day-To-Day,Head,espn,"Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",,2026-12-20T20:27Z
 401910158,LAC,4432170,Isaiah Jackson,Day-To-Day,Head,espn,"Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",,2026-12-20T20:26Z
-401910158,LAC,3913176,Brandon Ingram,Day-To-Day,Head,espn,Ingram (head) is questionable for Sunday's game against the Pacers.,,2026-12-20T01:29Z
 401910158,LAC,3064290,Aaron Gordon,Out,Not Injury Related,espn,Gordon (reconditioning) is out for Sunday's game against the Pacers.,,2026-12-20T01:25Z
 401910158,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910158,IND,5105854,Braden Smith,Day-To-Day,Shoulder,espn,Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.,,2026-12-20T01:08Z
@@ -71,7 +72,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910157,GS,6430,Jimmy Butler III,Out,Knee,espn-feed,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
 401910157,GS,3102531,Kristaps Porzingis,Out,Illness,espn-feed,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
 401910158,LAC,4396818,Jordan Miller,Out,Shoulder,espn-feed,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
-401910151,MEM,4065733,Ty Jerome,Out,Hamstring,espn-feed,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
 401910151,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910151,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910154,OKC,4683692,Cason Wallace,Out,Shoulder,espn-feed,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-20T20:01:01Z",
+ "checked_utc": "2026-12-20T20:18:26Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -159,7 +159,7 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -445,11 +445,11 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jamal Shead",
+     "name": "Immanuel Quickley",
      "pos": "SG"
     },
     {
@@ -457,7 +457,7 @@
      "pos": "SF"
     },
     {
-     "name": "Immanuel Quickley",
+     "name": "Jamal Shead",
      "pos": "PG"
     },
     {

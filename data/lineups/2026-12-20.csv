@@ -29,11 +29,11 @@ GS,Gui Santos,SF,Expected,nba.com,2026-12-20T13:54:14
 GS,Stephen Curry,PG,Expected,nba.com,2026-12-20T13:54:14
 GS,Yaxel Lendeborg,PF,Expected,nba.com,2026-12-20T13:54:14
 GS,Charles Bassey,C,Expected,nba.com,2026-12-20T13:54:14
-HOU,Amen Thompson,SG,Expected,nba.com,2026-12-20T07:53:40
-HOU,Kevin Durant,SF,Expected,nba.com,2026-12-20T07:53:40
-HOU,Fred VanVleet,PG,Expected,nba.com,2026-12-20T07:53:40
-HOU,Jabari Smith Jr.,PF,Expected,nba.com,2026-12-20T07:53:40
-HOU,Alperen Sengun,C,Expected,nba.com,2026-12-20T07:53:40
+HOU,Amen Thompson,SG,Confirmed,nba.com,2026-12-20T15:02:00
+HOU,Kevin Durant,SF,Confirmed,nba.com,2026-12-20T15:02:00
+HOU,Fred VanVleet,PG,Confirmed,nba.com,2026-12-20T15:02:00
+HOU,Jabari Smith Jr.,PF,Confirmed,nba.com,2026-12-20T15:02:00
+HOU,Alperen Sengun,C,Confirmed,nba.com,2026-12-20T15:02:00
 IND,Andrew Nembhard,SG,Expected,nba.com,2026-12-20T07:53:40
 IND,Aaron Nesmith,SF,Expected,nba.com,2026-12-20T07:53:40
 IND,Braden Smith,PG,Expected,nba.com,2026-12-20T07:53:40
@@ -84,11 +84,11 @@ SAC,De'Andre Hunter,SF,Expected,nba.com,2026-12-20T07:53:40
 SAC,Darius Acuff Jr.,PG,Expected,nba.com,2026-12-20T07:53:40
 SAC,Precious Achiuwa,PF,Expected,nba.com,2026-12-20T07:53:40
 SAC,Domantas Sabonis,C,Expected,nba.com,2026-12-20T07:53:40
-TOR,Jamal Shead,SG,Expected,nba.com,2026-12-20T14:24:17
-TOR,RJ Barrett,SF,Expected,nba.com,2026-12-20T14:24:17
-TOR,Immanuel Quickley,PG,Expected,nba.com,2026-12-20T14:24:17
-TOR,Allen Graves,PF,Expected,nba.com,2026-12-20T14:24:17
-TOR,Collin Murray-Boyles,C,Expected,nba.com,2026-12-20T14:24:17
+TOR,Immanuel Quickley,SG,Confirmed,nba.com,2026-12-20T15:02:00
+TOR,RJ Barrett,SF,Confirmed,nba.com,2026-12-20T15:02:00
+TOR,Jamal Shead,PG,Confirmed,nba.com,2026-12-20T15:02:00
+TOR,Allen Graves,PF,Confirmed,nba.com,2026-12-20T15:02:00
+TOR,Collin Murray-Boyles,C,Confirmed,nba.com,2026-12-20T15:02:00
 UTAH,Svi Mykhailiuk,SG,Expected,nba.com,2026-12-20T07:53:40
 UTAH,Ace Bailey,SF,Expected,nba.com,2026-12-20T07:53:40
 UTAH,Keyonte George,PG,Expected,nba.com,2026-12-20T07:53:40

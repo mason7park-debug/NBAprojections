@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-20T19:31:13Z",
+ "checked_utc": "2026-12-20T20:01:01Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -29,15 +29,15 @@
    ]
   },
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -497,15 +497,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Kyshawn George",
      "pos": "SF"
     },
     {

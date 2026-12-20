@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-20T22:31:16Z",
+ "checked_utc": "2026-12-20T22:39:14Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -263,7 +263,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -419,7 +419,7 @@
    ]
   },
   "SAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -427,7 +427,7 @@
      "pos": "SG"
     },
     {
-     "name": "De'Andre Hunter",
+     "name": "Precious Achiuwa",
      "pos": "SF"
     },
     {
@@ -435,7 +435,7 @@
      "pos": "PG"
     },
     {
-     "name": "Precious Achiuwa",
+     "name": "De'Andre Hunter",
      "pos": "PF"
     },
     {
@@ -471,15 +471,15 @@
    ]
   },
   "UTAH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Svi Mykhailiuk",
+     "name": "Ace Bailey",
      "pos": "SG"
     },
     {
-     "name": "Ace Bailey",
+     "name": "Lauri Markkanen",
      "pos": "SF"
     },
     {
@@ -487,7 +487,7 @@
      "pos": "PG"
     },
     {
-     "name": "Lauri Markkanen",
+     "name": "Jaren Jackson Jr.",
      "pos": "PF"
     },
     {

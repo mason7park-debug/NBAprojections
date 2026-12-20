@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-20T23:34:03Z",
+ "checked_utc": "2026-12-20T23:37:05Z",
  "teams": {
   "ATL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -315,7 +315,7 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -341,15 +341,15 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jared McCain",
+     "name": "Bennett Stirtz",
      "pos": "SG"
     },
     {
-     "name": "Kenrich Williams",
+     "name": "Jared McCain",
      "pos": "SF"
     },
     {
@@ -357,7 +357,7 @@
      "pos": "PG"
     },
     {
-     "name": "Aday Mara",
+     "name": "Kenrich Williams",
      "pos": "PF"
     },
     {
@@ -397,19 +397,19 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
-     "name": "Julian Champagnie",
+     "name": "Devin Vassell",
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Julian Champagnie",
      "pos": "PF"
     },
     {

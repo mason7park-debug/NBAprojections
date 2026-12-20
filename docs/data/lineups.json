@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-20T18:15:04Z",
+ "checked_utc": "2026-12-20T19:01:10Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -111,11 +111,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Duncan Robinson",
+     "name": "Isaiah Joe",
      "pos": "SG"
     },
     {
-     "name": "Ausar Thompson",
+     "name": "Duncan Robinson",
      "pos": "SF"
     },
     {
@@ -123,11 +123,11 @@
      "pos": "PG"
     },
     {
-     "name": "John Collins",
+     "name": "Ausar Thompson",
      "pos": "PF"
     },
     {
-     "name": "Jalen Duren",
+     "name": "John Collins",
      "pos": "C"
     }
    ]
@@ -153,7 +153,7 @@
      "pos": "PF"
     },
     {
-     "name": "Draymond Green",
+     "name": "Charles Bassey",
      "pos": "C"
     }
    ]
@@ -375,7 +375,7 @@
      "pos": "SG"
     },
     {
-     "name": "Dillon Brooks",
+     "name": "Jordan Goodwin",
      "pos": "SF"
     },
     {
@@ -449,11 +449,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "RJ Barrett",
+     "name": "Jamal Shead",
      "pos": "SG"
     },
     {
-     "name": "Ja'Kobe Walter",
+     "name": "RJ Barrett",
      "pos": "SF"
     },
     {

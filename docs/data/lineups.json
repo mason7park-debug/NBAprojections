@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "checked_utc": "2026-12-20T01:38:20Z",
+ "checked_utc": "2026-12-20T01:41:22Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -133,7 +133,7 @@
    ]
   },
   "LAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -145,7 +145,7 @@
      "pos": "SF"
     },
     {
-     "name": "Collin Sexton",
+     "name": "Quentin Grimes",
      "pos": "PG"
     },
     {

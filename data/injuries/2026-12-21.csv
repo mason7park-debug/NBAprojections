@@ -15,14 +15,14 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910161,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
 401910161,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.,,2026-12-15T22:33Z
 401910161,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",,2026-12-13T21:38Z
-401910161,SAC,4594327,Keegan Murray,Out,Ankle,espn,Murray (ankle) has been ruled out for Sunday's game against the Heat.,,2026-12-19T22:22Z
+401910161,SAC,4594327,Keegan Murray,Day-To-Day,Ankle,espn,Murray (ankle) has been ruled out for Sunday's game against the Heat.,,2026-12-21T15:22Z
 401910161,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
 401910162,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
 401910162,POR,3995,Jrue Holiday,Day-To-Day,Shoulder,espn,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,,2026-12-21T01:34Z
 401910162,POR,6606,Damian Lillard,Out,Calf,espn,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,2026-12-15T20:08Z
 401910162,POR,4578893,Vit Krejci,Out,Ankle,espn,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-11T19:56Z
 401910162,POR,4914336,Shaedon Sharpe,Out,Knee,espn,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,2026-08-24T20:23Z
-401910163,MIA,3059319,Andrew Wiggins,Out,Back,espn,Wiggins (back) has been ruled out for Sunday's game against the Kings.,,2026-12-20T22:18Z
+401910163,MIA,3059319,Andrew Wiggins,Day-To-Day,Back,espn,Wiggins (back) has been ruled out for Sunday's game against the Kings.,,2026-12-21T15:22Z
 401910163,CHI,5242496,Noa Essengue,Day-To-Day,Pelvis,espn,Essengue (pelvis) is listed as questionable for Monday's game against Miami.,,2026-12-20T22:23Z
 401910163,CHI,4278067,Nic Claxton,Day-To-Day,Groin,espn,Claxton is probable for Monday's game against the Heat due to right groin soreness.,,2026-12-20T22:13Z
 401910163,CHI,4397189,Jalen Smith,Out,Calf,espn,Smith (calf) has been ruled out for Monday's game at Miami.,,2026-12-20T22:12Z
@@ -32,11 +32,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910164,MIN,4594268,Anthony Edwards,Out,Knee,espn,Edwards (knee) has been ruled out for Monday's game against the Suns.,,2026-12-20T22:56Z
 401910164,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,"Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",,2026-12-20T18:24Z
 401910164,MIN,5279133,Joan Beringer,Out,Knee,espn,Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.,,2026-12-16T17:45Z
-401910164,PHX,3155526,Dillon Brooks,Out,Knee,espn,"Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",,2026-12-20T19:47Z
+401910164,PHX,3155526,Dillon Brooks,Day-To-Day,Knee,espn,"Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",,2026-12-21T15:20Z
 401910164,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) has been ruled out for Sunday's game against the Grizzlies.,,2026-12-19T23:57Z
 401910164,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) has been ruled out for Sunday's game against Memphis.,,2026-12-19T23:55Z
 401910164,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
-401910165,NO,4431675,Trendon Watford,Out,Ankle,espn,"Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",,2026-12-20T22:31Z
+401910165,NO,4431675,Trendon Watford,Day-To-Day,Ankle,espn,"Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",,2026-12-21T15:24Z
 401910165,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) won't play in Sunday's game versus San Antonio.,,2026-12-19T22:31Z
 401910165,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.,,2026-12-19T22:25Z
 401910165,NO,5170947,AJ Johnson,Day-To-Day,Knee,espn,New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.,,2026-12-16T17:28Z
@@ -48,14 +48,14 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910166,SA,5101845,Jayden Quaintance,Out,Knee,espn,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,2026-12-14T22:27Z
 401910166,SA,4066259,De'Aaron Fox,Out,Hamstring,espn,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z
 401910166,SA,4395723,Keldon Johnson,Out,Hamstring,espn,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z
-401910166,MIL,4395725,Tyler Herro,Out,Back,espn,Herro (back) is listed as out for Sunday's game against the Warriors.,,2026-12-21T00:06Z
-401910166,MIL,2991043,Caris LeVert,Out,Knee,espn,LeVert (knee) has been ruled out for Sunday's game against the Warriors.,,2026-12-20T18:07Z
+401910166,MIL,2991043,Caris LeVert,Day-To-Day,Knee,espn,LeVert (knee) has been ruled out for Sunday's game against the Warriors.,,2026-12-21T15:27Z
+401910166,MIL,4395725,Tyler Herro,Day-To-Day,Back,espn,Herro (back) is listed as out for Sunday's game against the Warriors.,,2026-12-21T15:27Z
 401910166,MIL,5164559,Nate Ament,Out,Back,espn,Ament (back) has been ruled out for Sunday's game against Golden State.,,2026-12-20T18:06Z
 401910166,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) won't play Sunday against the Warriors.,,2026-12-19T22:44Z
 401910166,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
 401910167,LAL,3907498,Matisse Thybulle,Day-To-Day,Knee,espn,"Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",,2026-12-21T01:20Z
 401910167,LAL,5060631,Adou Thiero,Day-To-Day,Face,espn,"Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",,2026-12-21T01:16Z
-401910167,IND,5105854,Braden Smith,Out,Shoulder,espn,Smith (shoulder) is listed as out for Sunday's game versus the Clippers.,,2026-12-21T02:55Z
+401910167,IND,5105854,Braden Smith,Day-To-Day,Shoulder,espn,Smith (shoulder) is listed as out for Sunday's game versus the Clippers.,,2026-12-21T15:28Z
 401910167,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910167,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910167,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z

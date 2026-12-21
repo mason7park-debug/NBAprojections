@@ -1,21 +1,21 @@
 {
  "date": "2026-12-21",
- "checked_utc": "2026-12-21T17:31:13Z",
+ "checked_utc": "2026-12-21T19:01:13Z",
  "teams": {
   "BKN": {
    "status": "Expected",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Noah Clowney",
      "pos": "SF"
     },
     {
-     "name": "Mikel Brown Jr.",
+     "name": "Egor D\u00ebmin",
      "pos": "PG"
     },
     {
@@ -23,7 +23,7 @@
      "pos": "PF"
     },
     {
-     "name": "Day'Ron Sharpe",
+     "name": "Grant Nelson",
      "pos": "C"
     }
    ]
@@ -487,11 +487,11 @@
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Tobias Harris",
      "pos": "PF"
     },
     {
-     "name": "Victor Wembanyama",
+     "name": "Luke Kornet",
      "pos": "C"
     }
    ]
@@ -513,7 +513,7 @@
      "pos": "PG"
     },
     {
-     "name": "Keegan Murray",
+     "name": "Precious Achiuwa",
      "pos": "PF"
     },
     {

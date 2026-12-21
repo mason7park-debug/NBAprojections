@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-21T00:37:56Z",
+ "checked_utc": "2026-12-21T00:41:31Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -55,7 +55,7 @@
    ]
   },
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jayson Tatum",
+     "name": "Paul George",
      "pos": "SF"
     },
     {
@@ -71,11 +71,11 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Jayson Tatum",
      "pos": "PF"
     },
     {
-     "name": "Mitchell Robinson",
+     "name": "Luka Garza",
      "pos": "C"
     }
    ]
@@ -107,7 +107,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -115,7 +115,7 @@
      "pos": "SG"
     },
     {
-     "name": "Duncan Robinson",
+     "name": "Ausar Thompson",
      "pos": "SF"
     },
     {
@@ -123,7 +123,7 @@
      "pos": "PG"
     },
     {
-     "name": "Ausar Thompson",
+     "name": "Duncan Robinson",
      "pos": "PF"
     },
     {

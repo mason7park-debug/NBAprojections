@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checked_utc": "2026-12-21T00:31:08Z",
+ "checked_utc": "2026-12-21T00:37:56Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -133,7 +133,7 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -289,19 +289,19 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brayden Burries",
+     "name": "Ryan Rollins",
      "pos": "SG"
     },
     {
-     "name": "Ousmane Dieng",
+     "name": "AJ Green",
      "pos": "SF"
     },
     {
-     "name": "Ryan Rollins",
+     "name": "Brayden Burries",
      "pos": "PG"
     },
     {

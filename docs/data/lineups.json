@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "checked_utc": "2026-12-21T20:31:18Z",
+ "checked_utc": "2026-12-21T21:18:49Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -137,15 +137,15 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Andrew Nembhard",
+     "name": "Aaron Nesmith",
      "pos": "SG"
     },
     {
-     "name": "Aaron Nesmith",
+     "name": "Jalen Slawson",
      "pos": "SF"
     },
     {
-     "name": "Braden Smith",
+     "name": "Andrew Nembhard",
      "pos": "PG"
     },
     {
@@ -171,7 +171,7 @@
      "pos": "SF"
     },
     {
-     "name": "Darius Garland",
+     "name": "Keaton Wagler",
      "pos": "PG"
     },
     {

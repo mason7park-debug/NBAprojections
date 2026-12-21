@@ -23,11 +23,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910162,BKN,5101761,Mikel Brown Jr.,Out,Rest,espn,Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.,,2026-12-21T18:20Z
 401910162,BKN,4397688,Trey Murphy III,Out,Rest,espn,Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.,,2026-12-21T18:18Z
 401910162,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910162,POR,3995,Jrue Holiday,Day-To-Day,Shoulder,espn,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,,2026-12-21T01:34Z
 401910162,POR,6606,Damian Lillard,Out,Calf,espn,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,2026-12-15T20:08Z
 401910162,POR,4578893,Vit Krejci,Out,Ankle,espn,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-11T19:56Z
 401910162,POR,4914336,Shaedon Sharpe,Out,Knee,espn,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,2026-08-24T20:23Z
-401910163,MIA,3059319,Andrew Wiggins,Day-To-Day,Back,espn,Wiggins (back) is listed as questionable for Monday's game against the Bulls.,,2026-12-21T18:04Z
 401910163,CHI,5242496,Noa Essengue,Day-To-Day,Pelvis,espn,Essengue (pelvis) is listed as questionable for Monday's game against Miami.,,2026-12-20T22:23Z
 401910163,CHI,4278067,Nic Claxton,Day-To-Day,Groin,espn,Claxton is probable for Monday's game against the Heat due to right groin soreness.,,2026-12-20T22:13Z
 401910163,CHI,4397189,Jalen Smith,Out,Calf,espn,Smith (calf) has been ruled out for Monday's game at Miami.,,2026-12-20T22:12Z
@@ -77,3 +75,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910165,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910165,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910161,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn-feed,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z
+401910162,POR,3995,Jrue Holiday,Day-To-Day,,espn-feed,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,,2026-12-21T01:34Z

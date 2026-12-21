@@ -7,7 +7,7 @@ game_id,player_id,player,stat,line,source
 401910159,2581018,Kentavious Caldwell-Pope,PTS,4.5,Draft Kings
 401910159,3135045,Grayson Allen,3PM,2.5,Draft Kings
 401910159,3135045,Grayson Allen,AST,3.5,Draft Kings
-401910159,3135045,Grayson Allen,PTS,12.5,Draft Kings
+401910159,3135045,Grayson Allen,PTS,13.5,Draft Kings
 401910159,3135045,Grayson Allen,REB,3.5,Draft Kings
 401910159,3912848,,PTS,4.5,Draft Kings
 401910159,3912848,,REB,3.5,Draft Kings
@@ -64,11 +64,11 @@ game_id,player_id,player,stat,line,source
 401910160,3934719,OG Anunoby,REB,5.5,Draft Kings
 401910160,3992,James Harden,3PM,2.5,Draft Kings
 401910160,3992,James Harden,AST,6.5,Draft Kings
-401910160,3992,James Harden,PTS,18.5,Draft Kings
+401910160,3992,James Harden,PTS,17.5,Draft Kings
 401910160,3992,James Harden,REB,4.5,Draft Kings
 401910160,4066328,Jarrett Allen,AST,1.5,Draft Kings
 401910160,4066328,Jarrett Allen,PTS,12.5,Draft Kings
-401910160,4066328,Jarrett Allen,REB,8.5,Draft Kings
+401910160,4066328,Jarrett Allen,REB,7.5,Draft Kings
 401910160,4066757,Sam Merrill,3PM,2.5,Draft Kings
 401910160,4066757,Sam Merrill,AST,2.5,Draft Kings
 401910160,4066757,Sam Merrill,PTS,9.5,Draft Kings
@@ -87,7 +87,7 @@ game_id,player_id,player,stat,line,source
 401910160,4576087,Peyton Watson,PTS,10.5,Draft Kings
 401910160,4576087,Peyton Watson,REB,3.5,Draft Kings
 401910160,5041951,Meleek Thomas,3PM,1.5,Draft Kings
-401910160,5041951,Meleek Thomas,PTS,9.5,Draft Kings
+401910160,5041951,Meleek Thomas,PTS,8.5,Draft Kings
 401910161,3064440,Zach LaVine,AST,2.5,Draft Kings
 401910161,3064440,Zach LaVine,PTS,17.5,Draft Kings
 401910161,3064440,Zach LaVine,REB,3.5,Draft Kings
@@ -132,7 +132,7 @@ game_id,player_id,player,stat,line,source
 401910161,6478,Nikola Vucevic,REB,8.5,Draft Kings
 401910162,3064514,Julius Randle,3PM,1.5,Draft Kings
 401910162,3064514,Julius Randle,AST,4.5,Draft Kings
-401910162,3064514,Julius Randle,PTS,21.5,Draft Kings
+401910162,3064514,Julius Randle,PTS,22.5,Draft Kings
 401910162,3064514,Julius Randle,REB,6.5,Draft Kings
 401910162,3995,Jrue Holiday,3PM,1.5,Draft Kings
 401910162,3995,Jrue Holiday,AST,3.5,Draft Kings
@@ -225,7 +225,7 @@ game_id,player_id,player,stat,line,source
 401910164,3907497,,3PM,1.5,Draft Kings
 401910164,3907497,,AST,4.5,Draft Kings
 401910164,3907497,,PTS,13.5,Draft Kings
-401910164,3907497,,REB,3.5,Draft Kings
+401910164,3907497,,REB,4.5,Draft Kings
 401910164,4066383,Miles Bridges,3PM,1.5,Draft Kings
 401910164,4066383,Miles Bridges,AST,2.5,Draft Kings
 401910164,4066383,Miles Bridges,PTS,15.5,Draft Kings
@@ -233,7 +233,7 @@ game_id,player_id,player,stat,line,source
 401910164,4397002,Ayo Dosunmu,3PM,2.5,Draft Kings
 401910164,4397002,Ayo Dosunmu,AST,3.5,Draft Kings
 401910164,4397002,Ayo Dosunmu,PTS,18.5,Draft Kings
-401910164,4397002,Ayo Dosunmu,REB,4.5,Draft Kings
+401910164,4397002,Ayo Dosunmu,REB,3.5,Draft Kings
 401910164,4431671,Jaden McDaniels,3PM,1.5,Draft Kings
 401910164,4431671,Jaden McDaniels,AST,3.5,Draft Kings
 401910164,4431671,Jaden McDaniels,PTS,16.5,Draft Kings
@@ -255,10 +255,10 @@ game_id,player_id,player,stat,line,source
 401910164,5203685,Khaman Maluach,REB,6.5,Draft Kings
 401910165,4278104,Michael Porter Jr.,3PM,2.5,Draft Kings
 401910165,4278104,Michael Porter Jr.,AST,1.5,Draft Kings
-401910165,4278104,Michael Porter Jr.,PTS,18.5,Draft Kings
+401910165,4278104,Michael Porter Jr.,PTS,17.5,Draft Kings
 401910165,4278104,Michael Porter Jr.,REB,6.5,Draft Kings
 401910165,4395628,Zion Williamson,AST,3.5,Draft Kings
-401910165,4395628,Zion Williamson,PTS,21.5,Draft Kings
+401910165,4395628,Zion Williamson,PTS,20.5,Draft Kings
 401910165,4395628,Zion Williamson,REB,5.5,Draft Kings
 401910165,4433083,Cam Spencer,3PM,2.5,Draft Kings
 401910165,4433083,Cam Spencer,AST,6.5,Draft Kings
@@ -340,7 +340,7 @@ game_id,player_id,player,stat,line,source
 401910167,4397014,Quentin Grimes,PTS,10.5,Draft Kings
 401910167,4397014,Quentin Grimes,REB,2.5,Draft Kings
 401910167,4433136,Walker Kessler,AST,1.5,Draft Kings
-401910167,4433136,Walker Kessler,PTS,11.5,Draft Kings
+401910167,4433136,Walker Kessler,PTS,10.5,Draft Kings
 401910167,4433136,Walker Kessler,REB,10.5,Draft Kings
 401910167,4592691,Jake LaRavia,3PM,1.5,Draft Kings
 401910167,4592691,Jake LaRavia,AST,1.5,Draft Kings

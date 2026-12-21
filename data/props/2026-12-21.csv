@@ -60,7 +60,7 @@ game_id,player_id,player,stat,line,source
 401910160,3908809,Donovan Mitchell,3PM,2.5,DraftKings
 401910160,3908809,Donovan Mitchell,AST,4.5,DraftKings
 401910160,3908809,Donovan Mitchell,PTS,24.5,DraftKings
-401910160,3908809,Donovan Mitchell,REB,4.5,DraftKings
+401910160,3908809,Donovan Mitchell,REB,3.5,DraftKings
 401910160,3934719,OG Anunoby,3PM,2.5,DraftKings
 401910160,3934719,OG Anunoby,AST,2.5,DraftKings
 401910160,3934719,OG Anunoby,PTS,19.5,DraftKings
@@ -74,7 +74,7 @@ game_id,player_id,player,stat,line,source
 401910160,4066328,Jarrett Allen,REB,7.5,DraftKings
 401910160,4066757,Sam Merrill,3PM,2.5,DraftKings
 401910160,4066757,Sam Merrill,AST,2.5,DraftKings
-401910160,4066757,Sam Merrill,PTS,9.5,DraftKings
+401910160,4066757,Sam Merrill,PTS,10.5,DraftKings
 401910160,4066757,Sam Merrill,REB,2.5,DraftKings
 401910160,4277869,Jose Alvarado,3PM,1.5,DraftKings
 401910160,4277869,Jose Alvarado,AST,4.5,DraftKings
@@ -202,7 +202,7 @@ game_id,player_id,player,stat,line,source
 401910163,4395626,Tre Jones,AST,4.5,DraftKings
 401910163,4395626,Tre Jones,PTS,11.5,DraftKings
 401910163,4395626,Tre Jones,REB,2.5,DraftKings
-401910163,4431687,Patrick Williams,3PM,0.5,DraftKings
+401910163,4431687,Patrick Williams,3PM,1.5,DraftKings
 401910163,4431687,Patrick Williams,PTS,6.5,DraftKings
 401910163,4431687,Patrick Williams,REB,2.5,DraftKings
 401910163,4432822,Isaac Okoro,3PM,1.5,DraftKings

@@ -18,8 +18,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910161,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
 401910161,SAC,4594327,Keegan Murray,Out,Ankle,espn,Murray (ankle) has been ruled out for Monday's game against the Magic.,,2026-12-21T17:51Z
 401910161,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
+401910162,BKN,4432194,Day'Ron Sharpe,Out,Hip,espn,Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.,,2026-12-21T21:38Z
 401910162,BKN,5175643,Egor Demin,Day-To-Day,Hip,espn,Demin is listed as probable for Monday's game against Portland due to a right hip contusion.,,2026-12-21T18:32Z
-401910162,BKN,4432194,Day'Ron Sharpe,Day-To-Day,Hip,espn,Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.,,2026-12-21T18:27Z
 401910162,BKN,5101761,Mikel Brown Jr.,Out,Rest,espn,Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.,,2026-12-21T18:20Z
 401910162,BKN,4397688,Trey Murphy III,Out,Rest,espn,Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.,,2026-12-21T18:18Z
 401910162,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
@@ -60,11 +60,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910166,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) has been ruled out for Monday's game against the Spurs.,,2026-12-21T19:22Z
 401910166,MIL,4395725,Tyler Herro,Out,Back,espn,Herro (back) has been ruled out for Monday's game against the Spurs.,,2026-12-21T19:18Z
 401910166,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
+401910167,LAL,5060631,Adou Thiero,Out,Face,espn,Thiero (face) has been ruled out for Monday's game against the Pacers.,,2026-12-21T21:13Z
 401910167,LAL,3907498,Matisse Thybulle,Day-To-Day,Knee,espn,"Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",,2026-12-21T01:20Z
-401910167,LAL,5060631,Adou Thiero,Day-To-Day,Face,espn,"Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",,2026-12-21T21:12Z
-401910167,IND,5157066,Johnny Furphy,Day-To-Day,Knee,espn,,,
-401910167,IND,2530530,T.J. McConnell,Day-To-Day,Hamstring,espn,"McConnell (left hamstring injury management) will play Thursday against the Trail Blazers, per Tony East of Forbes.com.",,2026-12-21T21:04Z
-401910167,IND,5105854,Braden Smith,Out,Illness,espn,Smith (shoulder) is listed as out for Sunday's game versus the Clippers.,,2026-12-21T21:03Z
+401910167,IND,5157066,Johnny Furphy,Day-To-Day,Knee,espn,Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.,,2026-12-21T21:11Z
+401910167,IND,2530530,T.J. McConnell,Day-To-Day,Hamstring,espn,McConnell (hamstring) is questionable for Monday's game against the Lakers.,,2026-12-21T21:06Z
+401910167,IND,5105854,Braden Smith,Out,Illness,espn,Smith (illness) has been ruled out for Monday's game against the Lakers.,,2026-12-21T21:05Z
 401910167,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910167,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910168,LAC,4432170,Isaiah Jackson,Out,Illness,espn,Jackson (illness) has been ruled out for Monday's game against Denver.,,2026-12-21T20:38Z

@@ -2,13 +2,12 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910159,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.,,2026-12-20T22:08Z
 401910159,PHI,5099752,Rayan Rupert,Out,Personal,espn,Rupert (personal) has been ruled out for Monday's game against Charlotte.,,2026-12-21T17:50Z
 401910159,PHI,3059318,Joel Embiid,Out,Ankle,espn,"Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",,2026-12-20T22:08Z
-401910159,PHI,4870562,Dominick Barlow,Day-To-Day,Illness,espn,Barlow (illness) is probable for Monday's game against the Hornets.,,2026-12-20T22:05Z
 401910159,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
-401910160,CLE,4576087,Peyton Watson,Day-To-Day,Back,espn,Watson is listed as questionable for Monday's game against the Knicks due to lower-back soreness.,,2026-12-21T17:35Z
+401910160,CLE,4576087,Peyton Watson,Out,Back,espn,"Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",,2026-12-21T23:13Z
 401910160,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
+401910160,NY,3934672,Jalen Brunson,Out,Wrist,espn,"Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday.",,2026-12-21T22:55Z
 401910160,NY,4431823,Miles McBride,Out,Groin,espn,"McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports.",,2026-12-20T22:51Z
 401910160,NY,3914044,Landry Shamet,Out,Calf,espn,Shamet (calf) is out for Monday's game against the Cavaliers.,,2026-12-20T22:49Z
-401910160,NY,3934672,Jalen Brunson,Out,Wrist,espn,"Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",,2026-12-20T22:45Z
 401910160,NY,5289900,Mohamed Diawara,Out,Calf,espn,"Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",,2026-12-18T22:56Z
 401910160,NY,2528426,Jordan Clarkson,Out,Foot,espn,"Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",,2026-12-16T23:48Z
 401910161,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (ankle) has been ruled out for Monday's game against the Kings.,,2026-12-21T16:20Z
@@ -68,8 +67,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910168,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910168,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910168,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile (thumb) is out for Monday's game against the Clippers.,,2026-12-21T01:10Z
-401910163,CHI,5242496,Noa Essengue,Day-To-Day,,espn-feed,Essengue (pelvis) is listed as questionable for Monday's game against Miami.,,2026-12-20T22:23Z
-401910163,CHI,4278067,Nic Claxton,Day-To-Day,,espn-feed,Claxton is probable for Monday's game against the Heat due to right groin soreness.,,2026-12-20T22:13Z
 401910167,IND,4433076,Ben Sheppard,Out,Knee,espn-feed,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910165,MEM,4065733,Ty Jerome,Out,Hamstring,espn-feed,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
 401910165,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z

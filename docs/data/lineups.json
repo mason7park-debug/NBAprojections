@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "checked_utc": "2026-12-21T23:01:09Z",
+ "checked_utc": "2026-12-21T23:31:15Z",
  "teams": {
   "BKN": {
    "status": "Expected",
@@ -81,7 +81,7 @@
    ]
   },
   "CLE": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -353,7 +353,7 @@
      "pos": "SF"
     },
     {
-     "name": "Jose Alvarado",
+     "name": "Tyler Kolek",
      "pos": "PG"
     },
     {
@@ -487,7 +487,7 @@
      "pos": "PG"
     },
     {
-     "name": "Tobias Harris",
+     "name": "Carter Bryant",
      "pos": "PF"
     },
     {

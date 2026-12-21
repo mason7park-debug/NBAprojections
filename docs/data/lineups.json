@@ -1,524 +1,290 @@
 {
- "date": "2026-12-20",
- "checked_utc": "2026-12-21T02:45:59Z",
+ "date": "2026-12-21",
+ "checked_utc": "2026-12-21T05:24:57Z",
  "teams": {
-  "ATL": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Nickeil Alexander-Walker",
-     "pos": "SG"
-    },
-    {
-     "name": "Dyson Daniels",
-     "pos": "SF"
-    },
-    {
-     "name": "Kingston Flemings",
-     "pos": "PG"
-    },
-    {
-     "name": "Luguentz Dort",
-     "pos": "PF"
-    },
-    {
-     "name": "Onyeka Okongwu",
-     "pos": "C"
-    }
-   ]
-  },
   "BKN": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Danny Wolf",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Trey Murphy III",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Mikel Brown Jr.",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Julius Randle",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Day'Ron Sharpe",
-     "pos": "C"
-    }
-   ]
-  },
-  "BOS": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Jordan Walsh",
-     "pos": "SG"
-    },
-    {
-     "name": "Paul George",
-     "pos": "SF"
-    },
-    {
-     "name": "Derrick White",
-     "pos": "PG"
-    },
-    {
-     "name": "Jayson Tatum",
-     "pos": "PF"
-    },
-    {
-     "name": "Luka Garza",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "CLE": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Donovan Mitchell",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Sam Merrill",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "James Harden",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Evan Mobley",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jarrett Allen",
-     "pos": "C"
-    }
-   ]
-  },
-  "DET": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Isaiah Joe",
-     "pos": "SG"
-    },
-    {
-     "name": "Ausar Thompson",
-     "pos": "SF"
-    },
-    {
-     "name": "Daniss Jenkins",
-     "pos": "PG"
-    },
-    {
-     "name": "Duncan Robinson",
-     "pos": "PF"
-    },
-    {
-     "name": "John Collins",
-     "pos": "C"
-    }
-   ]
-  },
-  "GS": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Brandin Podziemski",
-     "pos": "SG"
-    },
-    {
-     "name": "Gui Santos",
-     "pos": "SF"
-    },
-    {
-     "name": "Stephen Curry",
-     "pos": "PG"
-    },
-    {
-     "name": "Yaxel Lendeborg",
-     "pos": "PF"
-    },
-    {
-     "name": "Charles Bassey",
-     "pos": "C"
-    }
-   ]
-  },
-  "HOU": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Amen Thompson",
-     "pos": "SG"
-    },
-    {
-     "name": "Kevin Durant",
-     "pos": "SF"
-    },
-    {
-     "name": "Fred VanVleet",
-     "pos": "PG"
-    },
-    {
-     "name": "Jabari Smith Jr.",
-     "pos": "PF"
-    },
-    {
-     "name": "Alperen Sengun",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "IND": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Aaron Nesmith",
-     "pos": "SG"
+     "name": "Toss Up To Play",
+     "pos": ""
     },
     {
-     "name": "Jalen Slawson",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Andrew Nembhard",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Pascal Siakam",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ivica Zubac",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "LAC": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Kobe Sanders",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Brandon Ingram",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Darius Garland",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Baba Miller",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Brook Lopez",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "MEM": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Cedric Coward",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jaylen Wells",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Cam Spencer",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kris Murray",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Zach Edey",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "MIA": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Klay Thompson",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Pelle Larsson",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Davion Mitchell",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Giannis Antetokounmpo",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Bam Adebayo",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "MIL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Ryan Rollins",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "AJ Green",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Brayden Burries",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kyle Kuzma",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kel'el Ware",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "NO": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Jalen Green",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Michael Porter Jr.",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jeremiah Fears",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Zion Williamson",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Yves Missi",
-     "pos": "C"
-    }
-   ]
-  },
-  "OKC": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Bennett Stirtz",
-     "pos": "SG"
-    },
-    {
-     "name": "Jared McCain",
-     "pos": "SF"
-    },
-    {
-     "name": "Shai Gilgeous-Alexander",
-     "pos": "PG"
-    },
-    {
-     "name": "Kenrich Williams",
-     "pos": "PF"
-    },
-    {
-     "name": "Isaiah Hartenstein",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "PHX": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Devin Booker",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ryan Dunn",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Dejounte Murray",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Miles Bridges",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Khaman Maluach",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "SA": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Dylan Harper",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Julian Champagnie",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Stephon Castle",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Devin Vassell",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Victor Wembanyama",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "SAC": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Zach LaVine",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Precious Achiuwa",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Darius Acuff Jr.",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "De'Andre Hunter",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Domantas Sabonis",
-     "pos": "C"
-    }
-   ]
-  },
-  "TOR": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Immanuel Quickley",
-     "pos": "SG"
-    },
-    {
-     "name": "RJ Barrett",
-     "pos": "SF"
-    },
-    {
-     "name": "Jamal Shead",
-     "pos": "PG"
-    },
-    {
-     "name": "Allen Graves",
-     "pos": "PF"
-    },
-    {
-     "name": "Collin Murray-Boyles",
-     "pos": "C"
-    }
-   ]
-  },
-  "UTAH": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Ace Bailey",
-     "pos": "SG"
-    },
-    {
-     "name": "Lauri Markkanen",
-     "pos": "SF"
-    },
-    {
-     "name": "Keyonte George",
-     "pos": "PG"
-    },
-    {
-     "name": "Jaren Jackson Jr.",
-     "pos": "PF"
-    },
-    {
-     "name": "Jusuf Nurki\u0107",
-     "pos": "C"
-    }
-   ]
-  },
-  "WSH": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "AJ Dybantsa",
-     "pos": "SG"
-    },
-    {
-     "name": "Kyshawn George",
-     "pos": "SF"
-    },
-    {
-     "name": "Trae Young",
-     "pos": "PG"
-    },
-    {
-     "name": "Anthony Davis",
-     "pos": "PF"
-    },
-    {
-     "name": "Alex Sarr",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   }

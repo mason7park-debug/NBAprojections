@@ -30,7 +30,7 @@ game_id,player_id,player,stat,line,source
 401910169,5144126,Will Riley,PTS,7.5,DraftKings
 401910169,5149115,Allen Graves,3PM,0.5,DraftKings
 401910169,5149115,Allen Graves,PTS,8.5,DraftKings
-401910169,5149115,Allen Graves,REB,6.5,DraftKings
+401910169,5149115,Allen Graves,REB,5.5,DraftKings
 401910169,5160992,Alex Sarr,3PM,0.5,DraftKings
 401910169,5160992,Alex Sarr,PTS,10.5,DraftKings
 401910169,5160992,Alex Sarr,REB,6.5,DraftKings
@@ -41,7 +41,7 @@ game_id,player_id,player,stat,line,source
 401910169,6583,Anthony Davis,3PM,0.5,DraftKings
 401910169,6583,Anthony Davis,AST,2.5,DraftKings
 401910169,6583,Anthony Davis,PTS,23.5,DraftKings
-401910169,6583,Anthony Davis,REB,11.5,DraftKings
+401910169,6583,Anthony Davis,REB,10.5,DraftKings
 401910170,3133626,Kenrich Williams,3PM,1.5,DraftKings
 401910170,3133626,Kenrich Williams,PTS,9.5,DraftKings
 401910170,3133626,Kenrich Williams,REB,4.5,DraftKings
@@ -54,7 +54,7 @@ game_id,player_id,player,stat,line,source
 401910170,3908845,John Collins,REB,6.5,DraftKings
 401910170,4066372,Kevin Huerter,3PM,1.5,DraftKings
 401910170,4066372,Kevin Huerter,AST,2.5,DraftKings
-401910170,4066372,Kevin Huerter,PTS,10.5,DraftKings
+401910170,4066372,Kevin Huerter,PTS,9.5,DraftKings
 401910170,4066372,Kevin Huerter,REB,2.5,DraftKings
 401910170,4222252,Isaiah Hartenstein,AST,3.5,DraftKings
 401910170,4222252,Isaiah Hartenstein,PTS,8.5,DraftKings
@@ -69,10 +69,10 @@ game_id,player_id,player,stat,line,source
 401910170,4395702,Isaiah Joe,3PM,2.5,DraftKings
 401910170,4395702,Isaiah Joe,AST,2.5,DraftKings
 401910170,4395702,Isaiah Joe,PTS,14.5,DraftKings
-401910170,4395702,Isaiah Joe,REB,2.5,DraftKings
+401910170,4395702,Isaiah Joe,REB,3.5,DraftKings
 401910170,4683771,Ronald Holland II,3PM,0.5,DraftKings
-401910170,4683771,Ronald Holland II,PTS,5.5,DraftKings
-401910170,4683771,Ronald Holland II,REB,2.5,DraftKings
+401910170,4683771,Ronald Holland II,PTS,6.5,DraftKings
+401910170,4683771,Ronald Holland II,REB,3.5,DraftKings
 401910170,4683778,Jared McCain,3PM,2.5,DraftKings
 401910170,4683778,Jared McCain,AST,1.5,DraftKings
 401910170,4683778,Jared McCain,PTS,15.5,DraftKings
@@ -85,13 +85,13 @@ game_id,player_id,player,stat,line,source
 401910170,5107199,Daniss Jenkins,PTS,15.5,DraftKings
 401910170,5107199,Daniss Jenkins,REB,3.5,DraftKings
 401910170,5159925,,AST,2.5,DraftKings
-401910170,5159925,,PTS,5.5,DraftKings
+401910170,5159925,,PTS,6.5,DraftKings
 401910170,5159925,,REB,2.5,DraftKings
-401910170,5174983,Aday Mara,PTS,12.5,DraftKings
+401910170,5174983,Aday Mara,PTS,11.5,DraftKings
 401910170,5174983,Aday Mara,REB,8.5,DraftKings
 401910170,5241364,Bennett Stirtz,3PM,1.5,DraftKings
-401910170,5241364,Bennett Stirtz,AST,2.5,DraftKings
-401910170,5241364,Bennett Stirtz,PTS,9.5,DraftKings
+401910170,5241364,Bennett Stirtz,AST,1.5,DraftKings
+401910170,5241364,Bennett Stirtz,PTS,10.5,DraftKings
 401910170,5241364,Bennett Stirtz,REB,2.5,DraftKings
 401910171,3138160,Caleb Martin,3PM,1.5,DraftKings
 401910171,3138160,Caleb Martin,AST,2.5,DraftKings

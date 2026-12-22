@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "checked_utc": "2026-12-22T00:31:11Z",
+ "checked_utc": "2026-12-22T00:54:17Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -211,7 +211,7 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -227,7 +227,7 @@
      "pos": "PG"
     },
     {
-     "name": "Cameron Boozer",
+     "name": "Kris Murray",
      "pos": "PF"
     },
     {
@@ -263,23 +263,23 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brayden Burries",
+     "name": "Ryan Rollins",
      "pos": "SG"
     },
     {
-     "name": "AJ Green",
+     "name": "Pete Nance",
      "pos": "SF"
     },
     {
-     "name": "Ryan Rollins",
+     "name": "Brayden Burries",
      "pos": "PG"
     },
     {
-     "name": "Pete Nance",
+     "name": "AJ Green",
      "pos": "PF"
     },
     {
@@ -315,7 +315,7 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -475,7 +475,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
@@ -483,7 +483,7 @@
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "PG"
     },
     {

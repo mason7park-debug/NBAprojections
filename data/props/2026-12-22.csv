@@ -89,14 +89,14 @@ game_id,player_id,player,stat,line,source
 401910170,5159925,,PTS,6.5,DraftKings
 401910170,5159925,,REB,2.5,DraftKings
 401910170,5174983,Aday Mara,PTS,11.5,DraftKings
-401910170,5174983,Aday Mara,REB,7.5,DraftKings
-401910170,5241364,Bennett Stirtz,3PM,2.5,DraftKings
+401910170,5174983,Aday Mara,REB,8.5,DraftKings
+401910170,5241364,Bennett Stirtz,3PM,1.5,DraftKings
 401910170,5241364,Bennett Stirtz,AST,2.5,DraftKings
-401910170,5241364,Bennett Stirtz,PTS,10.5,DraftKings
+401910170,5241364,Bennett Stirtz,PTS,9.5,DraftKings
 401910170,5241364,Bennett Stirtz,REB,2.5,DraftKings
 401910171,3138160,Caleb Martin,3PM,1.5,DraftKings
 401910171,3138160,Caleb Martin,AST,2.5,DraftKings
-401910171,3138160,Caleb Martin,PTS,7.5,DraftKings
+401910171,3138160,Caleb Martin,PTS,6.5,DraftKings
 401910171,3138160,Caleb Martin,REB,4.5,DraftKings
 401910171,4278049,Daniel Gafford,3PM,0.5,DraftKings
 401910171,4278049,Daniel Gafford,AST,1.5,DraftKings
@@ -106,18 +106,32 @@ game_id,player_id,player,stat,line,source
 401910171,4278594,Naji Marshall,AST,2.5,DraftKings
 401910171,4278594,Naji Marshall,PTS,11.5,DraftKings
 401910171,4278594,Naji Marshall,REB,2.5,DraftKings
+401910171,4397886,Charles Bassey,PTS,11.5,DraftKings
+401910171,4397886,Charles Bassey,REB,8.5,DraftKings
 401910171,4593125,Santi Aldama,3PM,1.5,DraftKings
 401910171,4593125,Santi Aldama,AST,1.5,DraftKings
 401910171,4593125,Santi Aldama,PTS,11.5,DraftKings
 401910171,4593125,Santi Aldama,REB,4.5,DraftKings
+401910171,4709138,Brandin Podziemski,3PM,2.5,DraftKings
+401910171,4709138,Brandin Podziemski,AST,4.5,DraftKings
+401910171,4709138,Brandin Podziemski,PTS,16.5,DraftKings
+401910171,4709138,Brandin Podziemski,REB,5.5,DraftKings
 401910171,4873153,Morez Johnson Jr.,3PM,0.5,DraftKings
 401910171,4873153,Morez Johnson Jr.,AST,2.5,DraftKings
 401910171,4873153,Morez Johnson Jr.,PTS,9.5,DraftKings
 401910171,4873153,Morez Johnson Jr.,REB,6.5,DraftKings
+401910171,4997536,Gui Santos,3PM,1.5,DraftKings
+401910171,4997536,Gui Santos,AST,3.5,DraftKings
+401910171,4997536,Gui Santos,PTS,10.5,DraftKings
+401910171,4997536,Gui Santos,REB,4.5,DraftKings
 401910171,5041939,Cooper Flagg,3PM,1.5,DraftKings
 401910171,5041939,Cooper Flagg,AST,8.5,DraftKings
 401910171,5041939,Cooper Flagg,PTS,28.5,DraftKings
 401910171,5041939,Cooper Flagg,REB,7.5,DraftKings
+401910171,5175737,Yaxel Lendeborg,3PM,1.5,DraftKings
+401910171,5175737,Yaxel Lendeborg,AST,4.5,DraftKings
+401910171,5175737,Yaxel Lendeborg,PTS,19.5,DraftKings
+401910171,5175737,Yaxel Lendeborg,REB,7.5,DraftKings
 401910171,5211175,Zaccharie Risacher,3PM,1.5,DraftKings
 401910171,5211175,Zaccharie Risacher,AST,1.5,DraftKings
 401910171,5211175,Zaccharie Risacher,PTS,11.5,DraftKings

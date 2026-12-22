@@ -1,17 +1,17 @@
 {
  "date": "2026-12-21",
- "checked_utc": "2026-12-22T00:01:39Z",
+ "checked_utc": "2026-12-22T00:31:11Z",
  "teams": {
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Danny Wolf",
+     "name": "Keon Ellis",
      "pos": "SG"
     },
     {
-     "name": "Noah Clowney",
+     "name": "Danny Wolf",
      "pos": "SF"
     },
     {
@@ -55,7 +55,7 @@
    ]
   },
   "CHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Isaac Okoro",
+     "name": "Matas Buzelis",
      "pos": "SF"
     },
     {
@@ -71,7 +71,7 @@
      "pos": "PG"
     },
     {
-     "name": "Matas Buzelis",
+     "name": "Isaac Okoro",
      "pos": "PF"
     },
     {
@@ -237,7 +237,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -289,7 +289,7 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -297,7 +297,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jonathan Kuminga",
+     "name": "Jaden McDaniels",
      "pos": "SF"
     },
     {
@@ -305,7 +305,7 @@
      "pos": "PG"
     },
     {
-     "name": "Jaden McDaniels",
+     "name": "Jonathan Kuminga",
      "pos": "PF"
     },
     {
@@ -419,7 +419,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -445,11 +445,11 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jayson Kent",
+     "name": "Deni Avdija",
      "pos": "SG"
     },
     {
@@ -461,7 +461,7 @@
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Jayson Kent",
      "pos": "PF"
     },
     {

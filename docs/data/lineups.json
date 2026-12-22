@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "checked_utc": "2026-12-22T00:54:17Z",
+ "checked_utc": "2026-12-22T02:04:25Z",
  "teams": {
   "BKN": {
    "status": "Confirmed",
@@ -159,7 +159,7 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -267,19 +267,19 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ryan Rollins",
+     "name": "Brayden Burries",
      "pos": "SG"
     },
     {
-     "name": "Pete Nance",
+     "name": "AJ Green",
      "pos": "SF"
     },
     {
-     "name": "Brayden Burries",
+     "name": "Ryan Rollins",
      "pos": "PG"
     },
     {
-     "name": "AJ Green",
+     "name": "Pete Nance",
      "pos": "PF"
     },
     {

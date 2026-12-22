@@ -52,7 +52,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910166,MIL,4395725,Tyler Herro,Out,Back,espn,Herro (back) has been ruled out for Monday's game against the Spurs.,,2026-12-21T19:18Z
 401910166,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
 401910167,LAL,5060631,Adou Thiero,Out,Face,espn,Thiero (face) has been ruled out for Monday's game against the Pacers.,,2026-12-21T21:13Z
-401910167,LAL,3907498,Matisse Thybulle,Day-To-Day,Knee,espn,"Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",,2026-12-21T01:20Z
+401910167,LAL,3907498,Matisse Thybulle,Day-To-Day,Knee,espn,,,
 401910167,IND,5157066,Johnny Furphy,Day-To-Day,Knee,espn,Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.,,2026-12-21T21:11Z
 401910167,IND,2530530,T.J. McConnell,Day-To-Day,Hamstring,espn,McConnell (hamstring) is questionable for Monday's game against the Lakers.,,2026-12-21T21:06Z
 401910167,IND,5105854,Braden Smith,Out,Illness,espn,Smith (illness) has been ruled out for Monday's game against the Lakers.,,2026-12-21T21:05Z
@@ -66,3 +66,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910167,IND,4433076,Ben Sheppard,Out,Knee,espn-feed,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910165,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910161,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn-feed,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z
+401910162,POR,4066211,Robert Williams III,Day-To-Day,Knee,espn-feed,Williams is questionable to return to Monday's game against the Nets due to a left knee injury.,,2026-12-22T01:54Z

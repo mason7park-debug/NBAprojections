@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "checked_utc": "2026-12-22T23:31:09Z",
+ "checked_utc": "2026-12-23T00:01:19Z",
  "teams": {
   "DAL": {
    "status": "Expected",
@@ -107,11 +107,11 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jamal Shead",
+     "name": "Immanuel Quickley",
      "pos": "SG"
     },
     {
@@ -119,7 +119,7 @@
      "pos": "SF"
     },
     {
-     "name": "Immanuel Quickley",
+     "name": "Jamal Shead",
      "pos": "PG"
     },
     {
@@ -133,15 +133,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Kyshawn George",
      "pos": "SF"
     },
     {

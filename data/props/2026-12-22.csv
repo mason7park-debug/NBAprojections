@@ -64,10 +64,10 @@ game_id,player_id,player,stat,line,source
 401910170,4222252,Isaiah Hartenstein,REB,11.5,Draft Kings
 401910170,4278073,Shai Gilgeous-Alexander,3PM,1.5,Draft Kings
 401910170,4278073,Shai Gilgeous-Alexander,AST,5.5,Draft Kings
-401910170,4278073,Shai Gilgeous-Alexander,PTS,31.5,Draft Kings
+401910170,4278073,Shai Gilgeous-Alexander,PTS,32.5,Draft Kings
 401910170,4278073,Shai Gilgeous-Alexander,REB,4.5,Draft Kings
 401910170,4278562,Paul Reed,AST,1.5,Draft Kings
-401910170,4278562,Paul Reed,PTS,9.5,Draft Kings
+401910170,4278562,Paul Reed,PTS,8.5,Draft Kings
 401910170,4278562,Paul Reed,REB,5.5,Draft Kings
 401910170,4395702,Isaiah Joe,3PM,2.5,Draft Kings
 401910170,4395702,Isaiah Joe,AST,2.5,Draft Kings
@@ -81,11 +81,11 @@ game_id,player_id,player,stat,line,source
 401910170,4683778,Jared McCain,PTS,16.5,Draft Kings
 401910170,4683778,Jared McCain,REB,2.5,Draft Kings
 401910170,4684742,Ausar Thompson,AST,5.5,Draft Kings
-401910170,4684742,Ausar Thompson,PTS,11.5,Draft Kings
+401910170,4684742,Ausar Thompson,PTS,10.5,Draft Kings
 401910170,4684742,Ausar Thompson,REB,8.5,Draft Kings
 401910170,5107199,Daniss Jenkins,3PM,2.5,Draft Kings
 401910170,5107199,Daniss Jenkins,AST,4.5,Draft Kings
-401910170,5107199,Daniss Jenkins,PTS,15.5,Draft Kings
+401910170,5107199,Daniss Jenkins,PTS,16.5,Draft Kings
 401910170,5107199,Daniss Jenkins,REB,3.5,Draft Kings
 401910170,5159925,,AST,2.5,Draft Kings
 401910170,5159925,,PTS,6.5,Draft Kings
@@ -100,7 +100,7 @@ game_id,player_id,player,stat,line,source
 401910171,3138160,Caleb Martin,3PM,1.5,Draft Kings
 401910171,3138160,Caleb Martin,AST,2.5,Draft Kings
 401910171,3138160,Caleb Martin,PTS,7.5,Draft Kings
-401910171,3138160,Caleb Martin,REB,4.5,Draft Kings
+401910171,3138160,Caleb Martin,REB,3.5,Draft Kings
 401910171,4066436,De'Anthony Melton,3PM,2.5,Draft Kings
 401910171,4066436,De'Anthony Melton,AST,3.5,Draft Kings
 401910171,4066436,De'Anthony Melton,PTS,10.5,Draft Kings
@@ -119,9 +119,9 @@ game_id,player_id,player,stat,line,source
 401910171,4397886,Charles Bassey,PTS,10.5,Draft Kings
 401910171,4397886,Charles Bassey,REB,8.5,Draft Kings
 401910171,4593125,Santi Aldama,3PM,1.5,Draft Kings
-401910171,4593125,Santi Aldama,AST,1.5,Draft Kings
+401910171,4593125,Santi Aldama,AST,2.5,Draft Kings
 401910171,4593125,Santi Aldama,PTS,11.5,Draft Kings
-401910171,4593125,Santi Aldama,REB,4.5,Draft Kings
+401910171,4593125,Santi Aldama,REB,5.5,Draft Kings
 401910171,4709138,Brandin Podziemski,3PM,2.5,Draft Kings
 401910171,4709138,Brandin Podziemski,AST,4.5,Draft Kings
 401910171,4709138,Brandin Podziemski,PTS,16.5,Draft Kings

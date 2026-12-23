@@ -91,26 +91,25 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910183,IND,4017837,Ivica Zubac,Day-To-Day,Ankle,espn,Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.,,2026-12-23T00:03Z
 401910184,LAL,5060631,Adou Thiero,Day-To-Day,Face,espn,Thiero (face) is questionable for Wednesday's game versus the Nuggets.,,2026-12-23T01:06Z
 401910184,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.,,2026-12-23T01:03Z
-401910185,SAC,4395650,Leaky Black,Day-To-Day,Ankle,espn,Black (ankle) is listed as doubtful for Wednesday's game against Dallas.,,2026-12-23T01:25Z
-401910185,SAC,3155942,Domantas Sabonis,Day-To-Day,Thigh,espn,Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.,,2026-12-23T01:21Z
+401910185,SAC,4395650,Leaky Black,Out,Ankle,espn,Black (ankle) is listed as out for Wednesday's game against Dallas.,,2026-12-23T21:22Z
 401910185,SAC,4594327,Keegan Murray,Out,Ankle,espn,Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.,,2026-12-23T01:21Z
-401910185,SAC,4279318,Daeqwon Plowden,Day-To-Day,Shoulder,espn,Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.,,2026-12-23T01:20Z
 401910185,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
-401910185,DAL,5148538,Tarik Biberovic,Out,Heel,espn,Biberovic (heel) is listed as out for Tuesday's game against the Warriors.,,2026-12-22T20:43Z
-401910185,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.,,2026-12-22T00:36Z
+401910185,DAL,5148538,Tarik Biberovic,Out,Heel,espn,Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.,,2026-12-23T21:08Z
+401910185,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (knee) has been ruled out for Wednesday's game against the Kings.,,2026-12-23T21:07Z
+401910185,DAL,4278594,Naji Marshall,Day-To-Day,Shoulder,espn,Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.,,2026-12-23T20:56Z
 401910185,DAL,6442,Kyrie Irving,Out,Knee,espn,"Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",,2026-12-21T17:13Z
 401910185,DAL,4683688,Dereck Lively II,Out,Foot,espn,Lively (foot) has been cleared for full-contact practices and scrimmages.,,2026-12-21T15:08Z
-401910185,DAL,4278078,P.J. Washington,Out,Finger,espn,"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",,2026-12-16T23:07Z
 401910186,LAC,4432170,Isaiah Jackson,Out,Illness,espn,"Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",,2026-12-23T01:07Z
 401910186,LAC,5254165,Keaton Wagler,Out,Groin,espn,"Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",,2026-12-23T01:04Z
 401910186,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910186,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
-401910186,GS,3213,Al Horford,Day-To-Day,Back,espn,Horford (back) is out for Tuesday's game against the Mavericks.,,2026-12-23T15:01Z
-401910186,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,"Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",,2026-12-23T15:01Z
-401910186,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (knee) has been ruled out for Tuesday's game against the Mavericks.,,2026-12-23T02:39Z
-401910186,GS,6589,Draymond Green,Out,Abdomen,espn,Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.,,2026-12-22T20:23Z
+401910186,GS,4397886,Charles Bassey,Day-To-Day,Illness,espn,Bassey (illness) is probable for Wednesday's game against the Clippers.,,2026-12-23T21:03Z
+401910186,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (left knee injury management) is out for Wednesday's game against the Clippers.,,2026-12-23T20:54Z
+401910186,GS,6589,Draymond Green,Out,Abdomen,espn,Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers,,2026-12-23T20:52Z
+401910186,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.,,2026-12-23T20:50Z
 401910186,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
 401910172,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
+401910185,DAL,4278078,P.J. Washington,Out,Finger,espn-feed,"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",,2026-12-16T23:07Z
 401910186,GS,6430,Jimmy Butler III,Out,Knee,espn-feed,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
 401910186,GS,3102531,Kristaps Porzingis,Out,Illness,espn-feed,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
 401910183,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn-feed,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z

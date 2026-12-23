@@ -61,7 +61,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910180,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",,2026-12-21T21:33Z
 401910180,TOR,4433134,Scottie Barnes,Out,Knee,espn,"Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",,2026-12-20T19:05Z
 401910180,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
-401910181,MIL,4395725,Tyler Herro,Out,Back,espn,Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.,,2026-12-22T22:55Z
+401910181,MIL,4395725,Tyler Herro,Out,Back,espn,Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.,,2026-12-23T19:07Z
 401910181,MIL,2991043,Caris LeVert,Out,Knee,espn,LeVert (knee) has been ruled out for Wednesday's game against Minnesota.,,2026-12-22T22:51Z
 401910181,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) is out for Wednesday's game against Minnesota.,,2026-12-22T22:51Z
 401910181,MIL,5164559,Nate Ament,Day-To-Day,Back,espn,Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm.,,2026-12-22T22:48Z
@@ -84,11 +84,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910183,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) has been ruled out for Wednesday's game against Pacers.,,2026-12-23T00:20Z
 401910183,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) is questionable for Wednesday's game against the Pacers.,,2026-12-23T00:19Z
 401910183,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
+401910183,IND,3133603,Kelly Oubre Jr.,Day-To-Day,Illness,espn,Oubre (illness) is questionable for Wednesday's game against the Suns.,,2026-12-23T19:18Z
 401910183,IND,2530530,T.J. McConnell,Day-To-Day,Hamstring,espn,McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.,,2026-12-23T00:13Z
 401910183,IND,5157066,Johnny Furphy,Day-To-Day,Knee,espn,Furphy (knee) is listed as questionable for Wednesday's game against the Suns.,,2026-12-23T00:10Z
 401910183,IND,5105854,Braden Smith,Day-To-Day,Illness,espn,Smith (illness) is listed as questionable for Wednesday's game against the Suns.,,2026-12-23T00:05Z
 401910183,IND,4017837,Ivica Zubac,Day-To-Day,Ankle,espn,Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.,,2026-12-23T00:03Z
-401910183,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910184,LAL,5060631,Adou Thiero,Day-To-Day,Face,espn,Thiero (face) is questionable for Wednesday's game versus the Nuggets.,,2026-12-23T01:06Z
 401910184,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.,,2026-12-23T01:03Z
 401910185,SAC,4395650,Leaky Black,Day-To-Day,Ankle,espn,Black (ankle) is listed as doubtful for Wednesday's game against Dallas.,,2026-12-23T01:25Z
@@ -113,6 +113,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910172,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
 401910186,GS,6430,Jimmy Butler III,Out,Knee,espn-feed,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
 401910186,GS,3102531,Kristaps Porzingis,Out,Illness,espn-feed,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
+401910183,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn-feed,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910183,IND,4592829,Quenton Jackson,Out,Foot,espn-feed,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910183,IND,4433076,Ben Sheppard,Out,Knee,espn-feed,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910180,MEM,4065733,Ty Jerome,Out,Hamstring,espn-feed,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z

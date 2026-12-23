@@ -51,27 +51,27 @@ game_id,team,player_id,player,dnp,MIN,PTS,FG,3PT,FT,REB,AST,TO,STL,BLK,OREB,DREB
 401910170,OKC,5159925,Nikola Topic,False,17,5,2-6,1-2,0-0,2,3,1,1,0,1,1,0,+10,False,G
 401910170,OKC,4432823,Jaylin Williams,True,,,,,,,,,,,,,,,False,F
 401910170,OKC,2991350,Alex Caruso,True,,,,,,,,,,,,,,,False,G
-401910171,DAL,3138160,Caleb Martin,False,22,16,6-12,4-7,0-0,1,4,2,1,1,0,1,0,+14,True,F
-401910171,DAL,4278049,Daniel Gafford,False,28,13,5-6,1-1,2-3,11,6,3,1,0,3,8,2,+10,True,F
-401910171,DAL,4873153,Morez Johnson Jr.,False,27,14,6-9,0-0,2-4,11,2,0,0,0,5,6,1,+11,True,F
-401910171,DAL,5041939,Cooper Flagg,False,33,25,8-15,3-7,6-7,7,6,4,1,2,3,4,2,+11,True,F
+401910171,DAL,3138160,Caleb Martin,False,26,16,6-14,4-8,0-0,1,4,2,1,1,0,1,0,+12,True,F
+401910171,DAL,4278049,Daniel Gafford,False,33,13,5-6,1-1,2-3,13,6,3,1,1,3,10,2,+8,True,F
+401910171,DAL,4873153,Morez Johnson Jr.,False,31,16,7-10,0-0,2-4,13,2,0,0,1,5,8,2,+9,True,F
+401910171,DAL,5041939,Cooper Flagg,False,37,29,9-17,3-7,8-9,8,7,4,1,2,3,5,2,+9,True,F
 401910171,DAL,5211175,Zaccharie Risacher,False,29,20,8-14,2-5,2-2,2,2,0,1,3,1,1,2,+6,True,F
 401910171,DAL,4278594,Naji Marshall,False,12,3,1-1,1-1,0-0,0,1,2,1,0,0,0,1,-1,False,F
 401910171,DAL,4593125,Santi Aldama,False,19,6,2-6,0-4,2-4,3,3,0,1,1,1,2,1,+1,False,F
 401910171,DAL,4701208,Moussa Cisse,False,5,0,0-0,0-0,0-0,5,0,2,0,1,1,4,0,-1,False,C
-401910171,DAL,4432582,Max Christie,False,26,22,8-13,6-10,0-0,2,3,1,0,0,1,1,1,+3,False,G
+401910171,DAL,4432582,Max Christie,False,30,22,8-14,6-11,0-0,2,3,1,0,0,1,1,2,+1,False,G
 401910171,DAL,4896372,Walter Clayton Jr.,False,17,3,1-5,1-4,0-0,1,5,2,0,0,1,0,0,+6,False,G
 401910171,DAL,5279129,Sergio de Larrea,True,,,,,,,,,,,,,,,False,F
 401910171,DAL,4432107,Marcus Sasser,True,,,,,,,,,,,,,,,False,G
-401910171,GS,4897449,Malevy Leons,False,14,2,1-1,0-0,0-0,3,0,0,0,2,2,1,2,-6,True,F
-401910171,GS,4997536,Gui Santos,False,23,18,6-11,4-6,2-2,3,2,2,1,0,2,1,0,+2,True,F
-401910171,GS,5175737,Yaxel Lendeborg,False,29,13,6-15,1-2,0-0,2,5,0,1,1,0,2,2,-9,True,F
-401910171,GS,4397886,Charles Bassey,False,26,13,5-9,0-0,3-4,12,2,1,0,1,5,7,1,-13,True,C
-401910171,GS,4709138,Brandin Podziemski,False,29,23,7-12,5-7,4-5,3,11,0,1,0,0,3,0,-5,True,G
+401910171,GS,4897449,Malevy Leons,False,14,2,1-1,0-0,0-0,3,0,0,0,2,2,1,2,-4,True,F
+401910171,GS,4997536,Gui Santos,False,27,18,6-11,4-6,2-2,3,3,2,1,0,2,1,0,+4,True,F
+401910171,GS,5175737,Yaxel Lendeborg,False,33,13,6-19,1-3,0-0,4,6,0,1,1,1,3,2,-9,True,F
+401910171,GS,4397886,Charles Bassey,False,30,13,5-9,0-0,3-4,13,2,1,0,1,5,8,1,-13,True,C
+401910171,GS,4709138,Brandin Podziemski,False,33,29,9-14,7-9,4-5,4,11,0,1,0,0,4,1,-5,True,G
 401910171,GS,2990969,Georges Niang,False,15,11,5-12,1-7,0-0,2,3,3,1,0,2,0,1,-2,False,F
-401910171,GS,4703396,Graham Ike,False,18,4,2-3,0-0,0-0,2,3,0,2,0,1,1,3,+1,False,F
+401910171,GS,4703396,Graham Ike,False,18,4,2-3,0-0,0-0,2,4,0,2,0,1,1,3,+3,False,F
 401910171,GS,3134903,Gary Payton II,False,13,4,2-8,0-4,0-0,3,1,0,2,0,2,1,3,-9,False,G
 401910171,GS,4397040,Brandon Williams,False,16,4,2-9,0-4,0-0,1,3,2,3,0,0,1,1,-3,False,G
-401910171,GS,4433149,LJ Cryer,False,15,5,2-5,1-3,0-0,2,1,1,0,0,1,1,2,-3,False,G
-401910171,GS,4897262,Will Richard,False,21,13,4-6,1-2,4-5,2,1,1,1,0,2,0,2,-13,False,G
+401910171,GS,4433149,LJ Cryer,False,15,5,2-5,1-3,0-0,2,1,1,0,0,1,1,2,-1,False,G
+401910171,GS,4897262,Will Richard,False,25,15,5-9,1-3,4-5,2,1,1,1,0,2,0,3,-11,False,G
 401910171,GS,4066436,De'Anthony Melton,True,,,,,,,,,,,,,,,False,G

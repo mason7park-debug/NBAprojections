@@ -1,25 +1,25 @@
 date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_utc,actual,result
-2026-12-22,401910169,2026-12-23T00:00Z,4395625,RJ Barrett,TOR,WSH,PTS,23.5,under,rule:model_edge,model 18.2 vs line 23.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,4395625,RJ Barrett,TOR,WSH,REB,6.5,under,rule:model_edge,model 5.4 vs line 6.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,4395724,Immanuel Quickley,TOR,WSH,AST,7.5,over,rule:model_edge,model 8.7 vs line 7.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,5149115,Allen Graves,TOR,WSH,PTS,9.5,under,rule:model_edge,model 7.9 vs line 9.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,5149115,Allen Graves,TOR,WSH,REB,6.5,under,rule:model_edge,model 4.2 vs line 6.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,5093267,Collin Murray-Boyles,TOR,WSH,PTS,14.5,over,rule:fill_in,"moved into the starting five, 28.3 min",2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,5093267,Collin Murray-Boyles,TOR,WSH,REB,7.5,under,rule:model_edge,model 5.6 vs line 7.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,4277905,Trae Young,WSH,TOR,AST,7.5,over,rule:model_edge,model 8.7 vs line 7.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,4277905,Trae Young,WSH,TOR,3PM,1.5,over,rule:model_edge,model 2.6 vs line 1.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910169,2026-12-23T00:00Z,5104155,Bilal Coulibaly,WSH,TOR,PTS,4.5,over,rule:model_edge,model 6.1 vs line 4.5,2026-12-22T23:31:12Z,,
-2026-12-22,401910170,2026-12-23T01:00Z,3908845,John Collins,DET,OKC,PTS,12.5,over,rule:model_edge,model 14.9 vs line 12.5,2026-12-23T00:31:26Z,,
-2026-12-22,401910170,2026-12-23T01:00Z,4278562,Paul Reed,DET,OKC,PTS,8.5,over,rule:model_edge,model 10.6 vs line 8.5,2026-12-23T00:31:26Z,,
-2026-12-22,401910170,2026-12-23T01:00Z,3133626,Kenrich Williams,OKC,DET,PTS,9.5,over,rule:fill_in,"moved into the starting five, 28.3 min",2026-12-23T00:31:26Z,,
-2026-12-22,401910170,2026-12-23T01:00Z,3133626,Kenrich Williams,OKC,DET,REB,5.5,under,rule:model_edge,model 4.5 vs line 5.5,2026-12-23T00:31:26Z,,
-2026-12-22,401910170,2026-12-23T01:00Z,5241364,Bennett Stirtz,OKC,DET,PTS,10.5,over,rule:fill_in,"moved into the starting five, 27.5 min",2026-12-23T00:31:26Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,5211175,Zaccharie Risacher,DAL,GS,PTS,11.5,over,rule:fill_in,"moved into the starting five, 28.4 min",2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,3138160,Caleb Martin,DAL,GS,PTS,7.5,under,rule:model_edge,model 6.3 vs line 7.5,2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,3138160,Caleb Martin,DAL,GS,AST,2.5,over,rule:model_edge,model 3.5 vs line 2.5,2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,4873153,Morez Johnson Jr.,DAL,GS,PTS,9.5,under,rule:model_edge,model 6.9 vs line 9.5,2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,4709138,Brandin Podziemski,GS,DAL,AST,5.5,under,rule:model_edge,model 4.0 vs line 5.5,2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,4997536,Gui Santos,GS,DAL,REB,4.5,under,rule:model_edge,model 3.4 vs line 4.5,2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,4997536,Gui Santos,GS,DAL,AST,3.5,under,rule:model_edge,model 2.4 vs line 3.5,2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,4397886,Charles Bassey,GS,DAL,PTS,11.5,under,rule:model_edge,model 9.2 vs line 11.5,2026-12-23T03:21:51Z,,
-2026-12-22,401910171,2026-12-23T03:30Z,4397886,Charles Bassey,GS,DAL,REB,8.5,under,rule:model_edge,model 6.7 vs line 8.5,2026-12-23T03:21:51Z,,
+2026-12-22,401910169,2026-12-23T00:00Z,4395625,RJ Barrett,TOR,WSH,PTS,23.5,under,rule:model_edge,model 18.2 vs line 23.5,2026-12-22T23:31:12Z,9.0,win
+2026-12-22,401910169,2026-12-23T00:00Z,4395625,RJ Barrett,TOR,WSH,REB,6.5,under,rule:model_edge,model 5.4 vs line 6.5,2026-12-22T23:31:12Z,5.0,win
+2026-12-22,401910169,2026-12-23T00:00Z,4395724,Immanuel Quickley,TOR,WSH,AST,7.5,over,rule:model_edge,model 8.7 vs line 7.5,2026-12-22T23:31:12Z,6.0,loss
+2026-12-22,401910169,2026-12-23T00:00Z,5149115,Allen Graves,TOR,WSH,PTS,9.5,under,rule:model_edge,model 7.9 vs line 9.5,2026-12-22T23:31:12Z,2.0,win
+2026-12-22,401910169,2026-12-23T00:00Z,5149115,Allen Graves,TOR,WSH,REB,6.5,under,rule:model_edge,model 4.2 vs line 6.5,2026-12-22T23:31:12Z,4.0,win
+2026-12-22,401910169,2026-12-23T00:00Z,5093267,Collin Murray-Boyles,TOR,WSH,PTS,14.5,over,rule:fill_in,"moved into the starting five, 28.3 min",2026-12-22T23:31:12Z,22.0,win
+2026-12-22,401910169,2026-12-23T00:00Z,5093267,Collin Murray-Boyles,TOR,WSH,REB,7.5,under,rule:model_edge,model 5.6 vs line 7.5,2026-12-22T23:31:12Z,11.0,loss
+2026-12-22,401910169,2026-12-23T00:00Z,4277905,Trae Young,WSH,TOR,AST,7.5,over,rule:model_edge,model 8.7 vs line 7.5,2026-12-22T23:31:12Z,11.0,win
+2026-12-22,401910169,2026-12-23T00:00Z,4277905,Trae Young,WSH,TOR,3PM,1.5,over,rule:model_edge,model 2.6 vs line 1.5,2026-12-22T23:31:12Z,1.0,loss
+2026-12-22,401910169,2026-12-23T00:00Z,5104155,Bilal Coulibaly,WSH,TOR,PTS,4.5,over,rule:model_edge,model 6.1 vs line 4.5,2026-12-22T23:31:12Z,8.0,win
+2026-12-22,401910170,2026-12-23T01:00Z,3908845,John Collins,DET,OKC,PTS,12.5,over,rule:model_edge,model 14.9 vs line 12.5,2026-12-23T00:31:26Z,17.0,win
+2026-12-22,401910170,2026-12-23T01:00Z,4278562,Paul Reed,DET,OKC,PTS,8.5,over,rule:model_edge,model 10.6 vs line 8.5,2026-12-23T00:31:26Z,12.0,win
+2026-12-22,401910170,2026-12-23T01:00Z,3133626,Kenrich Williams,OKC,DET,PTS,9.5,over,rule:fill_in,"moved into the starting five, 28.3 min",2026-12-23T00:31:26Z,14.0,win
+2026-12-22,401910170,2026-12-23T01:00Z,3133626,Kenrich Williams,OKC,DET,REB,5.5,under,rule:model_edge,model 4.5 vs line 5.5,2026-12-23T00:31:26Z,2.0,win
+2026-12-22,401910170,2026-12-23T01:00Z,5241364,Bennett Stirtz,OKC,DET,PTS,10.5,over,rule:fill_in,"moved into the starting five, 27.5 min",2026-12-23T00:31:26Z,5.0,loss
+2026-12-22,401910171,2026-12-23T03:30Z,5211175,Zaccharie Risacher,DAL,GS,PTS,11.5,over,rule:fill_in,"moved into the starting five, 28.4 min",2026-12-23T03:21:51Z,20.0,win
+2026-12-22,401910171,2026-12-23T03:30Z,3138160,Caleb Martin,DAL,GS,PTS,7.5,under,rule:model_edge,model 6.3 vs line 7.5,2026-12-23T03:21:51Z,16.0,loss
+2026-12-22,401910171,2026-12-23T03:30Z,3138160,Caleb Martin,DAL,GS,AST,2.5,over,rule:model_edge,model 3.5 vs line 2.5,2026-12-23T03:21:51Z,4.0,win
+2026-12-22,401910171,2026-12-23T03:30Z,4873153,Morez Johnson Jr.,DAL,GS,PTS,9.5,under,rule:model_edge,model 6.9 vs line 9.5,2026-12-23T03:21:51Z,14.0,loss
+2026-12-22,401910171,2026-12-23T03:30Z,4709138,Brandin Podziemski,GS,DAL,AST,5.5,under,rule:model_edge,model 4.0 vs line 5.5,2026-12-23T03:21:51Z,11.0,loss
+2026-12-22,401910171,2026-12-23T03:30Z,4997536,Gui Santos,GS,DAL,REB,4.5,under,rule:model_edge,model 3.4 vs line 4.5,2026-12-23T03:21:51Z,3.0,win
+2026-12-22,401910171,2026-12-23T03:30Z,4997536,Gui Santos,GS,DAL,AST,3.5,under,rule:model_edge,model 2.4 vs line 3.5,2026-12-23T03:21:51Z,2.0,win
+2026-12-22,401910171,2026-12-23T03:30Z,4397886,Charles Bassey,GS,DAL,PTS,11.5,under,rule:model_edge,model 9.2 vs line 11.5,2026-12-23T03:21:51Z,13.0,loss
+2026-12-22,401910171,2026-12-23T03:30Z,4397886,Charles Bassey,GS,DAL,REB,8.5,under,rule:model_edge,model 6.7 vs line 8.5,2026-12-23T03:21:51Z,12.0,loss

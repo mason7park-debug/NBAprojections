@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "checked_utc": "2026-12-23T00:31:24Z",
+ "checked_utc": "2026-12-23T01:43:13Z",
  "teams": {
   "DAL": {
    "status": "Expected",
@@ -29,7 +29,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -81,15 +81,15 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jared McCain",
+     "name": "Bennett Stirtz",
      "pos": "SG"
     },
     {
-     "name": "Bennett Stirtz",
+     "name": "Jared McCain",
      "pos": "SF"
     },
     {

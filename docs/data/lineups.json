@@ -1,9 +1,9 @@
 {
  "date": "2026-12-22",
- "checked_utc": "2026-12-23T02:52:19Z",
+ "checked_utc": "2026-12-23T03:19:25Z",
  "teams": {
   "DAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -55,11 +55,11 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandin Podziemski",
+     "name": "Malevy Leons",
      "pos": "SG"
     },
     {
@@ -67,7 +67,7 @@
      "pos": "SF"
     },
     {
-     "name": "Brandon Williams",
+     "name": "Brandin Podziemski",
      "pos": "PG"
     },
     {

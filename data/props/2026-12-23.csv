@@ -588,6 +588,9 @@ game_id,player_id,player,stat,line,source
 401910183,5203685,Khaman Maluach,3PM,0.5,Draft Kings
 401910183,5203685,Khaman Maluach,PTS,8.5,Draft Kings
 401910183,5203685,Khaman Maluach,REB,7.5,Draft Kings
+401910184,2991139,Kris Dunn,AST,2.5,Draft Kings
+401910184,2991139,Kris Dunn,PTS,3.5,Draft Kings
+401910184,2991139,Kris Dunn,REB,2.5,Draft Kings
 401910184,3112335,Nikola Jokic,3PM,1.5,Draft Kings
 401910184,3112335,Nikola Jokic,AST,8.5,Draft Kings
 401910184,3112335,Nikola Jokic,PTS,24.5,Draft Kings
@@ -608,7 +611,7 @@ game_id,player_id,player,stat,line,source
 401910184,3936299,Jamal Murray,REB,4.5,Draft Kings
 401910184,3945274,Luka Doncic,3PM,4.5,Draft Kings
 401910184,3945274,Luka Doncic,AST,7.5,Draft Kings
-401910184,3945274,Luka Doncic,PTS,34.5,Draft Kings
+401910184,3945274,Luka Doncic,PTS,33.5,Draft Kings
 401910184,3945274,Luka Doncic,REB,6.5,Draft Kings
 401910184,3978,DeMar DeRozan,PTS,7.5,Draft Kings
 401910184,4066457,Austin Reaves,3PM,2.5,Draft Kings
@@ -617,7 +620,7 @@ game_id,player_id,player,stat,line,source
 401910184,4066457,Austin Reaves,REB,4.5,Draft Kings
 401910184,4066648,Rui Hachimura,3PM,2.5,Draft Kings
 401910184,4066648,Rui Hachimura,AST,1.5,Draft Kings
-401910184,4066648,Rui Hachimura,PTS,13.5,Draft Kings
+401910184,4066648,Rui Hachimura,PTS,12.5,Draft Kings
 401910184,4066648,Rui Hachimura,REB,5.5,Draft Kings
 401910184,4397014,Quentin Grimes,3PM,1.5,Draft Kings
 401910184,4397014,Quentin Grimes,AST,2.5,Draft Kings
@@ -626,7 +629,7 @@ game_id,player_id,player,stat,line,source
 401910184,4431767,Christian Braun,3PM,1.5,Draft Kings
 401910184,4431767,Christian Braun,AST,2.5,Draft Kings
 401910184,4431767,Christian Braun,PTS,10.5,Draft Kings
-401910184,4431767,Christian Braun,REB,3.5,Draft Kings
+401910184,4431767,Christian Braun,REB,4.5,Draft Kings
 401910184,4433136,Walker Kessler,AST,1.5,Draft Kings
 401910184,4433136,Walker Kessler,PTS,12.5,Draft Kings
 401910184,4433136,Walker Kessler,REB,11.5,Draft Kings
@@ -654,7 +657,7 @@ game_id,player_id,player,stat,line,source
 401910185,4278049,Daniel Gafford,3PM,0.5,Draft Kings
 401910185,4278049,Daniel Gafford,AST,1.5,Draft Kings
 401910185,4278049,Daniel Gafford,PTS,11.5,Draft Kings
-401910185,4278049,Daniel Gafford,REB,6.5,Draft Kings
+401910185,4278049,Daniel Gafford,REB,7.5,Draft Kings
 401910185,4431679,Precious Achiuwa,PTS,11.5,Draft Kings
 401910185,4431679,Precious Achiuwa,REB,7.5,Draft Kings
 401910185,4593125,Santi Aldama,3PM,1.5,Draft Kings
@@ -690,7 +693,7 @@ game_id,player_id,player,stat,line,source
 401910186,3913176,,REB,5.5,Draft Kings
 401910186,3975,,3PM,4.5,Draft Kings
 401910186,3975,,AST,4.5,Draft Kings
-401910186,3975,,PTS,26.5,Draft Kings
+401910186,3975,,PTS,25.5,Draft Kings
 401910186,3975,,REB,3.5,Draft Kings
 401910186,4065778,Max Strus,3PM,2.5,Draft Kings
 401910186,4065778,Max Strus,AST,2.5,Draft Kings

@@ -13,7 +13,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910173,ORL,4348700,Goga Bitadze,Out,Pectoral,espn,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,2026-12-20T20:01Z
 401910173,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
 401910173,CHA,4395651,Coby White,Day-To-Day,Groin,espn,White won't return to Wednesday's game against the Magic due to a left groin injury.,,2026-12-24T01:36Z
-401910173,CHA,3135045,Grayson Allen,Day-To-Day,Knee,espn,"Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast.",,2026-12-24T01:31Z
+401910173,CHA,3135045,Grayson Allen,Day-To-Day,Knee,espn,"Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",,2026-12-24T01:33Z
 401910173,CHA,4433249,Moussa Diabate,Out,Concussion,espn,Diabate (concussion) is out for Wednesday's game against the Magic.,,2026-12-22T22:05Z
 401910173,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.,,2026-12-20T22:08Z
 401910174,WSH,6583,Anthony Davis,Out,Back,espn,Davis (back) has been ruled out for Wednesday's game against Cleveland.,,2026-12-23T23:01Z
@@ -22,7 +22,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910174,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
 401910174,CLE,4683747,Jaylon Tyson,Out,Ankle,espn,Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.,,2026-12-23T17:26Z
 401910174,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
-401910175,BOS,3078576,Derrick White,Day-To-Day,Eye,espn,"White closed Sunday's 118-115 victory over the Pistons with 16 points (6-16 FG, 3-9 3Pt, 1-1 FT), five rebounds, seven assists and one block over 35 minutes.",,2026-12-24T01:37Z
 401910175,BOS,4702745,Amari Williams,Out,Teeth,espn,"Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",,2026-12-23T16:32Z
 401910175,POR,4279888,Ja Morant,Out,Nose,espn,Morant (nose) is out for Wednesday's game against the Celtics.,,2026-12-23T18:19Z
 401910175,POR,6606,Damian Lillard,Out,Calf,espn,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,2026-12-15T20:08Z
@@ -69,11 +68,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910182,NO,4395628,Zion Williamson,Out,Personal,espn,"Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",,2026-12-23T17:51Z
 401910182,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.,,2026-12-23T17:46Z
 401910182,NO,4683634,Bennedict Mathurin,Out,Foot,espn,Mathurin (foot) won't play in Sunday's game versus San Antonio.,,2026-12-19T22:31Z
+401910182,OKC,5241364,Bennett Stirtz,Day-To-Day,Face,espn,"Stirtz ended with 13 points (3-5 FG, 3-4 3Pt, 4-4 FT), two rebounds, five assists and one steal in 29 minutes during Sunday's 120-110 victory over the Hawks.",,2026-12-24T01:58Z
 401910182,OKC,4432823,Jaylin Williams,Out,Illness,espn,"Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",,2026-12-23T19:35Z
 401910182,OKC,2991350,Alex Caruso,Out,Ankle,espn,"Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",,2026-12-23T19:33Z
 401910182,OKC,4900671,Ajay Mitchell,Out,Knee,espn,"The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",,2026-12-19T19:23Z
 401910182,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
-401910182,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401910183,PHX,3155526,Dillon Brooks,Out,Knee,espn,"Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",,2026-12-24T00:34Z
 401910183,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",,2026-12-24T00:29Z
 401910183,PHX,4278585,Collin Gillespie,Out,Ankle,espn,"Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",,2026-12-24T00:23Z
@@ -91,8 +90,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910185,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (knee) has been ruled out for Wednesday's game against the Kings.,,2026-12-23T21:07Z
 401910185,DAL,4278594,Naji Marshall,Day-To-Day,Shoulder,espn,Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.,,2026-12-23T20:56Z
 401910185,DAL,6442,Kyrie Irving,Out,Knee,espn,"Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",,2026-12-21T17:13Z
+401910186,LAC,5254165,Keaton Wagler,Out,Groin,espn,"Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",,2026-12-24T01:47Z
 401910186,LAC,4432170,Isaiah Jackson,Out,Illness,espn,"Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",,2026-12-23T01:07Z
-401910186,LAC,5254165,Keaton Wagler,Out,Groin,espn,"Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",,2026-12-23T01:04Z
 401910186,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910186,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910186,GS,4397886,Charles Bassey,Day-To-Day,Illness,espn,Bassey (illness) is probable for Wednesday's game against the Clippers.,,2026-12-23T21:03Z
@@ -106,6 +105,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910186,GS,6430,Jimmy Butler III,Out,Knee,espn-feed,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
 401910186,GS,3102531,Kristaps Porzingis,Out,Illness,espn-feed,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
 401910180,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
+401910182,OKC,5061603,Thomas Sorber,Out,Knee,espn-feed,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401910182,OKC,4683692,Cason Wallace,Out,Shoulder,espn-feed,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
 401910182,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z
 401910173,ORL,4065654,Jonathan Isaac,Out,Knee,espn-feed,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z

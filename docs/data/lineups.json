@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "checked_utc": "2026-12-24T00:01:14Z",
+ "checked_utc": "2026-12-24T00:11:46Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -29,15 +29,15 @@
    ]
   },
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -55,7 +55,7 @@
    ]
   },
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -63,7 +63,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jayson Tatum",
+     "name": "Paul George",
      "pos": "SF"
     },
     {
@@ -71,7 +71,7 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Jayson Tatum",
      "pos": "PF"
     },
     {
@@ -107,7 +107,7 @@
    ]
   },
   "CHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -115,7 +115,7 @@
      "pos": "SG"
     },
     {
-     "name": "Isaac Okoro",
+     "name": "Matas Buzelis",
      "pos": "SF"
     },
     {
@@ -123,7 +123,7 @@
      "pos": "PG"
     },
     {
-     "name": "Matas Buzelis",
+     "name": "Isaac Okoro",
      "pos": "PF"
     },
     {
@@ -263,15 +263,15 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Amen Thompson",
+     "name": "Marcus Smart",
      "pos": "SG"
     },
     {
-     "name": "Marcus Smart",
+     "name": "Amen Thompson",
      "pos": "SF"
     },
     {
@@ -393,7 +393,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -575,7 +575,7 @@
    ]
   },
   "PHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -627,11 +627,11 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jayson Kent",
+     "name": "Deni Avdija",
      "pos": "SG"
     },
     {
@@ -639,11 +639,11 @@
      "pos": "SF"
     },
     {
-     "name": "Jrue Holiday",
+     "name": "Scoot Henderson",
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Jayson Kent",
      "pos": "PF"
     },
     {
@@ -653,7 +653,7 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -661,7 +661,7 @@
      "pos": "SG"
     },
     {
-     "name": "Julian Champagnie",
+     "name": "Devin Vassell",
      "pos": "SF"
     },
     {
@@ -669,7 +669,7 @@
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Julian Champagnie",
      "pos": "PF"
     },
     {

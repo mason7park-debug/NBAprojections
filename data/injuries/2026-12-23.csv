@@ -12,6 +12,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910173,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (ankle) has been ruled out for Monday's game against the Kings.,,2026-12-21T16:20Z
 401910173,ORL,4348700,Goga Bitadze,Out,Pectoral,espn,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,2026-12-20T20:01Z
 401910173,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
+401910173,CHA,3135045,Grayson Allen,Day-To-Day,Undisclosed,espn,"Allen supplied 22 points (8-13 FG, 5-8 3Pt, 1-2 FT), six rebounds, four assists and one steal in 36 minutes during Monday's 107-96 victory over the 76ers.",,2026-12-24T00:21Z
 401910173,CHA,4433249,Moussa Diabate,Out,Concussion,espn,Diabate (concussion) is out for Wednesday's game against the Magic.,,2026-12-22T22:05Z
 401910173,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.,,2026-12-20T22:08Z
 401910174,WSH,6583,Anthony Davis,Out,Back,espn,Davis (back) has been ruled out for Wednesday's game against Cleveland.,,2026-12-23T23:01Z
@@ -44,11 +45,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910179,PHI,3059318,Joel Embiid,Out,Ankle,espn,"Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",,2026-12-20T22:08Z
 401910179,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
 401910179,HOU,4432639,Jabari Smith Jr.,Out,Ankle,espn,"Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",,2026-12-22T17:27Z
-401910180,MEM,5112087,Jaylen Wells,Day-To-Day,Neck,espn,Wells (neck) is now questionable for Wednesday's game against Toronto.,,2026-12-23T19:04Z
 401910180,MEM,4593016,Quinten Post,Out,Ankle,espn,Post (ankle) has been ruled out for Wednesday's game against the Raptors.,,2026-12-22T23:08Z
-401910180,MEM,4903027,Cedric Coward,Day-To-Day,Neck,espn,Coward (neck) is questionable for Wednesday's game against the Raptors.,,2026-12-22T23:08Z
 401910180,MEM,5231919,Karim Lopez,Out,Hamstring,espn,Lopez (hamstring) has been ruled out for Monday's game at New Orleans.,,2026-12-21T19:11Z
 401910180,MEM,4596528,Lawson Lovering,Day-To-Day,Toe,espn,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,2026-12-15T15:22Z
+401910180,MEM,4065733,Ty Jerome,Out,Hamstring,espn,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
+401910180,MEM,5105550,GG Jackson,Out,Foot,espn,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910180,TOR,4431893,Jamison Battle,Out,Ankle,espn,"Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",,2026-12-23T23:40Z
 401910180,TOR,3134908,Jakob Poeltl,Out,Oblique,espn,"Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",,2026-12-23T23:39Z
 401910180,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",,2026-12-21T21:33Z
@@ -108,8 +109,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910183,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn-feed,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910183,IND,4592829,Quenton Jackson,Out,Foot,espn-feed,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910183,IND,4433076,Ben Sheppard,Out,Knee,espn-feed,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
-401910180,MEM,4065733,Ty Jerome,Out,Hamstring,espn-feed,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
-401910180,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910180,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910182,OKC,4683692,Cason Wallace,Out,Shoulder,espn-feed,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
 401910182,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z

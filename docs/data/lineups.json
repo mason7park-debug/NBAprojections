@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "checked_utc": "2026-12-24T00:11:46Z",
+ "checked_utc": "2026-12-24T00:31:30Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -137,11 +137,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Sam Merrill",
+     "name": "Donovan Mitchell",
      "pos": "SG"
     },
     {
-     "name": "Donovan Mitchell",
+     "name": "Sam Merrill",
      "pos": "SF"
     },
     {
@@ -497,15 +497,15 @@
    ]
   },
   "NY": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Josh Hart",
+     "name": "Mikal Bridges",
      "pos": "SG"
     },
     {
-     "name": "Mikal Bridges",
+     "name": "Josh Hart",
      "pos": "SF"
     },
     {
@@ -731,27 +731,27 @@
    ]
   },
   "UTAH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ace Bailey",
+     "name": "Keyonte George",
      "pos": "SG"
     },
     {
-     "name": "Lauri Markkanen",
+     "name": "Ace Bailey",
      "pos": "SF"
     },
     {
-     "name": "Keyonte George",
+     "name": "Brice Sensabaugh",
      "pos": "PG"
     },
     {
-     "name": "Jaren Jackson Jr.",
+     "name": "Lauri Markkanen",
      "pos": "PF"
     },
     {
-     "name": "Jusuf Nurki\u0107",
+     "name": "Jaren Jackson Jr.",
      "pos": "C"
     }
    ]

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "checked_utc": "2026-12-24T02:17:09Z",
+ "checked_utc": "2026-12-24T02:52:01Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -159,7 +159,7 @@
    ]
   },
   "DAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -185,7 +185,7 @@
    ]
   },
   "DEN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -341,7 +341,7 @@
    ]
   },
   "LAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -679,7 +679,7 @@
    ]
   },
   "SAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

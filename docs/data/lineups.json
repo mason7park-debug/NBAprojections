@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "checked_utc": "2026-12-24T00:31:30Z",
+ "checked_utc": "2026-12-24T01:50:41Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -289,7 +289,7 @@
    ]
   },
   "IND": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -367,7 +367,7 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -383,7 +383,7 @@
      "pos": "PG"
     },
     {
-     "name": "Cameron Boozer",
+     "name": "Kris Murray",
      "pos": "PF"
     },
     {
@@ -419,7 +419,7 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -427,7 +427,7 @@
      "pos": "SG"
     },
     {
-     "name": "AJ Green",
+     "name": "Kyle Kuzma",
      "pos": "SF"
     },
     {
@@ -435,7 +435,7 @@
      "pos": "PG"
     },
     {
-     "name": "Kyle Kuzma",
+     "name": "Pete Nance",
      "pos": "PF"
     },
     {
@@ -445,7 +445,7 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -453,7 +453,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jonathan Kuminga",
+     "name": "Jaden McDaniels",
      "pos": "SF"
     },
     {
@@ -461,7 +461,7 @@
      "pos": "PG"
     },
     {
-     "name": "Jaden McDaniels",
+     "name": "Jonathan Kuminga",
      "pos": "PF"
     },
     {
@@ -471,7 +471,7 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -479,7 +479,7 @@
      "pos": "SG"
     },
     {
-     "name": "Michael Porter Jr.",
+     "name": "Bryce McGowens",
      "pos": "SF"
     },
     {
@@ -487,7 +487,7 @@
      "pos": "PG"
     },
     {
-     "name": "Herbert Jones",
+     "name": "Michael Porter Jr.",
      "pos": "PF"
     },
     {
@@ -505,7 +505,7 @@
      "pos": "SG"
     },
     {
-     "name": "Josh Hart",
+     "name": "OG Anunoby",
      "pos": "SF"
     },
     {
@@ -513,7 +513,7 @@
      "pos": "PG"
     },
     {
-     "name": "OG Anunoby",
+     "name": "Josh Hart",
      "pos": "PF"
     },
     {
@@ -523,15 +523,15 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jared McCain",
+     "name": "Bennett Stirtz",
      "pos": "SG"
     },
     {
-     "name": "Bennett Stirtz",
+     "name": "Jared McCain",
      "pos": "SF"
     },
     {
@@ -601,7 +601,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -705,11 +705,11 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jamal Shead",
+     "name": "Immanuel Quickley",
      "pos": "SG"
     },
     {
@@ -717,7 +717,7 @@
      "pos": "SF"
     },
     {
-     "name": "Immanuel Quickley",
+     "name": "Jamal Shead",
      "pos": "PG"
     },
     {

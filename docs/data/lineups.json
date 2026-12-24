@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "checked_utc": "2026-12-24T03:07:51Z",
+ "checked_utc": "2026-12-24T03:11:22Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -253,11 +253,11 @@
      "pos": "PG"
     },
     {
-     "name": "Draymond Green",
+     "name": "Yaxel Lendeborg",
      "pos": "PF"
     },
     {
-     "name": "Yaxel Lendeborg",
+     "name": "Draymond Green",
      "pos": "C"
     }
    ]

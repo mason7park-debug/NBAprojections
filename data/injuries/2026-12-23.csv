@@ -94,16 +94,13 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910186,LAC,4432170,Isaiah Jackson,Out,Illness,espn,"Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",,2026-12-23T01:07Z
 401910186,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910186,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
-401910186,GS,4397886,Charles Bassey,Day-To-Day,,espn,,,
 401910186,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (left knee injury management) is out for Wednesday's game against the Clippers.,,2026-12-23T20:54Z
-401910186,GS,6589,Draymond Green,Out,Abdomen,espn,,,
-401910186,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,,,
 401910186,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
+401910186,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
+401910186,GS,3102531,Kristaps Porzingis,Out,Illness,espn,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
 401910172,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
 401910185,DAL,4683688,Dereck Lively II,Out,Foot,espn-feed,Lively (foot) has been cleared for full-contact practices and scrimmages.,,2026-12-21T15:08Z
 401910185,DAL,4278078,P.J. Washington,Out,Finger,espn-feed,"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",,2026-12-16T23:07Z
-401910186,GS,6430,Jimmy Butler III,Out,Knee,espn-feed,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
-401910186,GS,3102531,Kristaps Porzingis,Out,Illness,espn-feed,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
 401910180,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910182,OKC,4683692,Cason Wallace,Out,Shoulder,espn-feed,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
 401910182,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z

@@ -679,50 +679,49 @@ game_id,player_id,player,stat,line,source
 401910185,5211175,Zaccharie Risacher,AST,1.5,DraftKings
 401910185,5211175,Zaccharie Risacher,PTS,11.5,DraftKings
 401910185,5211175,Zaccharie Risacher,REB,4.5,DraftKings
-401910186,3064290,Aaron Gordon,3PM,1.5,DraftKings
-401910186,3064290,Aaron Gordon,AST,2.5,DraftKings
-401910186,3064290,Aaron Gordon,PTS,13.5,DraftKings
-401910186,3064290,Aaron Gordon,REB,5.5,DraftKings
-401910186,3448,Brook Lopez,3PM,1.5,DraftKings
-401910186,3448,Brook Lopez,AST,1.5,DraftKings
-401910186,3448,Brook Lopez,PTS,10.5,DraftKings
-401910186,3448,Brook Lopez,REB,4.5,DraftKings
-401910186,3913176,,3PM,1.5,DraftKings
-401910186,3913176,,AST,3.5,DraftKings
-401910186,3913176,,PTS,19.5,DraftKings
-401910186,3913176,,REB,5.5,DraftKings
-401910186,3975,,3PM,4.5,DraftKings
-401910186,3975,,AST,4.5,DraftKings
-401910186,3975,,PTS,25.5,DraftKings
-401910186,3975,,REB,3.5,DraftKings
-401910186,4065778,Max Strus,3PM,2.5,DraftKings
-401910186,4065778,Max Strus,AST,2.5,DraftKings
-401910186,4065778,Max Strus,PTS,9.5,DraftKings
-401910186,4065778,Max Strus,REB,4.5,DraftKings
-401910186,4396907,Darius Garland,3PM,2.5,DraftKings
-401910186,4396907,Darius Garland,AST,6.5,DraftKings
-401910186,4396907,Darius Garland,PTS,18.5,DraftKings
-401910186,4396907,Darius Garland,REB,2.5,DraftKings
-401910186,4702352,Kobe Sanders,3PM,1.5,DraftKings
-401910186,4702352,Kobe Sanders,AST,1.5,DraftKings
-401910186,4702352,Kobe Sanders,PTS,8.5,DraftKings
-401910186,4702352,Kobe Sanders,REB,2.5,DraftKings
-401910186,4709138,Brandin Podziemski,3PM,2.5,DraftKings
-401910186,4709138,Brandin Podziemski,AST,3.5,DraftKings
-401910186,4709138,Brandin Podziemski,PTS,15.5,DraftKings
-401910186,4709138,Brandin Podziemski,REB,5.5,DraftKings
-401910186,4997536,Gui Santos,3PM,0.5,DraftKings
-401910186,4997536,Gui Santos,AST,2.5,DraftKings
-401910186,4997536,Gui Santos,PTS,9.5,DraftKings
-401910186,4997536,Gui Santos,REB,4.5,DraftKings
-401910186,5075626,Baba Miller,AST,1.5,DraftKings
-401910186,5075626,Baba Miller,PTS,7.5,DraftKings
-401910186,5075626,Baba Miller,REB,4.5,DraftKings
-401910186,5175737,Yaxel Lendeborg,3PM,1.5,DraftKings
-401910186,5175737,Yaxel Lendeborg,AST,3.5,DraftKings
-401910186,5175737,Yaxel Lendeborg,PTS,17.5,DraftKings
-401910186,5175737,Yaxel Lendeborg,REB,6.5,DraftKings
-401910186,6589,Draymond Green,3PM,0.5,DraftKings
-401910186,6589,Draymond Green,AST,6.5,DraftKings
-401910186,6589,Draymond Green,PTS,4.5,DraftKings
-401910186,6589,Draymond Green,REB,4.5,DraftKings
+401910186,3064290,Aaron Gordon,3PM,1.5,Draft Kings
+401910186,3064290,Aaron Gordon,AST,2.5,Draft Kings
+401910186,3064290,Aaron Gordon,PTS,13.5,Draft Kings
+401910186,3064290,Aaron Gordon,REB,5.5,Draft Kings
+401910186,3448,Brook Lopez,3PM,1.5,Draft Kings
+401910186,3448,Brook Lopez,AST,1.5,Draft Kings
+401910186,3448,Brook Lopez,PTS,9.5,Draft Kings
+401910186,3448,Brook Lopez,REB,3.5,Draft Kings
+401910186,3913176,,3PM,1.5,Draft Kings
+401910186,3913176,,AST,3.5,Draft Kings
+401910186,3913176,,PTS,19.5,Draft Kings
+401910186,3913176,,REB,4.5,Draft Kings
+401910186,3975,,3PM,4.5,Draft Kings
+401910186,3975,,AST,4.5,Draft Kings
+401910186,3975,,PTS,25.5,Draft Kings
+401910186,3975,,REB,3.5,Draft Kings
+401910186,4065778,Max Strus,3PM,1.5,Draft Kings
+401910186,4065778,Max Strus,AST,2.5,Draft Kings
+401910186,4065778,Max Strus,PTS,9.5,Draft Kings
+401910186,4065778,Max Strus,REB,4.5,Draft Kings
+401910186,4396907,Darius Garland,3PM,2.5,Draft Kings
+401910186,4396907,Darius Garland,AST,6.5,Draft Kings
+401910186,4396907,Darius Garland,PTS,18.5,Draft Kings
+401910186,4702352,Kobe Sanders,3PM,1.5,Draft Kings
+401910186,4702352,Kobe Sanders,AST,1.5,Draft Kings
+401910186,4702352,Kobe Sanders,PTS,7.5,Draft Kings
+401910186,4702352,Kobe Sanders,REB,2.5,Draft Kings
+401910186,4709138,Brandin Podziemski,3PM,2.5,Draft Kings
+401910186,4709138,Brandin Podziemski,AST,3.5,Draft Kings
+401910186,4709138,Brandin Podziemski,PTS,15.5,Draft Kings
+401910186,4709138,Brandin Podziemski,REB,5.5,Draft Kings
+401910186,4997536,Gui Santos,3PM,0.5,Draft Kings
+401910186,4997536,Gui Santos,AST,2.5,Draft Kings
+401910186,4997536,Gui Santos,PTS,9.5,Draft Kings
+401910186,4997536,Gui Santos,REB,4.5,Draft Kings
+401910186,5075626,Baba Miller,AST,1.5,Draft Kings
+401910186,5075626,Baba Miller,PTS,8.5,Draft Kings
+401910186,5075626,Baba Miller,REB,4.5,Draft Kings
+401910186,5175737,Yaxel Lendeborg,3PM,1.5,Draft Kings
+401910186,5175737,Yaxel Lendeborg,AST,3.5,Draft Kings
+401910186,5175737,Yaxel Lendeborg,PTS,17.5,Draft Kings
+401910186,5175737,Yaxel Lendeborg,REB,6.5,Draft Kings
+401910186,6589,Draymond Green,3PM,0.5,Draft Kings
+401910186,6589,Draymond Green,AST,6.5,Draft Kings
+401910186,6589,Draymond Green,PTS,4.5,Draft Kings
+401910186,6589,Draymond Green,REB,4.5,Draft Kings

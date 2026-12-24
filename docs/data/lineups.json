@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "checked_utc": "2026-12-24T02:52:01Z",
+ "checked_utc": "2026-12-24T03:07:51Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -237,7 +237,7 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -253,11 +253,11 @@
      "pos": "PG"
     },
     {
-     "name": "Yaxel Lendeborg",
+     "name": "Draymond Green",
      "pos": "PF"
     },
     {
-     "name": "Draymond Green",
+     "name": "Yaxel Lendeborg",
      "pos": "C"
     }
    ]
@@ -315,7 +315,7 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -323,7 +323,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kobe Sanders",
+     "name": "Aaron Gordon",
      "pos": "SF"
     },
     {
@@ -331,11 +331,11 @@
      "pos": "PG"
     },
     {
-     "name": "Aaron Gordon",
+     "name": "Baba Miller",
      "pos": "PF"
     },
     {
-     "name": "Brook Lopez",
+     "name": "Yanic Konan Niederh\u00e4user",
      "pos": "C"
     }
    ]

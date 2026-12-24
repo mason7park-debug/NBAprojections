@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "checked_utc": "2026-12-23T23:31:23Z",
+ "checked_utc": "2026-12-24T00:01:14Z",
  "teams": {
   "ATL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -81,15 +81,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -137,11 +137,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Donovan Mitchell",
+     "name": "Sam Merrill",
      "pos": "SG"
     },
     {
-     "name": "Sam Merrill",
+     "name": "Donovan Mitchell",
      "pos": "SF"
     },
     {
@@ -211,7 +211,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -271,7 +271,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kevin Durant",
+     "name": "Marcus Smart",
      "pos": "SF"
     },
     {
@@ -279,7 +279,7 @@
      "pos": "PG"
     },
     {
-     "name": "Tari Eason",
+     "name": "Kevin Durant",
      "pos": "PF"
     },
     {
@@ -549,7 +549,7 @@
    ]
   },
   "ORL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -725,7 +725,7 @@
      "pos": "PF"
     },
     {
-     "name": "Jakob Poeltl",
+     "name": "Collin Murray-Boyles",
      "pos": "C"
     }
    ]
@@ -757,15 +757,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Kyshawn George",
      "pos": "SF"
     },
     {
@@ -773,7 +773,7 @@
      "pos": "PG"
     },
     {
-     "name": "Will Riley",
+     "name": "Bilal Coulibaly",
      "pos": "PF"
     },
     {

@@ -151,6 +151,11 @@ game_id,player_id,player,stat,line,source
 401909100,3133626,Kenrich Williams,AST,1.5,DraftKings
 401909100,3133626,Kenrich Williams,PTS,9.5,DraftKings
 401909100,3133626,Kenrich Williams,REB,4.5,DraftKings
+401909100,3136196,Trey Lyles,3PM,1.5,DraftKings
+401909100,3136196,Trey Lyles,PTS,10.5,DraftKings
+401909100,3136196,Trey Lyles,REB,6.5,DraftKings
+401909100,3934673,,3PM,1.5,DraftKings
+401909100,3934673,,PTS,7.5,DraftKings
 401909100,4222252,Isaiah Hartenstein,AST,3.5,DraftKings
 401909100,4222252,Isaiah Hartenstein,PTS,9.5,DraftKings
 401909100,4222252,Isaiah Hartenstein,REB,11.5,DraftKings
@@ -158,7 +163,7 @@ game_id,player_id,player,stat,line,source
 401909100,4278073,Shai Gilgeous-Alexander,AST,4.5,DraftKings
 401909100,4278073,Shai Gilgeous-Alexander,PTS,31.5,DraftKings
 401909100,4278073,Shai Gilgeous-Alexander,REB,3.5,DraftKings
-401909100,4397002,Ayo Dosunmu,3PM,1.5,DraftKings
+401909100,4397002,Ayo Dosunmu,3PM,2.5,DraftKings
 401909100,4397002,Ayo Dosunmu,AST,3.5,DraftKings
 401909100,4397002,Ayo Dosunmu,PTS,18.5,DraftKings
 401909100,4397002,Ayo Dosunmu,REB,4.5,DraftKings

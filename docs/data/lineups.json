@@ -1,164 +1,8 @@
 {
- "date": "2026-12-24",
- "checked_utc": "2026-12-24T07:27:35Z",
+ "date": "2026-12-25",
+ "checked_utc": "2026-12-25T09:30:38Z",
  "teams": {
-  "ATL": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "BKN": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
   "BOS": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "CHA": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "CHI": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "CLE": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "DAL": {
    "status": "Expected",
    "source": "rotowire",
    "starters": [
@@ -210,38 +54,12 @@
     }
    ]
   },
-  "DET": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
   "GS": {
    "status": "Expected",
    "source": "rotowire",
    "starters": [
     {
-     "name": "Very Likely To Play",
+     "name": "Toss Up To Play",
      "pos": ""
     },
     {
@@ -257,116 +75,12 @@
      "pos": ""
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "HOU": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "IND": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "LAC": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
+     "name": "Likely To Play",
      "pos": ""
     }
    ]
   },
   "LAL": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "MEM": {
    "status": "Expected",
    "source": "rotowire",
    "starters": [
@@ -418,32 +132,6 @@
     }
    ]
   },
-  "MIL": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
   "MIN": {
    "status": "Expected",
    "source": "rotowire",
@@ -457,33 +145,7 @@
      "pos": ""
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "NO": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
+     "name": "Toss Up To Play",
      "pos": ""
     },
     {
@@ -548,32 +210,6 @@
     }
    ]
   },
-  "ORL": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
   "PHI": {
    "status": "Expected",
    "source": "rotowire",
@@ -591,172 +227,16 @@
      "pos": ""
     },
     {
-     "name": "Very Likely To Play",
+     "name": "Likely To Play",
      "pos": ""
     },
     {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "PHX": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "POR": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
+     "name": "Likely To Play",
      "pos": ""
     }
    ]
   },
   "SA": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "SAC": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "TOR": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "UTAH": {
-   "status": "Expected",
-   "source": "rotowire",
-   "starters": [
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    },
-    {
-     "name": "Very Likely To Play",
-     "pos": ""
-    }
-   ]
-  },
-  "WSH": {
    "status": "Expected",
    "source": "rotowire",
    "starters": [

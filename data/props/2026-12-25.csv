@@ -44,14 +44,14 @@ game_id,player_id,player,stat,line,source
 401909098,3032977,Giannis Antetokounmpo,3PM,0.5,Draft Kings
 401909098,3032977,Giannis Antetokounmpo,AST,5.5,Draft Kings
 401909098,3032977,Giannis Antetokounmpo,PTS,26.5,Draft Kings
-401909098,3032977,Giannis Antetokounmpo,REB,12.5,Draft Kings
+401909098,3032977,Giannis Antetokounmpo,REB,11.5,Draft Kings
 401909098,3078576,Derrick White,3PM,2.5,Draft Kings
-401909098,3078576,Derrick White,AST,5.5,Draft Kings
+401909098,3078576,Derrick White,AST,4.5,Draft Kings
 401909098,3078576,Derrick White,PTS,14.5,Draft Kings
 401909098,3078576,Derrick White,REB,3.5,Draft Kings
 401909098,4065648,Jayson Tatum,3PM,3.5,Draft Kings
 401909098,4065648,Jayson Tatum,AST,6.5,Draft Kings
-401909098,4065648,Jayson Tatum,PTS,28.5,Draft Kings
+401909098,4065648,Jayson Tatum,PTS,27.5,Draft Kings
 401909098,4065648,Jayson Tatum,REB,7.5,Draft Kings
 401909098,4066261,Bam Adebayo,3PM,1.5,Draft Kings
 401909098,4066261,Bam Adebayo,AST,3.5,Draft Kings
@@ -71,6 +71,7 @@ game_id,player_id,player,stat,line,source
 401909098,4278053,Davion Mitchell,REB,2.5,Draft Kings
 401909098,4351852,Mitchell Robinson,PTS,5.5,Draft Kings
 401909098,4351852,Mitchell Robinson,REB,6.5,Draft Kings
+401909098,4397424,Neemias Queta,3PM,0.5,Draft Kings
 401909098,4397424,Neemias Queta,AST,1.5,Draft Kings
 401909098,4397424,Neemias Queta,PTS,10.5,Draft Kings
 401909098,4397424,Neemias Queta,REB,7.5,Draft Kings
@@ -81,7 +82,6 @@ game_id,player_id,player,stat,line,source
 401909098,6475,Klay Thompson,3PM,3.5,Draft Kings
 401909098,6475,Klay Thompson,AST,1.5,Draft Kings
 401909098,6475,Klay Thompson,PTS,12.5,Draft Kings
-401909098,6475,Klay Thompson,REB,2.5,Draft Kings
 401909099,1966,LeBron James,3PM,1.5,Draft Kings
 401909099,1966,LeBron James,AST,6.5,Draft Kings
 401909099,1966,LeBron James,PTS,19.5,Draft Kings

@@ -5,7 +5,7 @@ game_id,player_id,player,stat,line,source
 401909097,3062679,Josh Hart,REB,7.5,DraftKings
 401909097,3136195,Karl-Anthony Towns,3PM,1.5,DraftKings
 401909097,3136195,Karl-Anthony Towns,AST,3.5,DraftKings
-401909097,3136195,Karl-Anthony Towns,PTS,18.5,DraftKings
+401909097,3136195,Karl-Anthony Towns,PTS,19.5,DraftKings
 401909097,3136195,Karl-Anthony Towns,REB,12.5,DraftKings
 401909097,3147657,Mikal Bridges,3PM,1.5,DraftKings
 401909097,3147657,Mikal Bridges,AST,3.5,DraftKings
@@ -16,9 +16,9 @@ game_id,player_id,player,stat,line,source
 401909097,3934672,Jalen Brunson,PTS,25.5,DraftKings
 401909097,3934672,Jalen Brunson,REB,2.5,DraftKings
 401909097,3934719,OG Anunoby,3PM,1.5,DraftKings
-401909097,3934719,OG Anunoby,AST,2.5,DraftKings
+401909097,3934719,OG Anunoby,AST,1.5,DraftKings
 401909097,3934719,OG Anunoby,PTS,15.5,DraftKings
-401909097,3934719,OG Anunoby,REB,5.5,DraftKings
+401909097,3934719,OG Anunoby,REB,4.5,DraftKings
 401909097,4395630,Devin Vassell,3PM,1.5,DraftKings
 401909097,4395630,Devin Vassell,AST,2.5,DraftKings
 401909097,4395630,Devin Vassell,PTS,11.5,DraftKings
@@ -32,7 +32,7 @@ game_id,player_id,player,stat,line,source
 401909097,4845367,Stephon Castle,PTS,15.5,DraftKings
 401909097,4845367,Stephon Castle,REB,4.5,DraftKings
 401909097,5037871,Dylan Harper,3PM,1.5,DraftKings
-401909097,5037871,Dylan Harper,AST,4.5,DraftKings
+401909097,5037871,Dylan Harper,AST,5.5,DraftKings
 401909097,5037871,Dylan Harper,PTS,18.5,DraftKings
 401909097,5037871,Dylan Harper,REB,5.5,DraftKings
 401909097,5104157,Victor Wembanyama,3PM,1.5,DraftKings
@@ -107,7 +107,7 @@ game_id,player_id,player,stat,line,source
 401909099,4351851,Anfernee Simons,PTS,6.5,DraftKings
 401909099,4397014,Quentin Grimes,3PM,2.5,DraftKings
 401909099,4397014,Quentin Grimes,AST,3.5,DraftKings
-401909099,4397014,Quentin Grimes,PTS,17.5,DraftKings
+401909099,4397014,Quentin Grimes,PTS,18.5,DraftKings
 401909099,4397014,Quentin Grimes,REB,3.5,DraftKings
 401909099,4431678,Tyrese Maxey,3PM,2.5,DraftKings
 401909099,4431678,Tyrese Maxey,AST,4.5,DraftKings
@@ -126,7 +126,7 @@ game_id,player_id,player,stat,line,source
 401909099,5105637,Adem Bona,REB,5.5,DraftKings
 401909099,5124612,VJ Edgecombe,3PM,1.5,DraftKings
 401909099,5124612,VJ Edgecombe,AST,3.5,DraftKings
-401909099,5124612,VJ Edgecombe,PTS,13.5,DraftKings
+401909099,5124612,VJ Edgecombe,PTS,12.5,DraftKings
 401909099,5124612,VJ Edgecombe,REB,5.5,DraftKings
 401909100,2991350,Alex Caruso,3PM,1.5,DraftKings
 401909100,2991350,Alex Caruso,AST,2.5,DraftKings
@@ -167,11 +167,11 @@ game_id,player_id,player,stat,line,source
 401909100,4683778,Jared McCain,PTS,15.5,DraftKings
 401909100,4683778,Jared McCain,REB,2.5,DraftKings
 401909100,5174983,Aday Mara,AST,2.5,DraftKings
-401909100,5174983,Aday Mara,PTS,13.5,DraftKings
+401909100,5174983,Aday Mara,PTS,12.5,DraftKings
 401909100,5174983,Aday Mara,REB,8.5,DraftKings
 401909100,5241364,Bennett Stirtz,3PM,1.5,DraftKings
 401909100,5241364,Bennett Stirtz,AST,1.5,DraftKings
-401909100,5241364,Bennett Stirtz,PTS,7.5,DraftKings
+401909100,5241364,Bennett Stirtz,PTS,8.5,DraftKings
 401909100,5241364,Bennett Stirtz,REB,2.5,DraftKings
 401909101,2991139,Kris Dunn,PTS,5.5,DraftKings
 401909101,3112335,Nikola Jokic,3PM,1.5,DraftKings

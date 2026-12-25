@@ -11,10 +11,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401909099,PHI,3059318,Joel Embiid,Out,Ankle,espn,"Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",,2026-12-25T16:11Z
 401909099,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
 401909100,MIN,4433247,Jonathan Kuminga,Out,Foot,espn,Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.,,2026-12-25T19:20Z
-401909100,MIN,3934673,Donte DiVincenzo,Out,,espn,DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.,yes,2026-12-24T23:22Z
 401909100,MIN,4432847,Terrence Shannon Jr.,Out,Wrist,espn,Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.,,2026-12-24T23:12Z
 401909100,MIN,4592492,Bones Hyland,Out,Ankle,espn,Hyland (right ankle sprain) is out for Friday's game against the Thunder.,,2026-12-24T23:09Z
 401909100,MIN,5279133,Joan Beringer,Out,Knee,espn,Beringer (knee) has been ruled out for Friday's game against Oklahoma City.,,2026-12-24T23:06Z
+401909100,MIN,4594268,Anthony Edwards,Out,Knee,espn,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",,2026-12-24T19:06Z
 401909100,OKC,4432823,Jaylin Williams,Out,Illness,espn,"Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",,2026-12-24T22:04Z
 401909100,OKC,4900671,Ajay Mitchell,Out,Knee,espn,"The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",,2026-12-19T19:23Z
 401909100,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
@@ -30,5 +30,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401909101,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile (thumb) has been ruled out for Friday's game against Golden State.,,2026-12-25T00:53Z
 401909101,DEN,3978,DeMar DeRozan,Out,Personal,espn,"DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",,2026-12-24T23:30Z
 401909101,GS,3102531,Kristaps Porzingis,Out,Illness,espn-feed,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
-401909100,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",,2026-12-24T19:06Z
 401909100,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z

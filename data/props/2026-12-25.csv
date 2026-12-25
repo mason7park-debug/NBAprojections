@@ -115,10 +115,11 @@ game_id,player_id,player,stat,line,source
 401909099,4277811,Collin Sexton,3PM,1.5,DraftKings
 401909099,4277811,Collin Sexton,AST,2.5,DraftKings
 401909099,4277811,Collin Sexton,PTS,13.5,DraftKings
+401909099,4277811,Collin Sexton,REB,2.5,DraftKings
 401909099,4351851,Anfernee Simons,3PM,1.5,DraftKings
 401909099,4351851,Anfernee Simons,PTS,6.5,DraftKings
 401909099,4397014,Quentin Grimes,3PM,2.5,DraftKings
-401909099,4397014,Quentin Grimes,AST,3.5,DraftKings
+401909099,4397014,Quentin Grimes,AST,4.5,DraftKings
 401909099,4397014,Quentin Grimes,PTS,17.5,DraftKings
 401909099,4397014,Quentin Grimes,REB,3.5,DraftKings
 401909099,4431678,Tyrese Maxey,3PM,2.5,DraftKings
@@ -144,7 +145,7 @@ game_id,player_id,player,stat,line,source
 401909100,2991350,Alex Caruso,AST,2.5,DraftKings
 401909100,2991350,Alex Caruso,PTS,8.5,DraftKings
 401909100,2991350,Alex Caruso,REB,3.5,DraftKings
-401909100,3032976,Rudy Gobert,AST,1.5,DraftKings
+401909100,3032976,Rudy Gobert,AST,2.5,DraftKings
 401909100,3032976,Rudy Gobert,PTS,10.5,DraftKings
 401909100,3032976,Rudy Gobert,REB,11.5,DraftKings
 401909100,3133626,Kenrich Williams,3PM,1.5,DraftKings

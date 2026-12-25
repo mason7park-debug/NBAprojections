@@ -1,9 +1,9 @@
 {
  "date": "2026-12-25",
- "checked_utc": "2026-12-25T19:03:14Z",
+ "checked_utc": "2026-12-25T19:30:55Z",
  "teams": {
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -11,7 +11,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jayson Tatum",
+     "name": "Paul George",
      "pos": "SF"
     },
     {
@@ -19,7 +19,7 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Jayson Tatum",
      "pos": "PF"
     },
     {
@@ -107,7 +107,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -141,7 +141,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jonathan Kuminga",
+     "name": "Donte DiVincenzo",
      "pos": "SF"
     },
     {

@@ -24,8 +24,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910189,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910189,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910190,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910190,NO,4997538,Karlo Matkovic,Out,Achilles,espn,Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.,,2026-12-25T22:48Z
-401910190,NO,4683634,Bennedict Mathurin,Out,,espn,,,
 401910191,ORL,5239561,Jase Richardson,Out,Concussion,espn,Richardson (concussion) has been ruled out for Saturday's game against Toronto.,,2026-12-26T16:51Z
 401910191,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",,2026-12-23T16:18Z
 401910191,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (ankle) has been ruled out for Monday's game against the Kings.,,2026-12-21T16:20Z
@@ -36,16 +34,16 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910191,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",,2026-12-21T21:33Z
 401910191,TOR,4433134,Scottie Barnes,Out,Knee,espn,"Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",,2026-12-20T19:05Z
 401910191,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
+401910192,CHI,5242496,Noa Essengue,Day-To-Day,Hip,espn,Essengue (hip) has been upgraded to probable for Saturday's game against Detroit.,,2026-12-26T17:50Z
+401910192,CHI,4431687,Patrick Williams,Out,Hamstring,espn,Williams (hamstring) has been ruled out for Saturday's game against Detroit.,,2026-12-26T17:46Z
 401910192,CHI,5095151,Caleb Wilson,Out,Hand,espn,Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.,,2026-12-26T17:38Z
-401910192,CHI,4431687,Patrick Williams,Day-To-Day,Hamstring,espn,Williams (hamstring) is listed as questionable for Saturday's game against Detroit.,,2026-12-25T23:18Z
 401910192,CHI,4397189,Jalen Smith,Out,Calf,espn,Smith (calf) has been ruled out for Saturday's game against the Pistons.,,2026-12-25T23:13Z
-401910192,CHI,5242496,Noa Essengue,Day-To-Day,Hip,espn,Essengue (hip) is questionable for Saturday's game against the Pistons.,,2026-12-25T23:06Z
 401910192,DET,4433621,Jalen Duren,Out,Hamstring,espn,Duren (hamstring) has been ruled out for Saturday's game against the Bulls,,2026-12-25T22:58Z
 401910192,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",,2026-12-10T20:24Z
 401910192,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
-401910193,DAL,5106040,Tobi Lawal,Day-To-Day,Ankle,espn,Lawal (ankle) is questionable for Saturday's game against the Suns.,,2026-12-25T23:42Z
-401910193,DAL,5148538,Tarik Biberovic,Out,Heel,espn,Biberovic (heel) is questionable for Saturday's game against Phoenix.,,2026-12-25T23:35Z
-401910193,DAL,4278594,Naji Marshall,Day-To-Day,Shoulder,espn,Marshall (shoulder) is questionable for Saturday's game against the Suns.,,2026-12-25T23:31Z
+401910193,DAL,5148538,Tarik Biberovic,Out,Heel,espn,Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns.,,2026-12-26T17:57Z
+401910193,DAL,5106040,Tobi Lawal,Day-To-Day,Ankle,espn,Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.,,2026-12-26T17:53Z
+401910193,DAL,4278594,Naji Marshall,Day-To-Day,Shoulder,espn,Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix.,,2026-12-26T17:44Z
 401910193,DAL,6442,Kyrie Irving,Out,Knee,espn,Irving (knee) has been ruled out for Saturday's game against the Suns.,,2026-12-25T23:27Z
 401910193,DAL,5105806,Jett Howard,Out,Knee,espn,Howard (knee) has been ruled out for Wednesday's game against the Kings.,,2026-12-23T21:07Z
 401910193,PHX,4278585,Collin Gillespie,Out,Ankle,espn,Gillespie (ankle) is questionable for Saturday's game against the Mavericks.,,2026-12-25T23:48Z

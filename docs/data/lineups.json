@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T17:01:11Z",
+ "checked_utc": "2026-12-26T17:31:08Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -397,7 +397,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kyshawn George",
+     "name": "Bilal Coulibaly",
      "pos": "SG"
     },
     {
@@ -409,7 +409,7 @@
      "pos": "PG"
     },
     {
-     "name": "Anthony Davis",
+     "name": "Will Riley",
      "pos": "PF"
     },
     {

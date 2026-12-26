@@ -22,8 +22,8 @@ date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_u
 2026-12-25,401909100,2026-12-26T01:00Z,4431671,Jaden McDaniels,MIN,OKC,REB,5.5,over,rule:model_edge,model 7.0 vs line 5.5,2026-12-26T00:31:17Z,5.0,loss
 2026-12-25,401909100,2026-12-26T01:00Z,3136196,Trey Lyles,MIN,OKC,PTS,9.5,over,rule:fill_in,"moved into the starting five, 26.8 min",2026-12-26T00:31:17Z,9.0,loss
 2026-12-25,401909100,2026-12-26T01:00Z,3136196,Trey Lyles,MIN,OKC,REB,5.5,over,rule:model_edge,model 6.7 vs line 5.5,2026-12-26T00:31:17Z,6.0,win
-2026-12-25,401909101,2026-12-26T03:30Z,3936099,Derrick Jones Jr.,DEN,GS,PTS,10.5,over,rule:model_edge,model 13.0 vs line 10.5,2026-12-26T03:23:19Z,8.0,loss
-2026-12-25,401909101,2026-12-26T03:30Z,3936099,Derrick Jones Jr.,DEN,GS,PTS,10.5,over,rule:fill_in,"moved into the starting five, 28.8 min",2026-12-26T03:23:19Z,8.0,loss
+2026-12-25,401909101,2026-12-26T03:30Z,3936099,Derrick Jones Jr.,DEN,GS,PTS,10.5,over,rule:model_edge,model 13.0 vs line 10.5,2026-12-26T03:23:19Z,10.0,loss
+2026-12-25,401909101,2026-12-26T03:30Z,3936099,Derrick Jones Jr.,DEN,GS,PTS,10.5,over,rule:fill_in,"moved into the starting five, 28.8 min",2026-12-26T03:23:19Z,10.0,loss
 2026-12-25,401909101,2026-12-26T03:30Z,2991139,Kris Dunn,DEN,GS,PTS,6.5,under,rule:model_edge,model 5.1 vs line 6.5,2026-12-26T03:23:19Z,0.0,win
 2026-12-25,401909101,2026-12-26T03:30Z,4397886,Charles Bassey,GS,DEN,PTS,7.5,over,rule:model_edge,model 10.4 vs line 7.5,2026-12-26T03:23:19Z,2.0,loss
 2026-12-25,401909101,2026-12-26T03:30Z,4397886,Charles Bassey,GS,DEN,REB,5.5,over,rule:model_edge,model 7.6 vs line 5.5,2026-12-26T03:23:19Z,2.0,loss

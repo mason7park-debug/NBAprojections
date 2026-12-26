@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T20:49:39Z",
+ "checked_utc": "2026-12-26T21:16:59Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -375,7 +375,7 @@
      "pos": "SG"
     },
     {
-     "name": "Lauri Markkanen",
+     "name": "Brice Sensabaugh",
      "pos": "SF"
     },
     {
@@ -383,11 +383,11 @@
      "pos": "PG"
     },
     {
-     "name": "Jaren Jackson Jr.",
+     "name": "Lauri Markkanen",
      "pos": "PF"
     },
     {
-     "name": "Jusuf Nurki\u0107",
+     "name": "Jaren Jackson Jr.",
      "pos": "C"
     }
    ]

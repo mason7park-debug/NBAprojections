@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "checked_utc": "2026-12-26T00:31:16Z",
+ "checked_utc": "2026-12-26T01:42:22Z",
  "teams": {
   "BOS": {
    "status": "Confirmed",
@@ -133,7 +133,7 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -141,7 +141,7 @@
      "pos": "SG"
     },
     {
-     "name": "Donte DiVincenzo",
+     "name": "Jaylen Clark",
      "pos": "SF"
     },
     {
@@ -185,7 +185,7 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -193,7 +193,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kenrich Williams",
+     "name": "Alex Caruso",
      "pos": "SF"
     },
     {
@@ -201,7 +201,7 @@
      "pos": "PG"
     },
     {
-     "name": "Alex Caruso",
+     "name": "Kenrich Williams",
      "pos": "PF"
     },
     {

@@ -56,11 +56,11 @@ game_id,player_id,player,stat,line,source
 401910188,4278039,Nickeil Alexander-Walker,REB,3.5,DraftKings
 401910188,4280151,Corey Kispert,3PM,2.5,DraftKings
 401910188,4280151,Corey Kispert,AST,1.5,DraftKings
-401910188,4280151,Corey Kispert,PTS,12.5,DraftKings
+401910188,4280151,Corey Kispert,PTS,13.5,DraftKings
 401910188,4280151,Corey Kispert,REB,3.5,DraftKings
 401910188,4396971,Naz Reid,3PM,2.5,DraftKings
 401910188,4396971,Naz Reid,AST,2.5,DraftKings
-401910188,4396971,Naz Reid,PTS,18.5,DraftKings
+401910188,4396971,Naz Reid,PTS,19.5,DraftKings
 401910188,4396971,Naz Reid,REB,8.5,DraftKings
 401910188,4397020,Luguentz Dort,3PM,1.5,DraftKings
 401910188,4397020,Luguentz Dort,AST,1.5,DraftKings
@@ -80,6 +80,8 @@ game_id,player_id,player,stat,line,source
 401910188,4869342,Dyson Daniels,AST,6.5,DraftKings
 401910188,4869342,Dyson Daniels,PTS,9.5,DraftKings
 401910188,4869342,Dyson Daniels,REB,7.5,DraftKings
+401910188,5106262,Zuby Ejiofor,PTS,6.5,DraftKings
+401910188,5106262,Zuby Ejiofor,REB,3.5,DraftKings
 401910188,5149077,Kingston Flemings,3PM,0.5,DraftKings
 401910188,5149077,Kingston Flemings,AST,5.5,DraftKings
 401910188,5149077,Kingston Flemings,PTS,11.5,DraftKings
@@ -146,7 +148,7 @@ game_id,player_id,player,stat,line,source
 401910190,4432194,Day'Ron Sharpe,REB,8.5,DraftKings
 401910190,4437244,Jalen Green,3PM,1.5,DraftKings
 401910190,4437244,Jalen Green,AST,3.5,DraftKings
-401910190,4437244,Jalen Green,PTS,15.5,DraftKings
+401910190,4437244,Jalen Green,PTS,16.5,DraftKings
 401910190,4437244,Jalen Green,REB,3.5,DraftKings
 401910190,4869780,Derik Queen,AST,2.5,DraftKings
 401910190,4869780,Derik Queen,PTS,9.5,DraftKings
@@ -248,7 +250,7 @@ game_id,player_id,player,stat,line,source
 401910193,3136193,Devin Booker,PTS,29.5,DraftKings
 401910193,3136193,Devin Booker,REB,3.5,DraftKings
 401910193,3138160,Caleb Martin,3PM,1.5,DraftKings
-401910193,3138160,Caleb Martin,AST,3.5,DraftKings
+401910193,3138160,Caleb Martin,AST,2.5,DraftKings
 401910193,3138160,Caleb Martin,PTS,8.5,DraftKings
 401910193,3138160,Caleb Martin,REB,3.5,DraftKings
 401910193,3907497,,3PM,1.5,DraftKings
@@ -291,7 +293,7 @@ game_id,player_id,player,stat,line,source
 401910194,3064290,Aaron Gordon,REB,5.5,DraftKings
 401910194,3448,Brook Lopez,3PM,1.5,DraftKings
 401910194,3448,Brook Lopez,PTS,9.5,DraftKings
-401910194,3448,Brook Lopez,REB,4.5,DraftKings
+401910194,3448,Brook Lopez,REB,3.5,DraftKings
 401910194,3913176,,3PM,1.5,DraftKings
 401910194,3913176,,AST,3.5,DraftKings
 401910194,3913176,,PTS,19.5,DraftKings

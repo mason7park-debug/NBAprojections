@@ -1,9 +1,9 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T20:01:03Z",
+ "checked_utc": "2026-12-26T20:28:17Z",
  "teams": {
   "ATL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -55,19 +55,19 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Dennis Schr\u00f6der",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Christian Anderson",
      "pos": "SF"
     },
     {
-     "name": "Christian Anderson",
+     "name": "Dennis Schr\u00f6der",
      "pos": "PG"
     },
     {

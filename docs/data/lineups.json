@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T23:36:41Z",
+ "checked_utc": "2026-12-26T23:39:43Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -341,11 +341,11 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jamal Shead",
+     "name": "Immanuel Quickley",
      "pos": "SG"
     },
     {
@@ -353,11 +353,11 @@
      "pos": "SF"
     },
     {
-     "name": "Immanuel Quickley",
+     "name": "Ja'Kobe Walter",
      "pos": "PG"
     },
     {
-     "name": "Allen Graves",
+     "name": "Collin Murray-Boyles",
      "pos": "PF"
     },
     {

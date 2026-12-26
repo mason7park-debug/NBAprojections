@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "checked_utc": "2026-12-26T03:11:30Z",
+ "checked_utc": "2026-12-26T03:17:32Z",
  "teams": {
   "BOS": {
    "status": "Confirmed",
@@ -33,19 +33,19 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Christian Braun",
+     "name": "Jamal Murray",
      "pos": "SG"
     },
     {
-     "name": "Cameron Johnson",
+     "name": "Derrick Jones Jr.",
      "pos": "SF"
     },
     {
-     "name": "Jamal Murray",
+     "name": "Christian Braun",
      "pos": "PG"
     },
     {
-     "name": "Derrick Jones Jr.",
+     "name": "Cameron Johnson",
      "pos": "PF"
     },
     {

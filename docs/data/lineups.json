@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T17:31:08Z",
+ "checked_utc": "2026-12-26T17:51:47Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -315,11 +315,11 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jayson Kent",
+     "name": "Deni Avdija",
      "pos": "SG"
     },
     {
@@ -331,7 +331,7 @@
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Jayson Kent",
      "pos": "PF"
     },
     {
@@ -393,15 +393,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Bilal Coulibaly",
+     "name": "AJ Dybantsa",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Bilal Coulibaly",
      "pos": "SF"
     },
     {

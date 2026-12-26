@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "checked_utc": "2026-12-26T03:05:18Z",
+ "checked_utc": "2026-12-26T03:08:28Z",
  "teams": {
   "BOS": {
    "status": "Confirmed",
@@ -55,7 +55,7 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

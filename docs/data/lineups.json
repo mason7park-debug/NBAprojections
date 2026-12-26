@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T22:35:52Z",
+ "checked_utc": "2026-12-26T22:38:54Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -33,11 +33,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -237,7 +237,7 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -257,7 +257,7 @@
      "pos": "PF"
     },
     {
-     "name": "Yves Missi",
+     "name": "DeAndre Jordan",
      "pos": "C"
     }
    ]

@@ -198,7 +198,7 @@ game_id,player_id,player,stat,line,source
 401909101,3112335,Nikola Jokic,AST,9.5,DraftKings
 401909101,3112335,Nikola Jokic,PTS,24.5,DraftKings
 401909101,3112335,Nikola Jokic,REB,10.5,DraftKings
-401909101,3138196,Cameron Johnson,3PM,2.5,DraftKings
+401909101,3138196,Cameron Johnson,3PM,1.5,DraftKings
 401909101,3138196,Cameron Johnson,AST,2.5,DraftKings
 401909101,3138196,Cameron Johnson,PTS,13.5,DraftKings
 401909101,3138196,Cameron Johnson,REB,3.5,DraftKings
@@ -212,7 +212,7 @@ game_id,player_id,player,stat,line,source
 401909101,3936299,Jamal Murray,REB,4.5,DraftKings
 401909101,3975,,3PM,4.5,DraftKings
 401909101,3975,,AST,4.5,DraftKings
-401909101,3975,,PTS,26.5,DraftKings
+401909101,3975,,PTS,27.5,DraftKings
 401909101,3975,,REB,3.5,DraftKings
 401909101,4397040,Brandon Williams,3PM,0.5,DraftKings
 401909101,4397040,Brandon Williams,AST,2.5,DraftKings
@@ -229,7 +229,7 @@ game_id,player_id,player,stat,line,source
 401909101,4432181,,PTS,10.5,DraftKings
 401909101,4432181,,REB,2.5,DraftKings
 401909101,4709138,Brandin Podziemski,3PM,2.5,DraftKings
-401909101,4709138,Brandin Podziemski,AST,3.5,DraftKings
+401909101,4709138,Brandin Podziemski,AST,4.5,DraftKings
 401909101,4709138,Brandin Podziemski,PTS,15.5,DraftKings
 401909101,4709138,Brandin Podziemski,REB,5.5,DraftKings
 401909101,4997536,Gui Santos,3PM,0.5,DraftKings

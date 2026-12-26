@@ -21,13 +21,13 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401909100,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401909100,OKC,4683692,Cason Wallace,Out,Shoulder,espn,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
 401909101,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (knee) has been ruled out for Friday's game against Denver.,,2026-12-25T00:52Z
-401909101,GS,6589,Draymond Green,Out,Abdomen,espn,Green (abdomen) is probable for Friday's game against the Nuggets.,,2026-12-25T00:48Z
-401909101,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,Curry (elbow) is questionable for Friday's game against Denver.,,2026-12-25T00:43Z
 401909101,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
 401909101,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
+401909101,GS,3102531,Kristaps Porzingis,Out,Illness,espn,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
 401909101,DEN,4066648,Rui Hachimura,Out,Illness,espn,Hachimura (illness) has been ruled out for Friday's game against the Warriors.,,2026-12-25T20:34Z
 401909101,DEN,4592427,Spencer Jones,Out,Thumb,espn,Jones (thumb) has been ruled out for Friday's game against Golden State.,,2026-12-25T01:03Z
 401909101,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile (thumb) has been ruled out for Friday's game against Golden State.,,2026-12-25T00:53Z
 401909101,DEN,3978,DeMar DeRozan,Out,Personal,espn,"DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",,2026-12-24T23:30Z
-401909101,GS,3102531,Kristaps Porzingis,Out,Illness,espn-feed,Porzingis announced on his social media that he's stepping away from basketball.,,2026-11-06T21:26Z
+401909101,GS,6589,Draymond Green,Out,,espn-feed,Green (abdomen) is probable for Friday's game against the Nuggets.,,2026-12-25T00:48Z
+401909101,GS,3975,Stephen Curry,Day-To-Day,,espn-feed,Curry (elbow) is questionable for Friday's game against Denver.,,2026-12-25T00:43Z
 401909100,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z

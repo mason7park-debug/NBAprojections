@@ -29,11 +29,11 @@ DET,Duncan Robinson,SF,Expected,nba.com,2026-12-26T07:59:13
 DET,Daniss Jenkins,PG,Expected,nba.com,2026-12-26T07:59:13
 DET,Ausar Thompson,PF,Expected,nba.com,2026-12-26T07:59:13
 DET,John Collins,C,Expected,nba.com,2026-12-26T07:59:13
-IND,Aaron Nesmith,SG,Expected,nba.com,2026-12-26T07:59:13
-IND,Jalen Slawson,SF,Expected,nba.com,2026-12-26T07:59:13
-IND,Andrew Nembhard,PG,Expected,nba.com,2026-12-26T07:59:13
-IND,Pascal Siakam,PF,Expected,nba.com,2026-12-26T07:59:13
-IND,Ivica Zubac,C,Expected,nba.com,2026-12-26T07:59:13
+IND,Aaron Nesmith,SG,Confirmed,nba.com,2026-12-26T16:34:00
+IND,Kelly Oubre Jr.,SF,Confirmed,nba.com,2026-12-26T16:34:00
+IND,Andrew Nembhard,PG,Confirmed,nba.com,2026-12-26T16:34:00
+IND,Pascal Siakam,PF,Confirmed,nba.com,2026-12-26T16:34:00
+IND,Ivica Zubac,C,Confirmed,nba.com,2026-12-26T16:34:00
 LAC,Brandon Ingram,SG,Expected,nba.com,2026-12-26T07:59:13
 LAC,Kobe Sanders,SF,Expected,nba.com,2026-12-26T07:59:13
 LAC,Keaton Wagler,PG,Expected,nba.com,2026-12-26T07:59:13
@@ -69,11 +69,11 @@ TOR,RJ Barrett,SF,Expected,nba.com,2026-12-26T07:59:13
 TOR,Immanuel Quickley,PG,Expected,nba.com,2026-12-26T07:59:13
 TOR,Allen Graves,PF,Expected,nba.com,2026-12-26T07:59:13
 TOR,Jakob Poeltl,C,Expected,nba.com,2026-12-26T07:59:13
-UTAH,Ace Bailey,SG,Expected,nba.com,2026-12-26T16:14:56
-UTAH,Brice Sensabaugh,SF,Expected,nba.com,2026-12-26T16:14:56
-UTAH,Keyonte George,PG,Expected,nba.com,2026-12-26T16:14:56
-UTAH,Lauri Markkanen,PF,Expected,nba.com,2026-12-26T16:14:56
-UTAH,Jaren Jackson Jr.,C,Expected,nba.com,2026-12-26T16:14:56
+UTAH,Brice Sensabaugh,SG,Confirmed,nba.com,2026-12-26T16:34:00
+UTAH,Ace Bailey,SF,Confirmed,nba.com,2026-12-26T16:34:00
+UTAH,Keyonte George,PG,Confirmed,nba.com,2026-12-26T16:34:00
+UTAH,Lauri Markkanen,PF,Confirmed,nba.com,2026-12-26T16:34:00
+UTAH,Jaren Jackson Jr.,C,Confirmed,nba.com,2026-12-26T16:34:00
 WSH,AJ Dybantsa,SG,Confirmed,nba.com,2026-12-26T12:41:00
 WSH,Bilal Coulibaly,SF,Confirmed,nba.com,2026-12-26T12:41:00
 WSH,Trae Young,PG,Confirmed,nba.com,2026-12-26T12:41:00

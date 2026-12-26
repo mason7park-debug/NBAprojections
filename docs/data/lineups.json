@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T21:16:59Z",
+ "checked_utc": "2026-12-26T21:41:06Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -159,7 +159,7 @@
    ]
   },
   "IND": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -167,7 +167,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jalen Slawson",
+     "name": "Kelly Oubre Jr.",
      "pos": "SF"
     },
     {
@@ -367,15 +367,15 @@
    ]
   },
   "UTAH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ace Bailey",
+     "name": "Brice Sensabaugh",
      "pos": "SG"
     },
     {
-     "name": "Brice Sensabaugh",
+     "name": "Ace Bailey",
      "pos": "SF"
     },
     {

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-26T22:31:02Z",
+ "checked_utc": "2026-12-26T22:35:52Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -29,7 +29,7 @@
    ]
   },
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

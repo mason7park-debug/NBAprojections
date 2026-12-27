@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T22:33:06Z",
+ "checked_utc": "2026-12-27T22:36:13Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -341,7 +341,7 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -349,7 +349,7 @@
      "pos": "SG"
     },
     {
-     "name": "Nate Ament",
+     "name": "AJ Green",
      "pos": "SF"
     },
     {
@@ -445,7 +445,7 @@
    ]
   },
   "ORL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

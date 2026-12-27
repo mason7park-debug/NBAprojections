@@ -54,10 +54,10 @@ date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_u
 2026-12-26,401910193,2026-12-27T01:00Z,4278402,Jordan Goodwin,PHX,DAL,PTS,6.5,over,rule:model_edge,model 8.4 vs line 6.5,2026-12-27T00:31:10Z,16.0,win
 2026-12-26,401910193,2026-12-27T01:00Z,4873153,Morez Johnson Jr.,DAL,PHX,PTS,11.5,under,rule:model_edge,model 8.0 vs line 11.5,2026-12-27T00:31:10Z,8.0,win
 2026-12-26,401910193,2026-12-27T01:00Z,4873153,Morez Johnson Jr.,DAL,PHX,REB,7.5,under,rule:model_edge,model 5.5 vs line 7.5,2026-12-27T00:31:10Z,10.0,loss
-2026-12-26,401910194,2026-12-27T03:30Z,5112087,Jaylen Wells,MEM,LAC,REB,2.5,over,rule:model_edge,model 3.8 vs line 2.5,2026-12-27T03:06:53Z,2.0,loss
+2026-12-26,401910194,2026-12-27T03:30Z,5112087,Jaylen Wells,MEM,LAC,REB,2.5,over,rule:model_edge,model 3.8 vs line 2.5,2026-12-27T03:06:53Z,5.0,win
 2026-12-26,401910194,2026-12-27T03:30Z,4594326,Kris Murray,MEM,LAC,REB,3.5,over,rule:model_edge,model 4.5 vs line 3.5,2026-12-27T03:06:53Z,3.0,loss
-2026-12-26,401910194,2026-12-27T03:30Z,5041935,Cameron Boozer,MEM,LAC,PTS,12.5,over,rule:model_edge,model 18.2 vs line 12.5,2026-12-27T03:06:53Z,9.0,loss
-2026-12-26,401910194,2026-12-27T03:30Z,5041935,Cameron Boozer,MEM,LAC,REB,6.5,over,rule:model_edge,model 9.0 vs line 6.5,2026-12-27T03:06:53Z,4.0,loss
+2026-12-26,401910194,2026-12-27T03:30Z,5041935,Cameron Boozer,MEM,LAC,PTS,12.5,over,rule:model_edge,model 18.2 vs line 12.5,2026-12-27T03:06:53Z,11.0,loss
+2026-12-26,401910194,2026-12-27T03:30Z,5041935,Cameron Boozer,MEM,LAC,REB,6.5,over,rule:model_edge,model 9.0 vs line 6.5,2026-12-27T03:06:53Z,6.0,loss
 2026-12-26,401910194,2026-12-27T03:30Z,5041935,Cameron Boozer,MEM,LAC,AST,3.5,over,rule:model_edge,model 5.3 vs line 3.5,2026-12-27T03:06:53Z,1.0,loss
 2026-12-26,401910194,2026-12-27T03:30Z,2991070,Jerami Grant,MEM,LAC,PTS,10.5,over,rule:model_edge,model 13.0 vs line 10.5,2026-12-27T03:06:53Z,7.0,loss
 2026-12-26,401910194,2026-12-27T03:30Z,3913176,Brandon Ingram,LAC,MEM,PTS,18.5,under,rule:model_edge,model 13.3 vs line 18.5,2026-12-27T03:06:53Z,19.0,loss
@@ -67,8 +67,8 @@ date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_u
 2026-12-26,401910194,2026-12-27T03:30Z,5108024,Yanic Konan Niederhauser,LAC,MEM,PTS,7.5,over,rule:model_edge,model 9.8 vs line 7.5,2026-12-27T03:06:53Z,7.0,loss
 2026-12-26,401910194,2026-12-27T03:30Z,5108024,Yanic Konan Niederhauser,LAC,MEM,PTS,7.5,over,rule:fill_in,"moved into the starting five, 24.2 min",2026-12-27T03:06:53Z,7.0,loss
 2026-12-26,401910194,2026-12-27T03:30Z,5108024,Yanic Konan Niederhauser,LAC,MEM,REB,4.5,over,rule:model_edge,model 6.2 vs line 4.5,2026-12-27T03:06:53Z,5.0,win
-2026-12-26,401910194,2026-12-27T03:30Z,5075626,Baba Miller,LAC,MEM,PTS,8.5,over,rule:model_edge,model 9.8 vs line 8.5,2026-12-27T03:06:53Z,7.0,loss
-2026-12-26,401910194,2026-12-27T03:30Z,5075626,Baba Miller,LAC,MEM,PTS,8.5,over,rule:fill_in,"moved into the starting five, 25.2 min",2026-12-27T03:06:53Z,7.0,loss
+2026-12-26,401910194,2026-12-27T03:30Z,5075626,Baba Miller,LAC,MEM,PTS,8.5,over,rule:model_edge,model 9.8 vs line 8.5,2026-12-27T03:06:53Z,10.0,win
+2026-12-26,401910194,2026-12-27T03:30Z,5075626,Baba Miller,LAC,MEM,PTS,8.5,over,rule:fill_in,"moved into the starting five, 25.2 min",2026-12-27T03:06:53Z,10.0,win
 2026-12-26,401910194,2026-12-27T03:30Z,5075626,Baba Miller,LAC,MEM,REB,4.5,over,rule:model_edge,model 5.8 vs line 4.5,2026-12-27T03:06:53Z,10.0,win
 2026-12-26,401910194,2026-12-27T03:30Z,3448,Brook Lopez,LAC,MEM,PTS,8.5,over,rule:model_edge,model 11.7 vs line 8.5,2026-12-27T03:06:53Z,14.0,win
 2026-12-26,401910194,2026-12-27T03:30Z,4702352,Kobe Sanders,LAC,MEM,PTS,8.5,under,rule:model_edge,model 6.7 vs line 8.5,2026-12-27T03:06:53Z,4.0,win

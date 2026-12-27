@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T05:34:01Z",
+ "checked_utc": "2026-12-27T07:16:28Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -101,7 +101,7 @@
      "pos": ""
     },
     {
-     "name": "Very Unlikely To Play",
+     "name": "Very Likely To Play",
      "pos": ""
     }
    ]

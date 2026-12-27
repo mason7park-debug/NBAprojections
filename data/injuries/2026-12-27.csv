@@ -20,8 +20,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910198,NY,3914044,Landry Shamet,Out,Calf,espn,Shamet (calf) is listed as questionable for Sunday's game against the Nets.,,2026-12-26T21:36Z
 401910198,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) has been ruled out for Sunday's game against Brooklyn.,,2026-12-26T21:36Z
 401910198,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910199,ORL,4397140,Kevin Porter Jr.,Out,Hip,espn,Porter (hip) won't return to Saturday's game against Toronto.,,2026-12-27T01:39Z
-401910199,ORL,5239561,Jase Richardson,Out,Concussion,espn,Richardson (concussion) has been ruled out for Saturday's game against Toronto.,,2026-12-26T16:51Z
+401910199,ORL,5239561,Jase Richardson,Day-To-Day,Concussion,espn,Richardson (concussion) has been ruled out for Saturday's game against Toronto.,,2026-12-27T05:39Z
+401910199,ORL,4397140,Kevin Porter Jr.,Day-To-Day,Hip,espn,Porter (hip) won't return to Saturday's game against Toronto.,,2026-12-27T05:39Z
 401910199,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",,2026-12-23T16:18Z
 401910199,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (ankle) has been ruled out for Monday's game against the Kings.,,2026-12-21T16:20Z
 401910199,ORL,4348700,Goga Bitadze,Out,Pectoral,espn,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,2026-12-20T20:01Z
@@ -36,7 +36,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910200,UTAH,3102530,Jusuf Nurkic,Out,Foot,espn,Nurkic (foot) has been ruled out for Saturday's game against the Pacers.,,2026-12-26T21:14Z
 401910200,UTAH,4432811,Josh Green,Out,Ankle,espn,Green (ankle) was cleared to return to practice Saturday.,,2026-12-26T20:08Z
 401910200,UTAH,5041955,Darryn Peterson,Out,Groin,espn,Peterson (adductor) will be re-evaluated in one week.,,2026-12-26T20:06Z
-401910201,DET,3908845,John Collins,Out,Ankle,espn,"Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",,2026-12-27T01:49Z
+401910201,DET,3908845,John Collins,Day-To-Day,Ankle,espn,"Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",,2026-12-27T05:41Z
 401910201,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",,2026-12-26T22:11Z
 401910201,DET,4433621,Jalen Duren,Out,Hamstring,espn,Duren (hamstring) has been ruled out for Saturday's game against the Bulls,,2026-12-25T22:58Z
 401910201,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
@@ -70,7 +70,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910204,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.,,2026-12-27T01:34Z
 401910204,MIN,4433247,Jonathan Kuminga,Day-To-Day,Foot,espn,Kuminga (foot) is questionable for Sunday's game against Golden State.,,2026-12-27T01:23Z
 401910204,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) has been ruled out for Sunday's game against the Warriors.,,2026-12-27T01:23Z
-401910205,LAC,4396907,Darius Garland,Out,Ankle,espn,Garland (ankle) is listed as out for Saturday's game versus Memphis.,,2026-12-26T01:43Z
+401910205,LAC,4396907,Darius Garland,Day-To-Day,Ankle,espn,Garland (ankle) is listed as out for Saturday's game versus Memphis.,,2026-12-27T06:01Z
 401910205,LAC,4432170,Isaiah Jackson,Out,Illness,espn,Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.,,2026-12-26T01:37Z
 401910205,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910205,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z

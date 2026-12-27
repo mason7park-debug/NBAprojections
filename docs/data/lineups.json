@@ -1,420 +1,290 @@
 {
- "date": "2026-12-26",
- "checked_utc": "2026-12-27T03:06:26Z",
+ "date": "2026-12-27",
+ "checked_utc": "2026-12-27T05:34:01Z",
  "teams": {
   "ATL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Nickeil Alexander-Walker",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Dyson Daniels",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kingston Flemings",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Luguentz Dort",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Onyeka Okongwu",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "BKN": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Danny Wolf",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Trey Murphy III",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Mikel Brown Jr.",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Julius Randle",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Day'Ron Sharpe",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "CHA": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Brandon Miller",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Christian Anderson",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Dennis Schr\u00f6der",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Naz Reid",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ryan Kalkbrenner",
-     "pos": "C"
-    }
-   ]
-  },
-  "CHI": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Norman Powell",
-     "pos": "SG"
-    },
-    {
-     "name": "Matas Buzelis",
-     "pos": "SF"
-    },
-    {
-     "name": "Josh Giddey",
-     "pos": "PG"
-    },
-    {
-     "name": "Isaac Okoro",
-     "pos": "PF"
-    },
-    {
-     "name": "Nic Claxton",
-     "pos": "C"
-    }
-   ]
-  },
-  "DAL": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Caleb Martin",
-     "pos": "SG"
-    },
-    {
-     "name": "Zaccharie Risacher",
-     "pos": "SF"
-    },
-    {
-     "name": "Cooper Flagg",
-     "pos": "PG"
-    },
-    {
-     "name": "Morez Johnson Jr.",
-     "pos": "PF"
-    },
-    {
-     "name": "Daniel Gafford",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "DET": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Isaiah Joe",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Duncan Robinson",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Daniss Jenkins",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ausar Thompson",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "John Collins",
-     "pos": "C"
+     "name": "Very Unlikely To Play",
+     "pos": ""
     }
    ]
   },
   "IND": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Aaron Nesmith",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kelly Oubre Jr.",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Andrew Nembhard",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Pascal Siakam",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ivica Zubac",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "LAC": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Brandon Ingram",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Aaron Gordon",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Keaton Wagler",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Baba Miller",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Yanic Konan Niederh\u00e4user",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "MEM": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Cedric Coward",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jaylen Wells",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Cam Spencer",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Kris Murray",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Zach Edey",
-     "pos": "C"
-    }
-   ]
-  },
-  "NO": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Jalen Green",
-     "pos": "SG"
-    },
-    {
-     "name": "Michael Porter Jr.",
-     "pos": "SF"
-    },
-    {
-     "name": "Jeremiah Fears",
-     "pos": "PG"
-    },
-    {
-     "name": "Zion Williamson",
-     "pos": "PF"
-    },
-    {
-     "name": "DeAndre Jordan",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "ORL": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Desmond Bane",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Tristan da Silva",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jalen Suggs",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Wendell Carter Jr.",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Nikola Vu\u010devi\u0107",
-     "pos": "C"
-    }
-   ]
-  },
-  "PHX": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Devin Booker",
-     "pos": "SG"
-    },
-    {
-     "name": "Ryan Dunn",
-     "pos": "SF"
-    },
-    {
-     "name": "Dejounte Murray",
-     "pos": "PG"
-    },
-    {
-     "name": "Miles Bridges",
-     "pos": "PF"
-    },
-    {
-     "name": "Khaman Maluach",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "POR": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Deni Avdija",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Toumani Camara",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ja Morant",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jayson Kent",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Donovan Clingan",
-     "pos": "C"
-    }
-   ]
-  },
-  "TOR": {
-   "status": "Confirmed",
-   "source": "nba.com",
-   "starters": [
-    {
-     "name": "Immanuel Quickley",
-     "pos": "SG"
-    },
-    {
-     "name": "RJ Barrett",
-     "pos": "SF"
-    },
-    {
-     "name": "Ja'Kobe Walter",
-     "pos": "PG"
-    },
-    {
-     "name": "Collin Murray-Boyles",
-     "pos": "PF"
-    },
-    {
-     "name": "Jakob Poeltl",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "UTAH": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "Brice Sensabaugh",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Ace Bailey",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Keyonte George",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Lauri Markkanen",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Jaren Jackson Jr.",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   },
   "WSH": {
-   "status": "Confirmed",
-   "source": "nba.com",
+   "status": "Expected",
+   "source": "rotowire",
    "starters": [
     {
-     "name": "AJ Dybantsa",
-     "pos": "SG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Bilal Coulibaly",
-     "pos": "SF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Trae Young",
-     "pos": "PG"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Will Riley",
-     "pos": "PF"
+     "name": "Very Likely To Play",
+     "pos": ""
     },
     {
-     "name": "Alex Sarr",
-     "pos": "C"
+     "name": "Very Likely To Play",
+     "pos": ""
     }
    ]
   }

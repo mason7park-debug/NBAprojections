@@ -34,16 +34,16 @@ GS,Gui Santos,SF,Expected,nba.com,2026-12-27T07:56:23
 GS,Stephen Curry,PG,Expected,nba.com,2026-12-27T07:56:23
 GS,Yaxel Lendeborg,PF,Expected,nba.com,2026-12-27T07:56:23
 GS,Draymond Green,C,Expected,nba.com,2026-12-27T07:56:23
-HOU,Amen Thompson,SG,Expected,nba.com,2026-12-27T07:56:23
-HOU,Kevin Durant,SF,Expected,nba.com,2026-12-27T07:56:23
-HOU,Fred VanVleet,PG,Expected,nba.com,2026-12-27T07:56:23
-HOU,Jabari Smith Jr.,PF,Expected,nba.com,2026-12-27T07:56:23
-HOU,Alperen Sengun,C,Expected,nba.com,2026-12-27T07:56:23
-IND,Aaron Nesmith,SG,Expected,nba.com,2026-12-27T07:56:23
-IND,Jalen Slawson,SF,Expected,nba.com,2026-12-27T07:56:23
-IND,Andrew Nembhard,PG,Expected,nba.com,2026-12-27T07:56:23
-IND,Pascal Siakam,PF,Expected,nba.com,2026-12-27T07:56:23
-IND,Ivica Zubac,C,Expected,nba.com,2026-12-27T07:56:23
+HOU,Amen Thompson,SG,Confirmed,nba.com,2026-12-27T15:04:00
+HOU,Kevin Durant,SF,Confirmed,nba.com,2026-12-27T15:04:00
+HOU,Fred VanVleet,PG,Confirmed,nba.com,2026-12-27T15:04:00
+HOU,Jabari Smith Jr.,PF,Confirmed,nba.com,2026-12-27T15:04:00
+HOU,Alperen Sengun,C,Confirmed,nba.com,2026-12-27T15:04:00
+IND,Kelly Oubre Jr.,SG,Expected,nba.com,2026-12-27T15:27:12
+IND,Jalen Slawson,SF,Expected,nba.com,2026-12-27T15:27:12
+IND,Andrew Nembhard,PG,Expected,nba.com,2026-12-27T15:27:12
+IND,Obi Toppin,PF,Expected,nba.com,2026-12-27T15:27:12
+IND,Ivica Zubac,C,Expected,nba.com,2026-12-27T15:27:12
 LAC,Brandon Ingram,SG,Expected,nba.com,2026-12-27T14:52:09
 LAC,Baba Miller,SF,Expected,nba.com,2026-12-27T14:52:09
 LAC,Darius Garland,PG,Expected,nba.com,2026-12-27T14:52:09
@@ -79,11 +79,11 @@ NY,Mikal Bridges,SF,Expected,nba.com,2026-12-27T07:56:23
 NY,Jalen Brunson,PG,Expected,nba.com,2026-12-27T07:56:23
 NY,OG Anunoby,PF,Expected,nba.com,2026-12-27T07:56:23
 NY,Karl-Anthony Towns,C,Expected,nba.com,2026-12-27T07:56:23
-OKC,Jared McCain,SG,Expected,nba.com,2026-12-27T10:56:46
-OKC,Kenrich Williams,SF,Expected,nba.com,2026-12-27T10:56:46
-OKC,Bennett Stirtz,PG,Expected,nba.com,2026-12-27T10:56:46
-OKC,Micah Peavy,PF,Expected,nba.com,2026-12-27T10:56:46
-OKC,Aday Mara,C,Expected,nba.com,2026-12-27T10:56:46
+OKC,Jared McCain,SG,Confirmed,nba.com,2026-12-27T15:04:00
+OKC,Nique Clifford,SF,Confirmed,nba.com,2026-12-27T15:04:00
+OKC,Bennett Stirtz,PG,Confirmed,nba.com,2026-12-27T15:04:00
+OKC,Micah Peavy,PF,Confirmed,nba.com,2026-12-27T15:04:00
+OKC,Aday Mara,C,Confirmed,nba.com,2026-12-27T15:04:00
 ORL,Desmond Bane,SG,Expected,nba.com,2026-12-27T07:56:23
 ORL,Tristan da Silva,SF,Expected,nba.com,2026-12-27T07:56:23
 ORL,Jalen Suggs,PG,Expected,nba.com,2026-12-27T07:56:23

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T20:01:21Z",
+ "checked_utc": "2026-12-27T20:31:09Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -185,7 +185,7 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -215,7 +215,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Aaron Nesmith",
+     "name": "Kelly Oubre Jr.",
      "pos": "SG"
     },
     {
@@ -227,7 +227,7 @@
      "pos": "PG"
     },
     {
-     "name": "Pascal Siakam",
+     "name": "Obi Toppin",
      "pos": "PF"
     },
     {
@@ -419,7 +419,7 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -427,7 +427,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kenrich Williams",
+     "name": "Nique Clifford",
      "pos": "SF"
     },
     {

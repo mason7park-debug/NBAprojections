@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T22:36:13Z",
+ "checked_utc": "2026-12-27T22:39:54Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -29,15 +29,15 @@
    ]
   },
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -81,7 +81,7 @@
    ]
   },
   "CLE": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -393,15 +393,15 @@
    ]
   },
   "NY": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Josh Hart",
+     "name": "Mikal Bridges",
      "pos": "SG"
     },
     {
-     "name": "Mikal Bridges",
+     "name": "OG Anunoby",
      "pos": "SF"
     },
     {
@@ -409,7 +409,7 @@
      "pos": "PG"
     },
     {
-     "name": "OG Anunoby",
+     "name": "Josh Hart",
      "pos": "PF"
     },
     {
@@ -601,11 +601,11 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Bilal Coulibaly",
+     "name": "Bub Carrington",
      "pos": "SG"
     },
     {

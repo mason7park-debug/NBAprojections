@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "checked_utc": "2026-12-27T02:51:58Z",
+ "checked_utc": "2026-12-27T03:06:26Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -185,7 +185,7 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -193,7 +193,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kobe Sanders",
+     "name": "Aaron Gordon",
      "pos": "SF"
     },
     {
@@ -201,17 +201,17 @@
      "pos": "PG"
     },
     {
-     "name": "Aaron Gordon",
+     "name": "Baba Miller",
      "pos": "PF"
     },
     {
-     "name": "Brook Lopez",
+     "name": "Yanic Konan Niederh\u00e4user",
      "pos": "C"
     }
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

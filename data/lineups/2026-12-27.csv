@@ -9,11 +9,11 @@ BKN,Trey Murphy III,SF,Confirmed,nba.com,2026-12-27T17:35:00
 BKN,Mikel Brown Jr.,PG,Confirmed,nba.com,2026-12-27T17:35:00
 BKN,Julius Randle,PF,Confirmed,nba.com,2026-12-27T17:35:00
 BKN,Day'Ron Sharpe,C,Confirmed,nba.com,2026-12-27T17:35:00
-CHA,Grayson Allen,SG,Expected,nba.com,2026-12-27T13:11:59
-CHA,Brandon Miller,SF,Expected,nba.com,2026-12-27T13:11:59
-CHA,Dennis Schröder,PG,Expected,nba.com,2026-12-27T13:11:59
-CHA,Grant Williams,PF,Expected,nba.com,2026-12-27T13:11:59
-CHA,Ryan Kalkbrenner,C,Expected,nba.com,2026-12-27T13:11:59
+CHA,Brandon Miller,SG,Confirmed,nba.com,2026-12-27T17:36:00
+CHA,Grayson Allen,SF,Confirmed,nba.com,2026-12-27T17:36:00
+CHA,Dennis Schröder,PG,Confirmed,nba.com,2026-12-27T17:36:00
+CHA,Grant Williams,PF,Confirmed,nba.com,2026-12-27T17:36:00
+CHA,Ryan Kalkbrenner,C,Confirmed,nba.com,2026-12-27T17:36:00
 CLE,Donovan Mitchell,SG,Confirmed,nba.com,2026-12-27T17:35:00
 CLE,Sam Merrill,SF,Confirmed,nba.com,2026-12-27T17:35:00
 CLE,James Harden,PG,Confirmed,nba.com,2026-12-27T17:35:00
@@ -59,11 +59,11 @@ MEM,Jaylen Wells,SF,Expected,nba.com,2026-12-27T07:56:23
 MEM,Cam Spencer,PG,Expected,nba.com,2026-12-27T07:56:23
 MEM,Kris Murray,PF,Expected,nba.com,2026-12-27T07:56:23
 MEM,Zach Edey,C,Expected,nba.com,2026-12-27T07:56:23
-MIA,Klay Thompson,SG,Expected,nba.com,2026-12-27T07:56:23
-MIA,Pelle Larsson,SF,Expected,nba.com,2026-12-27T07:56:23
-MIA,Davion Mitchell,PG,Expected,nba.com,2026-12-27T07:56:23
-MIA,Giannis Antetokounmpo,PF,Expected,nba.com,2026-12-27T07:56:23
-MIA,Bam Adebayo,C,Expected,nba.com,2026-12-27T07:56:23
+MIA,Klay Thompson,SG,Confirmed,nba.com,2026-12-27T17:36:00
+MIA,Pelle Larsson,SF,Confirmed,nba.com,2026-12-27T17:36:00
+MIA,Davion Mitchell,PG,Confirmed,nba.com,2026-12-27T17:36:00
+MIA,Giannis Antetokounmpo,PF,Confirmed,nba.com,2026-12-27T17:36:00
+MIA,Bam Adebayo,C,Confirmed,nba.com,2026-12-27T17:36:00
 MIL,Tyler Herro,SG,Confirmed,nba.com,2026-12-27T17:33:00
 MIL,AJ Green,SF,Confirmed,nba.com,2026-12-27T17:33:00
 MIL,Ryan Rollins,PG,Confirmed,nba.com,2026-12-27T17:33:00
@@ -104,16 +104,16 @@ SA,Julian Champagnie,SF,Expected,nba.com,2026-12-27T07:56:23
 SA,Dylan Harper,PG,Expected,nba.com,2026-12-27T07:56:23
 SA,Devin Vassell,PF,Expected,nba.com,2026-12-27T07:56:23
 SA,Luke Kornet,C,Expected,nba.com,2026-12-27T07:56:23
-SAC,Zach LaVine,SG,Expected,nba.com,2026-12-27T07:56:23
-SAC,De'Andre Hunter,SF,Expected,nba.com,2026-12-27T07:56:23
-SAC,Darius Acuff Jr.,PG,Expected,nba.com,2026-12-27T07:56:23
-SAC,Precious Achiuwa,PF,Expected,nba.com,2026-12-27T07:56:23
-SAC,Domantas Sabonis,C,Expected,nba.com,2026-12-27T07:56:23
-UTAH,Ace Bailey,SG,Expected,nba.com,2026-12-27T07:56:23
-UTAH,Brice Sensabaugh,SF,Expected,nba.com,2026-12-27T07:56:23
-UTAH,Keyonte George,PG,Expected,nba.com,2026-12-27T07:56:23
-UTAH,Lauri Markkanen,PF,Expected,nba.com,2026-12-27T07:56:23
-UTAH,Jaren Jackson Jr.,C,Expected,nba.com,2026-12-27T07:56:23
+SAC,Zach LaVine,SG,Confirmed,nba.com,2026-12-27T17:39:00
+SAC,De'Andre Hunter,SF,Confirmed,nba.com,2026-12-27T17:39:00
+SAC,Darius Acuff Jr.,PG,Confirmed,nba.com,2026-12-27T17:39:00
+SAC,Precious Achiuwa,PF,Confirmed,nba.com,2026-12-27T17:39:00
+SAC,Domantas Sabonis,C,Confirmed,nba.com,2026-12-27T17:39:00
+UTAH,Svi Mykhailiuk,SG,Confirmed,nba.com,2026-12-27T17:39:00
+UTAH,Ace Bailey,SF,Confirmed,nba.com,2026-12-27T17:39:00
+UTAH,Keyonte George,PG,Confirmed,nba.com,2026-12-27T17:39:00
+UTAH,Lauri Markkanen,PF,Confirmed,nba.com,2026-12-27T17:39:00
+UTAH,Jaren Jackson Jr.,C,Confirmed,nba.com,2026-12-27T17:39:00
 WSH,Bub Carrington,SG,Confirmed,nba.com,2026-12-27T17:35:00
 WSH,AJ Dybantsa,SF,Confirmed,nba.com,2026-12-27T17:35:00
 WSH,Trae Young,PG,Confirmed,nba.com,2026-12-27T17:35:00

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T22:39:54Z",
+ "checked_utc": "2026-12-27T22:43:34Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -55,15 +55,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -315,7 +315,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -549,7 +549,7 @@
    ]
   },
   "SAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -575,15 +575,15 @@
    ]
   },
   "UTAH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Ace Bailey",
+     "name": "Svi Mykhailiuk",
      "pos": "SG"
     },
     {
-     "name": "Brice Sensabaugh",
+     "name": "Ace Bailey",
      "pos": "SF"
     },
     {

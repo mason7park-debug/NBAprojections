@@ -1,9 +1,9 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T23:31:21Z",
+ "checked_utc": "2026-12-27T23:38:27Z",
  "teams": {
   "ATL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -133,7 +133,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -141,7 +141,7 @@
      "pos": "SG"
     },
     {
-     "name": "Duncan Robinson",
+     "name": "Ausar Thompson",
      "pos": "SF"
     },
     {
@@ -149,7 +149,7 @@
      "pos": "PG"
     },
     {
-     "name": "Ausar Thompson",
+     "name": "Duncan Robinson",
      "pos": "PF"
     },
     {
@@ -497,11 +497,11 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jayson Kent",
+     "name": "Deni Avdija",
      "pos": "SG"
     },
     {
@@ -513,7 +513,7 @@
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Jayson Kent",
      "pos": "PF"
     },
     {
@@ -527,19 +527,19 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
-     "name": "Julian Champagnie",
+     "name": "Devin Vassell",
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Julian Champagnie",
      "pos": "PF"
     },
     {

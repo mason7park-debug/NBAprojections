@@ -16,14 +16,13 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910197,CHA,4395651,Coby White,Out,Groin,espn,"White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",,2026-12-27T15:15Z
 401910197,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.,,2026-12-20T22:08Z
 401910198,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Sunday's game against the Nets.,,2026-12-26T21:39Z
-401910198,NY,3914044,Landry Shamet,Out,Calf,espn,Shamet (calf) is listed as questionable for Sunday's game against the Nets.,,2026-12-26T21:36Z
 401910198,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) has been ruled out for Sunday's game against Brooklyn.,,2026-12-26T21:36Z
 401910198,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
 401910199,ORL,5239561,Jase Richardson,Out,Concussion,espn,Richardson (concussion) has been ruled out for Sunday's game against the Bucks.,,2026-12-27T16:57Z
-401910199,ORL,4397140,Kevin Porter Jr.,Day-To-Day,Hip,espn,Porter (hip) is listed as questionable for Sunday's game against the Bucks.,,2026-12-27T16:53Z
 401910199,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",,2026-12-23T16:18Z
 401910199,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (ankle) has been ruled out for Monday's game against the Kings.,,2026-12-21T16:20Z
 401910199,ORL,4348700,Goga Bitadze,Out,Pectoral,espn,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,2026-12-20T20:01Z
+401910199,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
 401910199,MIL,3134907,Kyle Kuzma,Out,Abdomen,espn,Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.,,2026-12-26T22:28Z
 401910199,MIL,4997526,Ousmane Dieng,Out,Finger,espn,Dieng (finger) won't play in Sunday's game against the Magic.,,2026-12-26T22:26Z
 401910199,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) has been ruled out for Sunday's game against the Magic.,,2026-12-26T22:22Z
@@ -72,11 +71,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910204,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.,,2026-12-27T01:34Z
 401910204,MIN,4433247,Jonathan Kuminga,Day-To-Day,Foot,espn,Kuminga (foot) is questionable for Sunday's game against Golden State.,,2026-12-27T01:23Z
 401910204,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) has been ruled out for Sunday's game against the Warriors.,,2026-12-27T01:23Z
-401910205,LAC,3913176,Brandon Ingram,Out,Heel,espn,"Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis.",,2026-12-27T21:19Z
-401910205,LAC,4396907,Darius Garland,Out,Ankle,espn,Garland (ankle) is listed as out for Saturday's game versus Memphis.,,2026-12-27T21:17Z
-401910205,LAC,4432170,Isaiah Jackson,Out,Illness,espn,Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.,,2026-12-26T01:37Z
+401910205,LAC,5075626,Baba Miller,Day-To-Day,Foot,espn,"Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",,2026-12-27T21:26Z
+401910205,LAC,4432170,Isaiah Jackson,Out,Illness,espn,Jackson (illness) has been ruled out for Sunday's game against Philadelphia.,,2026-12-27T21:23Z
+401910205,LAC,3913176,Brandon Ingram,Out,Heel,espn,Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.,,2026-12-27T21:20Z
+401910205,LAC,4396907,Darius Garland,Out,Ankle,espn,Garland (ankle) has been ruled out for Sunday's game against Philadelphia.,,2026-12-27T21:18Z
 401910205,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
-401910205,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910205,PHI,1966,LeBron James,Out,Back,espn,James (back) has been ruled out for Sunday's game against the Clippers.,,2026-12-27T21:05Z
 401910205,PHI,3059318,Joel Embiid,Out,Ankle,espn,Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.,,2026-12-27T01:16Z
 401910205,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
@@ -91,6 +90,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910202,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
 401910203,IND,4592829,Quenton Jackson,Out,Foot,espn-feed,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910203,IND,4433076,Ben Sheppard,Out,Knee,espn-feed,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
+401910205,LAC,4396818,Jordan Miller,Out,Shoulder,espn-feed,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910206,MEM,4065733,Ty Jerome,Out,Hamstring,espn-feed,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z
 401910206,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910206,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
@@ -100,7 +100,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910195,OKC,5061603,Thomas Sorber,Out,Knee,espn-feed,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401910195,OKC,4683692,Cason Wallace,Out,Shoulder,espn-feed,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
 401910195,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z
-401910199,ORL,5214637,Noah Penda,Out,Hamstring,espn-feed,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
 401910199,ORL,4065654,Jonathan Isaac,Out,Knee,espn-feed,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
 401910199,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn-feed,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z
 401910202,SA,4066259,De'Aaron Fox,Out,Hamstring,espn-feed,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z

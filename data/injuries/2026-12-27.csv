@@ -7,7 +7,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910196,CLE,4683747,Jaylon Tyson,Out,Ankle,espn,Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.,,2026-12-23T17:26Z
 401910196,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
 401910196,WSH,4997537,Tristan Vukcevic,Out,Hip,espn,Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.,,2026-12-27T17:43Z
-401910196,WSH,5144126,Will Riley,Day-To-Day,Head,espn,Riley (migraine) is listed as questionable for Sunday's game at Cleveland.,,2026-12-27T17:41Z
 401910196,WSH,5174563,Kyshawn George,Out,Groin,espn,George (groin) has been ruled out for Sunday's game at Cleveland.,,2026-12-27T17:40Z
 401910196,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910196,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
@@ -34,7 +33,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910200,UTAH,4432811,Josh Green,Out,Ankle,espn,Green (ankle) was cleared to return to practice Saturday.,,2026-12-26T20:08Z
 401910200,UTAH,5041955,Darryn Peterson,Out,Groin,espn,Peterson (adductor) will be re-evaluated in one week.,,2026-12-26T20:06Z
 401910201,DET,2990962,Taurean Prince,Out,Knee,espn,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,,2026-12-27T18:43Z
-401910201,DET,4397882,Tolu Smith,Day-To-Day,Knee,espn,Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.,,2026-12-27T18:39Z
+401910201,DET,4397882,Tolu Smith,Day-To-Day,Knee,espn,Smith (knee) has been ruled out for Sunday's game against Portland.,,2026-12-27T22:20Z
 401910201,DET,3908845,John Collins,Out,Ankle,espn,Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.,,2026-12-27T18:36Z
 401910201,DET,4433621,Jalen Duren,Out,Hamstring,espn,Duren (hamstring) has been ruled out for Sunday's game against Portland.,,2026-12-27T18:33Z
 401910201,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",,2026-12-26T22:11Z

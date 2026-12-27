@@ -12,9 +12,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910196,WSH,5174563,Kyshawn George,Out,Groin,espn,George (groin) has been ruled out for Sunday's game at Cleveland.,,2026-12-27T17:40Z
 401910196,WSH,4432907,Justin Champagnie,Out,Foot,espn,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910196,WSH,4606840,Jamir Watkins,Out,Knee,espn,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z
-401910197,CHA,4433249,Moussa Diabate,Out,Concussion,espn,Diabate (concussion) has been ruled out for Saturday's game against the Hawks.,,2026-12-27T18:08Z
+401910197,CHA,4396971,Naz Reid,Out,Knee,espn,Reid (knee) has been ruled out for Sunday's game against the Heat.,,2026-12-27T18:11Z
+401910197,CHA,4433249,Moussa Diabate,Out,Concussion,espn,Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.,,2026-12-27T18:08Z
 401910197,CHA,4395651,Coby White,Out,Groin,espn,"White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",,2026-12-27T15:15Z
-401910197,CHA,3135045,Grayson Allen,Day-To-Day,Knee,espn,Allen (knee) has been ruled out for Saturday's game at Atlanta.,,2026-12-26T23:09Z
 401910197,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.,,2026-12-20T22:08Z
 401910198,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Sunday's game against the Nets.,,2026-12-26T21:39Z
 401910198,NY,3914044,Landry Shamet,Out,Calf,espn,Shamet (calf) is listed as questionable for Sunday's game against the Nets.,,2026-12-26T21:36Z
@@ -32,21 +32,22 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910200,SAC,4395650,Leaky Black,Out,Ankle,espn,Black (ankle) won't play in Sunday's game against the Jazz.,,2026-12-26T22:02Z
 401910200,SAC,4594327,Keegan Murray,Out,Ankle,espn,"Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",,2026-12-24T01:01Z
 401910200,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
-401910200,UTAH,3102530,Jusuf Nurkic,Day-To-Day,Foot,espn,Nurkic (foot) has been ruled out for Saturday's game against the Pacers.,,2026-12-27T15:15Z
+401910200,UTAH,3102530,Jusuf Nurkic,Out,Foot,espn,Nurkic (foot) has been ruled out for Sunday's game against the Kings.,,2026-12-27T18:06Z
 401910200,UTAH,4432811,Josh Green,Out,Ankle,espn,Green (ankle) was cleared to return to practice Saturday.,,2026-12-26T20:08Z
 401910200,UTAH,5041955,Darryn Peterson,Out,Groin,espn,Peterson (adductor) will be re-evaluated in one week.,,2026-12-26T20:06Z
-401910201,DET,3908845,John Collins,Day-To-Day,Ankle,espn,"Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",,2026-12-27T05:41Z
+401910201,DET,3908845,John Collins,Out,Ankle,espn,"Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",,2026-12-27T18:34Z
 401910201,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",,2026-12-26T22:11Z
 401910201,DET,4433621,Jalen Duren,Out,Hamstring,espn,Duren (hamstring) has been ruled out for Saturday's game against the Bulls,,2026-12-25T22:58Z
 401910201,DET,2990962,Taurean Prince,Out,Knee,espn,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",,2026-11-24T18:33Z
+401910201,POR,4066211,Robert Williams III,Out,Rest,espn,Williams (rest) has been ruled out for Sunday's game against Detroit.,,2026-12-27T18:25Z
 401910201,POR,6606,Damian Lillard,Out,Calf,espn,"Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",,2026-12-15T20:08Z
 401910201,POR,4578893,Vit Krejci,Out,Ankle,espn,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-11T19:56Z
 401910201,POR,4914336,Shaedon Sharpe,Out,Knee,espn,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,2026-08-24T20:23Z
-401910202,SA,5104157,Victor Wembanyama,Day-To-Day,Ankle,espn,"Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports.",,2026-12-26T22:44Z
+401910202,SA,3134916,Jordan McLaughlin,Day-To-Day,Illness,espn,"McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",,2026-12-27T18:23Z
+401910202,SA,5104157,Victor Wembanyama,Out,Ankle,espn,"Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",,2026-12-27T18:21Z
 401910202,SA,5105337,Maliq Brown,Day-To-Day,Lower Leg,espn,"Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",,2026-12-22T16:11Z
 401910202,SA,5101845,Jayden Quaintance,Out,Knee,espn,"Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",,2026-12-14T22:27Z
 401910202,SA,4066259,De'Aaron Fox,Out,Hamstring,espn,"Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-14T17:28Z
-401910202,SA,4395723,Keldon Johnson,Out,Hamstring,espn,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z
 401910202,ATL,4397183,Aaron Wiggins,Out,Achilles,espn,"Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",,2026-12-19T21:43Z
 401910202,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.,,2026-12-16T15:46Z
 401910202,ATL,2490149,CJ McCollum,Out,Calf,espn,The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.,,2026-12-15T18:49Z
@@ -93,3 +94,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910199,ORL,5214637,Noah Penda,Out,Hamstring,espn-feed,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
 401910199,ORL,4065654,Jonathan Isaac,Out,Knee,espn-feed,Isaac (knee) won't play Wednesday versus the Cavs.,,2026-12-15T22:34Z
 401910199,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn-feed,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z
+401910202,SA,4395723,Keldon Johnson,Out,Hamstring,espn-feed,"Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",,2026-12-10T16:22Z

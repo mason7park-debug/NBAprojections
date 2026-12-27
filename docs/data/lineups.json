@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T18:15:46Z",
+ "checked_utc": "2026-12-27T18:48:04Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -137,11 +137,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Duncan Robinson",
+     "name": "Isaiah Joe",
      "pos": "SG"
     },
     {
-     "name": "Ausar Thompson",
+     "name": "Duncan Robinson",
      "pos": "SF"
     },
     {
@@ -149,11 +149,11 @@
      "pos": "PG"
     },
     {
-     "name": "John Collins",
+     "name": "Ausar Thompson",
      "pos": "PF"
     },
     {
-     "name": "Jalen Duren",
+     "name": "Paul Reed",
      "pos": "C"
     }
    ]

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-27T19:31:12Z",
+ "checked_utc": "2026-12-27T19:56:14Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -123,7 +123,7 @@
      "pos": "PG"
     },
     {
-     "name": "Rui Hachimura",
+     "name": "Derrick Jones Jr.",
      "pos": "PF"
     },
     {
@@ -249,7 +249,7 @@
      "pos": "SF"
     },
     {
-     "name": "Keaton Wagler",
+     "name": "Darius Garland",
      "pos": "PG"
     },
     {
@@ -267,7 +267,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Austin Reaves",
+     "name": "Quentin Grimes",
      "pos": "SG"
     },
     {
@@ -275,7 +275,7 @@
      "pos": "SF"
     },
     {
-     "name": "Luka Don\u010di\u0107",
+     "name": "Austin Reaves",
      "pos": "PG"
     },
     {
@@ -509,7 +509,7 @@
      "pos": "SF"
     },
     {
-     "name": "Scoot Henderson",
+     "name": "Ja Morant",
      "pos": "PG"
     },
     {

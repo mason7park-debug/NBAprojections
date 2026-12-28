@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-28T00:01:08Z",
+ "checked_utc": "2026-12-28T00:26:38Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -237,7 +237,7 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -245,7 +245,7 @@
      "pos": "SG"
     },
     {
-     "name": "Baba Miller",
+     "name": "Max Strus",
      "pos": "SF"
     },
     {
@@ -257,7 +257,7 @@
      "pos": "PF"
     },
     {
-     "name": "Yanic Konan Niederh\u00e4user",
+     "name": "Brook Lopez",
      "pos": "C"
     }
    ]

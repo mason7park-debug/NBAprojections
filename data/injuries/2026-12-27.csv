@@ -14,6 +14,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910197,CHA,4433249,Moussa Diabate,Out,Concussion,espn,Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.,,2026-12-27T18:08Z
 401910197,CHA,4395651,Coby White,Out,Groin,espn,"White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",,2026-12-27T15:15Z
 401910197,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,Knueppel (hamstring) is listed as out for Monday's game against the 76ers.,,2026-12-20T22:08Z
+401910198,NY,3934672,Jalen Brunson,Day-To-Day,Undisclosed,espn,,,
 401910198,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Sunday's game against the Nets.,,2026-12-26T21:39Z
 401910198,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) has been ruled out for Sunday's game against Brooklyn.,,2026-12-26T21:36Z
 401910198,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
@@ -55,11 +56,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910203,DEN,4592427,Spencer Jones,Out,Thumb,espn,Jones (thumb) has been ruled out for Sunday's game against Indiana.,,2026-12-27T15:05Z
 401910203,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile (thumb) is out for Sunday's game against the Pacers.,,2026-12-27T00:11Z
 401910203,DEN,3978,DeMar DeRozan,Out,Personal,espn,"DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",,2026-12-24T23:30Z
-401910203,IND,5157066,Johnny Furphy,Out,Knee,espn,Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.,,2026-12-27T23:47Z
-401910203,IND,2530530,T.J. McConnell,Day-To-Day,Hamstring,espn,McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.,,2026-12-27T20:24Z
+401910203,IND,5157066,Johnny Furphy,Out,Knee,espn,"Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",,2026-12-27T23:52Z
 401910203,IND,4396909,Aaron Nesmith,Out,Ankle,espn,Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.,,2026-12-27T20:17Z
 401910203,IND,3149673,Pascal Siakam,Out,Personal,espn,Siakam (personal) has been ruled out for Sunday's game at Denver.,,2026-12-27T20:09Z
 401910203,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
+401910203,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910204,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (knee) has been ruled out for Sunday's game against the Timberwolves.,,2026-12-27T00:58Z
 401910204,GS,3975,Stephen Curry,Day-To-Day,Elbow,espn,Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.,,2026-12-27T00:52Z
 401910204,GS,4432171,Moses Moody,Out,Knee,espn,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,,2026-12-11T01:09Z
@@ -70,7 +71,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910204,MIN,3934673,Donte DiVincenzo,Out,Achilles,espn,DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.,,2026-12-27T01:34Z
 401910204,MIN,4433247,Jonathan Kuminga,Day-To-Day,Foot,espn,Kuminga (foot) is questionable for Sunday's game against Golden State.,,2026-12-27T01:23Z
 401910204,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) has been ruled out for Sunday's game against the Warriors.,,2026-12-27T01:23Z
-401910205,LAC,5075626,Baba Miller,Day-To-Day,Foot,espn,"Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",,2026-12-27T21:26Z
+401910205,LAC,5075626,Baba Miller,Out,Foot,espn,"Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",,2026-12-28T00:14Z
 401910205,LAC,4432170,Isaiah Jackson,Out,Illness,espn,Jackson (illness) has been ruled out for Sunday's game against Philadelphia.,,2026-12-27T21:23Z
 401910205,LAC,3913176,Brandon Ingram,Out,Heel,espn,Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.,,2026-12-27T21:20Z
 401910205,LAC,4396907,Darius Garland,Out,Ankle,espn,Garland (ankle) has been ruled out for Sunday's game against Philadelphia.,,2026-12-27T21:18Z
@@ -78,8 +79,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910205,PHI,1966,LeBron James,Out,Back,espn,James (back) has been ruled out for Sunday's game against the Clippers.,,2026-12-27T21:05Z
 401910205,PHI,3059318,Joel Embiid,Out,Ankle,espn,Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.,,2026-12-27T01:16Z
 401910205,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
-401910206,LAL,5113969,Cameron Carr,Day-To-Day,Hip,espn,Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.,,2026-12-27T01:13Z
-401910206,LAL,3945274,Luka Doncic,Day-To-Day,Quadriceps,espn,Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.,,2026-12-27T01:11Z
+401910206,LAL,5113969,Cameron Carr,Out,Hip,espn,"Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",,2026-12-28T00:10Z
+401910206,LAL,3945274,Luka Doncic,Out,Quadriceps,espn,"Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",,2026-12-28T00:10Z
+401910206,LAL,4066457,Austin Reaves,Day-To-Day,Illness,espn,Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.,,2026-12-28T00:07Z
 401910206,MEM,4431785,Scotty Pippen Jr.,Day-To-Day,Back,espn,Pippen (back) is listed as questionable for Sunday's game against the Lakers.,,2026-12-27T21:10Z
 401910206,MEM,4593016,Quinten Post,Out,Ankle,espn,Post (ankle) has been ruled out for Sunday's game against the Lakers.,,2026-12-27T21:08Z
 401910206,MEM,4594326,Kris Murray,Day-To-Day,Back,espn,Murray (back) is listed as questionable for Sunday's game against the Lakers.,,2026-12-27T21:06Z
@@ -87,7 +89,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910206,MEM,4596528,Lawson Lovering,Day-To-Day,Toe,espn,Lovering will come off the bench in Tuesday's tilt with the 76ers.,,2026-12-15T15:22Z
 401910202,ATL,4873201,Asa Newell,Out,Toe,espn-feed,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
 401910202,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
-401910203,IND,4592829,Quenton Jackson,Out,Foot,espn-feed,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910203,IND,4433076,Ben Sheppard,Out,Knee,espn-feed,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
 401910205,LAC,4396818,Jordan Miller,Out,Shoulder,espn-feed,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910206,MEM,4065733,Ty Jerome,Out,Hamstring,espn-feed,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",,2026-12-10T19:22Z

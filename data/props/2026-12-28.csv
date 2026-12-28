@@ -2,7 +2,7 @@ game_id,player_id,player,stat,line,source
 401910207,3134908,Jakob Poeltl,PTS,10.5,Draft Kings
 401910207,3134908,Jakob Poeltl,REB,6.5,Draft Kings
 401910207,4278104,Michael Porter Jr.,3PM,2.5,Draft Kings
-401910207,4278104,Michael Porter Jr.,AST,2.5,Draft Kings
+401910207,4278104,Michael Porter Jr.,AST,1.5,Draft Kings
 401910207,4278104,Michael Porter Jr.,PTS,18.5,Draft Kings
 401910207,4278104,Michael Porter Jr.,REB,6.5,Draft Kings
 401910207,4395625,RJ Barrett,3PM,1.5,Draft Kings
@@ -55,7 +55,7 @@ game_id,player_id,player,stat,line,source
 401910208,3908809,Donovan Mitchell,REB,3.5,Draft Kings
 401910208,3992,James Harden,3PM,2.5,Draft Kings
 401910208,3992,James Harden,AST,6.5,Draft Kings
-401910208,3992,James Harden,PTS,16.5,Draft Kings
+401910208,3992,James Harden,PTS,17.5,Draft Kings
 401910208,3992,James Harden,REB,3.5,Draft Kings
 401910208,4065648,Jayson Tatum,3PM,3.5,Draft Kings
 401910208,4065648,Jayson Tatum,AST,6.5,Draft Kings
@@ -71,7 +71,7 @@ game_id,player_id,player,stat,line,source
 401910208,4066354,Payton Pritchard,PTS,14.5,Draft Kings
 401910208,4066354,Payton Pritchard,REB,2.5,Draft Kings
 401910208,4066757,Sam Merrill,3PM,2.5,Draft Kings
-401910208,4066757,Sam Merrill,AST,2.5,Draft Kings
+401910208,4066757,Sam Merrill,AST,1.5,Draft Kings
 401910208,4066757,Sam Merrill,PTS,9.5,Draft Kings
 401910208,4066757,Sam Merrill,REB,2.5,Draft Kings
 401910208,4251,Paul George,3PM,3.5,Draft Kings
@@ -159,7 +159,7 @@ game_id,player_id,player,stat,line,source
 401910210,3138196,Cameron Johnson,PTS,11.5,Draft Kings
 401910210,3138196,Cameron Johnson,REB,3.5,Draft Kings
 401910210,3934673,,3PM,2.5,Draft Kings
-401910210,3934673,,PTS,9.5,Draft Kings
+401910210,3934673,,PTS,10.5,Draft Kings
 401910210,3936299,Jamal Murray,3PM,2.5,Draft Kings
 401910210,3936299,Jamal Murray,AST,5.5,Draft Kings
 401910210,3936299,Jamal Murray,PTS,25.5,Draft Kings
@@ -173,7 +173,7 @@ game_id,player_id,player,stat,line,source
 401910210,4397002,Ayo Dosunmu,REB,4.5,Draft Kings
 401910210,4431671,Jaden McDaniels,3PM,1.5,Draft Kings
 401910210,4431671,Jaden McDaniels,AST,3.5,Draft Kings
-401910210,4431671,Jaden McDaniels,PTS,17.5,Draft Kings
+401910210,4431671,Jaden McDaniels,PTS,18.5,Draft Kings
 401910210,4431671,Jaden McDaniels,REB,5.5,Draft Kings
 401910210,4431767,Christian Braun,3PM,1.5,Draft Kings
 401910210,4431767,Christian Braun,AST,2.5,Draft Kings

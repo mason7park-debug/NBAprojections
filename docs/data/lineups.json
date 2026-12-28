@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-28T01:38:58Z",
+ "checked_utc": "2026-12-28T01:40:48Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -241,11 +241,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kobe Sanders",
+     "name": "Max Strus",
      "pos": "SG"
     },
     {
-     "name": "Max Strus",
+     "name": "Kobe Sanders",
      "pos": "SF"
     },
     {
@@ -471,7 +471,7 @@
    ]
   },
   "PHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -487,11 +487,11 @@
      "pos": "PG"
     },
     {
-     "name": "Dean Wade",
+     "name": "Dominick Barlow",
      "pos": "PF"
     },
     {
-     "name": "Adem Bona",
+     "name": "Joel Embiid",
      "pos": "C"
     }
    ]

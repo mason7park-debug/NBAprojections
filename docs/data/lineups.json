@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checked_utc": "2026-12-28T00:31:13Z",
+ "checked_utc": "2026-12-28T00:39:18Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -107,7 +107,7 @@
    ]
   },
   "DEN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -211,15 +211,15 @@
    ]
   },
   "IND": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Kelly Oubre Jr.",
+     "name": "Blake Wesley",
      "pos": "SG"
     },
     {
-     "name": "Jalen Slawson",
+     "name": "Kelly Oubre Jr.",
      "pos": "SF"
     },
     {

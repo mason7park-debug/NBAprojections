@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "checked_utc": "2026-12-29T01:02:21Z",
+ "checked_utc": "2026-12-29T02:02:24Z",
  "teams": {
   "BOS": {
    "status": "Confirmed",
@@ -81,11 +81,11 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Malevy Leons",
+     "name": "Brandin Podziemski",
      "pos": "SG"
     },
     {
@@ -93,7 +93,7 @@
      "pos": "SF"
     },
     {
-     "name": "Brandin Podziemski",
+     "name": "Will Richard",
      "pos": "PG"
     },
     {
@@ -159,7 +159,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

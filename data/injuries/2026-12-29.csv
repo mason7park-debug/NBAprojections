@@ -14,8 +14,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910212,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",,2026-12-23T16:18Z
 401910212,ORL,4348700,Goga Bitadze,Out,Pectoral,espn,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,2026-12-20T20:01Z
 401910212,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
-401910213,IND,5106060,Jarace Walker,Day-To-Day,,espn,Walker (illness) is listed as questionable for Tuesday's game against the Clippers.,,2026-12-28T22:38Z
-401910213,IND,3149673,Pascal Siakam,Day-To-Day,,espn,Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.,,2026-12-28T22:19Z
 401910213,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910213,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910213,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
@@ -62,8 +60,6 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910219,LAL,3945274,Luka Doncic,Day-To-Day,Quadriceps,espn,Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.,,2026-12-29T01:19Z
 401910219,LAL,5113969,Cameron Carr,Out,Hip,espn,Carr (hip) is out for Tuesday's game against the Rockets.,,2026-12-29T01:14Z
 401910219,HOU,4433192,Tari Eason,Day-To-Day,Thigh,espn,Eason (thigh) is questionable for Tuesday's game against the Lakers.,,2026-12-29T20:34Z
-401910211,CHI,4066650,Zach Collins,Day-To-Day,,espn-feed,Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.,,2026-12-29T16:21Z
-401910211,CHI,4278067,Nic Claxton,Day-To-Day,,espn-feed,Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.,,2026-12-29T16:19Z
 401910215,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910215,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910216,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z

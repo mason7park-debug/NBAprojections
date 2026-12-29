@@ -50,11 +50,11 @@ game_id,player_id,player,stat,line,source
 401910211,5149077,Kingston Flemings,PTS,11.5,Draft Kings
 401910211,5149077,Kingston Flemings,REB,3.5,Draft Kings
 401910212,3032979,Dennis Schroder,3PM,1.5,Draft Kings
-401910212,3032979,Dennis Schroder,AST,4.5,Draft Kings
+401910212,3032979,Dennis Schroder,AST,5.5,Draft Kings
 401910212,3032979,Dennis Schroder,PTS,10.5,Draft Kings
 401910212,3032979,Dennis Schroder,REB,2.5,Draft Kings
 401910212,3135045,Grayson Allen,3PM,2.5,Draft Kings
-401910212,3135045,Grayson Allen,AST,3.5,Draft Kings
+401910212,3135045,Grayson Allen,AST,2.5,Draft Kings
 401910212,3135045,Grayson Allen,PTS,14.5,Draft Kings
 401910212,3135045,Grayson Allen,REB,3.5,Draft Kings
 401910212,4066218,,3PM,1.5,Draft Kings
@@ -81,7 +81,7 @@ game_id,player_id,player,stat,line,source
 401910212,4432165,Jalen Suggs,PTS,15.5,Draft Kings
 401910212,4432165,Jalen Suggs,REB,4.5,Draft Kings
 401910212,4433249,Moussa Diabate,AST,2.5,Draft Kings
-401910212,4433249,Moussa Diabate,PTS,8.5,Draft Kings
+401910212,4433249,Moussa Diabate,PTS,7.5,Draft Kings
 401910212,4433249,Moussa Diabate,REB,8.5,Draft Kings
 401910212,4433287,Brandon Miller,3PM,2.5,Draft Kings
 401910212,4433287,Brandon Miller,AST,3.5,Draft Kings

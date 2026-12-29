@@ -1,11 +1,9 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
-401910211,ATL,2490149,CJ McCollum,Out,Calf,espn,"McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",yes,2026-12-29T17:06Z
 401910211,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,"Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",,2026-12-28T23:11Z
 401910211,ATL,4397183,Aaron Wiggins,Out,Achilles,espn,"Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",,2026-12-28T23:11Z
 401910211,ATL,4701230,Jalen Johnson,Out,Ankle,espn,"Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",,2026-12-28T23:10Z
-401910211,ATL,4280151,Corey Kispert,Day-To-Day,Personal,espn,Kispert (personal) is listed as questionable for Tuesday's game against Chicago.,,2026-12-28T22:20Z
-401910211,CHI,4066650,Zach Collins,Day-To-Day,Illness,espn,Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.,,2026-12-29T16:21Z
-401910211,CHI,4278067,Nic Claxton,Day-To-Day,Foot,espn,Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.,,2026-12-29T16:19Z
+401910211,ATL,4873201,Asa Newell,Out,Toe,espn,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
+401910211,ATL,5105571,Henri Veesaar,Out,Knee,espn,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
 401910211,CHI,4397189,Jalen Smith,Out,Calf,espn,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",,2026-12-27T00:30Z
 401910212,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,"Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",,2026-12-29T19:33Z
 401910212,CHA,4395651,Coby White,Out,Groin,espn,"White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",,2026-12-29T19:29Z
@@ -16,8 +14,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910212,ORL,4566434,Franz Wagner,Out,Ankle,espn,"Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",,2026-12-23T16:18Z
 401910212,ORL,4348700,Goga Bitadze,Out,Pectoral,espn,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,2026-12-20T20:01Z
 401910212,ORL,5214637,Noah Penda,Out,Hamstring,espn,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,,2026-12-15T22:37Z
-401910213,IND,5106060,Jarace Walker,Day-To-Day,Illness,espn,Walker (illness) is listed as questionable for Tuesday's game against the Clippers.,,2026-12-28T22:38Z
-401910213,IND,3149673,Pascal Siakam,Day-To-Day,Personal,espn,Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.,,2026-12-28T22:19Z
+401910213,IND,5106060,Jarace Walker,Day-To-Day,,espn,Walker (illness) is listed as questionable for Tuesday's game against the Clippers.,,2026-12-28T22:38Z
+401910213,IND,3149673,Pascal Siakam,Day-To-Day,,espn,Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.,,2026-12-28T22:19Z
 401910213,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910213,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910213,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
@@ -64,8 +62,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910219,LAL,3945274,Luka Doncic,Day-To-Day,Quadriceps,espn,Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.,,2026-12-29T01:19Z
 401910219,LAL,5113969,Cameron Carr,Out,Hip,espn,Carr (hip) is out for Tuesday's game against the Rockets.,,2026-12-29T01:14Z
 401910219,HOU,4433192,Tari Eason,Day-To-Day,Thigh,espn,Eason (thigh) is questionable for Tuesday's game against the Lakers.,,2026-12-29T20:34Z
-401910211,ATL,4873201,Asa Newell,Out,Toe,espn-feed,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
-401910211,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
+401910211,CHI,4066650,Zach Collins,Day-To-Day,,espn-feed,Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.,,2026-12-29T16:21Z
+401910211,CHI,4278067,Nic Claxton,Day-To-Day,,espn-feed,Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.,,2026-12-29T16:19Z
 401910215,MEM,5105550,GG Jackson,Out,Foot,espn-feed,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.,,2026-11-17T23:18Z
 401910215,MEM,5105462,Richie Saunders,Out,Knee,espn-feed,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",,2026-11-07T17:24Z
 401910216,OKC,4433255,Chet Holmgren,Out,Knee,espn-feed,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",,2026-10-31T01:02Z

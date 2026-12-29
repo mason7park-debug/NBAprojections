@@ -21,9 +21,9 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910213,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
 401910213,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",,2026-12-04T18:42Z
 401910213,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
-401910213,LAC,4432170,Isaiah Jackson,Out,Illness,espn,"Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",,2026-12-28T22:09Z
-401910213,LAC,5075626,Baba Miller,Day-To-Day,Foot,espn,"Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",,2026-12-28T22:07Z
-401910213,LAC,4396907,Darius Garland,Day-To-Day,Ankle,espn,"Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",,2026-12-28T22:06Z
+401910213,LAC,5075626,Baba Miller,Day-To-Day,Foot,espn,Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.,,2026-12-29T17:51Z
+401910213,LAC,4432170,Isaiah Jackson,Out,Illness,espn,"Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",,2026-12-29T17:47Z
+401910213,LAC,4396907,Darius Garland,Day-To-Day,Ankle,espn,"Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",,2026-12-29T17:43Z
 401910213,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910213,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
 401910214,DAL,5106040,Tobi Lawal,Out,Ankle,espn,Lawal (ankle) has been ruled out for Tuesday's game against the Heat.,,2026-12-28T22:58Z
@@ -46,17 +46,19 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910216,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
 401910216,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401910216,OKC,4683692,Cason Wallace,Out,Shoulder,espn,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
+401910216,MIL,4591725,Ryan Rollins,Out,Back,espn,Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.,,2026-12-29T18:08Z
 401910216,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.,,2026-12-28T20:51Z
 401910216,MIL,3134907,Kyle Kuzma,Out,Abdomen,espn,Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.,,2026-12-28T20:49Z
 401910216,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z
+401910217,POR,6606,Damian Lillard,Out,Calf,espn,"Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",,2026-12-29T17:46Z
 401910217,POR,5105565,Donovan Clingan,Day-To-Day,Ankle,espn,Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.,,2026-12-29T01:29Z
-401910217,POR,6606,Damian Lillard,Out,Calf,espn,Lillard (calf) is questionable to play in Tuesday's game against the Nets.,,2026-12-29T01:24Z
 401910217,POR,4578893,Vit Krejci,Out,Ankle,espn,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-11T19:56Z
 401910217,POR,4914336,Shaedon Sharpe,Out,Knee,espn,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,2026-08-24T20:23Z
 401910217,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910218,SAC,4395650,Leaky Black,Out,Ankle,espn,Black (ankle) won't play in Tuesday's game against the 76ers.,,2026-12-29T00:58Z
+401910218,SAC,4395650,Leaky Black,Out,Foot,espn,Black (ankle) won't play in Tuesday's game against the 76ers.,,2026-12-29T00:58Z
 401910218,SAC,4594327,Keegan Murray,Out,Ankle,espn,"Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",,2026-12-24T01:01Z
 401910218,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
+401910218,PHI,3917376,Jaylen Brown,Day-To-Day,Hamstring,espn,Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.,,2026-12-29T18:06Z
 401910218,PHI,3059318,Joel Embiid,Day-To-Day,Ankle,espn,Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.,,2026-12-29T01:14Z
 401910218,PHI,1966,LeBron James,Day-To-Day,Back,espn,James (back) is listed as questionable for Tuesday's game against the Kings.,,2026-12-29T01:08Z
 401910218,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z

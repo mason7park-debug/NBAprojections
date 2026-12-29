@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "checked_utc": "2026-12-29T02:02:24Z",
+ "checked_utc": "2026-12-29T02:54:54Z",
  "teams": {
   "BOS": {
    "status": "Confirmed",
@@ -85,7 +85,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Brandin Podziemski",
+     "name": "Will Richard",
      "pos": "SG"
     },
     {
@@ -93,7 +93,7 @@
      "pos": "SF"
     },
     {
-     "name": "Will Richard",
+     "name": "Brandin Podziemski",
      "pos": "PG"
     },
     {
@@ -115,7 +115,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jaden McDaniels",
+     "name": "Cody Williams",
      "pos": "SF"
     },
     {
@@ -123,7 +123,7 @@
      "pos": "PG"
     },
     {
-     "name": "Trey Lyles",
+     "name": "Jaden McDaniels",
      "pos": "PF"
     },
     {

@@ -490,6 +490,25 @@
         : '<p class="empty">No prop passes every check tonight.</p>') + '</section>';
   }
 
+  // Lines at or below the floor against a soft position matchup, logged before tip to test the rule on new games.
+  function floorSoft(D, G) {
+    var T = D.floorsoft || [], R = (G && G.floorsoft) || (D.floorsoft_replay ? { n: 0, hit: 0, hit_rate: null, price: null, roi: null, nights: 0, by_stat: {}, replay: D.floorsoft_replay } : null), NM = { PTS: 'points', REB: 'rebounds', AST: 'assists' };
+    function signed(v) { return v == null ? '-' : '<span class="' + (v >= 0 ? 'up' : 'down') + '">' + (v > 0 ? '+' : '') + (v * 100).toFixed(1) + '%</span>'; }
+    function day(d) { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); }
+    function recRow(name, x, nights) { return '<tr><td class="lft">' + name + '</td><td>' + (x.n ? x.hit + ' of ' + x.n : '-') + '</td><td>' + pc(x.hit_rate) + '</td><td>' + (x.price == null ? '-' : (x.price * 100).toFixed(0) + '¢') + '</td><td>' + signed(x.roi) + '</td><td>' + nights + '</td></tr>'; }
+    var rec = '';
+    if (R) rec = '<div class="ceilwrap" style="margin-bottom:12px"><table class="ceil"><thead><tr><th class="lft">Record</th><th>Hit</th><th>Hit %</th><th>Avg price</th><th>Return after fee</th><th>Nights</th></tr></thead><tbody>' +
+      recRow('<b>New games, since Dec 30</b>', R, R.nights) + (R.n ? Object.keys(NM).filter(function (s) { return R.by_stat[s] && R.by_stat[s].n; }).map(function (s) { return recRow('&nbsp;&nbsp;' + NM[s], R.by_stat[s], ''); }).join('') : '') +
+      (R.replay || []).map(function (x) { return recRow('<span class="dim">Replay, ' + day(x.from) + ' to ' + day(x.to) + '</span>', x, x.nights); }).join('') + '</tbody></table></div>';
+    var rows = T.map(function (r) {
+      return '<tr><td class="g lft">' + esc(r.player) + (r.gtd === true || r.gtd === 'True' ? '<span class="gtd">GTD</span>' : '') + ' <span class="date">' + esc(r.team) + ' vs ' + esc(r.opp) + '</span></td><td><b>' + r.line + '+ ' + NM[r.stat] + '</b></td><td>' + r.floor + '</td><td class="dim">' + r.expected + '</td><td class="dim">' + r.minutes + '</td><td class="up">' + rel(+r.dvp) + '</td><td>' + Math.round(r.ask * 100) + '¢</td></tr>';
+    }).join('');
+    return '<section id="floorsoft"><div class="eyebrow">Floor + soft matchup</div>' +
+      '<p class="lead" style="margin-bottom:12px">A rule being tested, not a proven one. A line makes this list when it is points, rebounds or assists, is at or below his floor, the defense allows 12% or more above average to his position, and Kalshi asks 55 to 97 cents. Each pick is logged until tip and graded the next morning at the last logged price. The rule was picked out of about two dozen on past games, and it lost money on the earliest nights, so judge it on the new games, after a few hundred picks.</p>' + rec +
+      (T.length ? '<div class="ceilwrap"><table class="ceil"><thead><tr><th class="lft">Player</th><th>Line</th><th>Floor</th><th>Projection</th><th>Min</th><th>Matchup</th><th>Kalshi</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+        : '<p class="empty">' + (D.floorsoft ? 'No line passes right now. Kalshi may not have posted prices yet.' : 'The list fills in at the next projection run.') + '</p>') + '</section>';
+  }
+
   // the model's own number against the line, e.g. +14%; colored when 10% or more apart
   function vsl(x) {
     if (x.vs_line == null) return '<td class="dim">-</td>';
@@ -636,7 +655,7 @@
       else if (!open && D.date < todayEt) stale = '<div class="warnbar">Showing ' + esc(D.date) + '. Today\'s games appear after the first run of the day.</div>';
     }
     app.innerHTML = stale + (D.early_run && !stale ? '<div class="warnbar">Early look. Injuries and spreads can still change. This page refreshes at about 2:31pm, 5:37pm and 6:27pm ET, and each game locks at its tip.</div>' : '') +
-      gamesGrid(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + coinFlips(D) + targets(D) + trusted(D, G) + safest(D) +
+      gamesGrid(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + coinFlips(D) + targets(D) + trusted(D, G) + floorSoft(D, G) + safest(D) +
       '<section id="players"><div class="eyebrow">Players, game by game</div><div class="controls"><input id="q" type="search" placeholder="Find a player" aria-label="Find a player">' +
       '<div class="seg" id="seg" role="group" aria-label="Stat shown">' + ['ALL'].concat(STATS).map(function (s) { return '<button type="button" data-m="' + s + '">' + (s === 'ALL' ? 'All stats' : s) + '</button>'; }).join('') + '</div>' +
       '<button type="button" class="tgl" id="fold">Collapse all</button></div>' +

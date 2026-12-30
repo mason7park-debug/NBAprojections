@@ -1337,6 +1337,8 @@ def run_project(date, data, docs, now=None, lock=True):
     }
     payload["leans"] = update_leans(date, data, games_out, payload["run_utc"])
     payload["trusted"] = update_trusted(date, data, games_out, parlay_legs, payload["run_utc"])
+    payload["floorsoft"] = update_floorsoft(date, data, games_out, kalshi, payload["run_utc"])
+    payload["floorsoft_replay"] = FLOORSOFT_REPLAY   # shown until the first pick is graded
     payload["parlays"] = update_parlays(date, data, games_out, parlay_legs, now=now, live=lock,
                                        out_ids=out_ids, kalshi=kalshi, slate=slate)
     write_csv(proj_rows, data / "projections" / f"{date}.csv")
@@ -2051,8 +2053,8 @@ def update_trusted(date, data, games_out, legs, run_utc):
     return rows
 
 
-def grade_trusted(date, data):
-    path = data / "trusted" / f"{date}.csv"
+def grade_trusted(date, data, folder="trusted", fields=None):
+    path = data / folder / f"{date}.csv"
     rows, box = read_csv(path), read_csv(data / "boxscores" / f"{date}.csv")
     if not rows or not box:
         return
@@ -2069,7 +2071,7 @@ def grade_trusted(date, data):
         else:
             r["actual"] = a[r["stat"]]
             r["result"] = "hit" if a[r["stat"]] >= fnum(r["line"]) else "miss"
-    write_csv_fields(rows, path, TRUSTED_FIELDS)
+    write_csv_fields(rows, path, fields or TRUSTED_FIELDS)
 
 
 def trusted_record(data):
@@ -2090,6 +2092,81 @@ def trusted_record(data):
                 rule={"min_chance": TRUSTED_MIN_P, "min_line": TRUSTED_MIN_LINE, "min_share": TRUSTED_MIN_SHARE,
                       "last10": TRUSTED_LAST10},
                 replay={"props": 199, "hit_rate": 0.905, "pairs": 0.838, "from": "2026-10-30", "to": "2026-12-04"})
+
+
+# --------------------------------------------------------------------- floor + soft matchup
+# Kalshi "X+" lines at or below the simulated floor against a defense marked soft for that position.
+# Fixed 2026-12-30, before the first logged pick, and tracked on new games because the replay picked
+# this rule out of about two dozen, so part of its result may be luck:
+FLOORSOFT_STATS = ("PTS", "REB", "AST")   # threes did not follow the matchup
+FLOORSOFT_DVP = 1.12                      # the same cut-off as the soft marker on the page
+FLOORSOFT_ASK = (0.55, 0.97)              # Kalshi ask
+FLOORSOFT_SPREAD = 0.05                   # bid and ask at most this far apart
+#                                           one line per player and stat: the highest that passes
+# Logged each run until tip, graded the next morning. Tracking only, not betting advice.
+FLOORSOFT_FIELDS = ["date", "game_id", "tip", "player_id", "player", "team", "opp", "pos", "stat", "line", "floor",
+                    "expected", "minutes", "dvp", "gtd", "ask", "logged_utc", "actual", "result"]
+# Replay with the last Kalshi ask before tip: strong since Nov 12, but a loss on the earlier nights.
+FLOORSOFT_REPLAY = [{"from": "2026-11-12", "to": "2026-12-29", "nights": 42, "n": 528, "hit": 487, "hit_rate": 0.922, "price": 0.871, "roi": 0.05},
+                    {"from": "2026-10-30", "to": "2026-11-11", "nights": 11, "n": 154, "hit": 127, "hit_rate": 0.825, "price": 0.843, "roi": -0.032}]
+
+
+def floorsoft_props(date, games_out, kalshi, run_utc):
+    rows = []
+    for g in games_out:
+        if g.get("locked"):
+            continue
+        for tb in g["teams"]:
+            for e in tb["players"]:
+                for s in FLOORSOFT_STATS:
+                    st = e["stats"][s]
+                    if (st.get("dvp") or 0) < FLOORSOFT_DVP:
+                        continue
+                    ok = [(n, q["ask"]) for n, q in kalshi.get((norm(e["name"]), s), {}).items()
+                          if n <= st["floor"] and FLOORSOFT_ASK[0] <= q["ask"] <= FLOORSOFT_ASK[1]
+                          and round(q["ask"] - q["bid"], 4) <= FLOORSOFT_SPREAD]
+                    if not ok:
+                        continue
+                    line, ask = max(ok)
+                    rows.append({"date": str(date), "game_id": g["game_id"], "tip": g["tip"], "player_id": e["id"],
+                                 "player": e["name"], "team": e["team"], "opp": e["opp"], "pos": e["pos"], "stat": s,
+                                 "line": line, "floor": st["floor"], "expected": st["expected"], "minutes": e["min"],
+                                 "dvp": st["dvp"], "gtd": bool(e.get("gtd")), "ask": ask, "logged_utc": run_utc,
+                                 "actual": "", "result": ""})
+    return sorted(rows, key=lambda r: (r["tip"], r["game_id"], r["player"], r["stat"]))
+
+
+def update_floorsoft(date, data, games_out, kalshi, run_utc):
+    """Rewrite tonight's picks for games that have not tipped; keep the ones already locked."""
+    path = data / "floorsoft" / f"{date}.csv"
+    locked = {g["game_id"] for g in games_out if g.get("locked")}
+    rows = [r for r in read_csv(path) if r.get("game_id") in locked] + floorsoft_props(date, games_out, kalshi, run_utc)
+    if rows or path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_csv_fields(rows, path, FLOORSOFT_FIELDS)
+    return rows
+
+
+def floorsoft_tally(rows):
+    """Hit rate against price, and profit per $1 staked after the taker fee."""
+    z = [(r["result"] == "hit", fnum(r["ask"])) for r in rows if r.get("result") in ("hit", "miss") and fnum(r.get("ask"))]
+    if not z:
+        return {"n": 0, "hit": 0, "hit_rate": None, "price": None, "roi": None}
+    cost = sum(a + KALSHI_FEE * a * (1 - a) for _, a in z)
+    hit = sum(h for h, _ in z)
+    return {"n": len(z), "hit": hit, "hit_rate": round(hit / len(z), 3), "price": round(sum(a for _, a in z) / len(z), 3),
+            "roi": round((hit - cost) / cost, 3)}
+
+
+def floorsoft_record(data):
+    rows = [r for p in sorted((data / "floorsoft").glob("*.csv")) for r in read_csv(p)]
+    done = [r for r in rows if r.get("result") in ("hit", "miss")]
+    return dict(floorsoft_tally(done), void=sum(1 for r in rows if r.get("result") == "void"),
+                nights=len({r["date"] for r in done}),
+                by_stat={s: floorsoft_tally([r for r in done if r["stat"] == s]) for s in FLOORSOFT_STATS},
+                recent=[dict(floorsoft_tally([r for r in done if r["date"] == d]), date=d)
+                        for d in sorted({r["date"] for r in done}, reverse=True)[:14]],
+                replay=FLOORSOFT_REPLAY)
 
 
 def utc(v):
@@ -2513,6 +2590,7 @@ def build_report(every, docs):
 def run_grade(date, data, docs):
     grade_leans(date, data)
     grade_trusted(date, data)
+    grade_trusted(date, data, "floorsoft", FLOORSOFT_FIELDS)
     grade_parlays(date, data)
     rows = grade_one(date, data)
     if rows is None:
@@ -2542,7 +2620,7 @@ def run_grade(date, data, docs):
                                                       if dt.date.fromisoformat(p.stem) >= LIVE_FROM))
     (docs / "data" / "grade.json").write_text(json.dumps(
         {"last": last, "all": allnights, "live": live, "live_from": str(LIVE_FROM), "model": MODEL_VERSION,
-         "leans": lean_record(data), "trusted": trusted_record(data), "parlays": parlay_record(data, LIVE_FROM),
+         "leans": lean_record(data), "trusted": trusted_record(data), "floorsoft": floorsoft_record(data), "parlays": parlay_record(data, LIVE_FROM),
          "parlays_as_locked": parlay_record(data, LIVE_FROM, view="as_locked"),
          "parlays_replay": parlay_record(data, None, "parlays_replay"), "parlay_history": parlay_history(data),
          "parlay_conf": parlay_confidence(data, LIVE_FROM), "parlay_conf_replay": parlay_confidence(data, None, "parlays_replay")},

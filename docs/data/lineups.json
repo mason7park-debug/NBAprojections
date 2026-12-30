@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "checked_utc": "2026-12-30T02:28:44Z",
+ "checked_utc": "2026-12-30T02:53:55Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -29,15 +29,15 @@
    ]
   },
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -367,7 +367,7 @@
    ]
   },
   "PHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -393,7 +393,7 @@
    ]
   },
   "POR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -401,7 +401,7 @@
      "pos": "SG"
     },
     {
-     "name": "Toumani Camara",
+     "name": "Deni Avdija",
      "pos": "SF"
     },
     {
@@ -409,7 +409,7 @@
      "pos": "PG"
     },
     {
-     "name": "Deni Avdija",
+     "name": "Toumani Camara",
      "pos": "PF"
     },
     {
@@ -445,7 +445,7 @@
    ]
   },
   "SAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

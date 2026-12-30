@@ -41,7 +41,7 @@ STAR_PPG = 18.0
 BUMP_PPG = 20.0
 # Settings were frozen on this date. The plan: no changes until 15 live nights are graded,
 # and then only changes that hold up on the live record as well as the replay.
-MODEL_VERSION = "2026-12-04"   # 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
+MODEL_VERSION = "2026-12-30"   # 2026-12-30: fewer minutes in the first 3 games back from a long injury (owner's request). 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
 LIVE_FROM = dt.date(2026, 11, 12)     # first slate projected before tip by the scheduled runs
 # Percentile used for bench players' points floors. Everyone else uses the 20th.
 # The 12th held 81% of 439 bench cases on the replay; the 20th held only 74%.
@@ -114,6 +114,18 @@ PROMOTE_HIST_K = float(os.environ.get("NBA_PROMOTE_HIST_K", 2.0))   # formula co
 # minutes (20 games); players in their first game back after missing 1 to 3 got about 93% (115).
 GTD_MIN = float(os.environ.get("NBA_GTD_MIN", 1.0))   # off: 0.85 helped minutes but not points on only 16 games; retry with more
 RETURN_MIN = float(os.environ.get("NBA_RETURN_MIN", 0.93))   # ON: floors for those 92 players 79% -> 84% on the replay
+# Back from a long injury (2026-12-30, owner's request). Players who missed LONG_ABSENCE or more of
+# their team's games hurt played 83% of their usual minutes in game 2 back and 93% in game 3, then
+# were normal by about game 5 (37 player-games). Missing 1 to 3 games showed no lasting drop, so those only
+# keep RETURN_MIN above. On those 37 games the cut lowered the points miss on both halves of the
+# season; rebounds got worse on the 12 early ones. See logs/2026-12-30-return-minutes.md.
+LONG_RETURN = os.environ.get("NBA_LONG_RETURN", "on")
+LONG_ABSENCE = 8
+LONG_RETURN_MULT = {1: 0.88, 2: 0.88, 3: 0.93}      # game back -> share of his projected minutes
+NOT_INJURY = re.compile(r"g league|not injury|suspen|rest|personal|coach|trade|not with team", re.I)
+# Second night of a back-to-back (warning only). A player is flagged when he has sat at least
+# REST_MIN_SAT second nights this season, and at least half of those he could have played.
+REST_MIN_SAT = 2
 # Streaks (display only, 2026-11-19): the highest ladder line a player has reached in every one of
 # his last STREAK_MIN+ games. On this season's box scores, with the same rate before those games,
 # a player on a streak cleared the line next time far more often (83% vs 66% for players who had
@@ -586,6 +598,47 @@ def on_back_to_back(team, team_games, date):
     return any(r["_date"] == date - dt.timedelta(days=1) for r in team_games.get(team, []))
 
 
+def injury_days(data, before):
+    """player id -> dates he was listed out hurt (not resting, suspended, or in the G League)."""
+    out = defaultdict(set)
+    for p in sorted((data / "injuries").glob("????-??-??.csv")):
+        d = dt.date.fromisoformat(p.stem)
+        if d >= before:
+            continue
+        for r in read_csv(p):
+            if (r.get("status") or "").strip().lower() in ("out", "doubtful") and not NOT_INJURY.search(r.get("type") or ""):
+                out[r["player_id"]].add(d)
+    return out
+
+
+def return_status(games, team, team_games, hurt):
+    """{"missed", "game"}: team games his last injury absence cost him and which game back tonight is.
+    None when he has not missed any, or the gap was not an injury or came with a change of team."""
+    played = {g["date"] for g in games}
+    days = sorted({r["_date"] for r in team_games.get(team, [])})
+    i = len(days) - 1
+    while i >= 0 and days[i] in played:
+        i -= 1
+    back = len(days) - 1 - i
+    end = i
+    while i >= 0 and days[i] not in played:
+        i -= 1
+    gap = days[i + 1:end + 1]
+    if not gap or not hurt.intersection(gap) or any(gap[0] <= g["date"] <= gap[-1] for g in games):
+        return None
+    if any(g["team"] != team for g in games if g["date"] > gap[0]) or (games and games[-1]["team"] != team):
+        return None
+    return {"missed": len(gap), "game": back + 1}
+
+
+def second_nights(games, team, team_games):
+    """[sat, chances]: back-to-backs where he played the first night, and how many second nights he sat."""
+    played = {g["date"] for g in games if g["team"] == team}
+    days = {r["_date"] for r in team_games.get(team, [])}
+    ch = [d + dt.timedelta(days=1) for d in played if d + dt.timedelta(days=1) in days]
+    return [sum(1 for d in ch if d not in played), len(ch)]
+
+
 def load_prior(data):
     """Last season's per-minute rates, minutes and team scoring, or empty if switched off."""
     if not USE_PRIOR:
@@ -743,6 +796,8 @@ def run_project(date, data, docs, now=None, lock=True):
     maybe = ("day-to-day", "questionable", "probable", "game time decision", "gtd")
     gtd_ids = {r["player_id"] for r in inj if (r.get("status") or "").strip().lower() in maybe}
     out_ids = {r["player_id"] for r in inj} - gtd_ids
+    limits = {r["player_id"]: r.get("note") or "" for r in inj if r["player_id"] in gtd_ids and r.get("restriction") == "yes"}
+    hurt_days = injury_days(data, date)
     lines = {}      # prop lines, matched by ESPN player id when the file has one, by name otherwise
     for r in read_csv(data / "props" / f"{date}.csv"):
         v = fnum(r.get("line"))
@@ -804,6 +859,9 @@ def run_project(date, data, docs, now=None, lock=True):
                 lineup_notes.append(f"{team}: confirmed starter(s) with no games on file, not projected: "
                              + ", ".join(confirmed[team]["unknown"]) + ".")
 
+    def returning(pid, team):
+        return return_status(players[pid]["games"], team, team_games, hurt_days.get(pid, set()))
+
     def health_mult(pid, pr, team):
         """Fewer minutes for a player listed day-to-day, or in his first game back after missing a few."""
         f = 1.0
@@ -813,6 +871,9 @@ def run_project(date, data, docs, now=None, lock=True):
         missed = sum(1 for d_ in days if d_ > pr["last_date"])
         if 1 <= missed <= 3 and not pr.get("traded_from"):     # new team's dates say nothing about a traded player
             f *= RETURN_MIN
+        rs = returning(pid, team)
+        if LONG_RETURN == "on" and rs and rs["missed"] >= LONG_ABSENCE:
+            f *= LONG_RETURN_MULT.get(rs["game"], 1.0)
         return f
 
     def available(team):
@@ -1108,6 +1169,13 @@ def run_project(date, data, docs, now=None, lock=True):
                              "role": role, "gtd": pid in gtd_ids, "star": pr["PTS"] >= STAR_PPG,
                              "season": {s: round(pr[s], 1) for s in STATS}, "mpg": round(pr["mpg"], 1),
                              "stats": {}}
+                    rs = returning(pid, team)
+                    if rs and rs["missed"] >= LONG_ABSENCE and rs["game"] <= max(LONG_RETURN_MULT):
+                        entry["back"] = rs
+                    if adj[team]["b2b"] and pr["last_date"] == date - dt.timedelta(days=1):
+                        entry["b2b"] = second_nights(players[pid]["games"], team, team_games)
+                    if pid in limits:
+                        entry["limit"] = limits[pid][:220]
                     sim_stats = {}
                     for s in STATS:
                         f = dvp.get(opp, {}).get((pr["pos"], s), 1.0)

@@ -22,10 +22,13 @@
     var s = e.p.stats[leg.stat]; if (!s) return null;
     var a = prices && prices[leg.id] && prices[leg.id][leg.stat] ? prices[leg.id][leg.stat][leg.line] : null;
     var bf = s.loss_floor != null ? s.loss_floor : s.blowout_floor;
-    return { id: leg.id, stat: leg.stat, line: leg.line, name: e.p.name, team: e.p.team, opp: e.p.opp, gid: e.gid, tag: e.tag, locked: !!e.locked, gtd: !!e.p.gtd,
+    return { id: leg.id, stat: leg.stat, line: leg.line, name: e.p.name, team: e.p.team, opp: e.p.opp, gid: e.gid, tag: e.tag, locked: !!e.locked, gtd: !!e.p.gtd, back: e.p.back || null, b2b: e.p.b2b || null, limit: e.p.limit || '',
       min: e.p.min, expected: s.expected, floor: s.floor, blowFloor: bf, above: leg.line > s.floor, overExpected: leg.line > s.expected,
       risk: minutesRisk(e.p.min), ask: a == null ? null : a };
   }
+  // sat at least 2 second nights of back-to-backs, and at least half of his chances
+  function mayRest(l) { return !!(l.b2b && l.b2b[0] >= 2 && l.b2b[0] * 2 >= l.b2b[1]); }
+  function shaky(l) { return l.risk !== 'ok' || l.gtd || !!l.back || mayRest(l) || !!l.limit; }
   // quoted: the price Kalshi shows for the whole parlay, 0 to 1, or null
   function checkParlay(legs, quoted) {
     var above = legs.filter(function (l) { return l.above; }), priced = legs.length > 0 && legs.every(function (l) { return l.ask != null; });
@@ -35,7 +38,7 @@
     var cost = price == null ? null : withFee(price);
     // riskiest leg: the lowest price when all are priced, otherwise the line furthest up its projection
     var worst = legs.slice().sort(function (x, y) { return priced ? x.ask - y.ask : (y.line / Math.max(0.1, y.expected)) - (x.line / Math.max(0.1, x.expected)); })[0] || null;
-    return { n: legs.length, above: above.length, tooMany: above.length > MAX_ABOVE, minutes: legs.filter(function (l) { return l.risk !== 'ok' || l.gtd; }),
+    return { n: legs.length, above: above.length, tooMany: above.length > MAX_ABOVE, minutes: legs.filter(shaky),
       product: product, price: price, isEstimate: quoted == null, cost: cost, payout: cost ? 1 / cost : null,
       extra: cost != null && product ? cost / product - 1 : null, worst: legs.length > 1 ? worst : null };
   }
@@ -49,7 +52,7 @@
       '<p class="ck-msg" id="ck-msg" role="status"></p><div id="ck-out"></div></section>';
   }
 
-  function init(D, C) {
+  function init(D, C, LU) {
     var $ = function (i) { return document.getElementById(i); }; if (!$('ck-name')) return;
     var by = index(D), fresh = C && C.date === D.date, prices = fresh ? C.prices : null, key = 'nba-checker-' + D.date, legs = [], quoted = null, label = {};
     try { legs = JSON.parse(localStorage.getItem(key) || '[]').filter(function (l) { return checkLeg(l, by, prices); }); } catch (e) { legs = []; }
@@ -73,6 +76,9 @@
     function legRow(l, i) {
       var f = [];
       if (l.gtd) f.push('<span class="ck bad">Questionable tonight</span>');
+      if (l.back) f.push('<span class="ck bad">Game ' + l.back.game + ' back after missing ' + l.back.missed + '</span>');
+      if (mayRest(l)) f.push('<span class="ck bad">May rest: sat ' + l.b2b[0] + ' of ' + l.b2b[1] + ' second nights</span>');
+      if (l.limit) f.push('<span class="ck bad">Minutes limit reported</span>');
       if (l.overExpected) f.push('<span class="ck bad">Above his projection of ' + l.expected + '</span>');
       else if (l.above) f.push('<span class="ck warn">Above his floor of ' + l.floor + '</span>');
       else f.push('<span class="ck good">At or below his floor of ' + l.floor + '</span>');
@@ -87,8 +93,11 @@
     function summary(ls) {
       var r = checkParlay(ls, quoted), o = [];
       o.push(row(r.tooMany ? 'bad' : (r.above ? 'warn' : 'good'), r.above + ' above floor', r.tooMany ? 'More than ' + MAX_ABOVE + ' legs need better than a safe night. Lower a line or drop a leg.' : (r.above ? 'Within the limit of ' + MAX_ABOVE + '.' : 'Every line is one he reached in 80% of simulated games.')));
-      if (r.minutes.length) o.push(row('warn', 'Minutes', r.minutes.map(function (l) { return esc(l.name) + ' (' + l.min + (l.gtd ? ', questionable' : '') + ')'; }).join(', ') + '. How often players fall well short: ' + pct(SHORT.low) + ' when projected under 24 minutes, ' + pct(SHORT.mid) + ' at 24 to 28, ' + pct(SHORT.ok) + ' at 28 or more.'));
+      if (r.minutes.length) o.push(row('warn', 'Minutes', r.minutes.map(function (l) { return esc(l.name) + ' (' + l.min + (l.gtd ? ', questionable' : '') + (l.back ? ', back from injury' : '') + (mayRest(l) ? ', may rest' : '') + (l.limit ? ', limit reported' : '') + ')'; }).join(', ') + '. How often players fall well short: ' + pct(SHORT.low) + ' when projected under 24 minutes, ' + pct(SHORT.mid) + ' at 24 to 28, ' + pct(SHORT.ok) + ' at 28 or more.'));
       else o.push(row('good', 'Minutes', 'Everyone is projected for 28 or more. About ' + pct(SHORT.ok) + ' of those still fall well short, mostly from injuries, fouls or blowouts.'));
+      var open = {}; ls.forEach(function (l) { if (!l.locked && !(LU && LU.teams && LU.teams[l.team] && String(LU.teams[l.team].status).toLowerCase() === 'confirmed')) open[l.team] = 1; });
+      if (Object.keys(open).length) o.push(row('warn', 'Lineups', 'Not confirmed yet: ' + Object.keys(open).map(esc).join(', ') + '. Most teams confirm about 30 minutes before tip. 6.5% of players listed around midday did not play, against 1.4% by the last run before tip.'));
+      else o.push(row('good', 'Lineups', 'Every team in this parlay has confirmed its starters.'));
       if (r.worst) o.push(row(r.worst.above ? 'warn' : 'none', 'Riskiest leg', esc(r.worst.name) + ' ' + r.worst.line + '+ ' + NAMES[r.worst.stat] + (r.worst.ask != null ? ' at ' + cents(r.worst.ask) : '') + '.'));
       if (r.product != null) o.push(row(r.extra > 0.1 ? 'bad' : 'warn', 'Extra cost', 'The legs multiply to ' + cents(r.product) + '. You would pay ' + (r.isEstimate ? 'about ' : '') + cents(r.cost) + ' with the fee, which is ' + pct(Math.abs(r.extra)) + (r.extra >= 0 ? ' more' : ' less') + ', for a ' + r.payout.toFixed(2) + 'x payout.' + (r.isEstimate && r.n > 1 ? ' Enter Kalshi\'s price for an exact number.' : '')));
       else o.push(row('none', 'Extra cost', 'Not every leg has a Kalshi price yet, so this cannot be worked out.'));
@@ -115,6 +124,6 @@
     $('ck-out').addEventListener('click', function (e) { var i = e.target.getAttribute && e.target.getAttribute('data-i'); if (i == null) return; legs.splice(+i, 1); quoted = null; save(); draw(); });
     lines(); draw();
   }
-  var api = { section: section, init: init, index: index, checkLeg: checkLeg, checkParlay: checkParlay, withFee: withFee };
+  var api = { section: section, init: init, index: index, checkLeg: checkLeg, checkParlay: checkParlay, mayRest: mayRest, shaky: shaky, withFee: withFee };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.NBAChecker = api;
 })();

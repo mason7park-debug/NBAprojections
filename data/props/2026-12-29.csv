@@ -225,12 +225,12 @@ game_id,player_id,player,stat,line,source
 401910215,5041935,,REB,6.5,DraftKings
 401910215,5104157,Victor Wembanyama,3PM,1.5,DraftKings
 401910215,5104157,Victor Wembanyama,AST,2.5,DraftKings
-401910215,5104157,Victor Wembanyama,PTS,30.5,DraftKings
+401910215,5104157,Victor Wembanyama,PTS,29.5,DraftKings
 401910215,5104157,Victor Wembanyama,REB,11.5,DraftKings
 401910215,5112087,Jaylen Wells,3PM,1.5,DraftKings
 401910215,5112087,Jaylen Wells,PTS,7.5,DraftKings
 401910215,5112087,Jaylen Wells,REB,2.5,DraftKings
-401910215,6440,,PTS,11.5,DraftKings
+401910215,6440,,PTS,10.5,DraftKings
 401910215,6440,,REB,5.5,DraftKings
 401910216,2991350,Alex Caruso,3PM,1.5,DraftKings
 401910216,2991350,Alex Caruso,AST,2.5,DraftKings
@@ -276,7 +276,7 @@ game_id,player_id,player,stat,line,source
 401910216,5164559,Nate Ament,REB,3.5,DraftKings
 401910216,5174983,Aday Mara,AST,2.5,DraftKings
 401910216,5174983,Aday Mara,PTS,12.5,DraftKings
-401910216,5174983,Aday Mara,REB,8.5,DraftKings
+401910216,5174983,Aday Mara,REB,7.5,DraftKings
 401910216,5214640,Kasparas Jakucionis,3PM,1.5,DraftKings
 401910216,5214640,Kasparas Jakucionis,AST,2.5,DraftKings
 401910216,5214640,Kasparas Jakucionis,PTS,10.5,DraftKings
@@ -380,10 +380,10 @@ game_id,player_id,player,stat,line,source
 401910219,3907498,Matisse Thybulle,3PM,1.5,DraftKings
 401910219,3907498,Matisse Thybulle,PTS,5.5,DraftKings
 401910219,3907498,Matisse Thybulle,REB,2.5,DraftKings
-401910219,3945274,Luka Doncic,3PM,4.5,DraftKings
+401910219,3945274,Luka Doncic,3PM,3.5,DraftKings
 401910219,3945274,Luka Doncic,AST,6.5,DraftKings
 401910219,3945274,Luka Doncic,PTS,31.5,DraftKings
-401910219,3945274,Luka Doncic,REB,6.5,DraftKings
+401910219,3945274,Luka Doncic,REB,5.5,DraftKings
 401910219,4066457,Austin Reaves,3PM,2.5,DraftKings
 401910219,4066457,Austin Reaves,AST,5.5,DraftKings
 401910219,4066457,Austin Reaves,PTS,24.5,DraftKings
@@ -409,4 +409,4 @@ game_id,player_id,player,stat,line,source
 401910219,4871144,Alperen Sengun,3PM,0.5,DraftKings
 401910219,4871144,Alperen Sengun,AST,6.5,DraftKings
 401910219,4871144,Alperen Sengun,PTS,21.5,DraftKings
-401910219,4871144,Alperen Sengun,REB,8.5,DraftKings
+401910219,4871144,Alperen Sengun,REB,9.5,DraftKings

@@ -20,7 +20,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910223,PHX,3155526,Dillon Brooks,Out,Knee,espn,"Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",,2026-12-24T00:34Z
 401910223,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",,2026-12-24T00:29Z
 401910223,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
-401910223,PHI,3917376,Jaylen Brown,Day-To-Day,Hamstring,espn,"Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",,2026-12-29T21:04Z
+401910223,PHI,3917376,Jaylen Brown,Day-To-Day,Hamstring,espn,"Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",,2026-12-30T05:58Z
 401910223,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
 401910224,UTAH,3102530,Jusuf Nurkic,Out,Foot,espn,Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.,,2026-12-30T00:05Z
 401910224,UTAH,4432811,Josh Green,Out,Ankle,espn,Green (ankle) was cleared to return to practice Saturday.,,2026-12-26T20:08Z
@@ -34,7 +34,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910225,GS,3975,Stephen Curry,Out,Knee,espn,Curry (knee) has been ruled out for Wednesday's game against Houston.,,2026-12-30T00:36Z
 401910225,GS,6583,Anthony Davis,Out,Not Injury Related,espn,"Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",,2026-12-29T23:25Z
 401910225,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
-401910225,HOU,4433192,Tari Eason,Out,Thigh,espn,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",,2026-12-30T02:10Z
+401910225,HOU,4433192,Tari Eason,Day-To-Day,Thigh,espn,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",,2026-12-30T06:24Z
 401910221,WSH,4997537,Tristan Vukcevic,Out,Hip,espn-feed,Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.,,2026-12-27T17:43Z
 401910221,WSH,4432907,Justin Champagnie,Out,Foot,espn-feed,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910221,WSH,4606840,Jamir Watkins,Out,Knee,espn-feed,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z

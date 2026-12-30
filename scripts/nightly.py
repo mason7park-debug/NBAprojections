@@ -660,6 +660,21 @@ def player_profile(p):
 
 # ------------------------------------------------------------------- project
 
+def write_checker_prices(date, docs, games_out, kalshi, run_utc, run_time_et):
+    """Kalshi asks for the page's parlay checker: player id -> stat -> line -> ask."""
+    prices = {}
+    for g in games_out:
+        for t in g["teams"]:
+            for p in t["players"]:
+                rows = {s: {str(n): q["ask"] for n, q in sorted(kalshi.get((norm(p["name"]), s), {}).items())} for s in p["stats"]}
+                rows = {s: v for s, v in rows.items() if v}
+                if rows:
+                    prices[p["id"]] = rows
+    out = {"date": str(date), "run_utc": run_utc, "updated_et": run_time_et, "prices": prices}
+    (docs / "data" / "checker.json").write_text(json.dumps(out, separators=(",", ":")))
+    return len(prices)
+
+
 def write_no_games(date, data, docs):
     """Point the page at an empty slate. Only latest.json is written, so the dated
     files, the record and grading never see a no-game day."""
@@ -1330,6 +1345,7 @@ def run_project(date, data, docs, now=None, lock=True):
     (docs / "data").mkdir(parents=True, exist_ok=True)
     for name in ("latest.json", f"{date}.json"):
         (docs / "data" / name).write_text(json.dumps(payload, separators=(",", ":")))
+    write_checker_prices(date, docs, games_out, kalshi, payload["run_utc"], payload["run_time_et"])
     print(f"projected {payload['method']['players']} players in {len(games_out)} games for {date}")
     print(f"floors: {n_log} from player logs, {len(proj_rows) - n_log} flat rule; lines found: {payload['method']['lines_found']}")
 

@@ -601,7 +601,7 @@
     return step();
   }
 
-  Promise.all([load('data/latest.json'), load('data/grade.json'), load('data/lineups.json')]).then(function (r) {
+  Promise.all([load('data/latest.json'), load('data/grade.json'), load('data/lineups.json'), load('data/checker.json')]).then(function (r) {
     var D = r[0];
     if (!D || !D.no_games) return r;
     return lastSlate(D).then(function (prev) { if (prev) { prev.no_games_today = D; r[0] = prev; } return r; });
@@ -641,7 +641,8 @@
       '<div class="seg" id="seg" role="group" aria-label="Stat shown">' + ['ALL'].concat(STATS).map(function (s) { return '<button type="button" data-m="' + s + '">' + (s === 'ALL' ? 'All stats' : s) + '</button>'; }).join('') + '</div>' +
       '<button type="button" class="tgl" id="fold">Collapse all</button></div>' +
       '<p class="lead" style="margin-bottom:16px">Expected already accounts for blowout risk. Floor is the number reached in 80% of 10,000 simulated games. Blowout floor is the number reached in 80% of the simulated games where his team loses by 20 or more, which is the case that actually hurts. ★ marks players at 18 or more points a game. ▲ and ▼ mark a soft or tough position matchup for that stat. For threes the page shows the chance of making at least 1, 2 or 3, because a floor of 0 says little.</p>' +
-      '<div id="tables"></div><p class="empty" id="nomatch" hidden>No player on tonight\'s slate matches that name.</p></section>' + ceiling(D) + leansBlock(D, G) + parlaysBlock(D, G) + gradeBlock(G) + method(D);
+      '<div id="tables"></div><p class="empty" id="nomatch" hidden>No player on tonight\'s slate matches that name.</p></section>' + ceiling(D) + leansBlock(D, G) + (window.NBAChecker ? NBAChecker.section() : '') + parlaysBlock(D, G) + gradeBlock(G) + method(D);
+    if (window.NBAChecker) NBAChecker.init(D, r[3]);
 
     var tables = document.getElementById('tables'), q = document.getElementById('q'), seg = document.getElementById('seg'), fold = document.getElementById('fold');
     function filter() {

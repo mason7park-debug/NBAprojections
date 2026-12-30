@@ -79,6 +79,14 @@ Combos go to `data/parlays/<date>.csv`, are frozen at tip like leans, and are gr
 morning; the live record is on the page under Parlays. `scripts/backtest_parlays.py` replays past
 nights; the first replay is in `logs/2026-11-30-parlays.md`. Tracking only, not betting advice.
 
+## Parlay checker
+
+`docs/checker.js` lets you build a parlay on the page and flags what could sink it: more than two
+lines above the simulated floor, players projected under 28 minutes or questionable, the riskiest
+leg, and the parlay's price against its legs multiplied. Leg prices come from
+`docs/data/checker.json`, written by each projection run. When no parlay price is typed in, it
+assumes 5% on top of the legs plus Kalshi's 7% x P x (1 - P) fee. It changes no projection.
+
 ## Layout
 
 ```

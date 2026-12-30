@@ -35,3 +35,9 @@ stat lines more accurate.
 ## What drives the misses (3,042 live player-games, points)
 Share of the miss: shooting about 45%, shots per minute about 36%, minutes about 20%. Knowing every player's
 exact minutes would take the points miss from 4.96 to 4.30.
+
+## Rechecked 2026-12-30, before merging
+
+110 games played since this was written: 19.1% ended by 20 or more. The 13.5 setting said 19.6%, the old 15 said 23.4%.
+Over all 418 games it is 18.9% against 19.6% and 23.4%, and 13.5 has the lowest error of 13, 13.5, 14 and 15.
+The model version on the page is `2026-12-30b`, because the long-injury change went live first as `2026-12-30`.

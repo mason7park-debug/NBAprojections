@@ -491,6 +491,44 @@
         : '<p class="empty">No prop passes every check tonight.</p>') + '</section>';
   }
 
+  // Reasons a player's minutes could come in under his projection tonight.
+  function minFlags(p) {
+    var o = [];
+    if (p.gtd) o.push({ k: 'GTD', t: 'Questionable tonight' });
+    if (p.back) o.push({ k: 'BACK', t: 'Game ' + p.back.game + ' back after missing ' + p.back.missed + ' games hurt (projected minutes already cut)' });
+    if (p.b2b && p.b2b[0] >= 2 && p.b2b[0] === p.b2b[1]) o.push({ k: 'LIKELY REST', t: 'Likely to rest. Second night of a back-to-back, and he has sat all ' + p.b2b[1] + ' of his this season' });
+    else if (p.b2b && p.b2b[0] >= 2 && p.b2b[0] * 2 >= p.b2b[1]) o.push({ k: 'MIGHT REST', t: 'Might rest. Second night of a back-to-back, and he has sat ' + p.b2b[0] + ' of ' + p.b2b[1] + ' this season' });
+    if (p.limit) o.push({ k: 'LIMIT', t: 'Minutes limit in the news: ' + p.limit });
+    return o;
+  }
+  function flagEls(p) { return minFlags(p).map(function (f) { return '<span class="gtd" title="' + esc(f.t) + '">' + f.k + '</span>'; }).join(''); }
+  function minutesWatch(D) {
+    var L = [];
+    D.games.forEach(function (g) { if (!g.locked) g.teams.forEach(function (t) { t.players.forEach(function (p) { var f = minFlags(p); if (f.length) L.push({ p: p, f: f, g: g }); }); }); });
+    L.sort(function (a, b) { return b.p.min - a.p.min; });
+    return '<section id="minwatch"><div class="eyebrow">Minutes watch</div><p class="lead" style="margin-bottom:12px">Players whose minutes are less certain tonight: questionable, in their first three games back after missing 8 or more hurt, or at risk of resting on the second night of a back-to-back. Likely to rest means he has sat every one so far (2 or more): those players sat again 9 of 13 times. Might rest means at least half: 9 of 29. Everyone else sat 11% of the time. Players back from 8+ missed games played 83% of their usual minutes in their second game and 93% in their third. Missing one to three games made no lasting difference, so those players are not listed. Coaches often announce limits only in the pregame interview, so check the news too.</p>' +
+      (L.length ? '<div class="grid2">' + L.map(function (x) { return '<div class="card"><div class="body"><a class="mlink" href="#g-' + x.g.game_id + '"><b>' + esc(x.p.name) + '</b> <span class="date">' + esc(x.p.team) + ' vs ' + esc(x.p.opp) + ' · ' + x.p.min + ' min projected</span></a>' + x.f.map(function (f) { return '<div class="p" style="margin-top:4px">' + esc(f.t) + '.</div>'; }).join('') + '</div></div>'; }).join('') + '</div>' : '<p class="empty">Nobody is flagged for the games still to tip.</p>') + '</section>';
+  }
+
+  // Lines at or below the floor against a soft position matchup, logged before tip to test the rule on new games.
+  function floorSoft(D, G) {
+    var T = D.floorsoft || [], R = (G && G.floorsoft) || (D.floorsoft_replay ? { n: 0, hit: 0, hit_rate: null, price: null, roi: null, nights: 0, by_stat: {}, replay: D.floorsoft_replay } : null), NM = { PTS: 'points', REB: 'rebounds', AST: 'assists' };
+    function signed(v) { return v == null ? '-' : '<span class="' + (v >= 0 ? 'up' : 'down') + '">' + (v > 0 ? '+' : '') + (v * 100).toFixed(1) + '%</span>'; }
+    function day(d) { return new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); }
+    function recRow(name, x, nights) { return '<tr><td class="lft">' + name + '</td><td>' + (x.n ? x.hit + ' of ' + x.n : '-') + '</td><td>' + pc(x.hit_rate) + '</td><td>' + (x.price == null ? '-' : (x.price * 100).toFixed(0) + '¢') + '</td><td>' + signed(x.roi) + '</td><td>' + nights + '</td></tr>'; }
+    var rec = '';
+    if (R) rec = '<div class="ceilwrap" style="margin-bottom:12px"><table class="ceil"><thead><tr><th class="lft">Record</th><th>Hit</th><th>Hit %</th><th>Avg price</th><th>Return after fee</th><th>Nights</th></tr></thead><tbody>' +
+      recRow('<b>New games, since Dec 30</b>', R, R.nights) + (R.n ? Object.keys(NM).filter(function (s) { return R.by_stat[s] && R.by_stat[s].n; }).map(function (s) { return recRow('&nbsp;&nbsp;' + NM[s], R.by_stat[s], ''); }).join('') : '') +
+      (R.replay || []).map(function (x) { return recRow('<span class="dim">Replay, ' + day(x.from) + ' to ' + day(x.to) + '</span>', x, x.nights); }).join('') + '</tbody></table></div>';
+    var rows = T.map(function (r) {
+      return '<tr><td class="g lft">' + esc(r.player) + (r.gtd === true || r.gtd === 'True' ? '<span class="gtd">GTD</span>' : '') + ' <span class="date">' + esc(r.team) + ' vs ' + esc(r.opp) + '</span></td><td><b>' + r.line + '+ ' + NM[r.stat] + '</b></td><td>' + r.floor + '</td><td class="dim">' + r.expected + '</td><td class="dim">' + r.minutes + '</td><td class="up">' + rel(+r.dvp) + '</td><td>' + Math.round(r.ask * 100) + '¢</td></tr>';
+    }).join('');
+    return '<section id="floorsoft"><div class="eyebrow">Floor + soft matchup</div>' +
+      '<p class="lead" style="margin-bottom:12px">A rule being tested, not a proven one. A line makes this list when it is points, rebounds or assists, is at or below his floor, the defense allows 12% or more above average to his position, and Kalshi asks 55 to 97 cents. Each pick is logged until tip and graded the next morning at the last logged price. The rule was picked out of about two dozen on past games, and it lost money on the earliest nights, so judge it on the new games, after a few hundred picks.</p>' + rec +
+      (T.length ? '<div class="ceilwrap"><table class="ceil"><thead><tr><th class="lft">Player</th><th>Line</th><th>Floor</th><th>Projection</th><th>Min</th><th>Matchup</th><th>Kalshi</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+        : '<p class="empty">' + (D.floorsoft ? 'No line passes right now. Kalshi may not have posted prices yet.' : 'The list fills in at the next projection run.') + '</p>') + '</section>';
+  }
+
   // the model's own number against the line, e.g. +14%; colored when 10% or more apart
   function vsl(x) {
     if (x.vs_line == null) return '<td class="dim">-</td>';
@@ -529,7 +567,7 @@
       var bench = false;
       t.players.forEach(function (p) {
         if (p.role === 'bench' && !bench) { bench = true; body += '<tr class="benchrow"><td colspan="' + cols + '">Bench</td></tr>'; }
-        var nm = '<td class="pos">' + p.pos + '</td><td class="pl">' + esc(p.name) + (p.star ? '<span class="starmk" title="18 or more points a game">★</span>' : '') + (p.gtd ? '<span class="gtd">GTD</span>' : '') + '</td><td class="dim">' + p.min + '</td>';
+        var nm = '<td class="pos">' + p.pos + '</td><td class="pl">' + esc(p.name) + (p.star ? '<span class="starmk" title="18 or more points a game">★</span>' : '') + flagEls(p) + '</td><td class="dim">' + p.min + '</td>';
         var key = ' data-n="' + esc(p.name.toLowerCase()) + '"';
         if (all) {
           body += '<tr class="prow' + (p.star ? ' hasub' : '') + '"' + key + '>' + nm + STATS.map(function (s) {
@@ -603,7 +641,7 @@
     return step();
   }
 
-  Promise.all([load('data/latest.json'), load('data/grade.json'), load('data/lineups.json')]).then(function (r) {
+  Promise.all([load('data/latest.json'), load('data/grade.json'), load('data/lineups.json'), load('data/checker.json')]).then(function (r) {
     var D = r[0];
     if (!D || !D.no_games) return r;
     return lastSlate(D).then(function (prev) { if (prev) { prev.no_games_today = D; r[0] = prev; } return r; });
@@ -638,12 +676,13 @@
       else if (!open && D.date < todayEt) stale = '<div class="warnbar">Showing ' + esc(D.date) + '. Today\'s games appear after the first run of the day.</div>';
     }
     app.innerHTML = stale + (D.early_run && !stale ? '<div class="warnbar">Early look. Injuries and spreads can still change. This page refreshes at about 2:31pm, 5:37pm and 6:27pm ET, and each game locks at its tip.</div>' : '') +
-      gamesGrid(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + coinFlips(D) + targets(D) + trusted(D, G) + safest(D) +
+      gamesGrid(D) + minutesWatch(D) + matchups(D) + goOff(D) + hotSpots(D) + streaks(D) + coinFlips(D) + targets(D) + trusted(D, G) + floorSoft(D, G) + safest(D) +
       '<section id="players"><div class="eyebrow">Players, game by game</div><div class="controls"><input id="q" type="search" placeholder="Find a player" aria-label="Find a player">' +
       '<div class="seg" id="seg" role="group" aria-label="Stat shown">' + ['ALL'].concat(STATS).map(function (s) { return '<button type="button" data-m="' + s + '">' + (s === 'ALL' ? 'All stats' : s) + '</button>'; }).join('') + '</div>' +
       '<button type="button" class="tgl" id="fold">Collapse all</button></div>' +
       '<p class="lead" style="margin-bottom:16px">Expected already accounts for blowout risk. Floor is the number reached in 80% of 10,000 simulated games. Blowout floor is the number reached in 80% of the simulated games where his team loses by 20 or more, which is the case that actually hurts. ★ marks players at 18 or more points a game. ▲ and ▼ mark a soft or tough position matchup for that stat. For threes the page shows the chance of making at least 1, 2 or 3, because a floor of 0 says little.</p>' +
-      '<div id="tables"></div><p class="empty" id="nomatch" hidden>No player on tonight\'s slate matches that name.</p></section>' + ceiling(D) + leansBlock(D, G) + parlaysBlock(D, G) + gradeBlock(G) + method(D);
+      '<div id="tables"></div><p class="empty" id="nomatch" hidden>No player on tonight\'s slate matches that name.</p></section>' + ceiling(D) + leansBlock(D, G) + (window.NBAChecker ? NBAChecker.section() : '') + parlaysBlock(D, G) + gradeBlock(G) + method(D);
+    if (window.NBAChecker) NBAChecker.init(D, r[3], LU);
 
     var tables = document.getElementById('tables'), q = document.getElementById('q'), seg = document.getElementById('seg'), fold = document.getElementById('fold');
     function filter() {

@@ -227,14 +227,22 @@
   }
   .ceilv{float:right;font-family:var(--head);font-weight:600;font-variant-numeric:tabular-nums;font-size:1.05rem;color:var(--accent)}
   td.cl{color:var(--accent);font-weight:600}
+  .controls select{height:36px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--fg);font:inherit;font-size:.84rem;padding:0 8px}
+  .ck-msg{min-height:1.2em;margin:8px 0;font-size:.8rem;color:var(--warn)}
+  .ck{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--surface-2);color:var(--muted);white-space:nowrap}
+  .ck.good{background:rgba(var(--good-rgb),.14);color:var(--good)} .ck.warn{background:rgba(176,125,22,.15);color:var(--warn)} .ck.bad{background:rgba(var(--bad-rgb),.15);color:var(--bad)}
+  .ck-flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px} .ck-sum{border-top:1px solid var(--border)}
+  .ck-row{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:start;padding:6px 0} .ck-row .ck{text-align:center}
+  .ck-x{float:right;appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.76rem;cursor:pointer;text-decoration:underline;padding:4px}
+  .ck-q{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px} .ck-q input{width:88px;height:32px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--fg);font:inherit;padding:0 8px}
   nav.jump a.to-report{color:var(--accent);border-color:var(--accent)}
 </style></head><body>
 <header class="bar"><div class="wrap bar-in"><div class="mark"><span class="court"></span><h1>Tonight's NBA edges</h1></div>
 <span class="date" id="hdate"></span><span class="spacer"></span><span class="date" id="hrun"></span></div>
-<div class="wrap"><nav class="jump" id="nav" hidden aria-label="Sections"><a href="#games">Games</a><a href="#matchups">Matchups</a><a href="#ceilings">Could go off</a><a href="#hotspots">Hot + good spot</a><a href="#streaks">Streaks</a><a href="#coinflips">Coin flips</a><a href="#targets">Target games</a><a href="#trusted">Trusted props</a><a href="#floors">Floors</a><a href="#players">Players</a><a href="#ceiling">Ceiling index</a><a href="#leans">Leans</a><a href="#parlays">Parlays</a><a href="#record">Record</a><a href="#method">Method</a><a href="report.html" class="to-report">Full report →</a></nav></div></header>
+<div class="wrap"><nav class="jump" id="nav" hidden aria-label="Sections"><a href="#games">Games</a><a href="#minwatch">Minutes watch</a><a href="#matchups">Matchups</a><a href="#ceilings">Could go off</a><a href="#hotspots">Hot + good spot</a><a href="#streaks">Streaks</a><a href="#coinflips">Coin flips</a><a href="#targets">Target games</a><a href="#trusted">Trusted props</a><a href="#floorsoft">Floor + soft</a><a href="#floors">Floors</a><a href="#players">Players</a><a href="#ceiling">Ceiling index</a><a href="#leans">Leans</a><a href="#checker">Parlay checker</a><a href="#parlays">Parlays</a><a href="#record">Record</a><a href="#method">Method</a><a href="report.html" class="to-report">Full report →</a></nav></div></header>
 <main class="wrap" id="app"><p class="empty">Loading tonight's numbers.</p></main>
 <footer class="wrap">Floors and over chances come from a model built on small samples. They are estimates, not guarantees, and this page is not betting advice.</footer>
 <script>
   // load the page script fresh on every visit, so a new version shows up without a hard refresh
-  (function () { var s = document.createElement('script'); s.src = 'app.js?v=' + Date.now(); document.body.appendChild(s); })();
+  ['checker.js', 'app.js'].forEach(function (f) { var s = document.createElement('script'); s.async = false; s.src = f + '?v=' + Date.now(); document.body.appendChild(s); });
 </script></body></html>

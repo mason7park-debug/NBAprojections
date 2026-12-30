@@ -41,7 +41,7 @@ STAR_PPG = 18.0
 BUMP_PPG = 20.0
 # Settings were frozen on this date. The plan: no changes until 15 live nights are graded,
 # and then only changes that hold up on the live record as well as the replay.
-MODEL_VERSION = "2026-12-15"   # 2026-12-15: expected lineups, blowout spread 13.5. 2026-12-07: rebounds, assists and threes use the model alone. 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
+MODEL_VERSION = "2026-12-30b"  # 2026-12-30b: expected lineups until teams confirm, blowout spread 13.5. 2026-12-30: fewer minutes in the first 3 games back from a long injury (owner's request). 2026-12-07: rebounds, assists and threes use the model alone. 2026-12-04: confirmed starting lineups. 2026-11-19: 2026-11-18 (fill-in starters, first game back) + line anchor, over-chance calibration, ceilings at 95%, floor caps, home edge 1.5
 LIVE_FROM = dt.date(2026, 11, 12)     # first slate projected before tip by the scheduled runs
 # Percentile used for bench players' points floors. Everyone else uses the 20th.
 # The 12th held 81% of 439 bench cases on the replay; the 20th held only 74%.
@@ -114,6 +114,20 @@ PROMOTE_HIST_K = float(os.environ.get("NBA_PROMOTE_HIST_K", 2.0))   # formula co
 # minutes (20 games); players in their first game back after missing 1 to 3 got about 93% (115).
 GTD_MIN = float(os.environ.get("NBA_GTD_MIN", 1.0))   # off: 0.85 helped minutes but not points on only 16 games; retry with more
 RETURN_MIN = float(os.environ.get("NBA_RETURN_MIN", 0.93))   # ON: floors for those 92 players 79% -> 84% on the replay
+# Back from a long injury (2026-12-30, owner's request). Players who missed LONG_ABSENCE or more of
+# their team's games hurt played 83% of their usual minutes in game 2 back and 93% in game 3, then
+# were normal by about game 5 (37 player-games). Missing 1 to 3 games showed no lasting drop, so those only
+# keep RETURN_MIN above. Replayed on 36 of those games, minutes missed by 4.05 instead of 4.69 and points by 4.66 instead of 4.72 over the live
+# season; only the rebounds gain is clear of luck. See logs/2026-12-30-return-minutes.md.
+LONG_RETURN = os.environ.get("NBA_LONG_RETURN", "on")
+LONG_ABSENCE = 8
+LONG_RETURN_MULT = {1: 0.88, 2: 0.88, 3: 0.93}      # game back -> share of his projected minutes
+# ESPN and the official report word these differently ("G League - Two-Way" is saved as "Two-Way").
+NOT_INJURY = re.compile(r"g league|two-way|assignment|not injury|suspen|\brest\b|personal|coach|trade|not with team|ineligible", re.I)
+# Second night of a back-to-back (warning only). A player is flagged when he has sat at least
+# REST_MIN_SAT second nights this season, and at least half of those he could have played. The page says
+# "likely to rest" when he has sat them all (sat again 9 of 13 times) and "might rest" otherwise (9 of 29).
+REST_MIN_SAT = 2
 # Streaks (display only, 2026-11-19): the highest ladder line a player has reached in every one of
 # his last STREAK_MIN+ games. On this season's box scores, with the same rate before those games,
 # a player on a streak cleared the line next time far more often (83% vs 66% for players who had
@@ -593,6 +607,47 @@ def on_back_to_back(team, team_games, date):
     return any(r["_date"] == date - dt.timedelta(days=1) for r in team_games.get(team, []))
 
 
+def injury_days(data, before):
+    """player id -> dates he was listed out hurt (not resting, suspended, or in the G League)."""
+    out = defaultdict(set)
+    for p in sorted((data / "injuries").glob("????-??-??.csv")):
+        d = dt.date.fromisoformat(p.stem)
+        if d >= before:
+            continue
+        for r in read_csv(p):
+            if (r.get("status") or "").strip().lower() in ("out", "doubtful") and not NOT_INJURY.search(r.get("type") or ""):
+                out[r["player_id"]].add(d)
+    return out
+
+
+def return_status(games, team, team_games, hurt):
+    """{"missed", "game"}: team games his last injury absence cost him and which game back tonight is.
+    None when he has not missed any, or the gap was not an injury or came with a change of team."""
+    played = {g["date"] for g in games}
+    days = sorted({r["_date"] for r in team_games.get(team, [])})
+    i = len(days) - 1
+    while i >= 0 and days[i] in played:
+        i -= 1
+    back = len(days) - 1 - i
+    end = i
+    while i >= 0 and days[i] not in played:
+        i -= 1
+    gap = days[i + 1:end + 1]
+    if not gap or not hurt.intersection(gap) or any(gap[0] <= g["date"] <= gap[-1] for g in games):
+        return None
+    if any(g["team"] != team for g in games if g["date"] > gap[0]) or (games and games[-1]["team"] != team):
+        return None
+    return {"missed": len(gap), "game": back + 1}
+
+
+def second_nights(games, team, team_games):
+    """[sat, chances]: back-to-backs where he played the first night, and how many second nights he sat."""
+    played = {g["date"] for g in games if g["team"] == team}
+    days = {r["_date"] for r in team_games.get(team, [])}
+    ch = [d + dt.timedelta(days=1) for d in played if d + dt.timedelta(days=1) in days]
+    return [sum(1 for d in ch if d not in played), len(ch)]
+
+
 def load_prior(data):
     """Last season's per-minute rates, minutes and team scoring, or empty if switched off."""
     if not USE_PRIOR:
@@ -667,6 +722,21 @@ def player_profile(p):
 
 # ------------------------------------------------------------------- project
 
+def write_checker_prices(date, docs, games_out, kalshi, run_utc, run_time_et):
+    """Kalshi asks for the page's parlay checker: player id -> stat -> line -> ask."""
+    prices = {}
+    for g in games_out:
+        for t in g["teams"]:
+            for p in t["players"]:
+                rows = {s: {str(n): q["ask"] for n, q in sorted(kalshi.get((norm(p["name"]), s), {}).items())} for s in p["stats"]}
+                rows = {s: v for s, v in rows.items() if v}
+                if rows:
+                    prices[p["id"]] = rows
+    out = {"date": str(date), "run_utc": run_utc, "updated_et": run_time_et, "prices": prices}
+    (docs / "data" / "checker.json").write_text(json.dumps(out, separators=(",", ":")))
+    return len(prices)
+
+
 def write_no_games(date, data, docs):
     """Point the page at an empty slate. Only latest.json is written, so the dated
     files, the record and grading never see a no-game day."""
@@ -735,6 +805,8 @@ def run_project(date, data, docs, now=None, lock=True):
     maybe = ("day-to-day", "questionable", "probable", "game time decision", "gtd")
     gtd_ids = {r["player_id"] for r in inj if (r.get("status") or "").strip().lower() in maybe}
     out_ids = {r["player_id"] for r in inj} - gtd_ids
+    limits = {r["player_id"]: r.get("note") or "" for r in inj if r["player_id"] in gtd_ids and r.get("restriction") == "yes"}
+    hurt_days = injury_days(data, date)
     lines = {}      # prop lines, matched by ESPN player id when the file has one, by name otherwise
     for r in read_csv(data / "props" / f"{date}.csv"):
         v = fnum(r.get("line"))
@@ -805,6 +877,9 @@ def run_project(date, data, docs, now=None, lock=True):
                 lineup_notes.append(f"{team}: {lu_status[team]} starter(s) with no games on file, not projected: "
                              + ", ".join(confirmed[team]["unknown"]) + ".")
 
+    def returning(pid, team):
+        return return_status(players[pid]["games"], team, team_games, hurt_days.get(pid, set()))
+
     def health_mult(pid, pr, team):
         """Fewer minutes for a player listed day-to-day, or in his first game back after missing a few."""
         f = 1.0
@@ -814,6 +889,9 @@ def run_project(date, data, docs, now=None, lock=True):
         missed = sum(1 for d_ in days if d_ > pr["last_date"])
         if 1 <= missed <= 3 and not pr.get("traded_from"):     # new team's dates say nothing about a traded player
             f *= RETURN_MIN
+        rs = returning(pid, team)
+        if LONG_RETURN == "on" and rs and rs["missed"] >= LONG_ABSENCE:
+            f *= LONG_RETURN_MULT.get(rs["game"], 1.0)
         return f
 
     def available(team):
@@ -1114,6 +1192,13 @@ def run_project(date, data, docs, now=None, lock=True):
                              "role": role, "gtd": pid in gtd_ids, "star": pr["PTS"] >= STAR_PPG,
                              "season": {s: round(pr[s], 1) for s in STATS}, "mpg": round(pr["mpg"], 1),
                              "stats": {}}
+                    rs = returning(pid, team)
+                    if rs and rs["missed"] >= LONG_ABSENCE and rs["game"] <= max(LONG_RETURN_MULT):
+                        entry["back"] = rs
+                    if adj[team]["b2b"] and pr["last_date"] == date - dt.timedelta(days=1):
+                        entry["b2b"] = second_nights(players[pid]["games"], team, team_games)
+                    if pid in limits:
+                        entry["limit"] = limits[pid][:220]
                     sim_stats = {}
                     for s in STATS:
                         f = dvp.get(opp, {}).get((pr["pos"], s), 1.0)
@@ -1343,6 +1428,8 @@ def run_project(date, data, docs, now=None, lock=True):
     }
     payload["leans"] = update_leans(date, data, games_out, payload["run_utc"])
     payload["trusted"] = update_trusted(date, data, games_out, parlay_legs, payload["run_utc"])
+    payload["floorsoft"] = update_floorsoft(date, data, games_out, kalshi, payload["run_utc"])
+    payload["floorsoft_replay"] = FLOORSOFT_REPLAY   # shown until the first pick is graded
     payload["parlays"] = update_parlays(date, data, games_out, parlay_legs, now=now, live=lock,
                                        out_ids=out_ids, kalshi=kalshi, slate=slate)
     write_csv(proj_rows, data / "projections" / f"{date}.csv")
@@ -1351,6 +1438,7 @@ def run_project(date, data, docs, now=None, lock=True):
     (docs / "data").mkdir(parents=True, exist_ok=True)
     for name in ("latest.json", f"{date}.json"):
         (docs / "data" / name).write_text(json.dumps(payload, separators=(",", ":")))
+    write_checker_prices(date, docs, games_out, kalshi, payload["run_utc"], payload["run_time_et"])
     print(f"projected {payload['method']['players']} players in {len(games_out)} games for {date}")
     print(f"floors: {n_log} from player logs, {len(proj_rows) - n_log} flat rule; lines found: {payload['method']['lines_found']}")
 
@@ -2056,8 +2144,8 @@ def update_trusted(date, data, games_out, legs, run_utc):
     return rows
 
 
-def grade_trusted(date, data):
-    path = data / "trusted" / f"{date}.csv"
+def grade_trusted(date, data, folder="trusted", fields=None):
+    path = data / folder / f"{date}.csv"
     rows, box = read_csv(path), read_csv(data / "boxscores" / f"{date}.csv")
     if not rows or not box:
         return
@@ -2074,7 +2162,7 @@ def grade_trusted(date, data):
         else:
             r["actual"] = a[r["stat"]]
             r["result"] = "hit" if a[r["stat"]] >= fnum(r["line"]) else "miss"
-    write_csv_fields(rows, path, TRUSTED_FIELDS)
+    write_csv_fields(rows, path, fields or TRUSTED_FIELDS)
 
 
 def trusted_record(data):
@@ -2095,6 +2183,81 @@ def trusted_record(data):
                 rule={"min_chance": TRUSTED_MIN_P, "min_line": TRUSTED_MIN_LINE, "min_share": TRUSTED_MIN_SHARE,
                       "last10": TRUSTED_LAST10},
                 replay={"props": 199, "hit_rate": 0.905, "pairs": 0.838, "from": "2026-10-30", "to": "2026-12-04"})
+
+
+# --------------------------------------------------------------------- floor + soft matchup
+# Kalshi "X+" lines at or below the simulated floor against a defense marked soft for that position.
+# Fixed 2026-12-30, before the first logged pick, and tracked on new games because the replay picked
+# this rule out of about two dozen, so part of its result may be luck:
+FLOORSOFT_STATS = ("PTS", "REB", "AST")   # threes did not follow the matchup
+FLOORSOFT_DVP = 1.12                      # the same cut-off as the soft marker on the page
+FLOORSOFT_ASK = (0.55, 0.97)              # Kalshi ask
+FLOORSOFT_SPREAD = 0.05                   # bid and ask at most this far apart
+#                                           one line per player and stat: the highest that passes
+# Logged each run until tip, graded the next morning. Tracking only, not betting advice.
+FLOORSOFT_FIELDS = ["date", "game_id", "tip", "player_id", "player", "team", "opp", "pos", "stat", "line", "floor",
+                    "expected", "minutes", "dvp", "gtd", "ask", "logged_utc", "actual", "result"]
+# Replay with the last Kalshi ask before tip: strong since Nov 12, but a loss on the earlier nights.
+FLOORSOFT_REPLAY = [{"from": "2026-11-12", "to": "2026-12-29", "nights": 42, "n": 528, "hit": 487, "hit_rate": 0.922, "price": 0.871, "roi": 0.05},
+                    {"from": "2026-10-30", "to": "2026-11-11", "nights": 11, "n": 154, "hit": 127, "hit_rate": 0.825, "price": 0.843, "roi": -0.032}]
+
+
+def floorsoft_props(date, games_out, kalshi, run_utc):
+    rows = []
+    for g in games_out:
+        if g.get("locked"):
+            continue
+        for tb in g["teams"]:
+            for e in tb["players"]:
+                for s in FLOORSOFT_STATS:
+                    st = e["stats"][s]
+                    if (st.get("dvp") or 0) < FLOORSOFT_DVP:
+                        continue
+                    ok = [(n, q["ask"]) for n, q in kalshi.get((norm(e["name"]), s), {}).items()
+                          if n <= st["floor"] and FLOORSOFT_ASK[0] <= q["ask"] <= FLOORSOFT_ASK[1]
+                          and round(q["ask"] - q["bid"], 4) <= FLOORSOFT_SPREAD]
+                    if not ok:
+                        continue
+                    line, ask = max(ok)
+                    rows.append({"date": str(date), "game_id": g["game_id"], "tip": g["tip"], "player_id": e["id"],
+                                 "player": e["name"], "team": e["team"], "opp": e["opp"], "pos": e["pos"], "stat": s,
+                                 "line": line, "floor": st["floor"], "expected": st["expected"], "minutes": e["min"],
+                                 "dvp": st["dvp"], "gtd": bool(e.get("gtd")), "ask": ask, "logged_utc": run_utc,
+                                 "actual": "", "result": ""})
+    return sorted(rows, key=lambda r: (r["tip"], r["game_id"], r["player"], r["stat"]))
+
+
+def update_floorsoft(date, data, games_out, kalshi, run_utc):
+    """Rewrite tonight's picks for games that have not tipped; keep the ones already locked."""
+    path = data / "floorsoft" / f"{date}.csv"
+    locked = {g["game_id"] for g in games_out if g.get("locked")}
+    rows = [r for r in read_csv(path) if r.get("game_id") in locked] + floorsoft_props(date, games_out, kalshi, run_utc)
+    if rows or path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_csv_fields(rows, path, FLOORSOFT_FIELDS)
+    return rows
+
+
+def floorsoft_tally(rows):
+    """Hit rate against price, and profit per $1 staked after the taker fee."""
+    z = [(r["result"] == "hit", fnum(r["ask"])) for r in rows if r.get("result") in ("hit", "miss") and fnum(r.get("ask"))]
+    if not z:
+        return {"n": 0, "hit": 0, "hit_rate": None, "price": None, "roi": None}
+    cost = sum(a + KALSHI_FEE * a * (1 - a) for _, a in z)
+    hit = sum(h for h, _ in z)
+    return {"n": len(z), "hit": hit, "hit_rate": round(hit / len(z), 3), "price": round(sum(a for _, a in z) / len(z), 3),
+            "roi": round((hit - cost) / cost, 3)}
+
+
+def floorsoft_record(data):
+    rows = [r for p in sorted((data / "floorsoft").glob("*.csv")) for r in read_csv(p)]
+    done = [r for r in rows if r.get("result") in ("hit", "miss")]
+    return dict(floorsoft_tally(done), void=sum(1 for r in rows if r.get("result") == "void"),
+                nights=len({r["date"] for r in done}),
+                by_stat={s: floorsoft_tally([r for r in done if r["stat"] == s]) for s in FLOORSOFT_STATS},
+                recent=[dict(floorsoft_tally([r for r in done if r["date"] == d]), date=d)
+                        for d in sorted({r["date"] for r in done}, reverse=True)[:14]],
+                replay=FLOORSOFT_REPLAY)
 
 
 def utc(v):
@@ -2527,6 +2690,7 @@ def build_report(every, docs):
 def run_grade(date, data, docs):
     grade_leans(date, data)
     grade_trusted(date, data)
+    grade_trusted(date, data, "floorsoft", FLOORSOFT_FIELDS)
     grade_parlays(date, data)
     rows = grade_one(date, data)
     if rows is None:
@@ -2556,7 +2720,7 @@ def run_grade(date, data, docs):
                                                       if dt.date.fromisoformat(p.stem) >= LIVE_FROM))
     (docs / "data" / "grade.json").write_text(json.dumps(
         {"last": last, "all": allnights, "live": live, "live_from": str(LIVE_FROM), "model": MODEL_VERSION,
-         "leans": lean_record(data), "trusted": trusted_record(data), "parlays": parlay_record(data, LIVE_FROM),
+         "leans": lean_record(data), "trusted": trusted_record(data), "floorsoft": floorsoft_record(data), "parlays": parlay_record(data, LIVE_FROM),
          "parlays_as_locked": parlay_record(data, LIVE_FROM, view="as_locked"),
          "parlays_replay": parlay_record(data, None, "parlays_replay"), "parlay_history": parlay_history(data),
          "parlay_conf": parlay_confidence(data, LIVE_FROM), "parlay_conf_replay": parlay_confidence(data, None, "parlays_replay")},

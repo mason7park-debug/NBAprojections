@@ -95,6 +95,14 @@ with a gap of 5 cents or less (highest line per player and stat). Picks are rewr
 tip and graded the next morning at the last logged ask, after the fee. Replay: +5.0% since Nov 12
 (528 picks), -3.2% on Oct 30 to Nov 11 (154). The rule was fixed on 2026-12-30; judge it on games since.
 
+## Minutes watch
+
+The page lists players whose minutes are less certain: questionable, in their first three games back
+after 8+ missed games hurt, likely to rest on the second night of a back-to-back (sat 2+ of them and
+at least half), or with a minutes limit in ESPN's note. Since model `2026-12-30` the long-injury group
+also gets fewer projected minutes (x0.88, x0.88, x0.93). `NBA_LONG_RETURN=off` turns that off. See
+`logs/2026-12-30-return-minutes.md`.
+
 ## Layout
 
 ```

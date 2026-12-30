@@ -87,6 +87,14 @@ leg, and the parlay's price against its legs multiplied. Leg prices come from
 `docs/data/checker.json`, written by each projection run. When no parlay price is typed in, it
 assumes 5% on top of the legs plus Kalshi's 7% x P x (1 - P) fee. It changes no projection.
 
+## Floor + soft matchup
+
+A rule on trial. `data/floorsoft/<date>.csv` holds every Kalshi points, rebounds or assists line at or
+below the simulated floor against a defense 12%+ above average for that position, asking 55 to 97 cents
+with a gap of 5 cents or less (highest line per player and stat). Picks are rewritten each run until
+tip and graded the next morning at the last logged ask, after the fee. Replay: +5.0% since Nov 12
+(528 picks), -3.2% on Oct 30 to Nov 11 (154). The rule was fixed on 2026-12-30; judge it on games since.
+
 ## Layout
 
 ```

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "checked_utc": "2026-12-30T00:31:06Z",
+ "checked_utc": "2026-12-30T01:17:57Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -107,7 +107,7 @@
    ]
   },
   "DAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -237,7 +237,7 @@
    ]
   },
   "MEM": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -263,7 +263,7 @@
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -289,7 +289,7 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -305,7 +305,7 @@
      "pos": "PG"
     },
     {
-     "name": "Pete Nance",
+     "name": "Nate Ament",
      "pos": "PF"
     },
     {
@@ -315,7 +315,7 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -323,7 +323,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kenrich Williams",
+     "name": "Alex Caruso",
      "pos": "SF"
     },
     {
@@ -331,7 +331,7 @@
      "pos": "PG"
     },
     {
-     "name": "Alex Caruso",
+     "name": "Kenrich Williams",
      "pos": "PF"
     },
     {
@@ -419,23 +419,23 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
-     "name": "Julian Champagnie",
+     "name": "Devin Vassell",
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Stephon Castle",
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Julian Champagnie",
      "pos": "PF"
     },
     {

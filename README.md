@@ -53,12 +53,22 @@ bench gives back the extra minutes his replacement picks up (up to 35% of his ow
 Turn it off with `NBA_LINEUPS=off`.
 
 The **Lineup watch** workflow (`.github/workflows/lineup-watch.yml`, `scripts/lineup_watch.py`)
-starts around 5:30pm ET (and late morning on weekends) and loops by itself: from 90 minutes before
+is started by the nightly workflow once the first open tip is under 2.5 hours away (GitHub runs its
+own schedule about 10 hours late, so that is only a backup) and loops by itself: from 90 minutes before
 the first open tip it checks the lineups every 5 minutes, every 3 when a tip is under 45 minutes
 away. When a confirmed five differs from the five on the page, it refreshes the slate, injuries and
 Kalshi prices, reruns the projections and publishes. A confirmed five that matches is saved and
-shown as confirmed without a rerun. It stops once every game has tipped. Run it by hand from the
+shown as confirmed without a rerun. It also refreshes injuries, lines and projections whenever the page
+is 30 minutes old. It stops once every game has tipped, and starts a new run of itself if it reaches
+its time limit with games left. Run it by hand from the
 Actions tab, or check once locally with `python scripts/lineup_watch.py --once`.
+
+## Tests
+
+`python -m unittest discover -s tests` (needs `pip install pdfplumber reportlab`). They cover grading
+traded players, reading the official injury report, and when the lineup watch starts, refreshes and
+stops. The **Tests** workflow runs them on every pull request and also tries to read tonight's real
+injury report with `python scripts/fetch_injuries.py --check`, which writes nothing.
 
 ## Leans
 

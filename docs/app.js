@@ -495,7 +495,8 @@
     var o = [];
     if (p.gtd) o.push({ k: 'GTD', t: 'Questionable tonight' });
     if (p.back) o.push({ k: 'BACK', t: 'Game ' + p.back.game + ' back after missing ' + p.back.missed + ' games hurt (projected minutes already cut)' });
-    if (p.b2b && p.b2b[0] >= 2 && p.b2b[0] * 2 >= p.b2b[1]) o.push({ k: 'REST?', t: 'Second night of a back-to-back. He has sat ' + p.b2b[0] + ' of ' + p.b2b[1] + ' of them this season' });
+    if (p.b2b && p.b2b[0] >= 2 && p.b2b[0] === p.b2b[1]) o.push({ k: 'LIKELY REST', t: 'Likely to rest. Second night of a back-to-back, and he has sat all ' + p.b2b[1] + ' of his this season' });
+    else if (p.b2b && p.b2b[0] >= 2 && p.b2b[0] * 2 >= p.b2b[1]) o.push({ k: 'MIGHT REST', t: 'Might rest. Second night of a back-to-back, and he has sat ' + p.b2b[0] + ' of ' + p.b2b[1] + ' this season' });
     if (p.limit) o.push({ k: 'LIMIT', t: 'Minutes limit in the news: ' + p.limit });
     return o;
   }
@@ -504,7 +505,7 @@
     var L = [];
     D.games.forEach(function (g) { if (!g.locked) g.teams.forEach(function (t) { t.players.forEach(function (p) { var f = minFlags(p); if (f.length) L.push({ p: p, f: f, g: g }); }); }); });
     L.sort(function (a, b) { return b.p.min - a.p.min; });
-    return '<section id="minwatch"><div class="eyebrow">Minutes watch</div><p class="lead" style="margin-bottom:12px">Players whose minutes are less certain tonight: questionable, in their first three games back after missing 8 or more hurt, or likely to rest on the second night of a back-to-back. Players back from 8+ missed games played 83% of their usual minutes in their second game and 93% in their third. Missing one to three games made no lasting difference, so those players are not listed. Coaches often announce limits only in the pregame interview, so check the news too.</p>' +
+    return '<section id="minwatch"><div class="eyebrow">Minutes watch</div><p class="lead" style="margin-bottom:12px">Players whose minutes are less certain tonight: questionable, in their first three games back after missing 8 or more hurt, or at risk of resting on the second night of a back-to-back. Likely to rest means he has sat every one so far (2 or more): those players sat again 9 of 13 times. Might rest means at least half: 9 of 29. Everyone else sat 11% of the time. Players back from 8+ missed games played 83% of their usual minutes in their second game and 93% in their third. Missing one to three games made no lasting difference, so those players are not listed. Coaches often announce limits only in the pregame interview, so check the news too.</p>' +
       (L.length ? '<div class="grid2">' + L.map(function (x) { return '<div class="card"><div class="body"><a class="mlink" href="#g-' + x.g.game_id + '"><b>' + esc(x.p.name) + '</b> <span class="date">' + esc(x.p.team) + ' vs ' + esc(x.p.opp) + ' · ' + x.p.min + ' min projected</span></a>' + x.f.map(function (f) { return '<div class="p" style="margin-top:4px">' + esc(f.t) + '.</div>'; }).join('') + '</div></div>'; }).join('') + '</div>' : '<p class="empty">Nobody is flagged for the games still to tip.</p>') + '</section>';
   }
 

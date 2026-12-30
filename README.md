@@ -98,8 +98,8 @@ tip and graded the next morning at the last logged ask, after the fee. Replay: +
 ## Minutes watch
 
 The page lists players whose minutes are less certain: questionable, in their first three games back
-after 8+ missed games hurt, likely to rest on the second night of a back-to-back (sat 2+ of them and
-at least half), or with a minutes limit in ESPN's note. Since model `2026-12-30` the long-injury group
+after 8+ missed games hurt, at risk of resting on the second night of a back-to-back (sat 2+ of them: "likely to rest"
+if all, "might rest" if at least half), or with a minutes limit in ESPN's note. Since model `2026-12-30` the long-injury group
 also gets fewer projected minutes (x0.88, x0.88, x0.93). `NBA_LONG_RETURN=off` turns that off. See
 `logs/2026-12-30-return-minutes.md`.
 

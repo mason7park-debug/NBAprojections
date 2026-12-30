@@ -28,6 +28,7 @@
   }
   // sat at least 2 second nights of back-to-backs, and at least half of his chances
   function mayRest(l) { return !!(l.b2b && l.b2b[0] >= 2 && l.b2b[0] * 2 >= l.b2b[1]); }
+  function likelyRest(l) { return mayRest(l) && l.b2b[0] === l.b2b[1]; }
   function shaky(l) { return l.risk !== 'ok' || l.gtd || !!l.back || mayRest(l) || !!l.limit; }
   // quoted: the price Kalshi shows for the whole parlay, 0 to 1, or null
   function checkParlay(legs, quoted) {
@@ -77,7 +78,7 @@
       var f = [];
       if (l.gtd) f.push('<span class="ck bad">Questionable tonight</span>');
       if (l.back) f.push('<span class="ck bad">Game ' + l.back.game + ' back after missing ' + l.back.missed + '</span>');
-      if (mayRest(l)) f.push('<span class="ck bad">May rest: sat ' + l.b2b[0] + ' of ' + l.b2b[1] + ' second nights</span>');
+      if (mayRest(l)) f.push('<span class="ck ' + (likelyRest(l) ? 'bad">Likely to rest' : 'warn">Might rest') + ': sat ' + l.b2b[0] + ' of ' + l.b2b[1] + ' second nights</span>');
       if (l.limit) f.push('<span class="ck bad">Minutes limit reported</span>');
       if (l.overExpected) f.push('<span class="ck bad">Above his projection of ' + l.expected + '</span>');
       else if (l.above) f.push('<span class="ck warn">Above his floor of ' + l.floor + '</span>');
@@ -93,7 +94,7 @@
     function summary(ls) {
       var r = checkParlay(ls, quoted), o = [];
       o.push(row(r.tooMany ? 'bad' : (r.above ? 'warn' : 'good'), r.above + ' above floor', r.tooMany ? 'More than ' + MAX_ABOVE + ' legs need better than a safe night. Lower a line or drop a leg.' : (r.above ? 'Within the limit of ' + MAX_ABOVE + '.' : 'Every line is one he reached in 80% of simulated games.')));
-      if (r.minutes.length) o.push(row('warn', 'Minutes', r.minutes.map(function (l) { return esc(l.name) + ' (' + l.min + (l.gtd ? ', questionable' : '') + (l.back ? ', back from injury' : '') + (mayRest(l) ? ', may rest' : '') + (l.limit ? ', limit reported' : '') + ')'; }).join(', ') + '. How often players fall well short: ' + pct(SHORT.low) + ' when projected under 24 minutes, ' + pct(SHORT.mid) + ' at 24 to 28, ' + pct(SHORT.ok) + ' at 28 or more.'));
+      if (r.minutes.length) o.push(row('warn', 'Minutes', r.minutes.map(function (l) { return esc(l.name) + ' (' + l.min + (l.gtd ? ', questionable' : '') + (l.back ? ', back from injury' : '') + (likelyRest(l) ? ', likely to rest' : mayRest(l) ? ', might rest' : '') + (l.limit ? ', limit reported' : '') + ')'; }).join(', ') + '. How often players fall well short: ' + pct(SHORT.low) + ' when projected under 24 minutes, ' + pct(SHORT.mid) + ' at 24 to 28, ' + pct(SHORT.ok) + ' at 28 or more.'));
       else o.push(row('good', 'Minutes', 'Everyone is projected for 28 or more. About ' + pct(SHORT.ok) + ' of those still fall well short, mostly from injuries, fouls or blowouts.'));
       var open = {}; ls.forEach(function (l) { if (!l.locked && !(LU && LU.teams && LU.teams[l.team] && String(LU.teams[l.team].status).toLowerCase() === 'confirmed')) open[l.team] = 1; });
       if (Object.keys(open).length) o.push(row('warn', 'Lineups', 'Not confirmed yet: ' + Object.keys(open).map(esc).join(', ') + '. Most teams confirm about 30 minutes before tip. 6.5% of players listed around midday did not play, against 1.4% by the last run before tip.'));
@@ -124,6 +125,6 @@
     $('ck-out').addEventListener('click', function (e) { var i = e.target.getAttribute && e.target.getAttribute('data-i'); if (i == null) return; legs.splice(+i, 1); quoted = null; save(); draw(); });
     lines(); draw();
   }
-  var api = { section: section, init: init, index: index, checkLeg: checkLeg, checkParlay: checkParlay, mayRest: mayRest, shaky: shaky, withFee: withFee };
+  var api = { section: section, init: init, index: index, checkLeg: checkLeg, checkParlay: checkParlay, mayRest: mayRest, likelyRest: likelyRest, shaky: shaky, withFee: withFee };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.NBAChecker = api;
 })();

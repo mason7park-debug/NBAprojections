@@ -117,14 +117,15 @@ RETURN_MIN = float(os.environ.get("NBA_RETURN_MIN", 0.93))   # ON: floors for th
 # Back from a long injury (2026-12-30, owner's request). Players who missed LONG_ABSENCE or more of
 # their team's games hurt played 83% of their usual minutes in game 2 back and 93% in game 3, then
 # were normal by about game 5 (37 player-games). Missing 1 to 3 games showed no lasting drop, so those only
-# keep RETURN_MIN above. On those 37 games the cut lowered the points miss on both halves of the
-# season; rebounds got worse on the 12 early ones. See logs/2026-12-30-return-minutes.md.
+# keep RETURN_MIN above. Replayed on 36 of those games, minutes missed by 4.05 instead of 4.69 and points by 4.66 instead of 4.72 over the live
+# season; only the rebounds gain is clear of luck. See logs/2026-12-30-return-minutes.md.
 LONG_RETURN = os.environ.get("NBA_LONG_RETURN", "on")
 LONG_ABSENCE = 8
 LONG_RETURN_MULT = {1: 0.88, 2: 0.88, 3: 0.93}      # game back -> share of his projected minutes
 NOT_INJURY = re.compile(r"g league|not injury|suspen|rest|personal|coach|trade|not with team", re.I)
 # Second night of a back-to-back (warning only). A player is flagged when he has sat at least
-# REST_MIN_SAT second nights this season, and at least half of those he could have played.
+# REST_MIN_SAT second nights this season, and at least half of those he could have played. The page says
+# "likely to rest" when he has sat them all (sat again 9 of 13 times) and "might rest" otherwise (9 of 29).
 REST_MIN_SAT = 2
 # Streaks (display only, 2026-11-19): the highest ladder line a player has reached in every one of
 # his last STREAK_MIN+ games. On this season's box scores, with the same rate before those games,

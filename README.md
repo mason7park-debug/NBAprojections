@@ -46,7 +46,7 @@ daily lineups feed first and Rotowire's lineups page for any team NBA.com does n
 does not make teams post starters before tip, so most teams confirm about 30 minutes before tip and
 a few only at tip.
 
-Until a team confirms, its Expected five replaces the model's own guess (version `2026-12-15`), except
+Until a team confirms, its Expected five replaces the model's own guess (version `2026-12-30b`), except
 that a player ruled out never starts: his spot goes to the usual fill-in. With fewer than 4 usable
 names the model's guess stays. Turn that off with `NBA_LINEUPS_EXPECTED=off`.
 

@@ -52,7 +52,8 @@ LOOKBACK_SLOTS = 48          # 15-minute slots to step back looking for the newe
 WORD_GAP = 1                 # points between words; see parse_pdf
 STATUSES = ("Out", "Doubtful", "Questionable", "Probable", "Available")
 RESTRICTION = re.compile(
-    r"minutes? (restriction|limit|cap)|limited minutes|restricted minutes|on a minutes",
+    r"minutes?[- ](restriction|limit|cap)|limited minutes|restricted minutes|on a minutes"
+    r"|(limited|capped|held) (to|at) (about |around |roughly |approximately )?\d+(-\d+)? minutes|(monitor|manage|limit)(ing)? his (minutes|workload|playing time)",
     re.I)
 
 # NBA full team names -> ESPN abbreviations (what the rest of the repo uses)

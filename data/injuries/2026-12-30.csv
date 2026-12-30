@@ -1,6 +1,5 @@
 game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910220,DET,5037878,Ugonna Onyenso,Day-To-Day,Knee,espn,Onyenso agreed to a two-way contract with the Pistons on Thursday.,,2026-12-30T15:38Z
-401910220,DET,4397882,Tolu Smith,Day-To-Day,Knee,espn,Smith (knee) is questionable for Wednesday's game against the Pelicans.,,2026-12-29T20:50Z
 401910220,DET,3908845,John Collins,Out,Ankle,espn,"Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",,2026-12-29T18:12Z
 401910220,DET,2990962,Taurean Prince,Out,Knee,espn,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,,2026-12-27T18:43Z
 401910220,DET,4432166,Cade Cunningham,Out,Knee,espn,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",,2026-12-26T22:11Z
@@ -17,8 +16,8 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910221,WSH,3102531,Kristaps Porzingis,Out,Illness,espn,"Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",,2026-12-29T18:50Z
 401910222,CHI,4397189,Jalen Smith,Out,Calf,espn,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",,2026-12-27T00:30Z
 401910222,BOS,4433188,Devin Carter,Out,Wrist,espn,"Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",,2026-12-30T18:08Z
-401910223,PHX,3155526,Dillon Brooks,Out,Knee,espn,"Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",,2026-12-24T00:34Z
-401910223,PHX,5041953,Koa Peat,Out,Ankle,espn,"Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",,2026-12-24T00:29Z
+401910223,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.,,2026-12-30T23:25Z
+401910223,PHX,3155526,Dillon Brooks,Out,Knee,espn,Brooks (knee) is out for Wednesday's game against the 76ers.,,2026-12-30T23:21Z
 401910223,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
 401910223,PHI,3059318,Joel Embiid,Out,Ankle,espn,"Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",,2026-12-30T20:06Z
 401910223,PHI,1966,LeBron James,Out,Back,espn,"James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",,2026-12-30T20:04Z
@@ -30,7 +29,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910224,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Wednesday's game against the Jazz.,,2026-12-30T23:20Z
 401910224,NY,4431823,Miles McBride,Out,Groin,espn,McBride (groin) is out for Wednesday's game against the Jazz.,,2026-12-29T22:34Z
 401910224,NY,4838721,Tyler Nickel,Day-To-Day,Hamstring,espn,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",,2026-12-28T16:36Z
-401910225,GS,3134903,Gary Payton II,Day-To-Day,Knee,espn,Payton (knee) is questionable for Wednesday's game against Houston.,,2026-12-30T20:34Z
+401910225,GS,3134903,Gary Payton II,Day-To-Day,Knee,espn,Payton (knee) is questionable for Wednesday's game against Houston.,,2026-12-30T23:49Z
 401910225,GS,4897262,Will Richard,Day-To-Day,Back,espn,Richard (back) is listed as questionable for Wednesday's game against the Rockets.,,2026-12-30T00:48Z
 401910225,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (knee) has been ruled out for Wednesday's game against the Rockets.,,2026-12-30T00:37Z
 401910225,GS,3975,Stephen Curry,Out,Knee,espn,Curry (knee) has been ruled out for Wednesday's game against Houston.,,2026-12-30T00:36Z

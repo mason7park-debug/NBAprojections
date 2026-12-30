@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "checked_utc": "2026-12-30T23:31:10Z",
+ "checked_utc": "2026-12-30T23:52:19Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -55,7 +55,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -133,7 +133,7 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -141,7 +141,7 @@
      "pos": "SG"
     },
     {
-     "name": "Herbert Jones",
+     "name": "Bryce McGowens",
      "pos": "SF"
     },
     {

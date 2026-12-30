@@ -11,11 +11,11 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910221,TOR,4433134,Scottie Barnes,Out,Knee,espn,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",,2026-12-28T19:09Z
 401910221,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",,2026-12-27T21:19Z
 401910221,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
+401910221,WSH,6589,Draymond Green,Out,Not Injury Related,espn,"Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",,2026-12-30T19:12Z
 401910221,WSH,5144126,Will Riley,Out,Head,espn,Riley (migraine) has been ruled out for Wednesday's game at Toronto.,,2026-12-30T17:53Z
 401910221,WSH,5174563,Kyshawn George,Out,Groin,espn,George (groin) has been ruled out for Wednesday's game against Toronto.,,2026-12-30T17:50Z
 401910221,WSH,5105841,Felix Okpara,Day-To-Day,Foot,espn,Okpara (illness) is available for Friday's game against Toronto.,,2026-12-30T16:00Z
 401910221,WSH,3102531,Kristaps Porzingis,Out,Illness,espn,"Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.",,2026-12-29T18:50Z
-401910221,WSH,4432171,Moses Moody,Out,Knee,espn,"Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",,2026-12-29T18:35Z
 401910222,CHI,4066650,Zach Collins,Day-To-Day,Illness,espn,Collins (illness) is probable for Wednesday's game against the Celtics.,,2026-12-30T18:47Z
 401910222,CHI,4278067,Nic Claxton,Day-To-Day,Foot,espn,Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.,,2026-12-30T18:36Z
 401910222,CHI,4397189,Jalen Smith,Out,Calf,espn,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",,2026-12-27T00:30Z
@@ -40,7 +40,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910225,HOU,5105553,Julian Phillips,Day-To-Day,Hamstring,espn,"Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",,2026-12-30T16:59Z
 401910225,HOU,4433192,Tari Eason,Day-To-Day,Thigh,espn,"Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",,2026-12-30T06:24Z
 401910220,DET,4432166,Cade Cunningham,Out,Knee,espn-feed,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",,2026-12-26T22:11Z
-401910221,WSH,6589,Draymond Green,Day-To-Day,Not Injury Related,espn-feed,"Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",,2026-12-29T18:30Z
+401910221,WSH,4432171,Moses Moody,Out,Knee,espn-feed,"Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",,2026-12-29T18:35Z
 401910221,WSH,4997537,Tristan Vukcevic,Out,Hip,espn-feed,Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.,,2026-12-27T17:43Z
 401910221,WSH,4432907,Justin Champagnie,Out,Foot,espn-feed,"Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",,2026-10-28T18:38Z
 401910221,WSH,4606840,Jamir Watkins,Out,Knee,espn-feed,The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.,,2026-07-30T20:11Z

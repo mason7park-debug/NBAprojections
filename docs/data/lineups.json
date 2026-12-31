@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "checked_utc": "2026-12-31T02:13:25Z",
+ "checked_utc": "2026-12-31T02:55:04Z",
  "teams": {
   "BOS": {
    "status": "Confirmed",
@@ -81,11 +81,11 @@
    ]
   },
   "GS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Will Richard",
+     "name": "Yaxel Lendeborg",
      "pos": "SG"
     },
     {
@@ -97,7 +97,7 @@
      "pos": "PG"
     },
     {
-     "name": "Yaxel Lendeborg",
+     "name": "Malevy Leons",
      "pos": "PF"
     },
     {
@@ -107,7 +107,7 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

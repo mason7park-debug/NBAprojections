@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "checked_utc": "2026-12-31T00:01:22Z",
+ "checked_utc": "2026-12-31T00:31:08Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -237,7 +237,7 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -289,15 +289,15 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Bub Carrington",
+     "name": "Tre Johnson",
      "pos": "SG"
     },
     {
-     "name": "AJ Dybantsa",
+     "name": "Bilal Coulibaly",
      "pos": "SF"
     },
     {
@@ -305,7 +305,7 @@
      "pos": "PG"
     },
     {
-     "name": "Bilal Coulibaly",
+     "name": "AJ Dybantsa",
      "pos": "PF"
     },
     {

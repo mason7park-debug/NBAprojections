@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2026-12-31T20:01:22Z",
+ "checked_utc": "2026-12-31T20:15:53Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -319,7 +319,7 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Josh Hart",
+     "name": "Jordan Clarkson",
      "pos": "SG"
     },
     {
@@ -331,7 +331,7 @@
      "pos": "PG"
     },
     {
-     "name": "OG Anunoby",
+     "name": "Josh Hart",
      "pos": "PF"
     },
     {

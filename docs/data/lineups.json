@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2026-12-31T23:01:11Z",
+ "checked_utc": "2026-12-31T23:31:21Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -205,7 +205,7 @@
      "pos": "PF"
     },
     {
-     "name": "Walker Kessler",
+     "name": "Sandro Mamukelashvili",
      "pos": "C"
     }
    ]

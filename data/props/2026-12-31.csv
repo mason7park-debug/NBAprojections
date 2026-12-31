@@ -215,7 +215,7 @@ game_id,player_id,player,stat,line,source
 401910230,3934673,,REB,2.5,DraftKings
 401910230,3936299,Jamal Murray,3PM,2.5,DraftKings
 401910230,3936299,Jamal Murray,AST,5.5,DraftKings
-401910230,3936299,Jamal Murray,PTS,25.5,DraftKings
+401910230,3936299,Jamal Murray,PTS,26.5,DraftKings
 401910230,3936299,Jamal Murray,REB,4.5,DraftKings
 401910230,4277848,Marvin Bagley III,PTS,6.5,DraftKings
 401910230,4277848,Marvin Bagley III,REB,3.5,DraftKings
@@ -237,7 +237,7 @@ game_id,player_id,player,stat,line,source
 401910230,4432816,LaMelo Ball,3PM,3.5,DraftKings
 401910230,4432816,LaMelo Ball,AST,7.5,DraftKings
 401910230,4432816,LaMelo Ball,PTS,21.5,DraftKings
-401910230,4432816,LaMelo Ball,REB,4.5,DraftKings
+401910230,4432816,LaMelo Ball,REB,5.5,DraftKings
 401910230,4895758,,3PM,0.5,DraftKings
 401910230,4895758,,PTS,5.5,DraftKings
 401910230,4895758,,REB,2.5,DraftKings
@@ -290,12 +290,12 @@ game_id,player_id,player,stat,line,source
 401910232,4066457,Austin Reaves,REB,4.5,DraftKings
 401910232,4278104,Michael Porter Jr.,3PM,2.5,DraftKings
 401910232,4278104,Michael Porter Jr.,PTS,17.5,DraftKings
-401910232,4278104,Michael Porter Jr.,REB,6.5,DraftKings
+401910232,4278104,Michael Porter Jr.,REB,5.5,DraftKings
 401910232,4397014,Quentin Grimes,3PM,1.5,DraftKings
 401910232,4397014,Quentin Grimes,AST,2.5,DraftKings
-401910232,4397014,Quentin Grimes,PTS,10.5,DraftKings
+401910232,4397014,Quentin Grimes,PTS,11.5,DraftKings
 401910232,4397014,Quentin Grimes,REB,2.5,DraftKings
-401910232,4433136,Walker Kessler,PTS,11.5,DraftKings
+401910232,4433136,Walker Kessler,PTS,10.5,DraftKings
 401910232,4433136,Walker Kessler,REB,10.5,DraftKings
 401910232,4433137,Ziaire Williams,PTS,5.5,DraftKings
 401910232,4437244,Jalen Green,3PM,1.5,DraftKings

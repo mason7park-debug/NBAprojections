@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2026-12-31T22:38:15Z",
+ "checked_utc": "2026-12-31T23:01:11Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -33,11 +33,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Trey Murphy III",
+     "name": "Danny Wolf",
      "pos": "SG"
     },
     {
-     "name": "Julius Randle",
+     "name": "Trey Murphy III",
      "pos": "SF"
     },
     {
@@ -45,7 +45,7 @@
      "pos": "PG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Julius Randle",
      "pos": "PF"
     },
     {

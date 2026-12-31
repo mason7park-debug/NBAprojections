@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2026-12-31T20:31:11Z",
+ "checked_utc": "2026-12-31T20:52:17Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -107,7 +107,7 @@
    ]
   },
   "DEN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -263,7 +263,7 @@
    ]
   },
   "MIN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -271,7 +271,7 @@
      "pos": "SG"
     },
     {
-     "name": "Cody Williams",
+     "name": "Jaden McDaniels",
      "pos": "SF"
     },
     {
@@ -279,7 +279,7 @@
      "pos": "PG"
     },
     {
-     "name": "Jaden McDaniels",
+     "name": "Cody Williams",
      "pos": "PF"
     },
     {

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2026-12-31T17:31:03Z",
+ "checked_utc": "2026-12-31T19:01:25Z",
  "teams": {
   "ATL": {
    "status": "Expected",
@@ -55,15 +55,15 @@
    ]
   },
   "CHA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Grayson Allen",
+     "name": "Brandon Miller",
      "pos": "SG"
     },
     {
-     "name": "Brandon Miller",
+     "name": "Grayson Allen",
      "pos": "SF"
     },
     {
@@ -419,7 +419,7 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -427,7 +427,7 @@
      "pos": "SG"
     },
     {
-     "name": "Julian Champagnie",
+     "name": "Devin Vassell",
      "pos": "SF"
     },
     {
@@ -435,7 +435,7 @@
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Julian Champagnie",
      "pos": "PF"
     },
     {
@@ -453,7 +453,7 @@
      "pos": "SG"
     },
     {
-     "name": "De'Andre Hunter",
+     "name": "Keegan Murray",
      "pos": "SF"
     },
     {
@@ -461,7 +461,7 @@
      "pos": "PG"
     },
     {
-     "name": "Keegan Murray",
+     "name": "Precious Achiuwa",
      "pos": "PF"
     },
     {

@@ -9,11 +9,11 @@ BKN,Danny Wolf,SF,Expected,nba.com,2026-12-31T07:53:57
 BKN,Mikel Brown Jr.,PG,Expected,nba.com,2026-12-31T07:53:57
 BKN,Julius Randle,PF,Expected,nba.com,2026-12-31T07:53:57
 BKN,Day'Ron Sharpe,C,Expected,nba.com,2026-12-31T07:53:57
-CHA,Grayson Allen,SG,Expected,nba.com,2026-12-31T07:53:57
-CHA,Brandon Miller,SF,Expected,nba.com,2026-12-31T07:53:57
-CHA,Dennis Schröder,PG,Expected,nba.com,2026-12-31T07:53:57
-CHA,Naz Reid,PF,Expected,nba.com,2026-12-31T07:53:57
-CHA,Moussa Diabaté,C,Expected,nba.com,2026-12-31T07:53:57
+CHA,Brandon Miller,SG,Confirmed,nba.com,2026-12-31T13:39:00
+CHA,Grayson Allen,SF,Confirmed,nba.com,2026-12-31T13:39:00
+CHA,Dennis Schröder,PG,Confirmed,nba.com,2026-12-31T13:39:00
+CHA,Naz Reid,PF,Confirmed,nba.com,2026-12-31T13:39:00
+CHA,Moussa Diabaté,C,Confirmed,nba.com,2026-12-31T13:39:00
 CLE,Donovan Mitchell,SG,Expected,nba.com,2026-12-31T07:53:57
 CLE,Sam Merrill,SF,Expected,nba.com,2026-12-31T07:53:57
 CLE,James Harden,PG,Expected,nba.com,2026-12-31T07:53:57
@@ -79,13 +79,13 @@ PHX,Ryan Dunn,SF,Expected,nba.com,2026-12-31T07:53:57
 PHX,Dejounte Murray,PG,Expected,nba.com,2026-12-31T07:53:57
 PHX,Miles Bridges,PF,Expected,nba.com,2026-12-31T07:53:57
 PHX,Khaman Maluach,C,Expected,nba.com,2026-12-31T07:53:57
-SA,Stephon Castle,SG,Expected,nba.com,2026-12-31T07:53:57
-SA,Julian Champagnie,SF,Expected,nba.com,2026-12-31T07:53:57
-SA,Dylan Harper,PG,Expected,nba.com,2026-12-31T07:53:57
-SA,Devin Vassell,PF,Expected,nba.com,2026-12-31T07:53:57
-SA,Victor Wembanyama,C,Expected,nba.com,2026-12-31T07:53:57
-SAC,Zach LaVine,SG,Expected,nba.com,2026-12-31T07:53:57
-SAC,De'Andre Hunter,SF,Expected,nba.com,2026-12-31T07:53:57
-SAC,Darius Acuff Jr.,PG,Expected,nba.com,2026-12-31T07:53:57
-SAC,Keegan Murray,PF,Expected,nba.com,2026-12-31T07:53:57
-SAC,Domantas Sabonis,C,Expected,nba.com,2026-12-31T07:53:57
+SA,Stephon Castle,SG,Confirmed,nba.com,2026-12-31T13:39:00
+SA,Devin Vassell,SF,Confirmed,nba.com,2026-12-31T13:39:00
+SA,Dylan Harper,PG,Confirmed,nba.com,2026-12-31T13:39:00
+SA,Julian Champagnie,PF,Confirmed,nba.com,2026-12-31T13:39:00
+SA,Victor Wembanyama,C,Confirmed,nba.com,2026-12-31T13:39:00
+SAC,Zach LaVine,SG,Expected,nba.com,2026-12-31T13:54:21
+SAC,Keegan Murray,SF,Expected,nba.com,2026-12-31T13:54:21
+SAC,Darius Acuff Jr.,PG,Expected,nba.com,2026-12-31T13:54:21
+SAC,Precious Achiuwa,PF,Expected,nba.com,2026-12-31T13:54:21
+SAC,Domantas Sabonis,C,Expected,nba.com,2026-12-31T13:54:21

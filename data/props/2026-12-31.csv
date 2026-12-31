@@ -243,7 +243,7 @@ game_id,player_id,player,stat,line,source
 401910230,4895758,,REB,2.5,DraftKings
 401910231,3064440,Zach LaVine,3PM,2.5,DraftKings
 401910231,3064440,Zach LaVine,AST,2.5,DraftKings
-401910231,3064440,Zach LaVine,PTS,16.5,DraftKings
+401910231,3064440,Zach LaVine,PTS,17.5,DraftKings
 401910231,3064440,Zach LaVine,REB,3.5,DraftKings
 401910231,3064514,Julius Randle,3PM,1.5,DraftKings
 401910231,3064514,Julius Randle,AST,4.5,DraftKings
@@ -263,8 +263,10 @@ game_id,player_id,player,stat,line,source
 401910231,4432194,Day'Ron Sharpe,AST,3.5,DraftKings
 401910231,4432194,Day'Ron Sharpe,PTS,9.5,DraftKings
 401910231,4432194,Day'Ron Sharpe,REB,8.5,DraftKings
-401910231,4594327,,PTS,8.5,DraftKings
+401910231,4594327,,PTS,11.5,DraftKings
 401910231,4594327,,REB,3.5,DraftKings
+401910231,4898371,,PTS,7.5,DraftKings
+401910231,4898371,,REB,4.5,DraftKings
 401910231,5101761,Mikel Brown Jr.,3PM,2.5,DraftKings
 401910231,5101761,Mikel Brown Jr.,AST,4.5,DraftKings
 401910231,5101761,Mikel Brown Jr.,PTS,17.5,DraftKings
@@ -273,7 +275,7 @@ game_id,player_id,player,stat,line,source
 401910231,5107173,Danny Wolf,PTS,8.5,DraftKings
 401910231,5107173,Danny Wolf,REB,5.5,DraftKings
 401910231,5142620,Darius Acuff Jr.,3PM,2.5,DraftKings
-401910231,5142620,Darius Acuff Jr.,AST,6.5,DraftKings
+401910231,5142620,Darius Acuff Jr.,AST,7.5,DraftKings
 401910231,5142620,Darius Acuff Jr.,PTS,23.5,DraftKings
 401910231,5142620,Darius Acuff Jr.,REB,3.5,DraftKings
 401910231,5175643,Egor Demin,3PM,1.5,DraftKings
@@ -358,7 +360,7 @@ game_id,player_id,player,stat,line,source
 401910233,6475,Klay Thompson,PTS,13.5,DraftKings
 401910234,3136193,Devin Booker,3PM,2.5,DraftKings
 401910234,3136193,Devin Booker,AST,4.5,DraftKings
-401910234,3136193,Devin Booker,PTS,27.5,DraftKings
+401910234,3136193,Devin Booker,PTS,28.5,DraftKings
 401910234,3136193,Devin Booker,REB,3.5,DraftKings
 401910234,3136195,Karl-Anthony Towns,3PM,1.5,DraftKings
 401910234,3136195,Karl-Anthony Towns,AST,3.5,DraftKings

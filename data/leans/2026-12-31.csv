@@ -1,0 +1,12 @@
+date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_utc,actual,result
+2026-12-31,401910226,2026-12-31T18:00Z,6440,Tobias Harris,SA,CHA,REB,4.5,over,rule:model_edge,model 6.0 vs line 4.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910226,2026-12-31T18:00Z,4433287,Brandon Miller,CHA,SA,AST,2.5,over,rule:hot_spot,"3+ in 9 straight, good spot",2026-12-31T06:06:21Z,,
+2026-12-31,401910226,2026-12-31T18:00Z,3032979,Dennis Schroder,CHA,SA,PTS,11.5,under,rule:model_edge,model 9.7 vs line 11.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,4395725,Tyler Herro,MIL,ATL,PTS,21.5,under,rule:big_dog_star,"MIL +10.5, High blowout risk",2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,5105623,Kel'el Ware,MIL,ATL,PTS,16.5,under,rule:model_edge,model 13.5 vs line 16.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,5082206,Brayden Burries,MIL,ATL,REB,6.5,under,rule:model_edge,model 5.2 vs line 6.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,4397475,AJ Green,MIL,ATL,PTS,10.5,under,rule:model_edge,model 8.0 vs line 10.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,5164559,Nate Ament,MIL,ATL,PTS,10.5,under,rule:model_edge,model 7.7 vs line 10.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,5164559,Nate Ament,MIL,ATL,REB,4.5,under,rule:model_edge,model 3.4 vs line 4.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,4431680,Onyeka Okongwu,ATL,MIL,PTS,15.5,over,rule:model_edge,model 19.9 vs line 15.5,2026-12-31T06:06:21Z,,
+2026-12-31,401910227,2026-12-31T20:00Z,5149077,Kingston Flemings,ATL,MIL,PTS,11.5,over,rule:model_edge,model 13.6 vs line 11.5,2026-12-31T06:06:21Z,,

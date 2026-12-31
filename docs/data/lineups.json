@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2026-12-31T22:31:20Z",
+ "checked_utc": "2026-12-31T22:38:15Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -29,7 +29,7 @@
    ]
   },
   "BKN": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -37,7 +37,7 @@
      "pos": "SG"
     },
     {
-     "name": "Danny Wolf",
+     "name": "Julius Randle",
      "pos": "SF"
     },
     {
@@ -45,7 +45,7 @@
      "pos": "PG"
     },
     {
-     "name": "Julius Randle",
+     "name": "Danny Wolf",
      "pos": "PF"
     },
     {
@@ -445,7 +445,7 @@
    ]
   },
   "SAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

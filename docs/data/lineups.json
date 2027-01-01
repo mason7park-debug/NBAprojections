@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2027-01-01T01:21:19Z",
+ "checked_utc": "2027-01-01T02:05:48Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -315,15 +315,15 @@
    ]
   },
   "NY": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Jordan Clarkson",
+     "name": "Mikal Bridges",
      "pos": "SG"
     },
     {
-     "name": "Mikal Bridges",
+     "name": "Josh Hart",
      "pos": "SF"
     },
     {
@@ -331,7 +331,7 @@
      "pos": "PG"
     },
     {
-     "name": "Josh Hart",
+     "name": "Pac\u00f4me Dadiet",
      "pos": "PF"
     },
     {
@@ -393,7 +393,7 @@
    ]
   },
   "PHX": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

@@ -42,10 +42,10 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910231,SAC,3137259,Gabe Vincent,Out,Knee,espn,Vincent (knee) is on the inactive list for Thursday's game against the Nets.,,2026-12-31T01:04Z
 401910231,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
 401910231,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910232,NO,4277813,Herbert Jones,Day-To-Day,Ankle,espn,Jones (ankle) is listed as questionable for Thursday's game against the Lakers.,,2026-12-31T19:18Z
+401910232,NO,4277813,Herbert Jones,Out,Ankle,espn,Jones (ankle) is listed as questionable for Thursday's game against the Lakers.,,2027-01-01T00:20Z
+401910232,NO,4278104,Michael Porter Jr.,Out,Illness,espn,Porter (illness) is questionable for Thursday's game against the Lakers.,,2027-01-01T00:18Z
 401910232,NO,4395628,Zion Williamson,Out,Back,espn,Williamson (lower back pain) is out for Thursday's game against the Lakers.,,2026-12-31T19:09Z
 401910232,NO,4397136,Saddiq Bey,Day-To-Day,Illness,espn,Bey (illness) is questionable for Thursday's game against the Lakers.,,2026-12-31T19:06Z
-401910232,NO,4278104,Michael Porter Jr.,Day-To-Day,Illness,espn,Porter (illness) is questionable for Thursday's game against the Lakers.,,2026-12-31T19:04Z
 401910232,LAL,4433136,Walker Kessler,Out,Illness,espn,"Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",,2026-12-31T23:10Z
 401910232,LAL,4702972,Chris Manon,Day-To-Day,Knee,espn,"Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",,2026-12-31T17:08Z
 401910233,OKC,4433255,Chet Holmgren,Out,Knee,espn,Holmgren (knee) is out for Thursday's game against the Heat.,,2026-12-30T23:29Z
@@ -64,5 +64,4 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910234,NY,4838721,Tyler Nickel,Day-To-Day,Hamstring,espn,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",,2026-12-28T16:36Z
 401910227,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
 401910230,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",,2026-12-24T19:06Z
-401910234,NY,3934672,Jalen Brunson,Day-To-Day,,espn-feed,Brunson (neck) is listed as questionable for Thursday's game against the Suns.,,2026-12-31T20:04Z
 401910229,ORL,5107251,Izaiyah Nelson,Out,Ankle,espn-feed,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",,2026-12-11T04:48Z

@@ -18,8 +18,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910236,ORL,4065654,Jonathan Isaac,Out,Knee,espn,Isaac (knee) is out for Tuesday's game against Charlotte.,,2026-12-28T19:21Z
 401910236,ORL,4432573,Paolo Banchero,Out,Ankle,espn,Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.,,2026-12-28T19:21Z
 401910236,ORL,4348700,Goga Bitadze,Out,Pectoral,espn,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",,2026-12-20T20:01Z
-401910237,TOR,3134908,Jakob Poeltl,Day-To-Day,Ribs,espn,Poeltl (rib) is listed as questionable for Friday's game against the Clippers.,,2026-12-31T21:19Z
-401910237,TOR,4395724,Immanuel Quickley,Day-To-Day,,espn,"Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",,2026-12-31T17:52Z
+401910237,TOR,3134908,Jakob Poeltl,Out,Ribs,espn,"Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",,2027-01-01T22:54Z
 401910237,TOR,4433134,Scottie Barnes,Out,Knee,espn,"Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",,2026-12-28T19:09Z
 401910237,TOR,4431684,Trayce Jackson-Davis,Out,Ankle,espn,"Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",,2026-12-27T21:19Z
 401910237,TOR,6450,Kawhi Leonard,Out,Knee,espn,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",,2026-12-17T19:26Z
@@ -27,7 +26,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910237,LAC,4396907,Darius Garland,Out,Ankle,espn,"Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports.",,2027-01-01T18:07Z
 401910237,LAC,6580,Bradley Beal,Out,Knee,espn,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",,2026-10-15T01:03Z
 401910237,LAC,4396818,Jordan Miller,Out,Shoulder,espn,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",,2026-08-26T20:04Z
-401910238,MIL,4591725,Ryan Rollins,Day-To-Day,Back,espn,Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.,,2027-01-01T19:08Z
+401910238,MIL,4591725,Ryan Rollins,Out,Back,espn,Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.,,2027-01-01T23:06Z
 401910238,MIL,3134907,Kyle Kuzma,Out,Abdomen,espn,Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers.,,2027-01-01T19:05Z
 401910238,MIL,4432848,Jaime Jaquez Jr.,Out,Ankle,espn,Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.,,2026-12-28T20:51Z
 401910238,MIL,3133628,Myles Turner,Out,Knee,espn,"The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",,2026-11-30T19:18Z

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-01T23:01:08Z",
+ "checked_utc": "2027-01-01T23:31:08Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -107,7 +107,7 @@
    ]
   },
   "LAC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -115,7 +115,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kobe Sanders",
+     "name": "Aaron Gordon",
      "pos": "SF"
     },
     {
@@ -123,7 +123,7 @@
      "pos": "PG"
     },
     {
-     "name": "Aaron Gordon",
+     "name": "Isaiah Jackson",
      "pos": "PF"
     },
     {
@@ -145,7 +145,7 @@
      "pos": "SF"
     },
     {
-     "name": "Ryan Rollins",
+     "name": "Brayden Burries",
      "pos": "PG"
     },
     {

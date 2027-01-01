@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-01T19:01:09Z",
+ "checked_utc": "2027-01-01T19:31:10Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -11,7 +11,7 @@
      "pos": "SG"
     },
     {
-     "name": "Jayson Tatum",
+     "name": "Sam Hauser",
      "pos": "SF"
     },
     {
@@ -149,7 +149,7 @@
      "pos": "PG"
     },
     {
-     "name": "Kyle Kuzma",
+     "name": "Pete Nance",
      "pos": "PF"
     },
     {

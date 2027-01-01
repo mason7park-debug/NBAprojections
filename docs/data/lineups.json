@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-01T23:31:08Z",
+ "checked_utc": "2027-01-01T23:56:16Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -189,11 +189,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "VJ Edgecombe",
+     "name": "Jaylen Brown",
      "pos": "SG"
     },
     {
-     "name": "Jaylen Brown",
+     "name": "LeBron James",
      "pos": "SF"
     },
     {
@@ -201,7 +201,7 @@
      "pos": "PG"
     },
     {
-     "name": "LeBron James",
+     "name": "Dominick Barlow",
      "pos": "PF"
     },
     {

@@ -37,15 +37,15 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910230,DEN,3936099,Derrick Jones Jr.,Out,Groin,espn,"Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",,2026-12-30T19:45Z
 401910230,DEN,4698719,Trevon Brazile,Out,Thumb,espn,Brazile (thumb) has been ruled out for Monday's game against Minnesota.,,2026-12-28T20:16Z
 401910230,DEN,4592427,Spencer Jones,Out,Thumb,espn,Jones (thumb) has been ruled out for Monday's game against the Timberwolves.,,2026-12-28T20:11Z
+401910231,SAC,3155942,Domantas Sabonis,Day-To-Day,Face,espn,"Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Joshua of KCRA News in Sacramento.",,2027-01-01T00:55Z
 401910231,SAC,4065732,De'Andre Hunter,Out,Hip,espn,Hunter (right hip soreness) is out for Thursday's game against the Nets.,,2026-12-31T18:19Z
 401910231,SAC,4395650,Leaky Black,Out,Foot,espn,Black (foot) will remain on the inactive list for Thursday's game versus the Nets.,,2026-12-31T01:07Z
 401910231,SAC,3137259,Gabe Vincent,Out,Knee,espn,Vincent (knee) is on the inactive list for Thursday's game against the Nets.,,2026-12-31T01:04Z
 401910231,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
 401910231,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
-401910232,NO,4277813,Herbert Jones,Out,Ankle,espn,Jones (ankle) is listed as questionable for Thursday's game against the Lakers.,,2027-01-01T00:20Z
-401910232,NO,4278104,Michael Porter Jr.,Out,Illness,espn,Porter (illness) is questionable for Thursday's game against the Lakers.,,2027-01-01T00:18Z
+401910232,NO,4277813,Herbert Jones,Out,Ankle,espn,Jones (ankle) has been ruled out for Thursday's game against the Lakers.,,2027-01-01T00:23Z
+401910232,NO,4278104,Michael Porter Jr.,Out,Illness,espn,Porter (illness) has been ruled out for Thursday's game against the Lakers.,,2027-01-01T00:19Z
 401910232,NO,4395628,Zion Williamson,Out,Back,espn,Williamson (lower back pain) is out for Thursday's game against the Lakers.,,2026-12-31T19:09Z
-401910232,NO,4397136,Saddiq Bey,Day-To-Day,Illness,espn,Bey (illness) is questionable for Thursday's game against the Lakers.,,2026-12-31T19:06Z
 401910232,LAL,4433136,Walker Kessler,Out,Illness,espn,"Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",,2026-12-31T23:10Z
 401910232,LAL,4702972,Chris Manon,Day-To-Day,Knee,espn,"Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",,2026-12-31T17:08Z
 401910233,OKC,4433255,Chet Holmgren,Out,Knee,espn,Holmgren (knee) is out for Thursday's game against the Heat.,,2026-12-30T23:29Z
@@ -54,6 +54,7 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910233,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
 401910233,OKC,4683692,Cason Wallace,Out,Shoulder,espn,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
 401910233,MIA,2528210,Tim Hardaway Jr.,Out,Illness,espn,Hardaway (illness) is listed as out for Thursday's game versus the Thunder.,,2026-12-31T23:37Z
+401910234,PHX,3907497,Dejounte Murray,Day-To-Day,Illness,espn,Murray (illness) is listed as questionable for Thursday's game versus the Knicks.,,2027-01-01T01:10Z
 401910234,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.,,2026-12-30T23:25Z
 401910234,PHX,3155526,Dillon Brooks,Out,Knee,espn,Brooks (knee) is out for Wednesday's game against the 76ers.,,2026-12-30T23:21Z
 401910234,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z

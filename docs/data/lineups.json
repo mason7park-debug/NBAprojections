@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "checked_utc": "2027-01-01T00:31:07Z",
+ "checked_utc": "2027-01-01T01:21:19Z",
  "teams": {
   "ATL": {
    "status": "Confirmed",
@@ -185,7 +185,7 @@
    ]
   },
   "LAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -205,13 +205,13 @@
      "pos": "PF"
     },
     {
-     "name": "Sandro Mamukelashvili",
+     "name": "Carson Cooper",
      "pos": "C"
     }
    ]
   },
   "MIA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -219,7 +219,7 @@
      "pos": "SG"
     },
     {
-     "name": "Pelle Larsson",
+     "name": "Myron Gardner",
      "pos": "SF"
     },
     {
@@ -289,7 +289,7 @@
    ]
   },
   "NO": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -305,11 +305,11 @@
      "pos": "PG"
     },
     {
-     "name": "Saddiq Bey",
+     "name": "Trendon Watford",
      "pos": "PF"
     },
     {
-     "name": "DeAndre Jordan",
+     "name": "Derik Queen",
      "pos": "C"
     }
    ]
@@ -341,7 +341,7 @@
    ]
   },
   "OKC": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -349,7 +349,7 @@
      "pos": "SG"
     },
     {
-     "name": "Kenrich Williams",
+     "name": "Alex Caruso",
      "pos": "SF"
     },
     {
@@ -357,7 +357,7 @@
      "pos": "PG"
     },
     {
-     "name": "Alex Caruso",
+     "name": "Aday Mara",
      "pos": "PF"
     },
     {
@@ -405,7 +405,7 @@
      "pos": "SF"
     },
     {
-     "name": "Dejounte Murray",
+     "name": "Collin Gillespie",
      "pos": "PG"
     },
     {

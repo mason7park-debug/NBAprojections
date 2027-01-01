@@ -39,5 +39,5 @@ date,game_id,tip,player_id,player,team,opp,stat,line,side,source,reason,logged_u
 2026-12-31,401910233,2027-01-01T01:00Z,5107157,Ryan Conwell,MIA,OKC,PTS,6.5,over,rule:model_edge,model 7.6 vs line 6.5,2027-01-01T00:31:09Z,,
 2026-12-31,401910233,2027-01-01T01:00Z,4683778,Jared McCain,OKC,MIA,PTS,17.5,over,rule:model_edge,model 21.9 vs line 17.5,2027-01-01T00:31:09Z,,
 2026-12-31,401910233,2027-01-01T01:00Z,5241364,Bennett Stirtz,OKC,MIA,PTS,8.5,over,rule:model_edge,model 10.1 vs line 8.5,2027-01-01T00:31:09Z,,
-2026-12-31,401910234,2027-01-01T02:00Z,5203685,Khaman Maluach,PHX,NY,PTS,7.5,under,rule:model_edge,model 5.4 vs line 7.5,2027-01-01T00:31:09Z,,
-2026-12-31,401910234,2027-01-01T02:00Z,5203685,Khaman Maluach,PHX,NY,REB,7.5,under,rule:model_edge,model 6.0 vs line 7.5,2027-01-01T00:31:09Z,,
+2026-12-31,401910234,2027-01-01T02:00Z,5203685,Khaman Maluach,PHX,NY,PTS,7.5,under,rule:model_edge,model 5.4 vs line 7.5,2027-01-01T01:21:20Z,,
+2026-12-31,401910234,2027-01-01T02:00Z,5203685,Khaman Maluach,PHX,NY,REB,7.5,under,rule:model_edge,model 6.0 vs line 7.5,2027-01-01T01:21:20Z,,

@@ -363,43 +363,39 @@ game_id,player_id,player,stat,line,source
 401910233,5241364,Bennett Stirtz,PTS,8.5,DraftKings
 401910233,6475,Klay Thompson,3PM,3.5,DraftKings
 401910233,6475,Klay Thompson,PTS,12.5,DraftKings
-401910234,3062679,Josh Hart,3PM,1.5,DraftKings
-401910234,3062679,Josh Hart,AST,4.5,DraftKings
-401910234,3062679,Josh Hart,PTS,9.5,DraftKings
-401910234,3062679,Josh Hart,REB,7.5,DraftKings
-401910234,3136193,Devin Booker,3PM,2.5,DraftKings
-401910234,3136193,Devin Booker,AST,4.5,DraftKings
-401910234,3136193,Devin Booker,PTS,28.5,DraftKings
-401910234,3136193,Devin Booker,REB,2.5,DraftKings
-401910234,3136195,Karl-Anthony Towns,3PM,1.5,DraftKings
-401910234,3136195,Karl-Anthony Towns,AST,3.5,DraftKings
-401910234,3136195,Karl-Anthony Towns,PTS,20.5,DraftKings
-401910234,3136195,Karl-Anthony Towns,REB,13.5,DraftKings
-401910234,3147657,Mikal Bridges,3PM,2.5,DraftKings
-401910234,3147657,Mikal Bridges,AST,3.5,DraftKings
-401910234,3147657,Mikal Bridges,PTS,14.5,DraftKings
-401910234,3147657,Mikal Bridges,REB,3.5,DraftKings
-401910234,3907497,,3PM,1.5,DraftKings
-401910234,3907497,,AST,3.5,DraftKings
-401910234,3907497,,PTS,11.5,DraftKings
-401910234,3907497,,REB,3.5,DraftKings
-401910234,3934672,Jalen Brunson,3PM,2.5,DraftKings
-401910234,3934672,Jalen Brunson,AST,5.5,DraftKings
-401910234,3934672,Jalen Brunson,PTS,26.5,DraftKings
-401910234,3934672,Jalen Brunson,REB,2.5,DraftKings
-401910234,4066383,Miles Bridges,3PM,1.5,DraftKings
-401910234,4066383,Miles Bridges,AST,2.5,DraftKings
-401910234,4066383,Miles Bridges,PTS,16.5,DraftKings
-401910234,4066383,Miles Bridges,REB,6.5,DraftKings
-401910234,4277869,Jose Alvarado,3PM,1.5,DraftKings
-401910234,4277869,Jose Alvarado,AST,3.5,DraftKings
-401910234,4277869,Jose Alvarado,PTS,7.5,DraftKings
-401910234,4277869,Jose Alvarado,REB,2.5,DraftKings
-401910234,4278585,Collin Gillespie,3PM,2.5,DraftKings
-401910234,4278585,Collin Gillespie,AST,3.5,DraftKings
-401910234,4278585,Collin Gillespie,PTS,11.5,DraftKings
-401910234,4278585,Collin Gillespie,REB,3.5,DraftKings
-401910234,4888725,Ryan Dunn,PTS,5.5,DraftKings
-401910234,4888725,Ryan Dunn,REB,4.5,DraftKings
-401910234,5203685,Khaman Maluach,PTS,7.5,DraftKings
-401910234,5203685,Khaman Maluach,REB,7.5,DraftKings
+401910234,3062679,Josh Hart,3PM,1.5,Draft Kings
+401910234,3062679,Josh Hart,AST,4.5,Draft Kings
+401910234,3062679,Josh Hart,PTS,9.5,Draft Kings
+401910234,3062679,Josh Hart,REB,7.5,Draft Kings
+401910234,3136193,Devin Booker,3PM,2.5,Draft Kings
+401910234,3136193,Devin Booker,AST,4.5,Draft Kings
+401910234,3136193,Devin Booker,PTS,28.5,Draft Kings
+401910234,3136193,Devin Booker,REB,2.5,Draft Kings
+401910234,3136195,Karl-Anthony Towns,3PM,1.5,Draft Kings
+401910234,3136195,Karl-Anthony Towns,AST,3.5,Draft Kings
+401910234,3136195,Karl-Anthony Towns,PTS,20.5,Draft Kings
+401910234,3136195,Karl-Anthony Towns,REB,13.5,Draft Kings
+401910234,3147657,Mikal Bridges,3PM,2.5,Draft Kings
+401910234,3147657,Mikal Bridges,AST,3.5,Draft Kings
+401910234,3147657,Mikal Bridges,PTS,14.5,Draft Kings
+401910234,3147657,Mikal Bridges,REB,3.5,Draft Kings
+401910234,3934672,Jalen Brunson,3PM,2.5,Draft Kings
+401910234,3934672,Jalen Brunson,AST,5.5,Draft Kings
+401910234,3934672,Jalen Brunson,PTS,26.5,Draft Kings
+401910234,3934672,Jalen Brunson,REB,2.5,Draft Kings
+401910234,4066383,Miles Bridges,3PM,1.5,Draft Kings
+401910234,4066383,Miles Bridges,AST,2.5,Draft Kings
+401910234,4066383,Miles Bridges,PTS,16.5,Draft Kings
+401910234,4066383,Miles Bridges,REB,6.5,Draft Kings
+401910234,4277869,Jose Alvarado,3PM,1.5,Draft Kings
+401910234,4277869,Jose Alvarado,AST,3.5,Draft Kings
+401910234,4277869,Jose Alvarado,PTS,7.5,Draft Kings
+401910234,4277869,Jose Alvarado,REB,2.5,Draft Kings
+401910234,4278585,Collin Gillespie,3PM,2.5,Draft Kings
+401910234,4278585,Collin Gillespie,AST,4.5,Draft Kings
+401910234,4278585,Collin Gillespie,PTS,12.5,Draft Kings
+401910234,4278585,Collin Gillespie,REB,3.5,Draft Kings
+401910234,4888725,Ryan Dunn,PTS,5.5,Draft Kings
+401910234,4888725,Ryan Dunn,REB,4.5,Draft Kings
+401910234,5203685,Khaman Maluach,PTS,7.5,Draft Kings
+401910234,5203685,Khaman Maluach,REB,7.5,Draft Kings

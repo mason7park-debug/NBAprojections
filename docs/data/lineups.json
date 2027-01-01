@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-01T17:01:09Z",
+ "checked_utc": "2027-01-01T17:31:06Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -215,11 +215,11 @@
    "source": "nba.com",
    "starters": [
     {
-     "name": "Stephon Castle",
+     "name": "Carter Bryant",
      "pos": "SG"
     },
     {
-     "name": "Julian Champagnie",
+     "name": "Harrison Barnes",
      "pos": "SF"
     },
     {

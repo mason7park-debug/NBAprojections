@@ -39,11 +39,11 @@ PHI,Jaylen Brown,SF,Expected,nba.com,2027-01-01T07:55:56
 PHI,Tyrese Maxey,PG,Expected,nba.com,2027-01-01T07:55:56
 PHI,LeBron James,PF,Expected,nba.com,2027-01-01T07:55:56
 PHI,Joel Embiid,C,Expected,nba.com,2027-01-01T07:55:56
-SA,Carter Bryant,SG,Expected,nba.com,2027-01-01T12:26:16
-SA,Harrison Barnes,SF,Expected,nba.com,2027-01-01T12:26:16
-SA,Dylan Harper,PG,Expected,nba.com,2027-01-01T12:26:16
-SA,Devin Vassell,PF,Expected,nba.com,2027-01-01T12:26:16
-SA,Victor Wembanyama,C,Expected,nba.com,2027-01-01T12:26:16
+SA,Dylan Harper,SG,Confirmed,nba.com,2027-01-01T16:34:00
+SA,Devin Vassell,SF,Confirmed,nba.com,2027-01-01T16:34:00
+SA,Ja'Kobi Gillespie,PG,Confirmed,nba.com,2027-01-01T16:34:00
+SA,Carter Bryant,PF,Confirmed,nba.com,2027-01-01T16:34:00
+SA,Victor Wembanyama,C,Confirmed,nba.com,2027-01-01T16:34:00
 TOR,Ja'Kobe Walter,SG,Expected,nba.com,2027-01-01T07:55:56
 TOR,RJ Barrett,SF,Expected,nba.com,2027-01-01T07:55:56
 TOR,Immanuel Quickley,PG,Expected,nba.com,2027-01-01T07:55:56
@@ -54,8 +54,8 @@ UTAH,Lauri Markkanen,SF,Expected,nba.com,2027-01-01T07:55:56
 UTAH,Keyonte George,PG,Expected,nba.com,2027-01-01T07:55:56
 UTAH,Jaren Jackson Jr.,PF,Expected,nba.com,2027-01-01T07:55:56
 UTAH,Mo Bamba,C,Expected,nba.com,2027-01-01T07:55:56
-WSH,Tre Johnson,SG,Expected,nba.com,2027-01-01T16:11:28
-WSH,AJ Dybantsa,SF,Expected,nba.com,2027-01-01T16:11:28
-WSH,Trae Young,PG,Expected,nba.com,2027-01-01T16:11:28
-WSH,Bilal Coulibaly,PF,Expected,nba.com,2027-01-01T16:11:28
-WSH,Alex Sarr,C,Expected,nba.com,2027-01-01T16:11:28
+WSH,Bub Carrington,SG,Confirmed,nba.com,2027-01-01T16:34:00
+WSH,AJ Dybantsa,SF,Confirmed,nba.com,2027-01-01T16:34:00
+WSH,Trae Young,PG,Confirmed,nba.com,2027-01-01T16:34:00
+WSH,Bilal Coulibaly,PF,Confirmed,nba.com,2027-01-01T16:34:00
+WSH,Alex Sarr,C,Confirmed,nba.com,2027-01-01T16:34:00

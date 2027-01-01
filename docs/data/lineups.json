@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-01T21:15:34Z",
+ "checked_utc": "2027-01-01T21:46:49Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -211,23 +211,23 @@
    ]
   },
   "SA": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Carter Bryant",
+     "name": "Dylan Harper",
      "pos": "SG"
     },
     {
-     "name": "Harrison Barnes",
+     "name": "Devin Vassell",
      "pos": "SF"
     },
     {
-     "name": "Dylan Harper",
+     "name": "Ja'Kobi Gillespie",
      "pos": "PG"
     },
     {
-     "name": "Devin Vassell",
+     "name": "Carter Bryant",
      "pos": "PF"
     },
     {
@@ -289,11 +289,11 @@
    ]
   },
   "WSH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Tre Johnson",
+     "name": "Bub Carrington",
      "pos": "SG"
     },
     {

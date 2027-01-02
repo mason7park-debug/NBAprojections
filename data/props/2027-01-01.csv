@@ -227,7 +227,7 @@ game_id,player_id,player,stat,line,source
 401910239,4684740,Amen Thompson,REB,6.5,Draft Kings
 401910239,4711272,Reed Sheppard,3PM,2.5,Draft Kings
 401910239,4711272,Reed Sheppard,AST,2.5,Draft Kings
-401910239,4711272,Reed Sheppard,PTS,9.5,Draft Kings
+401910239,4711272,Reed Sheppard,PTS,10.5,Draft Kings
 401910239,4871144,Alperen Sengun,3PM,0.5,Draft Kings
 401910239,4871144,Alperen Sengun,AST,6.5,Draft Kings
 401910239,4871144,Alperen Sengun,PTS,21.5,Draft Kings
@@ -238,7 +238,7 @@ game_id,player_id,player,stat,line,source
 401910239,4873153,Morez Johnson Jr.,REB,7.5,Draft Kings
 401910239,5211175,Zaccharie Risacher,3PM,1.5,Draft Kings
 401910239,5211175,Zaccharie Risacher,AST,1.5,Draft Kings
-401910239,5211175,Zaccharie Risacher,PTS,12.5,Draft Kings
+401910239,5211175,Zaccharie Risacher,PTS,11.5,Draft Kings
 401910239,5211175,Zaccharie Risacher,REB,4.5,Draft Kings
 401910240,3078576,Derrick White,3PM,2.5,Draft Kings
 401910240,3078576,Derrick White,AST,5.5,Draft Kings
@@ -259,13 +259,13 @@ game_id,player_id,player,stat,line,source
 401910240,4066336,,AST,1.5,Draft Kings
 401910240,4066336,,PTS,19.5,Draft Kings
 401910240,4066336,,REB,6.5,Draft Kings
-401910240,4066354,Payton Pritchard,3PM,3.5,Draft Kings
+401910240,4066354,Payton Pritchard,3PM,2.5,Draft Kings
 401910240,4066354,Payton Pritchard,AST,5.5,Draft Kings
 401910240,4066354,Payton Pritchard,PTS,18.5,Draft Kings
 401910240,4066354,Payton Pritchard,REB,3.5,Draft Kings
 401910240,4251,Paul George,3PM,3.5,Draft Kings
 401910240,4251,Paul George,AST,4.5,Draft Kings
-401910240,4251,Paul George,PTS,21.5,Draft Kings
+401910240,4251,Paul George,PTS,22.5,Draft Kings
 401910240,4251,Paul George,REB,5.5,Draft Kings
 401910240,4277961,,AST,1.5,Draft Kings
 401910240,4277961,,PTS,11.5,Draft Kings
@@ -285,6 +285,6 @@ game_id,player_id,player,stat,line,source
 401910240,4593841,Baylor Scheierman,PTS,9.5,Draft Kings
 401910240,4593841,Baylor Scheierman,REB,5.5,Draft Kings
 401910240,5105839,Brice Sensabaugh,3PM,2.5,Draft Kings
-401910240,5105839,Brice Sensabaugh,AST,2.5,Draft Kings
+401910240,5105839,Brice Sensabaugh,AST,1.5,Draft Kings
 401910240,5105839,Brice Sensabaugh,PTS,12.5,Draft Kings
 401910240,5105839,Brice Sensabaugh,REB,3.5,Draft Kings

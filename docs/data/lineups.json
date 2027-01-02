@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-02T00:31:06Z",
+ "checked_utc": "2027-01-02T01:11:06Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -29,11 +29,11 @@
    ]
   },
   "DAL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Max Christie",
+     "name": "Naji Marshall",
      "pos": "SG"
     },
     {
@@ -49,7 +49,7 @@
      "pos": "PF"
     },
     {
-     "name": "Santi Aldama",
+     "name": "Moussa Ciss\u00e9",
      "pos": "C"
     }
    ]
@@ -81,7 +81,7 @@
    ]
   },
   "HOU": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -133,7 +133,7 @@
    ]
   },
   "MIL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -149,7 +149,7 @@
      "pos": "PG"
     },
     {
-     "name": "Pete Nance",
+     "name": "Nate Ament",
      "pos": "PF"
     },
     {
@@ -185,7 +185,7 @@
    ]
   },
   "PHI": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -201,7 +201,7 @@
      "pos": "PG"
     },
     {
-     "name": "Dominick Barlow",
+     "name": "Dean Wade",
      "pos": "PF"
     },
     {

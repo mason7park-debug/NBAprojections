@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-02T01:11:06Z",
+ "checked_utc": "2027-01-02T02:11:35Z",
  "teams": {
   "BOS": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -11,7 +11,7 @@
      "pos": "SG"
     },
     {
-     "name": "Sam Hauser",
+     "name": "Paul George",
      "pos": "SF"
     },
     {
@@ -19,7 +19,7 @@
      "pos": "PG"
     },
     {
-     "name": "Paul George",
+     "name": "Baylor Scheierman",
      "pos": "PF"
     },
     {
@@ -263,15 +263,15 @@
    ]
   },
   "UTAH": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
-     "name": "Svi Mykhailiuk",
+     "name": "Josh Okogie",
      "pos": "SG"
     },
     {
-     "name": "Lauri Markkanen",
+     "name": "Svi Mykhailiuk",
      "pos": "SF"
     },
     {
@@ -279,11 +279,11 @@
      "pos": "PG"
     },
     {
-     "name": "Jaren Jackson Jr.",
+     "name": "Lauri Markkanen",
      "pos": "PF"
     },
     {
-     "name": "Mo Bamba",
+     "name": "Jaren Jackson Jr.",
      "pos": "C"
     }
    ]

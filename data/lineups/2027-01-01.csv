@@ -1,9 +1,9 @@
 team,player,pos,status,source,updated
-BOS,Jordan Walsh,SG,Expected,nba.com,2027-01-01T14:26:22
-BOS,Sam Hauser,SF,Expected,nba.com,2027-01-01T14:26:22
-BOS,Derrick White,PG,Expected,nba.com,2027-01-01T14:26:22
-BOS,Paul George,PF,Expected,nba.com,2027-01-01T14:26:22
-BOS,Neemias Queta,C,Expected,nba.com,2027-01-01T14:26:22
+BOS,Jordan Walsh,SG,Confirmed,nba.com,2027-01-01T21:05:00
+BOS,Paul George,SF,Confirmed,nba.com,2027-01-01T21:05:00
+BOS,Derrick White,PG,Confirmed,nba.com,2027-01-01T21:05:00
+BOS,Baylor Scheierman,PF,Confirmed,nba.com,2027-01-01T21:05:00
+BOS,Neemias Queta,C,Confirmed,nba.com,2027-01-01T21:05:00
 DAL,Naji Marshall,SG,Confirmed,nba.com,2027-01-01T20:02:00
 DAL,Zaccharie Risacher,SF,Confirmed,nba.com,2027-01-01T20:02:00
 DAL,Walter Clayton Jr.,PG,Confirmed,nba.com,2027-01-01T20:02:00
@@ -49,11 +49,11 @@ TOR,RJ Barrett,SF,Confirmed,nba.com,2027-01-01T19:03:00
 TOR,Immanuel Quickley,PG,Confirmed,nba.com,2027-01-01T19:03:00
 TOR,Allen Graves,PF,Confirmed,nba.com,2027-01-01T19:03:00
 TOR,Collin Murray-Boyles,C,Confirmed,nba.com,2027-01-01T19:03:00
-UTAH,Svi Mykhailiuk,SG,Expected,nba.com,2027-01-01T07:55:56
-UTAH,Lauri Markkanen,SF,Expected,nba.com,2027-01-01T07:55:56
-UTAH,Keyonte George,PG,Expected,nba.com,2027-01-01T07:55:56
-UTAH,Jaren Jackson Jr.,PF,Expected,nba.com,2027-01-01T07:55:56
-UTAH,Mo Bamba,C,Expected,nba.com,2027-01-01T07:55:56
+UTAH,Josh Okogie,SG,Confirmed,nba.com,2027-01-01T21:05:00
+UTAH,Svi Mykhailiuk,SF,Confirmed,nba.com,2027-01-01T21:05:00
+UTAH,Keyonte George,PG,Confirmed,nba.com,2027-01-01T21:05:00
+UTAH,Lauri Markkanen,PF,Confirmed,nba.com,2027-01-01T21:05:00
+UTAH,Jaren Jackson Jr.,C,Confirmed,nba.com,2027-01-01T21:05:00
 WSH,Bub Carrington,SG,Confirmed,nba.com,2027-01-01T16:34:00
 WSH,AJ Dybantsa,SF,Confirmed,nba.com,2027-01-01T16:34:00
 WSH,Trae Young,PG,Confirmed,nba.com,2027-01-01T16:34:00

@@ -240,51 +240,45 @@ game_id,player_id,player,stat,line,source
 401910239,5211175,Zaccharie Risacher,AST,1.5,Draft Kings
 401910239,5211175,Zaccharie Risacher,PTS,11.5,Draft Kings
 401910239,5211175,Zaccharie Risacher,REB,4.5,Draft Kings
-401910240,3078576,Derrick White,3PM,2.5,Draft Kings
-401910240,3078576,Derrick White,AST,5.5,Draft Kings
-401910240,3078576,Derrick White,PTS,16.5,Draft Kings
-401910240,3078576,Derrick White,REB,4.5,Draft Kings
-401910240,3133602,Svi Mykhailiuk,3PM,2.5,Draft Kings
-401910240,3133602,Svi Mykhailiuk,AST,2.5,Draft Kings
-401910240,3133602,Svi Mykhailiuk,PTS,8.5,Draft Kings
-401910240,3133602,Svi Mykhailiuk,REB,2.5,Draft Kings
-401910240,4065663,Josh Okogie,3PM,1.5,Draft Kings
-401910240,4065663,Josh Okogie,AST,1.5,Draft Kings
-401910240,4065663,Josh Okogie,PTS,5.5,Draft Kings
-401910240,4065663,Josh Okogie,REB,3.5,Draft Kings
-401910240,4065804,Sam Hauser,3PM,2.5,Draft Kings
-401910240,4065804,Sam Hauser,PTS,9.5,Draft Kings
-401910240,4065804,Sam Hauser,REB,3.5,Draft Kings
-401910240,4066336,,3PM,3.5,Draft Kings
-401910240,4066336,,AST,1.5,Draft Kings
-401910240,4066336,,PTS,19.5,Draft Kings
-401910240,4066336,,REB,6.5,Draft Kings
-401910240,4066354,Payton Pritchard,3PM,2.5,Draft Kings
-401910240,4066354,Payton Pritchard,AST,5.5,Draft Kings
-401910240,4066354,Payton Pritchard,PTS,18.5,Draft Kings
-401910240,4066354,Payton Pritchard,REB,3.5,Draft Kings
-401910240,4251,Paul George,3PM,3.5,Draft Kings
-401910240,4251,Paul George,AST,4.5,Draft Kings
-401910240,4251,Paul George,PTS,22.5,Draft Kings
-401910240,4251,Paul George,REB,5.5,Draft Kings
-401910240,4277961,,AST,1.5,Draft Kings
-401910240,4277961,,PTS,11.5,Draft Kings
-401910240,4277961,,REB,4.5,Draft Kings
-401910240,4397424,Neemias Queta,AST,2.5,Draft Kings
-401910240,4397424,Neemias Queta,PTS,12.5,Draft Kings
-401910240,4397424,Neemias Queta,REB,8.5,Draft Kings
-401910240,4432174,,3PM,1.5,Draft Kings
-401910240,4432174,,AST,2.5,Draft Kings
-401910240,4432174,,PTS,11.5,Draft Kings
-401910240,4432174,,REB,2.5,Draft Kings
-401910240,4433627,Keyonte George,3PM,2.5,Draft Kings
-401910240,4433627,Keyonte George,AST,7.5,Draft Kings
-401910240,4433627,Keyonte George,PTS,18.5,Draft Kings
-401910240,4433627,Keyonte George,REB,3.5,Draft Kings
-401910240,4593841,Baylor Scheierman,3PM,1.5,Draft Kings
-401910240,4593841,Baylor Scheierman,PTS,9.5,Draft Kings
-401910240,4593841,Baylor Scheierman,REB,5.5,Draft Kings
-401910240,5105839,Brice Sensabaugh,3PM,2.5,Draft Kings
-401910240,5105839,Brice Sensabaugh,AST,1.5,Draft Kings
-401910240,5105839,Brice Sensabaugh,PTS,12.5,Draft Kings
-401910240,5105839,Brice Sensabaugh,REB,3.5,Draft Kings
+401910240,3078576,Derrick White,3PM,2.5,DraftKings
+401910240,3078576,Derrick White,AST,5.5,DraftKings
+401910240,3078576,Derrick White,PTS,16.5,DraftKings
+401910240,3078576,Derrick White,REB,4.5,DraftKings
+401910240,3133602,Svi Mykhailiuk,3PM,2.5,DraftKings
+401910240,3133602,Svi Mykhailiuk,AST,2.5,DraftKings
+401910240,3133602,Svi Mykhailiuk,PTS,8.5,DraftKings
+401910240,3133602,Svi Mykhailiuk,REB,2.5,DraftKings
+401910240,4066336,,3PM,3.5,DraftKings
+401910240,4066336,,AST,1.5,DraftKings
+401910240,4066336,,PTS,20.5,DraftKings
+401910240,4066336,,REB,6.5,DraftKings
+401910240,4066354,Payton Pritchard,3PM,3.5,DraftKings
+401910240,4066354,Payton Pritchard,AST,5.5,DraftKings
+401910240,4066354,Payton Pritchard,PTS,19.5,DraftKings
+401910240,4066354,Payton Pritchard,REB,3.5,DraftKings
+401910240,4251,Paul George,3PM,3.5,DraftKings
+401910240,4251,Paul George,AST,4.5,DraftKings
+401910240,4251,Paul George,PTS,22.5,DraftKings
+401910240,4251,Paul George,REB,5.5,DraftKings
+401910240,4277919,Mo Bamba,PTS,6.5,DraftKings
+401910240,4277919,Mo Bamba,REB,7.5,DraftKings
+401910240,4277951,Luka Garza,3PM,1.5,DraftKings
+401910240,4277951,Luka Garza,PTS,8.5,DraftKings
+401910240,4277951,Luka Garza,REB,3.5,DraftKings
+401910240,4277961,,AST,1.5,DraftKings
+401910240,4277961,,PTS,12.5,DraftKings
+401910240,4277961,,REB,4.5,DraftKings
+401910240,4397424,Neemias Queta,AST,2.5,DraftKings
+401910240,4397424,Neemias Queta,PTS,12.5,DraftKings
+401910240,4397424,Neemias Queta,REB,8.5,DraftKings
+401910240,4432174,,3PM,1.5,DraftKings
+401910240,4432174,,AST,2.5,DraftKings
+401910240,4432174,,PTS,11.5,DraftKings
+401910240,4433627,Keyonte George,3PM,2.5,DraftKings
+401910240,4433627,Keyonte George,AST,7.5,DraftKings
+401910240,4433627,Keyonte George,PTS,19.5,DraftKings
+401910240,4433627,Keyonte George,REB,3.5,DraftKings
+401910240,5105839,Brice Sensabaugh,3PM,2.5,DraftKings
+401910240,5105839,Brice Sensabaugh,AST,1.5,DraftKings
+401910240,5105839,Brice Sensabaugh,PTS,11.5,DraftKings
+401910240,5105839,Brice Sensabaugh,REB,3.5,DraftKings

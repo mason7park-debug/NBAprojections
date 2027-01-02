@@ -1,0 +1,84 @@
+game_id,team,player_id,player,status,type,source,note,restriction,updated
+401910241,CHA,5061575,Kon Knueppel,Out,Hamstring,espn,"Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",,2026-12-29T19:33Z
+401910241,CHA,4395651,Coby White,Out,Groin,espn,"White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",,2026-12-29T19:29Z
+401910241,CLE,4683747,Jaylon Tyson,Out,Ankle,espn,Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.,,2027-01-01T21:53Z
+401910241,CLE,4066328,Jarrett Allen,Day-To-Day,Knee,espn,Allen (right knee injury management) is questionable for Saturday's game against the Hornets.,,2027-01-01T21:49Z
+401910241,CLE,5106261,Ernest Udeh Jr.,Day-To-Day,Personal,espn,,,2027-01-01T15:43Z
+401910241,CLE,5106268,Nae'Qwan Tomlin,Out,Back,espn,Tomlin (back) has been ruled out for Tuesday's game against the Spurs.,,2026-12-14T22:05Z
+401910242,DEN,2991139,Kris Dunn,Suspension,Suspension,espn,Dunn (suspension) won't play in Saturday's game versus the Knicks.,,2027-01-02T02:05Z
+401910242,DEN,3936099,Derrick Jones Jr.,Out,Groin,espn,Jones (adductor) is listed as out for Saturday's game versus the Knicks.,,2027-01-01T22:57Z
+401910242,DEN,4066648,Rui Hachimura,Out,Illness,espn,Hachimura (illness) is listed as out for Saturday's game versus New York.,,2027-01-01T22:52Z
+401910242,DEN,4592427,Spencer Jones,Out,Thumb,espn,Jones (thumb) has been ruled out for Monday's game against the Timberwolves.,,2026-12-28T20:11Z
+401910242,NY,3914044,Landry Shamet,Day-To-Day,Shoulder,espn,Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets.,,2027-01-01T23:57Z
+401910242,NY,2528426,Jordan Clarkson,Out,Foot,espn,Clarkson (foot) is out for Saturday's game versus the Nuggets.,,2027-01-01T23:52Z
+401910242,NY,3934719,OG Anunoby,Day-To-Day,Toe,espn,Anunoby (toe) is listed as questionable for Saturday's game versus Denver.,,2027-01-01T23:50Z
+401910242,NY,4431823,Miles McBride,Out,Groin,espn,"McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",,2026-12-31T01:18Z
+401910242,NY,5289900,Mohamed Diawara,Out,Calf,espn,Diawara (calf) has been ruled out for Wednesday's game against the Jazz.,,2026-12-30T23:20Z
+401910243,IND,4592829,Quenton Jackson,Out,Foot,espn,"Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",,2026-12-31T18:35Z
+401910243,IND,4396993,Tyrese Haliburton,Out,Hamstring,espn,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",,2026-12-19T00:26Z
+401910243,IND,4433076,Ben Sheppard,Out,Knee,espn,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",,2026-10-28T21:41Z
+401910243,MIN,4432847,Terrence Shannon Jr.,Out,Wrist,espn,Shannon (wrist) is listed as questionable for Saturday's game versus the Pacers.,,2027-01-01T22:12Z
+401910243,MIN,4592492,Bones Hyland,Out,Ankle,espn,Hyland (ankle) is out for Saturday's game against the Pacers.,,2027-01-01T22:08Z
+401910243,MIN,4432247,Jaylen Clark,Out,Hamstring,espn,Clark (hamstring) is out for Thursday's game against Denver.,,2026-12-30T22:20Z
+401910243,MIN,4433247,Jonathan Kuminga,Out,Shoulder,espn,"Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",,2026-12-28T21:23Z
+401910243,MIN,5279133,Joan Beringer,Out,Knee,espn,Beringer (knee) has been ruled out for Monday's game at Denver.,,2026-12-28T20:14Z
+401910244,NO,4277813,Herbert Jones,Day-To-Day,Ankle,espn,Jones (ankle) is listed as questionable for Saturday's game against the Heat.,,2027-01-01T23:02Z
+401910244,NO,4397136,Saddiq Bey,Day-To-Day,Illness,espn,Bey (illness) is listed as probable for Saturday's game versus Miami.,,2027-01-01T22:59Z
+401910244,NO,4395628,Zion Williamson,Day-To-Day,Back,espn,Williamson (back) is listed as probable for Saturday's game against the Heat.,,2027-01-01T22:55Z
+401910244,NO,4278104,Michael Porter Jr.,Day-To-Day,Illness,espn,Porter (illness) is listed as questionable for Saturday's game against Miami.,,2027-01-01T22:50Z
+401910244,MIA,4601025,Pelle Larsson,Day-To-Day,Ankle,espn,Larsson (ankle) is listed as probable for Saturday's game against the Pelicans.,,2027-01-01T23:07Z
+401910244,MIA,2528210,Tim Hardaway Jr.,Day-To-Day,Illness,espn,Hardaway (illness) is listed as out for Thursday's game versus the Thunder.,,2027-01-01T05:24Z
+401910245,ATL,3146557,Jock Landale,Out,Knee,espn,Landale (knee) is listed as out ahead of Saturday's game against Dallas.,,2027-01-01T22:17Z
+401910245,ATL,4712863,Mouhamed Gueye,Out,Foot,espn,"Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",,2026-12-28T23:11Z
+401910245,ATL,4397183,Aaron Wiggins,Out,Achilles,espn,"Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",,2026-12-28T23:11Z
+401910245,ATL,4701230,Jalen Johnson,Out,Ankle,espn,"Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",,2026-12-28T23:10Z
+401910245,ATL,4873201,Asa Newell,Out,Toe,espn,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",,2026-11-17T21:16Z
+401910245,DAL,4278049,Daniel Gafford,Day-To-Day,Knee,espn,Gafford (knee) is listed as out for Friday's game against the Rockets.,,2027-01-02T05:24Z
+401910245,DAL,3138160,Caleb Martin,Day-To-Day,Ankle,espn,Martin (ankle) has been ruled out for Friday's game against Houston.,,2027-01-02T05:23Z
+401910245,DAL,5041939,Cooper Flagg,Day-To-Day,Arm,espn,Flagg (arm) won't play in Friday's game against Houston.,,2027-01-02T05:23Z
+401910245,DAL,5106040,Tobi Lawal,Out,Ankle,espn,Lawal (ankle) has been ruled out for Friday's game against the Rockets.,,2026-12-31T22:56Z
+401910245,DAL,6442,Kyrie Irving,Out,Knee,espn,"Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",,2026-12-31T18:28Z
+401910246,CHI,4871145,Josh Giddey,Day-To-Day,Back,espn,Giddey (right low back spasms) is questionable for Saturday's game against the Lakers.,,2027-01-01T21:22Z
+401910246,CHI,5105555,Tobe Awaka,Day-To-Day,Shoulder,espn,Awaka did not see the floor in Saturday's 115-106 loss to the Pistons.,,2026-12-31T16:14Z
+401910246,CHI,4397189,Jalen Smith,Out,Calf,espn,"Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",,2026-12-27T00:30Z
+401910246,LAL,4433136,Walker Kessler,Day-To-Day,Illness,espn,Kessler (illness) is listed as questionable for Saturday's game in Chicago.,,2027-01-01T23:05Z
+401910246,LAL,4702972,Chris Manon,Day-To-Day,Knee,espn,"Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",,2026-12-31T17:08Z
+401910247,OKC,4433255,Chet Holmgren,Out,Knee,espn,Holmgren (knee) is out for Thursday's game against the Heat.,,2026-12-30T23:29Z
+401910247,OKC,4900671,Ajay Mitchell,Out,Knee,espn,"The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",,2026-12-19T19:23Z
+401910247,OKC,4593803,Jalen Williams,Out,Leg,espn,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",,2026-11-23T18:43Z
+401910247,OKC,5061603,Thomas Sorber,Out,Knee,espn,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",,2026-11-18T00:01Z
+401910247,OKC,4683692,Cason Wallace,Out,Shoulder,espn,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",,2026-10-31T01:16Z
+401910247,UTAH,4397077,Jaxson Hayes,Day-To-Day,Knee,espn,Hayes (knee) has been ruled out for Friday's game against the Celtics.,,2027-01-02T05:27Z
+401910247,UTAH,4873138,Ace Bailey,Day-To-Day,Hip,espn,Bailey (hip) won't play in Friday's game against the Celtics.,,2027-01-02T05:26Z
+401910247,UTAH,4432811,Josh Green,Out,Ankle,espn,Green (ankle) has been ruled out for Friday's game against the Celtics.,,2027-01-01T00:13Z
+401910247,UTAH,3102530,Jusuf Nurkic,Out,Foot,espn,Nurkic (foot) has been ruled out for Friday's game against the Celtics.,,2027-01-01T00:02Z
+401910247,UTAH,4590360,Chucky Hepburn,Day-To-Day,Undisclosed,espn,"The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun.",,2026-12-31T16:39Z
+401910248,GS,4066436,De'Anthony Melton,Out,Knee,espn,Melton (knee) has been ruled out for Saturday's game against Brooklyn.,,2027-01-02T01:31Z
+401910248,GS,3134903,Gary Payton II,Out,Knee,espn,Payton (knee) has been ruled out for Saturday's game against the Nets.,,2027-01-02T01:27Z
+401910248,GS,3975,Stephen Curry,Day-To-Day,Knee,espn,"Head coach Steve Kerr said Friday that Curry ""should play"" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",,2027-01-02T01:23Z
+401910248,GS,4709138,Brandin Podziemski,Out,Oblique,espn,"Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",,2026-12-31T21:39Z
+401910248,GS,6430,Jimmy Butler III,Out,Knee,espn,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.,,2026-12-11T01:02Z
+401910248,BKN,5279130,Nolan Traore,Out,Hamstring,espn,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",,2026-11-23T15:22Z
+401910249,PHX,5041953,Koa Peat,Out,Ankle,espn,Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.,,2026-12-30T23:25Z
+401910249,PHX,3155526,Dillon Brooks,Out,Knee,espn,Brooks (knee) is out for Wednesday's game against the 76ers.,,2026-12-30T23:21Z
+401910249,PHX,4701232,Mark Williams,Out,Shoulder,espn,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",,2026-09-11T16:03Z
+401910249,SAC,4065732,De'Andre Hunter,Day-To-Day,Hip,espn,Hunter (hip) is listed as questionable for Saturday's game against the Suns.,,2027-01-02T00:42Z
+401910249,SAC,4395650,Leaky Black,Out,Foot,espn,Black (foot) will remain on the inactive list for Thursday's game versus the Nets.,,2026-12-31T01:07Z
+401910249,SAC,3137259,Gabe Vincent,Out,Knee,espn,Vincent (knee) is on the inactive list for Thursday's game against the Nets.,,2026-12-31T01:04Z
+401910249,SAC,3907387,Ben Simmons,Out,Achilles,espn,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",,2026-10-21T04:22Z
+401910250,POR,4279888,Ja Morant,Day-To-Day,Illness,espn,Morant (illness) is listed as questionable for Saturday's game versus Boston.,,2027-01-02T01:36Z
+401910250,POR,4706557,Chris Youngblood,Day-To-Day,Ankle,espn,"Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",,2026-12-30T16:26Z
+401910250,POR,4578893,Vit Krejci,Out,Ankle,espn,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",,2026-11-11T19:56Z
+401910250,POR,4914336,Shaedon Sharpe,Out,Knee,espn,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",,2026-08-24T20:23Z
+401910250,BOS,4065648,Jayson Tatum,Day-To-Day,Rest,espn,"Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",,2027-01-02T05:25Z
+401910250,BOS,4351852,Mitchell Robinson,Day-To-Day,Rest,espn,"Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",,2027-01-02T05:25Z
+401910250,BOS,4433188,Devin Carter,Day-To-Day,Wrist,espn,"Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",,2027-01-02T05:25Z
+401910250,BOS,4251,Paul George,Day-To-Day,Arm,espn,"George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes.",,2027-01-02T05:03Z
+401910245,ATL,5105571,Henri Veesaar,Out,Knee,espn-feed,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",,2026-09-21T19:50Z
+401910245,DAL,4683688,Dereck Lively II,Out,Foot,espn-feed,Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.,,2026-12-31T15:43Z
+401910245,DAL,4278078,P.J. Washington,Out,Finger,espn-feed,Washington (finger) will remain on the inactive list for Tuesday's game against the Heat.,,2026-12-28T22:51Z
+401910245,DAL,5105806,Jett Howard,Out,Knee,espn-feed,Howard (knee) has been ruled out for Wednesday's game against the Kings.,,2026-12-23T21:07Z
+401910243,MIN,4594268,Anthony Edwards,Out,Knee,espn-feed,"Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",,2026-12-24T19:06Z
+401910242,NY,4838721,Tyler Nickel,Day-To-Day,Hamstring,espn-feed,"Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",,2026-12-28T16:36Z
+401910247,UTAH,4433618,Harrison Ingram,Day-To-Day,Undisclosed,espn-feed,"Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",,2026-12-31T16:25Z
+401910247,UTAH,5041955,Darryn Peterson,Out,Groin,espn-feed,Peterson (adductor) will be re-evaluated in one week.,,2026-12-26T20:06Z

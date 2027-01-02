@@ -248,6 +248,13 @@ game_id,player_id,player,stat,line,source
 401910240,3133602,Svi Mykhailiuk,AST,2.5,DraftKings
 401910240,3133602,Svi Mykhailiuk,PTS,8.5,DraftKings
 401910240,3133602,Svi Mykhailiuk,REB,2.5,DraftKings
+401910240,4065663,Josh Okogie,3PM,1.5,DraftKings
+401910240,4065663,Josh Okogie,AST,1.5,DraftKings
+401910240,4065663,Josh Okogie,PTS,5.5,DraftKings
+401910240,4065663,Josh Okogie,REB,4.5,DraftKings
+401910240,4065804,Sam Hauser,3PM,2.5,DraftKings
+401910240,4065804,Sam Hauser,PTS,8.5,DraftKings
+401910240,4065804,Sam Hauser,REB,3.5,DraftKings
 401910240,4066336,,3PM,3.5,DraftKings
 401910240,4066336,,AST,1.5,DraftKings
 401910240,4066336,,PTS,20.5,DraftKings
@@ -278,6 +285,10 @@ game_id,player_id,player,stat,line,source
 401910240,4433627,Keyonte George,AST,7.5,DraftKings
 401910240,4433627,Keyonte George,PTS,19.5,DraftKings
 401910240,4433627,Keyonte George,REB,3.5,DraftKings
+401910240,4593841,Baylor Scheierman,3PM,2.5,DraftKings
+401910240,4593841,Baylor Scheierman,AST,2.5,DraftKings
+401910240,4593841,Baylor Scheierman,PTS,10.5,DraftKings
+401910240,4593841,Baylor Scheierman,REB,5.5,DraftKings
 401910240,5105839,Brice Sensabaugh,3PM,2.5,DraftKings
 401910240,5105839,Brice Sensabaugh,AST,1.5,DraftKings
 401910240,5105839,Brice Sensabaugh,PTS,11.5,DraftKings

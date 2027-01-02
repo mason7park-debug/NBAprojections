@@ -9,11 +9,11 @@ DAL,Zaccharie Risacher,SF,Expected,nba.com,2027-01-01T07:55:56
 DAL,Walter Clayton Jr.,PG,Expected,nba.com,2027-01-01T07:55:56
 DAL,Morez Johnson Jr.,PF,Expected,nba.com,2027-01-01T07:55:56
 DAL,Santi Aldama,C,Expected,nba.com,2027-01-01T07:55:56
-DET,Isaiah Joe,SG,Expected,nba.com,2027-01-01T07:55:56
-DET,Duncan Robinson,SF,Expected,nba.com,2027-01-01T07:55:56
-DET,Daniss Jenkins,PG,Expected,nba.com,2027-01-01T07:55:56
-DET,Ausar Thompson,PF,Expected,nba.com,2027-01-01T07:55:56
-DET,Jalen Duren,C,Expected,nba.com,2027-01-01T07:55:56
+DET,Isaiah Joe,SG,Confirmed,nba.com,2027-01-01T19:09:00
+DET,Duncan Robinson,SF,Confirmed,nba.com,2027-01-01T19:09:00
+DET,Daniss Jenkins,PG,Confirmed,nba.com,2027-01-01T19:09:00
+DET,Ausar Thompson,PF,Confirmed,nba.com,2027-01-01T19:09:00
+DET,Jalen Duren,C,Confirmed,nba.com,2027-01-01T19:09:00
 HOU,Amen Thompson,SG,Expected,nba.com,2027-01-01T07:55:56
 HOU,Kevin Durant,SF,Expected,nba.com,2027-01-01T07:55:56
 HOU,Fred VanVleet,PG,Expected,nba.com,2027-01-01T07:55:56
@@ -29,11 +29,11 @@ MIL,AJ Green,SF,Expected,nba.com,2027-01-01T18:26:35
 MIL,Brayden Burries,PG,Expected,nba.com,2027-01-01T18:26:35
 MIL,Pete Nance,PF,Expected,nba.com,2027-01-01T18:26:35
 MIL,Kel'el Ware,C,Expected,nba.com,2027-01-01T18:26:35
-ORL,Desmond Bane,SG,Expected,nba.com,2027-01-01T07:55:56
-ORL,Tristan da Silva,SF,Expected,nba.com,2027-01-01T07:55:56
-ORL,Jalen Suggs,PG,Expected,nba.com,2027-01-01T07:55:56
-ORL,Wendell Carter Jr.,PF,Expected,nba.com,2027-01-01T07:55:56
-ORL,Nikola Vučević,C,Expected,nba.com,2027-01-01T07:55:56
+ORL,Desmond Bane,SG,Confirmed,nba.com,2027-01-01T19:09:00
+ORL,Tristan da Silva,SF,Confirmed,nba.com,2027-01-01T19:09:00
+ORL,Jalen Suggs,PG,Confirmed,nba.com,2027-01-01T19:09:00
+ORL,Wendell Carter Jr.,PF,Confirmed,nba.com,2027-01-01T19:09:00
+ORL,Nikola Vučević,C,Confirmed,nba.com,2027-01-01T19:09:00
 PHI,Jaylen Brown,SG,Expected,nba.com,2027-01-01T18:51:36
 PHI,LeBron James,SF,Expected,nba.com,2027-01-01T18:51:36
 PHI,Tyrese Maxey,PG,Expected,nba.com,2027-01-01T18:51:36
@@ -44,11 +44,11 @@ SA,Devin Vassell,SF,Confirmed,nba.com,2027-01-01T16:34:00
 SA,Ja'Kobi Gillespie,PG,Confirmed,nba.com,2027-01-01T16:34:00
 SA,Carter Bryant,PF,Confirmed,nba.com,2027-01-01T16:34:00
 SA,Victor Wembanyama,C,Confirmed,nba.com,2027-01-01T16:34:00
-TOR,Ja'Kobe Walter,SG,Expected,nba.com,2027-01-01T17:56:34
-TOR,RJ Barrett,SF,Expected,nba.com,2027-01-01T17:56:34
-TOR,Immanuel Quickley,PG,Expected,nba.com,2027-01-01T17:56:34
-TOR,Allen Graves,PF,Expected,nba.com,2027-01-01T17:56:34
-TOR,Collin Murray-Boyles,C,Expected,nba.com,2027-01-01T17:56:34
+TOR,Ja'Kobe Walter,SG,Confirmed,nba.com,2027-01-01T19:03:00
+TOR,RJ Barrett,SF,Confirmed,nba.com,2027-01-01T19:03:00
+TOR,Immanuel Quickley,PG,Confirmed,nba.com,2027-01-01T19:03:00
+TOR,Allen Graves,PF,Confirmed,nba.com,2027-01-01T19:03:00
+TOR,Collin Murray-Boyles,C,Confirmed,nba.com,2027-01-01T19:03:00
 UTAH,Svi Mykhailiuk,SG,Expected,nba.com,2027-01-01T07:55:56
 UTAH,Lauri Markkanen,SF,Expected,nba.com,2027-01-01T07:55:56
 UTAH,Keyonte George,PG,Expected,nba.com,2027-01-01T07:55:56

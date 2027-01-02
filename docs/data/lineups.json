@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "checked_utc": "2027-01-02T00:01:20Z",
+ "checked_utc": "2027-01-02T00:31:06Z",
  "teams": {
   "BOS": {
    "status": "Expected",
@@ -55,7 +55,7 @@
    ]
   },
   "DET": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -159,7 +159,7 @@
    ]
   },
   "ORL": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {
@@ -237,7 +237,7 @@
    ]
   },
   "TOR": {
-   "status": "Expected",
+   "status": "Confirmed",
    "source": "nba.com",
    "starters": [
     {

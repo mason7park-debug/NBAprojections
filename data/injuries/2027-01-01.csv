@@ -33,13 +33,12 @@ game_id,team,player_id,player,status,type,source,note,restriction,updated
 401910238,PHI,2581018,Kentavious Caldwell-Pope,Out,Toe,espn,"Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",,2027-01-01T23:37Z
 401910238,PHI,5124612,VJ Edgecombe,Out,Back,espn,Edgecombe (back) is listed as out for Friday's game in Milwaukee.,,2027-01-01T23:36Z
 401910238,PHI,4871141,Ariel Hukporti,Out,Achilles,espn,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",,2026-10-06T19:17Z
-401910239,HOU,2990992,Marcus Smart,Day-To-Day,Illness,espn,Smart is questionable for Friday's game against the Mavericks due to an illness.,,2027-01-01T17:40Z
-401910239,HOU,4433192,Tari Eason,Day-To-Day,Thigh,espn,Eason (thigh) is listed as questionable for Friday's game against the Rockets.,,2026-12-31T22:58Z
+401910239,HOU,2990992,Marcus Smart,Out,Illness,espn,"Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",,2027-01-02T00:10Z
 401910239,HOU,5105553,Julian Phillips,Day-To-Day,Hamstring,espn,"Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",,2026-12-30T16:59Z
-401910239,DAL,5041939,Cooper Flagg,Out,Arm,espn,Flagg (arm) is listed as doubtful for Friday's game against the Rockets.,,2027-01-01T23:55Z
+401910239,DAL,3138160,Caleb Martin,Out,Ankle,espn,Martin (ankle) has been ruled out for Friday's game against Houston.,,2027-01-02T00:05Z
+401910239,DAL,4278049,Daniel Gafford,Out,Knee,espn,Gafford (knee) is listed as out for Friday's game against the Rockets.,,2027-01-02T00:03Z
+401910239,DAL,5041939,Cooper Flagg,Out,Arm,espn,Flagg (arm) won't play in Friday's game against Houston.,,2027-01-01T23:59Z
 401910239,DAL,5106040,Tobi Lawal,Out,Ankle,espn,Lawal (ankle) has been ruled out for Friday's game against the Rockets.,,2026-12-31T22:56Z
-401910239,DAL,3138160,Caleb Martin,Day-To-Day,Ankle,espn,Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.,,2026-12-31T22:50Z
-401910239,DAL,4278049,Daniel Gafford,Day-To-Day,Knee,espn,Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.,,2026-12-31T22:48Z
 401910239,DAL,6442,Kyrie Irving,Out,Knee,espn,"Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",,2026-12-31T18:28Z
 401910240,UTAH,4432811,Josh Green,Out,Ankle,espn,Green (ankle) has been ruled out for Friday's game against the Celtics.,,2027-01-01T00:13Z
 401910240,UTAH,4873138,Ace Bailey,Out,Hip,espn,Bailey (hip) won't play in Friday's game against the Celtics.,,2027-01-01T00:09Z
